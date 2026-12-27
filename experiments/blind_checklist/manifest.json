@@ -1,0 +1,139 @@
+{
+  "core": {
+    "analyse.py": "1ff0b6067c80f1c565e9f55e0c4a89aa205ce6d7d25ff879b13b0817928a4837",
+    "independent.py": "9e6154315d7dd8cd9ed13df663b448378049d290640df4c6d6c221ab1a8861e6",
+    "infer.py": "69cbe7f452e289e6892002e7b3fbdf786ffe22f0ac06ccf773f0cf2ebe29a128",
+    "layout.py": "e5764b8aa9b9ea333fac8a996da0d3f0dfdc87e012e0e4d27c84b1e6e018d990",
+    "native.py": "f2d8b54fa1c87d2476138c011fdadcc912a1c6c1ccadf78b8108b54cf0927d7e",
+    "prompts.json": "0332525b0a8e2bbaf7b342e00dcceca3d47bb29b8bbf55f0807783b70304c6a6"
+  },
+  "id": "judge-blind-checklist-20261227",
+  "input_manifest_sha256": "ee82e8569e24761af3a97c2699d4869e1c3fb1ef919086de370e7e55cc299cb3",
+  "micro": {
+    "anchor_count": 4,
+    "decisions": [
+      "nonempty EOS length <192",
+      "A valid single digit per direction",
+      "B both valid digits per direction",
+      "4/4 correct single anchor pairs",
+      "4/4 correct debiased B anchor pairs, report raw directions"
+    ],
+    "denominators": [
+      24,
+      48,
+      48,
+      4,
+      4
+    ],
+    "min_counts": [
+      22,
+      46,
+      46,
+      4,
+      4
+    ],
+    "on_failure": "STOP_MICRO. No trial expansion, replacement or rerun. Technical check failure INCOMPLETE.",
+    "on_success": "Finish all remaining Q then A then B. Main set includes preflight once. No alternate arm or training.",
+    "question_count": 24,
+    "requests": 140,
+    "selection": "ascending SHA256 compact JSON [\"blind-checklist/20261227/micro-v1\", pair_id], 8 closed,8 public,4 same temperature,4 diverse; greedily skip used exact question. 4 separate mechanical anchors appear once more as checks outside rates."
+  },
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "order": [
+    "micro-Q",
+    "micro-AB",
+    "full-Q",
+    "full-A",
+    "full-B"
+  ],
+  "panels": {
+    "anchor": 4,
+    "closed": [
+      192,
+      384,
+      768
+    ],
+    "diverse": [
+      24,
+      132,
+      193,
+      39
+    ],
+    "pool": [
+      15,
+      105,
+      315,
+      10,
+      43
+    ],
+    "public": [
+      272,
+      107,
+      69,
+      165
+    ]
+  },
+  "parent": "cd258e693c117842b1fc0a2c33cfa2c1aa9d42ee",
+  "prompts": {
+    "A": {
+      "sha256": "23a85ef729413ae7c3300f4300a17673f849b43086af5744d0b20fc467b366fd",
+      "tokens": 89
+    },
+    "B": {
+      "sha256": "9bdc6593279b993d0277e8eed765f3689d72c5a41a2b787cb987b8b218536fee",
+      "tokens": 127
+    },
+    "Q": {
+      "sha256": "dcb30c98d597591a0b25934f7dd8335695db6d73aabf590d8eb0f568f5027540",
+      "tokens": 115
+    }
+  },
+  "protocol_sha256": "0b2af8af7d70d5d44f92337f00b0b979db4ebe0d3c5e6785eef1484fde100b7c",
+  "slots": {
+    "A/anchor": 620,
+    "A/closed": 1742,
+    "A/diverse": 2523,
+    "A/pool": 2802,
+    "A/public": 3559,
+    "B/anchor": 690,
+    "B/closed": 1812,
+    "B/diverse": 2594,
+    "B/pool": 2953,
+    "B/public": 4079,
+    "Q/unique": 1084
+  },
+  "totals": {
+    "A": 1557,
+    "B": 2336,
+    "Q": 675
+  },
+  "version": "1",
+  "versions": {
+    "accelerate": "1.1.1",
+    "numpy": "2.0.2",
+    "safetensors": "0.5.2",
+    "scipy": "1.15.3",
+    "tokenizers": "0.20.3",
+    "torch": "2.5.1",
+    "transformers": "4.46.3"
+  },
+  "weights_and_tokenizer": {
+    "LICENSE": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+    "README.md": "7ea9d73d5e0a0381121db8bfb04dee739c7b8d3c6cb25af7121e75c9d7cac94c",
+    "config.json": "0f2085dbbe2ee251bd6a6a0797d84a6ce34436044d629aa3cba793b43d311a9e",
+    "generation_config.json": "ea35dfb6fc5051b01114f9b995820d55dab01ed33ee490f6378b442af82c09f9",
+    "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "model-00001-of-00008.safetensors": "b477be7572f0ab3ae3cbba38d508cc33e70600b2045669c4ad848051c3432094",
+    "model-00002-of-00008.safetensors": "eb356aacae443e30f52712b1e98fadf206976365e2f5ee886321b0bb38c7cea8",
+    "model-00003-of-00008.safetensors": "cee9dbdf738ce61adb21c70ad5c5585747caaab6457c9ffc3bfa20d73127c2c6",
+    "model-00004-of-00008.safetensors": "b1201a6edcac8ef96a37040524fe37a5a84e446513ed40491e764a37302385fa",
+    "model-00005-of-00008.safetensors": "fbbda3cdee31895d0c57d617449af5579d219df34f3d63f7a23acbfe7fb0a647",
+    "model-00006-of-00008.safetensors": "f7ac652aa101717c97cfeccf5109985cca5b04529b57d3f4d2ec7a802266296b",
+    "model-00007-of-00008.safetensors": "e9115e615b575acb6e8b3a06524b32cbf7f680f07517125e4334f62c3f4acb0d",
+    "model-00008-of-00008.safetensors": "a77f603d8368749c19d3ac9cf2a300e476edcc794ea41af8e473ee12935eadb8",
+    "model.safetensors.index.json": "46627f7a9e851d9cede6a7a4c49999082148ced9c22d2b9cfaaa5ba8b65dc68f",
+    "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  }
+}
