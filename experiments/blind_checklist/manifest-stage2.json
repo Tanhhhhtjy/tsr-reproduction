@@ -1,0 +1,76 @@
+{
+  "admission": "7933664af09e616157418e78b8f2a579e47e84d4c181bb25c3d2ebf225aa615f",
+  "analysis_plan": "a0e75a7efa06b9857d4299761d4202662556fd4c37f02326e0d6aeb2b4084d49",
+  "baseline_gaps": "e641776e5ad7ba1c343a0e92ef0caf40083c87eb3fded010b1fdc4a8d2f36328",
+  "checklist_bank": "c7dc93f7d0c934fc70bb220159054b35584bed3839a13a3fe4945bf8643deae7",
+  "continuation": "31bc7610563723d4625100549f114e94524628303843887de0d5e74ffedee9b3",
+  "counts": {
+    "ballots": {
+      "diverse": 57,
+      "pool": 75,
+      "supplement": 9
+    },
+    "duplicates": 0,
+    "new": 2927,
+    "ordered_cases": 2336,
+    "overlap_with_diverse": {
+      "anchor": 0,
+      "closed": 0,
+      "pool": 15,
+      "public": 9
+    },
+    "pairs": 1168,
+    "panels": {
+      "anchor": 4,
+      "closed": 384,
+      "diverse": 24,
+      "pool": 15,
+      "public": 272
+    },
+    "position_caps": {
+      "A/anchor": 620,
+      "A/closed": 1742,
+      "A/diverse": 2523,
+      "A/pool": 2802,
+      "A/public": 3559,
+      "B/anchor": 690,
+      "B/closed": 1812,
+      "B/diverse": 2594,
+      "B/pool": 2953,
+      "B/public": 4079,
+      "Q/unique": 1084
+    },
+    "reused": 84,
+    "route_a_new": 0,
+    "same_pool_temperature": 1.0,
+    "strict": {
+      "diverse": 39,
+      "pool": 43,
+      "supplement": 6
+    },
+    "unique": 675
+  },
+  "declarations": {
+    "api": 0,
+    "auxiliary": [
+      "u1",
+      "digit"
+    ],
+    "field": "u3",
+    "full_A": false,
+    "training": 0
+  },
+  "id": "judge-blind-checklist-stage2-20261228",
+  "independent": "8365acac3d96ff1dc2058645d3012a07b764fc984804ddd5e876d2d86f6df2d2",
+  "lease": "30597f0b14c664366cf6fd3c69f9c885b9bfeff9a2efe3aee11d716905006399",
+  "original": "0b2af8af7d70d5d44f92337f00b0b979db4ebe0d3c5e6785eef1484fde100b7c",
+  "parent_status": "STOP_MICRO",
+  "scope": "Descriptive Q and B continuation only, no A and no training.",
+  "seals": {
+    "full-B": "2bad1abec56ee60bdac08f7b58d18410f3c72e3c3c6683993ac2b360ee7904c3",
+    "full-Q": "650b56b3251176308beeafbe18697646c83f52c5baffd318da4b024c5a1bdcf1",
+    "micro-AB": "ab493b0b33e6bd0a046cdfd6393c95fa072969aeab2ad23c12e9c2f22285d42f",
+    "micro-Q": "b494259371e7ea6459ac144194d0a86dc2a47acb8e0c495007399ef33334bff1"
+  },
+  "tables": "c22c33f1100fc49f9919d57a3572d3b833da2a2b12477322e7ffa7eee70a1df5"
+}

@@ -39,3 +39,27 @@ python -IB summarize.py "$RUN_ROOT"
 旧开发面板和既有审票存在重叠。严格共识依据两位审读者同向且均未给平局。补审依赖先前选择，单独列出。缺分保留在主要分母。单候选评分不受交换操作影响，不把这一代数性质当作换序实验成功。步骤一只用题面，但检查单仍可能出错。整项是开发诊断，不构成公开榜成绩或新的独立确认。
 
 本次运行的停止依据及适用范围见[预检结果](RESULTS.md)。
+
+## 仅续跑题面清单和 B 路
+
+[第二阶段报告](STAGE2_REPORT.md)与[摘要指纹](manifest-stage2.json)对应单独授权的四面板开发诊断。前一次 STOP_MICRO 保留。新执行只增加 647 份清单和 2,280 个并排方向。原 28 份清单与 56 个并排方向只计一次。参与公开对照的历史单答模型均使用已有结果，淘汰的 A 不补测。
+
+在本目录使用上述原环境。前两条不需要项目数据，第三条需要授权环境中的封存材料。检查脚本不会启动推理，标准输出为汇总。路径可绝对或相对，设置 `PYTHON` 可选择解释器。
+
+```bash
+bash check_route_b.sh
+bash check_route_b.sh "$MODEL"
+bash check_route_b.sh "$MODEL" "$RUN_ROOT"
+```
+
+`continuation.question_jobs` 只接收原题及其哈希。`review_jobs` 要求题面集合与清单集合完全相等，再按原先的两种顺序分别渲染。`batches` 按长度和键维持原批次，去掉已封存预检。`summarize_b.py` 从两组封存文件构建逐方向评分，只读取严格完整的 B 包。`route_b.py` 给出分面板统计以及按源、按题整簇重抽样的配对差区间。它将某一序读数无效、任一序原始平分和消偏分差为零分开处理。若没有某模型在同题同稿上的历史分数，该项标为未测。
+
+逐批读回原始张量时，保留上一节两条 `micro` 命令，再运行以下命令。第一次完整复核需要读取所有无损全词表文件。不要用原双路线的 `summarize.py` 推断本次实验状态。
+
+```bash
+python -IB replay.py "$RUN_ROOT" "$MODEL" full-Q --continuation
+python -IB replay.py "$RUN_ROOT" "$MODEL" full-B --continuation
+python -IB summarize_b.py "$RUN_ROOT" --tokenizer "$MODEL"
+```
+
+私有运行根的 `route-b/` 保存输入准入、两步屏障、原始回执、复核索引、运行时和设备归还记录。设备交接程序针对本次核准的资源和进程一次性绑定，无法复用到其他环境。仓库不携带这些机器专属配置。

@@ -57,6 +57,8 @@ def main():
     parser.add_argument('root', type=Path, help='Private engineering run root, containing protocol.json')
     parser.add_argument('model', type=Path, help='Local original tokenizer directory')
     parser.add_argument('stage', choices=['micro-Q', 'micro-AB', 'full-Q', 'full-A', 'full-B'])
+    parser.add_argument('--continuation', action='store_true',
+                        help='Use the separately authorized Q/B-only stage. No full-A data.')
     args = parser.parse_args()
     os.environ['CUDA_VISIBLE_DEVICES'] = ''
     os.environ['HF_HUB_OFFLINE'] = '1'
@@ -72,8 +74,18 @@ def main():
         require(digest(args.model / filename) == spec['assets']['files'][filename][0], 'tokenizer')
     tk = layout.Interface(layout.load_tokenizer(args.model))
     path = src / 'run'
+    if args.continuation:
+        require(args.stage in ('full-Q', 'full-B'), 'only the remaining Q/B batches')
+        path = src / 'route-b'
+        ref = json.loads(Path(__file__).with_name('manifest-stage2.json').read_bytes())
+        second = digest(path / 'protocol.json')
+        require(expected == ref['original'] and second == ref['continuation'], 'continuation')
+        require(digest(path / 'seals' / (args.stage + '.json')) == ref['seals'][args.stage],
+                'continuation seal')
     seal = json.loads((path / 'seals' / (args.stage + '.json')).read_bytes())
     require(seal['stage'] == args.stage and seal['protocol'] == expected, 'stage')
+    if args.continuation:
+        require(seal['stage2'] == second, 'incorrect continuation protocol')
     file = path / 'inputs' / args.stage / 'manifest.json'
     require(digest(file) == seal['manifest'], 'manifest')
     manifest = json.loads(file.read_bytes())
@@ -88,6 +100,9 @@ def main():
         require(digest(file) == hash_value, 'receipt')
         receipt = json.loads(file.read_bytes())
         require(receipt['protocol'] == expected and receipt['batch'] == group, 'batch')
+        if args.continuation:
+            require(receipt['stage2'] == second and receipt['route'] == args.stage[-1],
+                    'wrong continuation batch')
         pack = path / 'inputs' / args.stage / (group + '.json')
         require(digest(pack) == manifest['batches'][group]['sha'] == receipt['input'], 'input')
         arrays = dict(json.loads(pack.read_bytes())['items'])
