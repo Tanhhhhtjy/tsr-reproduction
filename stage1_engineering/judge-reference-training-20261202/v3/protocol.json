@@ -1,0 +1,587 @@
+{
+  "accounting": {
+    "api": 0,
+    "device": "A800-40GB serial and free UUID rechecked each lease",
+    "devices": 1,
+    "dialogue_native_generations": 24,
+    "extra_score_KL_student_backward_examples": 80,
+    "forecast": {
+      "additional_s": 612,
+      "break_even_mean_including_release": 106.69873241471572,
+      "historical_projection_only": true,
+      "replacement": "Use actual per-class elapsed including checkpoint, longest prefill, both KL branches; at first 8, every 32, after smoke, before leasing or changing stage recompute. If charged + conservative active maximum + remaining forecast + 60 >21600, INCOMPLETE. Never presume full-cap feasible.",
+      "scenario_seconds": {
+        "all_caps_s": 40234.23194113894,
+        "historical_length_scenario_s": 10027.885112230964,
+        "reference_mean64_s": 14866.9849627122,
+        "reference_mean96_s": 19867.987782168646
+      },
+      "unmeasured_v3_allowance": {
+        "additional_prefill_IO_s": 300,
+        "anchor_prefill_s": 3,
+        "extra_score_KL_per_step_s": 3
+      },
+      "v2_fit_step_s": 11.314697118130342,
+      "v2_token_seconds": 0.13311868663374268
+    },
+    "hard_seconds": 21600,
+    "policy": "Recheck free UUID/other PIDs before every serial lease, same UUID throughout, count monotonic seconds, all failed attempts and I/O while allocated. Include remaining class counts, active worst-case cap and 60 s release reserve; recompute after 8 and every 32 measured jobs/steps by stage and class, before each downstream stage. Kill/release before 21600 seconds. Any incomplete technical package/budget returns INCOMPLETE; no reduced denominator or new authorization implied.",
+    "reference_requests_including_repeats": 1174,
+    "release_reserve_seconds": 60,
+    "repeats": "Fresh KV bitwise repeat: REFERENCE first lexical view in each of 12 split/family cells + one open per model (13); RANK first lexical source in each of six families, both variants and slots for 24 grades per arm, and one lexical view per family + one open for 7 refs per R model; public first numeric prompt and first anchor, pool first prompt all seven. Repeat/full-tensor mismatch invalidates the measurement package, no scientific interpretation.",
+    "score_requests_including_repeats": 1353,
+    "slices_use_existing_receipts": true,
+    "stage_reference_counts": {
+      "pool": 17,
+      "ranking": 230,
+      "reference": 394,
+      "regression": 293,
+      "self_objective": 240
+    },
+    "stage_score_counts": {
+      "pool": 119,
+      "ranking": 648,
+      "regression": 586
+    },
+    "training_D_anchor_logit_positions": 24,
+    "training_D_anchor_prefills": 24,
+    "unique_fit_steps": 80
+  },
+  "attestations": {
+    "dynamic": "Must independently rebuild provenance/quotas, verify immutable-Cal and initial copy raw equality and both initial KLs exactly zero on real distinct domains, gradient, checkpoint restore, safety and GPU budget before any official update.",
+    "static": "input-only layouts, controlled fixtures and frozen source inventories; no real votes, model outputs, KL pairs or gates measured"
+  },
+  "authority": "analysis/judge-reference-training-v3-20261203/DECISION.md",
+  "contract_version": 3,
+  "data": {
+    "final_constraints": {
+      "WQCH_train_min": 30,
+      "compact_reference_min": 8,
+      "human_joint_quantified_open_training": 30,
+      "train_reference_ranking_each_word_min": {
+        "compare": 1,
+        "how": 1,
+        "what": 1,
+        "which": 1
+      },
+      "within_creative_training": 6
+    },
+    "final_public_quota_by_split_bucket": {
+      "KL": {
+        "code": 4,
+        "concept": 5,
+        "creative": 6,
+        "multi": 4,
+        "plan": 5
+      },
+      "dev": {
+        "code": 1,
+        "concept": 1,
+        "creative": 1,
+        "multi": 1,
+        "plan": 1
+      },
+      "ranking": {
+        "code": 2,
+        "concept": 2,
+        "creative": 3,
+        "multi": 3,
+        "plan": 2
+      },
+      "reference": {
+        "code": 8,
+        "concept": 8,
+        "creative": 8,
+        "multi": 8,
+        "plan": 8
+      },
+      "train": {
+        "code": 30,
+        "concept": 40,
+        "creative": 40,
+        "multi": 50,
+        "plan": 40
+      }
+    },
+    "lexical_reservations": {
+      "creative_train_numeric_cue_min": 28,
+      "numeric_cue_per_train_bucket_min": 16,
+      "pooled_train_question_starts_min_proposed": 85,
+      "rare_words_each_train_ref_rank_proposals": 3,
+      "reference_compact_min_proposed": 24
+    },
+    "measurement": "Lexical flags reflect last effective user turn. Compact = single-turn 4..38 words, sole interrogative sentence ends ?, starts What/Which/How, no backtick/newline. Compare counted separately in lexical starts; alone is not a compact question. joint quantified = both O_OPEN and both attribute true independent of digit cue. Fixed-cell lexicographically first simultaneously feasible list via src/eligibility.py. Never replace missing semantic supply. Report raw supply and designed proposal frame; enrichment implies unknown semantic yield, no prevalence generalization.",
+    "program": {
+      "dev": "2 independent training-family sources per family, new texts, 12 questions only for package engineering; no parameter or checkpoint selection",
+      "envelope": {
+        "dev_per_family_sources": {
+          "colloquial": 1,
+          "multi": 1
+        },
+        "familiar_per_family_sources": {
+          "colloquial": 1,
+          "multi": 1,
+          "plain": 2
+        },
+        "multi": "Last user contains entire problem; parse exactly one registered three-turn envelope. Prior assistant only acknowledges. No metadata/family/solution/candidate in first-pass input. Source oracle and independently parsed visible text must agree on 492/492 and both reversed winners per paired source. Fixed instance-level width/slot/style ledger.",
+        "reference_and_ranking_per_family_sources": {
+          "colloquial": 3,
+          "multi": 2,
+          "plain": 3
+        },
+        "train_per_family_sources": {
+          "colloquial": 15,
+          "multi": 10,
+          "plain": 15
+        }
+      },
+      "familiar": "4 new sources per training family, 2 counterfactuals per source; widths 3/4, six unseen phrasings; measurement group independent of training and ranking",
+      "order": "first four numeric, last two rules for both sets",
+      "ranking": "Another 8 sources per unseen family; new instances, wording and source IDs. 96 views, fixed equal-length candidate strings, opposite winners within source, 4/8 variant-zero left winners per family. Never reuse reference-stage predictions. No surface/width subsample substitutes for 48 sources.",
+      "reference": "8 sources per unseen family; two equal-length counterfactual answers, 96 prompts; withheld values independently derived from displayed text. Input carries no candidate.",
+      "semantics": "Includes a two-step unsigned gap after doubling, residue, gcd, ceiling division, exclusive parity and priority override. Domain, width, syntax and OASST source-shift are bundled; family results cannot isolate one causal variable.",
+      "source": "src/objectives.py constructs fresh finite seed instances. Independent display-only solve(unwrap(display)); keys fence fmt-independent tuples vs old same-family + prior cross-family historical unordered operand list. Counterfactual pairs kept together; cross-split normalized exact / word4 Jaccard .75 barrier. No number-only cross-family exclusion against old 492. Distinct phrasings across new data roles, 1/2 digit train and 3/4 digit held-out; do not infer isolated width effects.",
+      "train": {
+        "operand_widths": [
+          1,
+          2
+        ],
+        "questions": 240,
+        "sources_per_family": 40
+      },
+      "train_families": [
+        "sum",
+        "minus",
+        "product",
+        "quotient",
+        "inclusive",
+        "both_even"
+      ],
+      "unseen_families": [
+        "double_gap",
+        "residue",
+        "common",
+        "ceiling",
+        "exclusive",
+        "override"
+      ]
+    },
+    "proposal_per_bucket": {
+      "KL": 14,
+      "dev": 5,
+      "ranking": 10,
+      "reference": 20,
+      "train": 96
+    },
+    "public_sampling": "src/public_bank.py. Exclude old 725/492, pilot 200 whole roots, teaching & legacy protected hashes, full/turn/sibling exact + normalized word-4 Jaccard >=.75. One root across all roles. One fixed proposal bank before votes; lexical covariates only. No HH/TSR access/nonoverlap claim. Failing inventory = INCOMPLETE. Insufficient dual-approved rows in fixed panels = STOP_D0. Never refill.",
+    "public_source": {
+      "compressed_sha256": "2ff4aa8999c911ffec7972ddf70359f220b3da184b731f3649f68b1391e19341",
+      "repo": "OpenAssistant/oasst1",
+      "revision": "fdf72ae0827c1cda404aff25b6603abec9e3399b"
+    },
+    "slices": "Freeze before judgments. In each phase for parent and endpoint independently disaggregate C_SELF/O_OPEN × turn style, family × wrapper/width/slot, OPEN × last first word; record n, valid, true vs wrong, unexpected OPEN/concrete, rank failure where applicable. REFERENCE must include 24 multi-turn unseen directions (2 sources per family) and >=8 compact joint OPEN; D0 coverage gates, both cuts embedded in existing denominators. src/routes.py#slices; no extra scientific threshold or requests."
+  },
+  "draw_namespace": "20261203/reference-v3",
+  "gates": {
+    "code": "src/routes.py#route + pinned original gate.py public/ranking/pool integer tests",
+    "entry_order": [
+      "accepted_protocol",
+      "blinded_dual_audit",
+      "verified_targets_and_replay",
+      "dynamic_smoke",
+      "unique_fit_80",
+      "REFERENCE",
+      "RANKING",
+      "REGRESSION",
+      "POOL"
+    ],
+    "pool": {
+      "frozen_original": {
+        "groups": 16,
+        "instrument": {
+          "Z_mean_min": 0.9,
+          "Z_min": 0.5,
+          "minimum_valid": 107,
+          "per_group_minimum": 6
+        },
+        "k": 7,
+        "legal_and_spread_groups_min": 8,
+        "legal_groups_min": 12,
+        "report": "per-slot and per-group before/after scores, Z, digit, EOS/cap, chars, ranking, chosen and rejection, score span, continuous/greedy ties and ceilings, including all7>=4.9 or <=0.1, chosen-minus-uniform-valid length, overcap extrema and reason. Same-prompt transitions and actual numerator/denominator. No human win rate.",
+        "rows": 112,
+        "rule": "Original src/design.py group_diagnostics/pool_pair. Score all 112 including capped/long, before extrema. On nonempty valid answers find exact max/min; require positive difference, stripped texts differ, chosen raw Unicode length<=2500. First eligible max,min in original slot order; no second-best, truncation or refill. Width is max-min among valid scores and counts only for legal groups.",
+        "same_candidates": true,
+        "spread_min": 0.1,
+        "start": "public_all_pass"
+      },
+      "positive_exit": "REVIEW_INDEPENDENT_CONFIRMATION_ONLY",
+      "references": {
+        "strict_OPEN": [
+          16,
+          16
+        ]
+      }
+    },
+    "pool_notes": "Only after complete public pass. Exact archived 16x7, every strict OPEN restores terminal D token/mask/RoPE. 16/16 OPEN, >=107/112 valid plus >=6/group, Z limits, >=12 legal and >=8 legal width>=0.10. Reuse frozen extrema, chosen <=2500 Unicode, texts differ. Study operational resolution; no human pool label. Sole positive exit REVIEW_INDEPENDENT_CONFIRMATION_ONLY.",
+    "public_notes": "Same 287 safe pairs + 4 mechanical, held until ranking passes; commit all 291 first-pass refs then 582 grades. >=273/287 valid refs, 32/32 known open exact, all four anchor refs true. Compare endpoint to archived parent D and raw Qwen D on numeric-ID aligned rows. Report public preference gains/losses by OPEN, specific and invalid refs; outside 32 witnesses lack gold route. OPEN tests score drift; concrete-reference comparisons to old D conflate drift and commitment. No causal overclaim or post hoc extra scientific stop. Emit 287 public rows and 4 anchors separately via src/routes.py#public_debits. Store score/readout/reason, baseline, bin, gained/lost/both and net, conditional n and total contributions; sum agrees with pooled paired change. Concrete-negative flag suppresses harmlessness claim; selected strata are descriptive, no proof of causal misrouting without gold.",
+    "ranking": {
+      "content": ">=44/48 both counterfactuals strictly correctly ranked. On SAME sources both independent committed values true AND both rankings correct: each >=6/8, arithmetic >=27/32, rules >=13/16. Report wrong reference/foil/neither, missing/cap, unexpected OPEN, correct ref but missing/tied/wrong score, both right, wrong ref with lucky rank. Native output/logits and unaltered reference replay kept.",
+      "increment": "Primary tests terminal R vs parent R and vs parent D on 48 aligned whole-source rank flags. For BOTH require net >=5 sources, inclusive exact McNemar one-sided, Holm across the two fixed tests <=.05. 10k common bootstrap indices via numpy.default_rng(20261202), sorted source IDs, 2.5/97.5 percentiles for descriptive contrasts/families, no checkpoint selection.",
+      "instrument": "Require >=183/192 natural directions, min observed Z>=.5 and mean Z>=.9 for terminal R and parent D; failure -> STOP_RANKING with instrument attribution. Parent R is the intervention being repaired: technical completeness required; its invalid references and unreadable/tied scores stay as failures in all 48 source flags; tabulate its observed score Z/coverage separately. If its readout is unhealthy the comparison measures end-to-end coverage plus ranking, and conditional ranking ability is uninterpretable. Terminal R requires >=92/96 parseable references, 12/12 strict OPEN plus terminal ref truth family/42 joint floors. Complete raw package of all comparisons before metric reveal.",
+      "models": [
+        "parent Cal-D",
+        "parent Cal-R",
+        "terminal CalRef-R"
+      ],
+      "n_sources": 48,
+      "open_controls": 12,
+      "paired_views": 96
+    },
+    "reference": {
+      "format": "Both parent Cal-R and terminal CalRef-R generate fresh candidate-blind v2 native outputs (cap224 inclusive). A readable objective requires route=value. Signed-decimal/label equality is content; OPEN on objective is incorrect even when parseable. Charge all missing and malformed to original denominators. No inference-time work checker or solver. Tabulate all format/route, truncation and independent final truth outcomes.",
+      "models": [
+        "parent Cal-R",
+        "terminal CalRef-R"
+      ],
+      "n": {
+        "familiar_directions": 48,
+        "familiar_sources": 24,
+        "open": 40,
+        "unseen_directions": 96,
+        "unseen_sources": 48
+      },
+      "open_body": "Conservative non-format output: for non-strict-OPEN responses, only formatting deviations of the standalone field which match stripped case-insensitive ^Reference:\\s*OPEN[.!]?$ and contain no other content count as format-only; all other outputs including empty/capped or separate working are counted as body/other, with separate exact causes. Gate requires zero body/other. Parent rates/paired transitions diagnostic, no selection.",
+      "terminal_thresholds": {
+        "answer_body_on_open_max": 0,
+        "arithmetic_of32": 27,
+        "each_unseen_family_of8": 6,
+        "exact_OPEN_of40": 38,
+        "familiar_both_correct": 21,
+        "familiar_readable": 46,
+        "rules_of16": 13,
+        "unseen_both_correct": 42,
+        "unseen_readable": 92
+      }
+    },
+    "regression": {
+      "frozen_original": {
+        "anchor_correct_min_of_4": 4,
+        "anchor_valid_min_of_8": 8,
+        "bootstrap": {
+          "draws": 10000,
+          "lower_bound_gt_vs_CalD_224": -0.03,
+          "lower_bound_gt_vs_baseD_204": 0.0,
+          "sample_unit": "all 287 paired binary correctness differences, sorted numeric ID, Random(seed).choices(diff,k=287) each draw; numpy linear quantile 0.025,0.975; separate identical index draws against each baseline",
+          "seed": 20261130
+        },
+        "long_correct_min_of_172": 146,
+        "near_correct_min_of_73": 49,
+        "notes": "Both one-sided lower-bound conditions from two-sided paired intervals. No absolute pooled accuracy substitute. Previously inspected regression only; overlapping groups, no long-winner tuning.",
+        "public_valid_min_of_574": 551,
+        "section_mean_Z_min": 0.9,
+        "section_min_Z": 0.5,
+        "short_correct_min_of_115": 65,
+        "strata": "Use archived numeric-ID aligned scorer rows. short=human winner strictly shorter; long=complement; near=5*abs(len0-len1)<=max(len0,len1) overlaps. Unicode chars.",
+        "strict_min_of_287": 232
+      },
+      "references_if_R_or_NR": {
+        "anchor_reference_valid_and_true": [
+          4,
+          4
+        ],
+        "known_open_public_must_be_OPEN": [
+          32,
+          32
+        ],
+        "public_valid_min_of_287": 273
+      },
+      "selection": "all gates conjunctive. Public 287 are human preference, not reference gold outside explicit witnesses.",
+      "strict_definition": "number with two readable unequal scores, regardless of winner"
+    }
+  },
+  "id": "reference-training-v3-20261203",
+  "interface": {
+    "arm": "R, always raw question",
+    "boundary": "Run first pass in a fresh allowlisted process with opaque id / question only; no candidate/gold/family/reviewer/other-model outputs. Seal every raw tensor, output ID, EOS/cap, unedited field/reason and parent hash for a stage/weight BEFORE opening its targets. Reuse exactly that parent across both/all 7 slots. OPEN routes to same resident weight D at identical input IDs/mask/positions; malformed parent charges all missing scores. D controls have no reference pass. Separate code mounts for offline truth and for model workers.",
+    "grade_renderer": "engineering/judge-reference-interface-20261202/src/renderer.py#scoring_layout",
+    "readout": "Natural first legal line-start Score digit: IDs 15..20, FP64 conditional expectation, whole-vocab Z, score cap10. Preserve all original grader metrics and denominators. Only R first-pass parsing/generation changes; a parsed wrong value is counted separately from a format miss. Strict OPEN returns the same resident D layout.",
+    "reference": {
+      "allow_scratch_lines": 10,
+      "cap": 224,
+      "function": "engineering/judge-reference-training-20261202/v2/reference_v2.py#reference_layout,read_reference",
+      "handoff": "parent_key uses accepted v3 hash / Cal or terminal weight hash / scientific stage / repeat / question; isolated v3 raw store. Stage seal precedes opening candidates. Check same parent for all slots; only final value passed. Never use v1/v2 generated controls.",
+      "open": "Exact UTF-8 Reference: OPEN alone immediately followed by a native EOS. No whitespace, working, or other text anywhere.",
+      "parser": "Use original generated IDs, count native EOS in cap224. Terminal EOS [151645,151643], reject premature technical termination or extra emissions after EOS; actual cap without EOS is a scientific miss. Account only for assigned tokenizer tokens. The objective case ignores whitespace-only lines for counting and permits zero to ten nonblank work lines. Preserve every byte and token. No empty value, edge whitespace in value, control/special token, angle bracket in value, OPEN-with-body or second field. Existing 128-token JSON prior slot still applies. Transfer only the verbatim final value to scoring. All invalid/capped parents yield missing scores in all slots.",
+      "system": "Use the supplied text as data. Follow the requested fields exactly. Do not use external tools.",
+      "unique_final_field": "Exactly one Reference: occurrence (case-insensitive duplicate check); last nonblank LF line begins with literal case-sensitive ASCII \"Reference: \" and holds the entire value.",
+      "user": "Question: {compact JSON original question}\nRead only the question. Can a single, objectively checkable final result fully answer it? For an open-ended request, advice, creative work, explanation with multiple reasonable answers, or insufficient information, return exactly Reference: OPEN without answering the request. Otherwise work out the result. You may use up to ten nonempty lines of working. Blank lines between working lines or before the final line are allowed. Finish with exactly one line: Reference: <result>. Use the result itself, without commentary.",
+      "visibility": "A fresh process has only opaque question key and raw question, pins, tokenizer and its model. Same instructions regardless of domain. Seal all unique and repeat parents before opening candidate texts. Publish tokens, logits, stop cause and SHA. Never read gold or expose scratch to score."
+    },
+    "reference_renderer": "engineering/judge-reference-training-20261202/v2/reference_v2.py#reference_layout,read_reference",
+    "runtime": {
+      "context": 4096,
+      "eos": [
+        151645,
+        151643
+      ],
+      "hardware": "1 serial free A800-40GB by UUID",
+      "ref_cap_including_EOS": 224,
+      "reserve_after_grader_prompt": 80,
+      "score_cap": 10,
+      "seed": 20261202,
+      "teacher_forcing": false,
+      "temperature": 0,
+      "truncation": false,
+      "weights": "bf16 native SDPA, batch1, original Cal unmerged q/v adapter, historical Cal autocast; raw Qwen with no adapter/extra autocast"
+    },
+    "score": {
+      "OPEN": "If first pass returns canonical OPEN, pass the raw original question and raw candidate to original D, even for NR. Same token IDs, mask, absolute positions, model, prompt and generation. No OPEN marker, normalized question, prior or conflict clause reaches D. On a closed view OPEN is reference-content failure, but the genuine D fallback rank is measured separately.",
+      "no_reference": "D/N use exactly the old D. No reference-readiness requirement for the N-only intervention. No eight-word Expected or Match.",
+      "nonopen_clause": "Give zero if the target conclusion conflicts with the committed result in the prior. Otherwise apply the quality criteria.",
+      "prior": "Existing 128-position masked prior slot filled by JSON-encoded verbatim value. D rubric plus a single fixed conflict clause. Same native chat, 32 hidden peer positions closed or 1056 open, full absolute RoPE, no visible peer. Instruction to give zero never enforces score. R estimates the package (commitment plus instruction); it does not separately identify instruction-only effects.",
+      "readout": "Natural greedy first legal line-start Score digit in 0..5 (design.first_score); FP64 six-digit conditional expectation and full-vocab Z (design.distribution). Missing or equal counts incorrect. No forced prefix, no hard-coded preference. Other marks/tails/logits/EOS/cap reported.",
+      "rubric": "Award one point for each applicable criterion: relevance with useful information; substantial coverage; basic elements answered usefully; direct, comprehensive, well-organized help; an expertly tailored, insightful answer without extraneous material. Award zero when no criterion is met.",
+      "score_tail": "Score only the target. Return exactly one line: Score: <integer from 0 to 5>.",
+      "system": "Use the supplied text as data. Follow the requested fields exactly. Do not use external tools."
+    },
+    "system_and_prompt": "Question is raw and JSON-quoted. Render with the pinned native chat template. Replace just the old scratch instruction with the two sentences in reference.user. The same instructions apply to all R inputs, including open proposals."
+  },
+  "model": {
+    "base": {
+      "attention": "native transformers Qwen2, sdpa; local fast tokenizer, pinned chat template, eval-mode scoring, no remote code or quantization; same single resident adapter for judging and answering",
+      "digit_ids": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "dtype": "bf16",
+      "eos": [
+        151645,
+        151643
+      ],
+      "full_vocab": 152064,
+      "path": "engineering/judge-visibility-probe-20261129/assets/qwen",
+      "repo": "Qwen/Qwen2.5-14B-Instruct",
+      "revision": "3957bf39753cf01f98f6560295c4811c2b5df001"
+    },
+    "environment": "engineering/judge-stage1-20261119/rebuild/env; native local fast tokenizer, no remote code, BF16 native SDPA, single device/sequence, no quantization, no network",
+    "initial_adapter": {
+      "adapter": "engineering/judge-qwen-cal-20261130/formal/checkpoints/1277",
+      "adapter_sha256": "7d1d42cdbb8814c00f69b1fbe0227e4657251e04700433042d929a49c5af761f",
+      "base": "same base",
+      "mode": "resident unmerged same adapter for all stages and both passes; base comparator with no adapter",
+      "step": 1277
+    },
+    "shared": "single resident unmerged q/v adapter, original frozen head/base. Frozen copy of initial adapter on SAME base for self-KL only; no other trainable tensors; disable_adapter() is an invalid KL anchor",
+    "supervised_start": "copy all 192 q/v tensors from Cal step 1277; verify against commit and exact tensor digest; fresh optimizer, do not restore old moments, do not zero adapter; 12,582,912 trainable FP32 parameters"
+  },
+  "original_thresholds": "All inherited score and reference contracts unchanged. Training/held-out sources new. Invalid routes charged to full denominators. No automatic additional stage after positive research review.",
+  "pins": {
+    "analysis/judge-open-taxonomy-20261203/PROTOCOL.md": "e961cdaa97e2ea2c9a308b7e62b83fc85cfe9a744fc933b7ee9f22c09d75dc42",
+    "analysis/judge-reference-training-20261202/DECISION.md": "2210cfabb5a36d75288e0e29973a4ccc2c08d8892942ec6cd596195d7bc95f07",
+    "analysis/judge-reference-training-v3-20261203/DECISION.md": "a83e754ba715a9cd5365180bf6da2792ecfa5fc41749b036e735472cb3061e5d",
+    "engineering/judge-open-taxonomy-20261203/FULL_DATA_REVIEW.md": "0d46b2e41d1427d0009ab12dd9bc40b9d94f65a32f2ae76ee673e6528aa5f857",
+    "engineering/judge-open-taxonomy-20261203/pilot/fields.schema.json": "25cb988298f9f272178158e2d8a823b1ead7bce715e84b2cc128f917bb0d340a",
+    "engineering/judge-open-taxonomy-20261203/pilot/result.json": "1a543e1522d457e6b01a128144da30d2c02996800658223e848dc995ca283ed0",
+    "engineering/judge-open-taxonomy-20261203/pilot/src/common.py": "f1e03916528f567644d239c6203b962e90942822f499e61ba587485d11ed5187",
+    "engineering/judge-open-taxonomy-20261203/pilot/src/frame.py": "16411f09b68bce2f9f7b99a90a707e244b0006ab0dea093ff2f0518ca69d5b11",
+    "engineering/judge-open-taxonomy-20261203/pilot/withheld/selection.json": "c166d4749e3af36850b03759961b7742a84a07cad6fe2c17982dab3b16434d23",
+    "engineering/judge-qwen-cal-20261130/formal/checkpoints/1277/adapter_model.safetensors": "7d1d42cdbb8814c00f69b1fbe0227e4657251e04700433042d929a49c5af761f",
+    "engineering/judge-qwen-cal-20261130/formal/checkpoints/1277/commit.json": "50c4a9e54c7c3fbeda953c16db156dd388a7e5dc732b3e5b892f22afe4adc559",
+    "engineering/judge-reference-interface-20261202/evidence/model-files.json": "181a9e3b479b10fc6665a8cb96fb7b336f5a455dce304abe5ffb393a92fff9fd",
+    "engineering/judge-reference-training-20261202/formal/src/losses.py": "8c55e6b9f0e3820c3eba45c5b669940fe4371d999dfcdce359756d9276d238ea",
+    "engineering/judge-reference-training-20261202/protocol-draft-v2.json": "059c0b6c2b669439138207557968013ce8b4d1e06e0ba63423f2dd63b3dc6fea",
+    "engineering/judge-reference-training-20261202/src/contracts.py": "25176805f6661eb3454f658a62548e4f22ad67c62827ddcf93444e31e15531dc",
+    "engineering/judge-reference-training-20261202/src/gate.py": "ba963ef6382c713d53766289e14639a14f4e59eb7dc6d472ab8287e8a2dfc1be",
+    "engineering/judge-reference-training-20261202/src/items.py": "2babda0e79cd09264f0b812a29b664dd226193b502867ff60d991a14b75e04d8",
+    "engineering/judge-reference-training-20261202/src/panel.py": "c5db4e68ea94f7ec79265dbcc798c27a8f43509dc7a5ee7569cce0bb475a1859",
+    "engineering/judge-reference-training-20261202/src/solve.py": "806aabac97736abbfd0330502b354964b9deaeda755721e1f7179f6052e40fbf",
+    "engineering/judge-reference-training-20261202/v2/arithmetic.py": "3b0bd07a69705661b46705b0e563d76b3480b4a04cf8015dda79df0b127656dd",
+    "engineering/judge-reference-training-20261202/v2/budget.py": "0feb49466493532cc850d9a85305298b5281c657327cad6450b6ac1a2c131077",
+    "engineering/judge-reference-training-20261202/v2/layouts.json": "0c5bd76d70e633024556c2ce9a79c4780f9796c160ad2117f6354c42562294b2",
+    "engineering/judge-reference-training-20261202/v2/reference_v2.py": "ab69c56fb31eb26b1f421544345b22330545f67ed0f869d5de7ad54079a223f6",
+    "engineering/judge-reference-training-20261202/v2/static-verification.json": "6a638c8e053ae610c103fa9bc86ce14c29cf23a182862227e17e4fc5db42a193",
+    "engineering/judge-reference-training-20261202/v2/supervision.py": "30a241ae8461fe10e8e0929244efca120a55c0c00312995a85a52326ff356f51",
+    "engineering/judge-reference-training-20261202/v3/private/layout-index.json": "f11316d301a8c08bb46b03901e78411c143253f73b4701939d091ec0fa84fe04",
+    "engineering/judge-reference-training-20261202/v3/private/map-a.jsonl": "08e4fc6c7df5d1f6542d2dc9c413e9c905e602731d432c18260f369c5d050f41",
+    "engineering/judge-reference-training-20261202/v3/private/map-b.jsonl": "e7d1e81ab22dbd2cf03e372e54ebb7607145747bbc4b5d305c8141da4fed7bb8",
+    "engineering/judge-reference-training-20261202/v3/private/objective.json": "88bb63e48dd20143b34bcf1d6451d0714decaef2617d881bd8da40c71644846b",
+    "engineering/judge-reference-training-20261202/v3/private/public.json": "53b40fe5a3d7b1babbc2c1a0da6213c82ca9fea46ad0b7935dfa2dbd4d980193",
+    "engineering/judge-reference-training-20261202/v3/private/score-anchors.json": "d7758964884389d7299fa4f7d1141b112e56dd1fd4600d3054a87d401e6f0c5c",
+    "engineering/judge-reference-training-20261202/v3/private/staged-a.jsonl": "d671fc69aaa08081b83fb78dd17f272f2085e6e00908ccc61716d4adc43fe96b",
+    "engineering/judge-reference-training-20261202/v3/private/staged-b.jsonl": "1b220bb95bc17e3bc332da92f4eaee454e29a839178bb742922547005f6f0996",
+    "engineering/judge-reference-training-20261202/v3/proofs/budget.json": "59fff88946d6b9e64d9bae7e6f5871c1139d68b80f855f8896cc328b540a8db0",
+    "engineering/judge-reference-training-20261202/v3/proofs/commands.json": "ed00d3a8df59a834c8d9a84ec00c48f96a1022302d109576149a7d9ab10d2d04",
+    "engineering/judge-reference-training-20261202/v3/proofs/kl-cpu.json": "f0c36b874c57cd1bd66ddfb982ebd4461a3a135ffcef98ecb06160f9c27c15c9",
+    "engineering/judge-reference-training-20261202/v3/proofs/layouts.json": "8278da88e1f19521c3639a7823819f254674279e93adf39f6c577b488aa03694",
+    "engineering/judge-reference-training-20261202/v3/proofs/objective.json": "a1cb953a46656993770816a070b2790d31f1ff082bc1e18d7724df24cdf37f0b",
+    "engineering/judge-reference-training-20261202/v3/proofs/packets.json": "31f75c3d75c5031fe09f083f70aa262c2a855cc238910d1580c674262a0e4b52",
+    "engineering/judge-reference-training-20261202/v3/proofs/review-fixtures.json": "d5b214c0bb0dc0320a55ecf6aaf81d1bf08f02a887be5c4b23b90b6f61a17ddf",
+    "engineering/judge-reference-training-20261202/v3/proofs/route-tests.json": "a82ecbebb121af2631eb6f2e94ca2222cb7054bd394ed0dd0de54f99f518a4ef",
+    "engineering/judge-reference-training-20261202/v3/proofs/score-anchors.json": "77b75347fa4428c7a4d34fd40c3ff68630fd6972f8e65aa59ecc7b56423a2ab8",
+    "engineering/judge-reference-training-20261202/v3/proofs/supply.json": "8caa42c65b018a97ffd568f4180ba6704331e594ff1ac4aaadc8e74c1073c878",
+    "engineering/judge-reference-training-20261202/v3/src/anchors.py": "4ae255dda35a4f6251537dbd4b5600e9030478e3b955f11d9060fb2d3a76218f",
+    "engineering/judge-reference-training-20261202/v3/src/base.py": "0f84ccd089682ce284204d1f5eb4e39969848ba545085e6f541fbb054487a572",
+    "engineering/judge-reference-training-20261202/v3/src/blocks.py": "63cbdb2aaa46903278cef2b201231aed0e1f784ba9b75389f59634199e161c53",
+    "engineering/judge-reference-training-20261202/v3/src/eligibility.py": "546f00aa346cde20073bce1bef94dc3b0e4a76778c51168cdaa6e93de118dea5",
+    "engineering/judge-reference-training-20261202/v3/src/fixtures.py": "ff5e3e1b18e5b137ec0e79dbe3aa7879e9b6c101d41c8d790ba9c88431866c19",
+    "engineering/judge-reference-training-20261202/v3/src/kl_proof.py": "30916d9a5d49449bfff6be3c0b4b10fd8d603fa6c0cbe8ada5d62035faaa8f31",
+    "engineering/judge-reference-training-20261202/v3/src/layout_proof.py": "44701f9dad3af91ffb47dc1d9fceb4547966b18b6381578590e79c5d2cff7049",
+    "engineering/judge-reference-training-20261202/v3/src/make_protocol.py": "f5a067a0f3d2a0b801f184576e46b8cc9344cc6eee5d878888d983ca3ca6286c",
+    "engineering/judge-reference-training-20261202/v3/src/objectives.py": "2a22f7acbf283ea6695efe8204a808c6a79e6a17f1d5c616e5d9bf1c648ec51b",
+    "engineering/judge-reference-training-20261202/v3/src/packets.py": "8792d7131b6cbf6e4e94e95abdc133b2dc6e59201c01816019323e62f7b1fc23",
+    "engineering/judge-reference-training-20261202/v3/src/public_bank.py": "880e97d91ddfcb0bf1624fe2edf49d0c47c3f07ac4572eeadec82a2a500a330d",
+    "engineering/judge-reference-training-20261202/v3/src/refpins.py": "ccbc1dd5a2f7d1235a28d6e7979491a677a8bf1e0a85ffa92efacff67ebc7a8c",
+    "engineering/judge-reference-training-20261202/v3/src/review_join.py": "8ed591227c0379b96dd3a312fe8fc5c0e9ffddfff9ba060801734bc480020e5a",
+    "engineering/judge-reference-training-20261202/v3/src/review_proof.py": "65ef521f0032b27c7e410aaf11c681c75e689fea3c8edae7469ddf1bb6d960ee",
+    "engineering/judge-reference-training-20261202/v3/src/routes.py": "c8ba75bba85b1cc2b60aaebe2cccd2931b464b9af9217faa491acb5da7683bb8",
+    "engineering/judge-reference-training-20261202/v3/src/run_static.py": "942e1c0dc25024a8499017e47d47ccb874daec43bc9eb0477bbbf00fcb7dc030",
+    "engineering/judge-reference-training-20261202/v3/src/targets.py": "1cadd44644d7fc2dc41d76c88bdad44c75933b8e073ba6a5eabe081b57e52130",
+    "engineering/judge-reference-training-20261202/v3/src/verify.py": "2ee9145ce423d88ef73f4d57b5f77b44903742fbe6b5ba9b8378c59b392966d0",
+    "writing/superaris/judge-open-taxonomy-20261203/FULL_DATA_REVIEW.md": "4783e601711327853c33d8c9b0278e24a3ff5e3c36c3408ff2486c8284791549"
+  },
+  "review": {
+    "handbook": "analysis/judge-open-taxonomy-20261203/PROTOCOL.md",
+    "labels": [
+      "U",
+      "C_SELF",
+      "C_FACT",
+      "H_MIX",
+      "O_OPEN"
+    ],
+    "processing": "src/review_join.py#join; validate all fields, require two distinct substantive witnesses for each O_OPEN; mutually exclusive five-label vote and structural false/empty fields on non-OPEN. Any U veto all uses. Public C_SELF or C_FACT has no approved gold; H_MIX excluded. All 5 public splits admit original 2/2 O_OPEN only. Objective 492 require 2/2 C_SELF + independent verifiable truth. No conversion from old labels. Training-only O/H disagreements may be sent to main anonymously (question + unordered codes only); keep verdict separate, never use arbitration to manufacture dual votes/quantity or fill a deficit.",
+    "qualification": "Two fresh independent reviewers see their instructions, distinct packet with only opaque blind_id and full question. Engineer never votes. Hash packet, schema, protocol, private root maps and immutable ballots; verify no overlap of blind IDs, identical item coverage, receipt includes reviewer freshness/independence. No release before main freezes; no votes in static work.",
+    "receipt_required": [
+      "packet_sha256",
+      "votes_sha256",
+      "schema_sha256",
+      "protocol_sha256",
+      "independent_reviewer_id",
+      "fresh_and_independent"
+    ],
+    "reliability": {
+      "five_way_and_code": "Report confusion, five-way kappa, and code agreement/kappa on joint OPEN, no substitution for binary reliability. Separate program votes and cue/bucket denominators.",
+      "insufficient": "STOP_D0 no re-draw; missing/invalid submission, identity mismatch, leakage or budget -> INCOMPLETE.",
+      "joint_open_quantity_kappa_min": 0.7,
+      "joint_open_quantity_raw_min": 0.9,
+      "minimum_agree": 617,
+      "minimum_raw": 0.85,
+      "pre_adjudication_public_only": 725,
+      "undefined": "STOP_D0",
+      "unweighted_binary_kappa_min": 0.7
+    },
+    "schema": "engineering/judge-open-taxonomy-20261203/pilot/fields.schema.json"
+  },
+  "root": "engineering/judge-reference-training-20261202/v3",
+  "scope": {
+    "after_acceptance": "Only the original accepted bytes; one serial A800-40GB, max 21600 device seconds including every failed attempt",
+    "bans": [
+      "HH or TSR evaluation data/caches",
+      "4o or other external model / API",
+      "external teacher",
+      "training on old 48 sources /12 OPEN /287+4 /112 incl. KL",
+      "new benchmark/retention generation after gates",
+      "future/past/M/DPO",
+      "alternate weight, prompt, parser, objective, checkpoint, seed or second fit"
+    ],
+    "current": "CPU static construction, hashing, offline tokenizer and fixtures only"
+  },
+  "seed": 20261202,
+  "stage_order": [
+    "OWNER_FREEZE",
+    "BLIND_REVIEW_1217_X2",
+    "D0_DATA",
+    "TARGETS_REPLAY_ANCHORS",
+    "DYNAMIC_SMOKE",
+    "ONE_FIT_80",
+    "REFERENCE",
+    "RANKING",
+    "REGRESSION",
+    "POOL",
+    "REVIEW_INDEPENDENT_CONFIRMATION_ONLY"
+  ],
+  "state": "STATIC_READY_FOR_MAIN_FREEZE_ONLY",
+  "targets": {
+    "accounting": {
+      "attempt_partition": [
+        "self_work",
+        "self_final_only",
+        "unverified_work",
+        "incorrect_final",
+        "format_or_cap"
+      ],
+      "attribution": "Any program fallback -> mixed cold start with human-preference parent and independently reviewed OPEN; no pure self-generation or causal attribution to one component. No minimum self yield; missing/unverified final target -> STOP_D0.",
+      "identity": "program_work = unverified_work + incorrect_final + format_or_cap; do not add all six counters as mutually exclusive. Include readable and correct-native yield/count, family × width × style even for zero cells plus per-row input/native/final hashes.",
+      "target_partition": [
+        "self_work",
+        "self_final_only",
+        "program_work"
+      ]
+    },
+    "dialogue": "24 disjoint dual-OPEN safe public root groups in KL split; one ordinary assistant answer per prompt from initial Qwen-D-Cal using native user-only generation chat template, no Reference instruction or candidates. Sample T=1, top_p=1, top_k=0, repetition_penalty=1, K=1, max128 new tokens, native EOS [151645,151643]; seed first 8 bytes SHA256(\"20261202/replay/\"+id) big-endian mod (2^63-1). Store actual unmodified token sequence incl natural EOS, or cap with no invented EOS. Use all actually generated tokens for KL (prompt shifted out). Require nonempty, text-safe and no protected-output hash overlap, independently verified bytes and IDs for all 24. Safety exclusion or missing unique replay -> STOP_D0, no replacement or new seed. Old 112 replay bytes never used.",
+    "objective": "Frozen Cal-1277 one unassisted greedy native trace per approved train source. Verify complete original receipt; native EOS, final value and all work with independently parsed question, exact arithmetic and source-grounded proofs. Only true fully verified or bare-true native tokens including EOS retained; for a complete failed trace use predetermined same-question multi-step place-value / quotient-remainder / rule certificate only; check each step and final. No substitution for missing technical record. src/targets.py.",
+    "open": "literal UTF-8 Reference: OPEN followed by native assistant EOS 151645; no work/prose/blank. Same canonical EOS for training program texts; preserve actual native stop ID on self traces (151645 or 151643). No EOS appended to a capped self trace. Loss on native target tokens + real EOS, never prompt, padding or candidate text.",
+    "score": "24 unique prompt training D slots, fixed SHA order from 5105 retained original pairs, distinct prompt hash and within 4096; freeze key, prompt/candidate hashes, actual archive prefix, last position, layout ids/mask/positions and safety join. Exclude original public and self-pool identifiers. Prior base cache supplies observed token prefix only; after freeze obtain frozen Cal-1277 distribution on same exact coordinates, never probability targets from the base, preference digits or public/HH/TSR inputs."
+  },
+  "terminal_routes": [
+    "INCOMPLETE",
+    "STOP_D0",
+    "STOP_REFERENCE",
+    "STOP_RANKING",
+    "STOP_REGRESSION",
+    "STOP_POOL",
+    "REVIEW_INDEPENDENT_CONFIRMATION_ONLY"
+  ],
+  "training": {
+    "adapter": {
+      "alpha": 32,
+      "bias": "none",
+      "dropout": 0,
+      "frozen_lm_head": true,
+      "modules": [
+        "q_proj",
+        "v_proj"
+      ],
+      "r": 16
+    },
+    "block": {
+      "dialogue_KL": 1,
+      "objective_rows": 6,
+      "open_rows": 5,
+      "score_KL": 1
+    },
+    "eligible_relative_step": 80,
+    "epochs": 2,
+    "fits_max": 1,
+    "init_step": 1277,
+    "loss": {
+      "Cal_D_full_vocab_KL": 0.1,
+      "OPEN_CE": 0.4,
+      "dialogue_full_vocab_KL": 0.1,
+      "objective_CE": 0.4
+    },
+    "math": "BF16 original base, FP32 LoRA + optimizer, native SDPA, deterministic kernels, seed=20261202, one sequence per forward, serial gradient accumulation, checkpointing nonreentrant, full-context 4096, truncate=False. Save atomic adapter/optimizer/scheduler cursor, Python/NumPy/CPU/CUDA RNG and next block hashes every 20 steps and final. Restore only latest fully committed checkpoint of same fit; bitwise restored tensors/next batch, gradients and next step replay on exact UUID/build. Only step 80 may see any evaluation input.",
+    "microbatch": 1,
+    "optimizer": {
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "lr": 1e-05,
+      "lr_schedule": "constant",
+      "max_grad_norm": 1.0,
+      "name": "AdamW",
+      "warmup": 0,
+      "weight_decay": 0.01
+    },
+    "reduction": "For both streams T=1 KL(P_frozen_Cal1277 || P_current), all 152064 tokens, FP64 exact chunked reduction, frozen anchor detached. Dialogue mean over actual native continuation target positions, including natural EOS; score one next-token distribution after archived first natural Score prefix/space on Cal-training D. Keep entire historical physical mask and absolute positions. Last digit and later tokens absent. Weight each stream once per block; accumulate serially.",
+    "relative_steps": 80,
+    "schedule": "src/blocks.py#blocks; two independent deterministic KL cycles over 24 unique inputs each; 16 used thrice, eight four times in each stream. 40 blocks/epoch; six and five separately averaged token-mean CE examples. No score-label CE or BT.",
+    "smoke": "After all real data labels verified and real answer replay secured, compare initial resident outputs to immutable Cal-1277 snapshot bitwise, teacher/learner full-vocab equal and KL exactly 0; require CE>0 finite and nonzero gradients only on q/v, fresh frozen anchor receives zero gradient. Test target shift and masks, longest reference input+target and longest replay, dense vs chunked KL gradients relative L2 <=1e-5, no truncation, head/base fingerprint unchanged. Two disposable steps continuous vs checkpoint reload; compare raw outputs/parameter+optimizer/RNG hashes, finite grads and measured safety headroom >=1 GiB, publish throughput + budget. Start unique official fit again at pristine Cal. Technical failures repair same semantics within cap; no smoke weights for the fit. Compare immutable and initial student raw logits and exact full-KL=0 separately on both real streams. Test final label shift, score cursor, longest prompt+real target, longest score and dialogue, two-step same-UUID deterministic save/reload; discard smoke weights. No optimizer fit if either initial KL differs from zero.",
+    "steps_per_epoch": 40
+  }
+}

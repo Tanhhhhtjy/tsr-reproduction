@@ -1,0 +1,41 @@
+{
+  "audit": "4cffc47826685ce338697a56ba200b3007028dceacf5f126a1d43a17fdf4491f",
+  "authority": "User requested continued execution of the proposed nine missing development reviews. No generation, training or HH data.",
+  "bindings": "1c545b4e4d7bc9f0178155675a5538212c8eaf51f18303800eb0e95e0f00198a",
+  "blind": {
+    "a": {
+      "map": "285b373c9243bf479dc49cd54f105da6a27aef0c54a653387da8258d3bf28648",
+      "n": 9,
+      "packet": "eabc06240be9eb8d65ce3fe87df75d6dedd48e8c743ff39880e36a48246e2f9a"
+    },
+    "b": {
+      "map": "64010709553d77ad8b757983519296b539793512c692c21bebc149b0a2e93202",
+      "n": 9,
+      "packet": "6261317eab5b5e7e63f5a6a757c7bea050bb00c7da66c1bfd9622da4e48f010f"
+    }
+  },
+  "cohort": "Previously admissible T=1 original-Qwen developer pool only. Union of pre-existing selected pairs minus the 75 previously reviewed.",
+  "counts": {
+    "added": 4,
+    "changed": 2,
+    "old_only": 1,
+    "shared": 2
+  },
+  "main": [
+    "added",
+    "changed"
+  ],
+  "other": [
+    "shared",
+    "old_only"
+  ],
+  "plan": "272e6d1177dc9e0742a1c15a65e84d5737bc8afd14fa5783ac65f103b6854b2f",
+  "prepare": "35538784421b2040d72e523e15cd2ea0ea6aaab7454db14119f881c199420350",
+  "prior_ballots": "9f9f762df76dbb37789fe8c84b1ae16010bce2f28e1a4ac66de4a040f6bf6cd9",
+  "procedure": "Two isolated fresh reviewers. Independent secret permutations and A/B flips. Strict agreement in selection direction=support, strict opposite=counterexample, any tie or disagreement=unresolved. No adjudication. No replacement. Analyze only after both votes locked. No promotion, no tuning, no extra run.",
+  "rubric": "7eea87c6dfc23c62f73c30d64de3f458412247edc444888629696d4233a5888b",
+  "safety": "9dc56d1793f152dd96636b61a6cc88cc2bf8af4ed93c74a98822d3992706fa01",
+  "source_index": "79a0daf748a82758e29173dac40c44ca3eb9fcf5bacdded9cac408780cdcf3f3",
+  "source_protocol": "478a4962776a473f1510ee464d7fdc5e8cf2741ab0b7bb8f985437dea6f7d4ed",
+  "status": "FROZEN"
+}

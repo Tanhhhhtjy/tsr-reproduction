@@ -1,0 +1,67 @@
+{
+ "decision": "e93ec2eb17f549974d0c5e513f899227f268297df1b40126090527dd6bc799b3",
+ "files": {
+  "origin/checks/index.json": "c50075da242f41a45c46226da88171d4ddd764b1b58b6d730b40e6bf4d6c9cd7",
+  "origin/checks/screen.json": "8ad42eea8808391cecbd1f0117f44470195fe3d78999c7d04b0ff680c1c14960",
+  "origin/private/map.json": "65eb9d2ddf0dbfd75c7e09a731db43f33a6c18945e522c98955d753bbdb20cf7",
+  "origin/review/HOW.md": "6f2bd68526161c6cdeeeb11fff11bf1925a759f9bf6cf5224e72dc8d16f4c6c5",
+  "origin/review/RUBRIC.md": "b6846ebc0973114aadaf4200d544e39fd4b64ec04fd98e4095d52ec8c3c357dc",
+  "origin/src/pack.py": "cea29ee4e31c028b98d9a54957bbda7242f10574b34cf3e3b69c3245f600e4aa",
+  "origin/src/reader.py": "6b41132c4ba1f9758a2c415cc3634d6ebdb8a3ed716ec7c2869a10008f1bbafb",
+  "standalone/rows.json": "792f4014ec6abbe97c2fdc2033b903f5e78e26dfc2d848433c0c53707ff3f7b9"
+ },
+ "inputs": {
+  "chosen": "4f7cacc50f6697785fe98b7925eff4ab3d378699fcc3cc21faf5abab0e101bd7",
+  "future": "20c0a5469c6869fb6c87cbaa4a36ff3c58ce0bad2cb8ca874ab942f87c99f2c2"
+ },
+ "method": "exploratory only. 8 isolated same-family AI reviewers; primary: original NN replicated and at least one identical replacement YY. X removes whole question; no substitutions.",
+ "packets": {
+  "amber": {
+   "n": 59,
+   "sha256": "ce49b79f233f3571c61a5e47bf63342840b4092ce9929e932496bfcdf3beff07"
+  },
+  "aqua": {
+   "n": 60,
+   "sha256": "e10ca38121e4df2ef4db546c77a026770d8feaa8f9f5908806f6fe3c7272faa6"
+  },
+  "blue": {
+   "n": 60,
+   "sha256": "06db327bc80ec31f42d446ae32d6cb1983734c9db9cfb1b36caddd5444c86924"
+  },
+  "gold": {
+   "n": 60,
+   "sha256": "ad6e33663ed34d980fb106b0019de0fcc6eca563d183e0c5c90b1bc8b6971c68"
+  },
+  "lime": {
+   "n": 59,
+   "sha256": "57c500953967bdf786453abe35256aa92bb9a98d29afa832757e68ab04078d93"
+  },
+  "opal": {
+   "n": 59,
+   "sha256": "0ae271e71789bf46ecb33b1691139dd69ce081b1ff0a70e21ce83d8ab31bede0"
+  },
+  "plum": {
+   "n": 59,
+   "sha256": "0a8f11b410b054435d21e7da65ca45bd1bd95750029061df4ff0420ec91702a9"
+  },
+  "red": {
+   "n": 60,
+   "sha256": "d5e09e06f62485ddef18e97166dfba34f864030fdba7009970b1971af3786e28"
+  }
+ },
+ "panels": [
+  [
+   "red",
+   "blue",
+   "lime",
+   "plum"
+  ],
+  [
+   "aqua",
+   "gold",
+   "opal",
+   "amber"
+  ]
+ ],
+ "state": "FROZEN"
+}

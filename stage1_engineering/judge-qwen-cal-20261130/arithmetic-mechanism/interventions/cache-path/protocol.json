@@ -1,0 +1,13 @@
+{
+ "primary": "8c7ff794d00bf80798c5a1fbe2587d1cd04248014f6374b761583e15a0c5b622",
+ "motivation": "Adaptive diagnostic specified after reading the original Qwen primary panel and legacy anchor. The original data motivated this analysis; same sources and weights, no new generalization test.",
+ "question": "At the last space in the naturally emitted Score: prefix, does replacing only all-layer cached K/V vectors for the original glyph move the score, or does transmission primarily use contextualized vectors stored at other positions? Is the pattern consistent across the original and calibrated models?",
+ "design": "17 sources: legacy anchor plus preassigned primary expression and both targets (true and fixed foil) per 16-source panel. Same complete native closed D input, including physical masks and positions. U+2212 vs ASCII without other differences. Build unmodified U and ASCII K/V histories up to and including native Score colon; feed the same terminal space as last step. Cross origin of cached glyph entry (U,A) by origin of all remaining entries (U,A) at all layers. Measure the full vocabulary. UU and AA must separately equal archived native full first-score arrays bit for bit and all four interventions read identical native score prefixes. Left of glyph causal histories are common; quantify any numerical disagreement. Mixed caches are an intervention at the boundary before one forward, with no claim that the states are on the natural manifold. The final query and new K/V at the space are re-computed in every condition.",
+ "estimands": "U(c) is normalized 0–5 score. For each condition rank margin = U(true)-U(foil); total=AA-UU; glyph contribution=(AU-UU+AA-UA)/2; other=(UA-UU+AA-AU)/2; interaction=AA-AU-UA+UU. First letter is source of glyph K/V, second of other K/V. Report anchor separately, complete signed source contrasts and their means on 16 sources. Equal split of interaction is a descriptive convention; provide both raw conditional effects, no proportions when total near zero. Distinguishes last-read direct address vs already contextualized history only; not attention maps, semantic misparse or an internal arithmetic algorithm. No new significance or promotion gate.",
+ "failure": "Do not interpret a source/model when either native prefix or either complete clean tensor fails a bitwise witness or altered cache causes nonfinite output. Never pick favorable rows. No adaptive changes to design. Technical repairs must preserve the checks.",
+ "inputs": {
+  "base": "fbbabde4928e4681ec62c78f9c3e529c09f724dc694b5f7bd7cade615a5a6d5f",
+  "Cal": "fbbabde4928e4681ec62c78f9c3e529c09f724dc694b5f7bd7cade615a5a6d5f"
+ },
+ "resource": "same single A800 serial coordinator and 14400s pooled hard cap; CPU verification offline."
+}

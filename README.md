@@ -1,3 +1,9 @@
+<!-- STAGE3-COLLAB-BANNER -->
+> **最新研究进展与团队分支协作入口（2026-12）**：
+> - 阶段汇报全文与配图：[`docs/ADVISOR_REPORT_20261227.md`](docs/ADVISOR_REPORT_20261227.md) ｜ 全程实验总账：[`STATUS.md`](STATUS.md)
+> - 模型权重与 `14B` 判官终态 LoRA 索引：[`weights_archive/WEIGHTS_MANIFEST.md`](weights_archive/WEIGHTS_MANIFEST.md) ｜ 阶段分析与工程代码归档：`analysis/`、`stage1_engineering/`
+> - 下一步三人并行开发分支（`exp/judge-tjy`、`exp/future-tzd`、`exp/past-lcc`）说明：[`COLLABORATION.md`](COLLABORATION.md)
+
 ## Best configuration on the official source
 
 This branch adds the best completed TSR configuration directly to the official code. Use **`scripts/run_best.sh`** after preparing a fresh run; it calls this checkout's native generators, formatters and SFT/DPO trainers. See [configuration, fixes, launch instructions and storage policy](docs/BEST_PROFILE.md).

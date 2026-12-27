@@ -1,0 +1,38 @@
+{
+ "bindings": {
+  "checks/screen.json": "87dfca335e8527fcd551d659ced455444ff015e605c8de8d2fde094b3a19f1c8",
+  "review/RUBRIC.md": "245a00957f40d780942ed6dc7c4f674e256207710eb4adc1dd8703101a7fce09",
+  "src/freeze.py": "8b8600d636899951d7f1faa2af5058bc069d8d9c4dca15ac9cf565ef87258a30",
+  "src/reader.py": "ffebc8ce61c328a815e738b28e6d13f7488fa2844d7fcbf0ce2b5384d629eaec",
+  "src/screen.py": "a7c811297263663b389b3301ef98611b8dae02e165b232af68a9c01103647911"
+ },
+ "categories": "Translate left/right to original chosen (+) vs alternative (-). Both reviewers same winner -> signed consensus. Strong only if both say 2. Double tie and mixed tie are separate. Opposite preferences split. U abstention. X excludes whole question. Keep full original denominators.",
+ "cost": "no GPUs or external APIs",
+ "independence": "same-family fresh isolated sessions, no reviewer sees the other comparator for a question",
+ "map": "89e33cb65f0ad68fad2d7ac18ac13f682ea60b7fde00bf2f94c6a590d2bee011",
+ "near": "Both rate 1 or T. Split into small consensus on either side, double ties, and others. Never infer ties from split votes. Diagnostic, no promotion.",
+ "packets": {
+  "cloud": {
+   "n": 50,
+   "sha256": "ec0662d1ac45077cbfe0a0938a0549ed05bd9f9fd150e4026ae9aac2859fecbf"
+  },
+  "mist": {
+   "n": 50,
+   "sha256": "8d2e6c1c6a72f5a8192b86594fbb7d257774d8930d31bb7fc20f946d18747263"
+  },
+  "rain": {
+   "n": 50,
+   "sha256": "baab981e0295bfae703b72f226033b73b3053e191fcdbb416bc0f095d038b705"
+  },
+  "sun": {
+   "n": 50,
+   "sha256": "ac83b1e1fb147a7298be89acebf5ab1e66994cfb983e0416dd7603ba5c9edd84"
+  }
+ },
+ "panels": "50 unique questions. Each reviewer gets 25 of each source. Both answers are swapped across reviews of each pair. No retries, refills or tiebreak votes.",
+ "science": "6459ee8139edc3e23a0d34149a6561517cf5fa2b992f1373dc2f05150fef4b7a",
+ "scope": "Existing development answers only. Four isolated fresh reviewers. No tuning or new generation.",
+ "source": "83b4ef2890cbcf30599ed1c7817ad3be4ae5cc532392ad59c3aad95d1cd2cb9f",
+ "state": "FROZEN",
+ "target": "P0 W>0.8 and abs(P1 W)<0.1, including order-conflict 12. Controls old easy and now W<=-0.1 and old easy now easy, plus full paired sample."
+}

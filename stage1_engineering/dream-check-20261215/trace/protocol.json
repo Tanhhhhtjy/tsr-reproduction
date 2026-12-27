@@ -1,0 +1,45 @@
+{
+ "packets": {
+  "brook": {
+   "n": 38,
+   "sha256": "5cde5464741976238ea2d65f457d8b7473b74c46fe81615531c8458781a74a42"
+  },
+  "harbor": {
+   "n": 38,
+   "sha256": "88745eb19248e3db430bc79f672012abfc896c775477e6ad89ac6053bfe0231f"
+  },
+  "moon": {
+   "n": 38,
+   "sha256": "b7d6c2646b3ced82be602d8ece22dd01e45133753616fd6a44482f4d5519aa03"
+  },
+  "tide": {
+   "n": 38,
+   "sha256": "c6c9ee9a2a928390cc7726b97475123240d7fdca2dd07ddc7f2df5878c100faa"
+  }
+ },
+ "panels": [
+  [
+   "moon",
+   "tide"
+  ],
+  [
+   "brook",
+   "harbor"
+  ]
+ ],
+ "pins": {
+  "cap/raw/answers.json": "1774b42288a44bd32b1d67fdc570d8e533727a60adb46f9495dd7f3feb3ed429",
+  "raw/answers.json": "8d067277eac9146c254f6a78b868d84d71717f3c0dda9dc8cdfb636d0654400a",
+  "raw/notes.json": "1397eff87bef59e09482e0e39827f6c6c497e3c86506ebc0585c55ebe65f0a55",
+  "rows.json": "034ae2b56c34da5f0020022f09151fb3eacb5fed0a781df0c298d82415f8724b",
+  "summary.json": "7fd9c73835ee6fbb370537afb89d1b7282df50ac69a90dcdfd6903f740724f6e",
+  "trace/private/map.json": "7e81439d3804667c0c70b7cb5abc6b2c45c1b675f8355918af80dd35a5592156",
+  "trace/review/HOW.md": "f5287e58729834c775ffde85567c14447ec49b944fa4b59a7f6ab0b016ded084",
+  "trace/review/RUBRIC.md": "36c3d201d431e9f7c634567134c053af6188f217490fb7ed9c1cc6e6f23d9c3e",
+  "trace/src/prepare.py": "55c9c884a90b3b011426aacedfe867c512968110f53705310483589beb00b4dd",
+  "trace/src/reader.py": "324e934a0964cbdfdcacce365586244956166575c8a0696abb5c42f463b0b714"
+ },
+ "scope": "posthoc diagnostic only, all 38 previously bad M1 x Q,H. No changes to gates. No new generation. Two fresh reviewers for each issue. Both must independently match on T or W and on each digit for confirmation. Disagreement and uncertainty reported separately. Analyze TT and WW of the original test review, including failures, before interpreting other cases. No directional effects on inputs already containing a note. Pair comparison restricted to 35 topics with both controls empty. No inference of internal causes.",
+ "state": "FROZEN_AFTER_PRIMARY",
+ "utc": "2026-12-15T12:06:19.727321+00:00"
+}

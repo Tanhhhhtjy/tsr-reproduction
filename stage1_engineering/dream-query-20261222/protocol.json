@@ -1,0 +1,63 @@
+{
+ "architecture": "Llama 3.1 8B TSR M1 rebuild, per-token fp32 log probabilities, BF16 SDPA, fixed RoPE positions",
+ "bootstrap": {
+  "method": "paired questions, cross stratified by three prompt kinds, inverse empirical percentile",
+  "reps": 100000,
+  "seed": 20261222
+ },
+ "bridge": "same target alignment, mean absolute token logp change below .25 nat and smaller than either one-token slide. One archived body with original padded batch against one compact input. Illustrative drift only.",
+ "control": "Both 32-source families have more correct both ways than incorrect both ways, pooled exact one-sided p<=.05.",
+ "external": 0,
+ "max_extra_full_bridge": 1,
+ "model": "engineering/judge-stage1-20261119/rebuild/run/models/M1",
+ "n_control": 132,
+ "n_development": 943,
+ "new_answer": 0,
+ "new_quality_votes": 0,
+ "phase_order": [
+  "paired single-token controls",
+  "one numerical bridge",
+  "paired archive diagnostic"
+ ],
+ "pins": {
+  "analysis/dream-query-20261222/DECISION.md": "da93d37c55f9cf9303ced2b847d4841207090847e98c4dad3a9e1382c21ec2b6",
+  "engineering/dream-query-20261222/checks/assets.json": "a88d776fb0d4ae5d4717e1364147d56862c398d7ffe19296b62e9becf8b00d30",
+  "engineering/dream-query-20261222/checks/binding.json": "a8d2ecf38f35d97f0bf151a131477da5faf9d2af9a0cf0af1422376fb1eeda29",
+  "engineering/dream-query-20261222/checks/preflight.json": "fa240938b0fc5f1f4e770a3edfbf9b91a5154dc7b0aee99406aae3ec61f5b438",
+  "engineering/dream-query-20261222/inputs/flips.json": "d277f0441955b26e25350608ed64bc313993444daf45debdd02f979e8d2b4991",
+  "engineering/dream-query-20261222/inputs/jobs.json": "279e737f127789bbe3c492f7e1ae777b75fb9bbec99fa47b9cbfb2da5e632f87",
+  "engineering/dream-query-20261222/inputs/sequences.json": "a378d1bfec436772b83233768a1bcff093caabcb32c1a197cb141a9d8e9cefaf",
+  "engineering/dream-query-20261222/private/bridge.json": "b830e8c1fa807d394f7bc1ca9742df0b162ca12f69699649ad0b95845338ee97",
+  "engineering/dream-query-20261222/private/map.json": "b05164abb0677b80b4277bf79d1a7eb09150af88ba93a09198730b3b3cba2bc2",
+  "engineering/dream-query-20261222/private/rows.json": "f5134b902e06dc657b2acb8e48411f72034ff07f19ed081ff7fac836300ffd94",
+  "engineering/dream-query-20261222/src/base.py": "ed860c7ba1022995a24e8d36498993e6bf16354eefb2782794528d64c0fb582c",
+  "engineering/dream-query-20261222/src/bind.py": "923098e862acd9eed5035da9edb274329d060701e553c8e9508dd19c700923f9",
+  "engineering/dream-query-20261222/src/drive.py": "c2c4ece25ca3c71689c5afb3f750433085bb91fcb8ec735163b44100c291a6d1",
+  "engineering/dream-query-20261222/src/freeze.py": "4d4c772a2436e4089add7268a47072bcdf3222e926e46723614df2e24f3a8ba9",
+  "engineering/dream-query-20261222/src/worker.py": "273ddda445d885de3f26f752b6b5d9ec107301355b78303bab2c5cb0011b55eb"
+ },
+ "plan": "analysis/dream-query-20261222/DECISION.md",
+ "repeat": 1,
+ "requirement": {
+  "all5": "strict net positive in same 88",
+  "alternatives": "report triple-token overlap, sign of length gap, type and uncertainty only",
+  "cross": [
+   "temporary_fallback_current",
+   "current",
+   "short",
+   "visible_logp"
+  ],
+  "positive": "all primary comparisons in their panel net>0 and one-sided exact paired p<=.05, no threshold search",
+  "route": "REVIEW_BOTH / CROSS_ONLY / SAME_ONLY / NO_SUPPORTED_SELECTION; prior dev only",
+  "same": [
+   "first",
+   "short",
+   "visible_logp"
+  ]
+ },
+ "score": "mean(logp(y_t|user,prior)-logp(y_t|user tokens deleted,prior)) over answer body",
+ "state": "FROZEN",
+ "ties": "cross prefer B, fallback H; same first",
+ "training": 0,
+ "utc": "2026-12-22T08:45:38.235498+00:00"
+}

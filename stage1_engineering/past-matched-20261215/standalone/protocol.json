@@ -1,0 +1,33 @@
+{
+ "decision": "7479e3364a151e7a3aaed993d20766155f72ba35eab512a4cea28b878145b009",
+ "direction": "exploratory after seeing votes. No reclassification. Both Y required. X drops entire question. No new data or training.",
+ "files": {
+  "census/checks/inventory.json": "bfa9225df83bfcbde29ae059e500be8891384a27c280e94f87c37b6d771f013d",
+  "census/checks/orientation.json": "4d2510e3402774faa8c25e5d49da6769bbc0a4b08702b3852f94ce5154987785",
+  "census/rows.json": "317bf3b5c5357823e162cea1bd410bcabb01ed789744221a0640e151eda2fb86",
+  "standalone/private/map.json": "0be7d237716d2eeecbda95abeeba6524cb249929dc18e959124479a142885572",
+  "standalone/review/RUBRIC.md": "ec4b60087a1718099ba4856c886d8a211fd8ac893806a0f1072bf5e911c13026",
+  "standalone/src/prepare.py": "9354c8ea6a88fbb2e2d2a9cbce7da0cc983ea76bd55a2ec7c91bc5a8af0d9162",
+  "standalone/src/reader.py": "6b41132c4ba1f9758a2c415cc3634d6ebdb8a3ed716ec7c2869a10008f1bbafb"
+ },
+ "method": "4 fresh isolated same-family AI reviewers, 2 per text. Unique question per seat. No outside sources.",
+ "packets": {
+  "four": {
+   "n": 40,
+   "sha256": "5b913bf08a03afb33a42df166b56851300988c249af7b3a15f90033d9eded030"
+  },
+  "one": {
+   "n": 41,
+   "sha256": "cd797c0bab1ce35dcb3ffe3f087399d20cea3c68dd67832af9d2bff67da44ede"
+  },
+  "three": {
+   "n": 41,
+   "sha256": "d64f942c8b27c4d5520c1b31e19bc56fb1603177e95b199c0ed574f7902c9e65"
+  },
+  "two": {
+   "n": 40,
+   "sha256": "7b684a25a41fe40d14c89b364157fe921285bd89a2598af5c275d1a58e467bd2"
+  }
+ },
+ "state": "FROZEN"
+}

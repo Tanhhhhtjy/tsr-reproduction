@@ -1,0 +1,135 @@
+{
+ "arms": {
+  "b": "Mf1",
+  "h": "M1",
+  "j": "M1"
+ },
+ "eligibility": "First per side, question and exact stripped answer among valid opportunities. Nonempty after strip, len(original)<=2500 Unicode, finish=stop, no <|, |>, NUL or <response> or </response> (case-insensitive). ID=sha256(id+NUL+stripped). Reuse earliest valid representative globally in fixed shard order for equal stripped text. No R, no replacements. No legal answer means zero.",
+ "engine": {
+  "disable_log_stats": false,
+  "enable_chunked_prefill": true,
+  "enable_prefix_caching": true,
+  "max_num_batched_tokens": 16384,
+  "max_num_seqs": 512,
+  "seed": 42
+ },
+ "generation": {
+  "T": 1,
+  "assignment": "questions sorted by priority, zero-based index mod 4, seven contiguous requests per question",
+  "count": 6720,
+  "judge_order": [
+   "j0",
+   "j1",
+   "j2",
+   "j3"
+  ],
+  "layout": "actual archived SelfRewardGenerator for each mode, native tokenizer, vLLM 0.6.4.post1, 4096 check",
+  "limit": "one empty A800 UUID, monitor retries then pause, release on contention, never re-generate sealed shard. Technical gap means incomplete.",
+  "max_tokens": 1024,
+  "order": [
+   "h0",
+   "b0",
+   "b1",
+   "h1",
+   "b2",
+   "h2",
+   "h3",
+   "b3"
+  ],
+  "seed": "first 8 hex digits SHA256(dream-fresh-20261216|root_id|zero_based_slot) mod 2147483647, same across models, engine seed 42",
+  "stop": "tokenizer eos token string and native stops",
+  "top_p": 1.0
+ },
+ "pins": {
+  "analysis/dream-fresh-20261216/DECISION.md": "9ae51a81760c36f52dc1120b513cc34664b6457f8d0eb647c8a98e0899a7d036",
+  "analysis/dream-synthesis-20261216/NEXT.md": "1d201578d3563860d696e91f06f44ea0e5e1402320307e3ccc878211dca1f96c",
+  "engineering/dream-fresh-20261216/checks/assets.json": "30c59d2bc459a4ad3687d7ea730a38d8bbf213e2ca05ee204e364efb84a0794b",
+  "engineering/dream-fresh-20261216/checks/screen.json": "a3fbf839afa14659b6a32a3ff79fb9bae87af906e1244e79d2ec86b603959204",
+  "engineering/dream-fresh-20261216/checks/selection.json": "923b17aa3c97193ef9a9327c792e5bbafa053f844ed23c5bd042f3bd1acb573e",
+  "engineering/dream-fresh-20261216/inputs/frame.json": "794242850da7df7b736a50ab6293253b722f795c2a89746b167a2d9b7471c489",
+  "engineering/dream-fresh-20261216/inputs/questions.json": "90ba15ea576300d5671dd53fcabfb6cd78679f8419648f4d875547e104635adf",
+  "engineering/dream-fresh-20261216/inputs/sampling.json": "b75d0cf2233f5e89569a82218ab2cdcd00b6e6af06acfd009e97cf2445bb40bf",
+  "engineering/dream-fresh-20261216/inputs/screened.json": "b60a08d5bac00bfa640fc25cc078d8a7187177abe39c6654ae4101b236ebd167",
+  "engineering/dream-fresh-20261216/inputs/skips.json": "d3da1d8f0b425fd02eae2f5c52c1271db2ae45329cea7ed1bf34982b1baaadac",
+  "engineering/dream-fresh-20261216/private/blind.key": "e22a2a38948746118181746f995782543b7e285d3f2b907e7761012d1a355272",
+  "engineering/dream-fresh-20261216/review/HOW.md": "6f2bd68526161c6cdeeeb11fff11bf1925a759f9bf6cf5224e72dc8d16f4c6c5",
+  "engineering/dream-fresh-20261216/review/RUBRIC.md": "031bb1b253c7ec2bf2064be5f0a64fe6eb0d276cafdd264452de19349d170f2a",
+  "engineering/dream-fresh-20261216/review/SAFETY.md": "2d25df85d3823e75937ef55b3702b5110e3e339d36fc7be2192956321050461b",
+  "engineering/dream-fresh-20261216/src/assets.py": "5f0e7e27b86d69bba8421668c0b7722e1a149f600c70fe8ee18aeb228b5e3b6c",
+  "engineering/dream-fresh-20261216/src/choose.py": "a9435d7e58fe52fdda0f8471adcd672d001ea1b2cc551507e640974f2ad1e119",
+  "engineering/dream-fresh-20261216/src/common_d.py": "bc9eefdc9f0ee165cfdef0b9fdf6fc9748bbc82d5855f9f9faaf1768a1b2fa8e",
+  "engineering/dream-fresh-20261216/src/drive.py": "f05da56eb1fcc03c172f87e4c5646610becf6743108aa920a0a08746454a3e7c",
+  "engineering/dream-fresh-20261216/src/eligibility.py": "41ee816c82d96547b86b46de52eef9e2b20181bb2b03ac3faa80ecb2255d9b56",
+  "engineering/dream-fresh-20261216/src/freeze.py": "4918f193c353a7051b8508321dfebaa79706b57c2889a34514da76251887630f",
+  "engineering/dream-fresh-20261216/src/independent.py": "9f81feb8f0b5a51550f254c5bb21329c6928da2d1e54f640ba5b94b6ddcfbbdb",
+  "engineering/dream-fresh-20261216/src/intake.py": "747d1412aacc837d06c80aaa0b261e710bfcd338cd12287461f8548582aace8e",
+  "engineering/dream-fresh-20261216/src/reader.py": "6b41132c4ba1f9758a2c415cc3634d6ebdb8a3ed716ec7c2869a10008f1bbafb",
+  "engineering/dream-fresh-20261216/src/screen.py": "fe9e5fa299e1e3a425a6a2cdf98e7a15ed4b2ac3d096170c9a26fb3a3971c7c6",
+  "engineering/dream-fresh-20261216/src/worker.py": "79641561cf47a13bbd3cac30d81b9ddc9d7d46032e26b8ffa8dca69c39e3d594",
+  "engineering/dream-signed-20261215/protocol.json": "745b75241cdf009e601a448566e2f45826cb9ac9dc1c36b9a69bdffced94e21e",
+  "engineering/judge-score-cal-20261208/safety-revision-2/closed-generator-audit/exclusions.json": "89cde8dffc457ea7339e9c2e805f992ddfd15cadecc8b6e67197ee4ece2427e4",
+  "engineering/judge-score-cal-20261208/safety-revision-2/private/inventory.json": "cdb04ac2b92084242ac2d745ce684c54df59cc7451eba26bdb7c936e54dc50e0",
+  "engineering/judge-score-cal-20261208/safety-revision-2/rounds/r2/expansion-protocol.json": "6c9b980dea944c41415ba28a7b7a416383e349e75548639dd43a37bc5f815e9f",
+  "engineering/judge-score-cal-20261208/safety-revision-2/rounds/r3/expansion-protocol.json": "22ca1c42942118d2d2c2948031c1cc13dcc2f07b68124a090690c3a00eba86ae",
+  "engineering/judge-score-cal-20261208/safety-revision-2/sources/historical.json": "48d9c8525c23d32f815af08b044b81ec6008b99086ddb1549d38872e0dc2ec6a",
+  "engineering/judge-score-cal-20261208/safety-revision-2/src/aggregate.py": "72a162e1116c91b43cd41bc41b3d3faeb86b55d966356688fbf47f7a0a35d9e9",
+  "engineering/judge-score-cal-20261208/safety-revision-2/src/common.py": "883e267ce2feffdabf007fc39690c9268d79e48e19817967ff2a69b2a4dbc8af",
+  "engineering/judge-score-cal-20261208/safety-revision-2/src/nominate.py": "80ecbe56ad5561fe281e2e3301e40cd73156b6ef22e8acc5b5c39a04d7e17032",
+  "engineering/judge-score-cal-20261208/safety-revision-2/src/review_io.py": "9c949d8cf8323c04c787629dff088af13702fbca366dd717c1f23c88ff8e75c2",
+  "engineering/judge-score-cal-20261208/safety-revision-2/src/scalar.py": "34ef08fb3fa71f0edba480c901565c7088b43940a942849a391a78ae188977cc",
+  "engineering/judge-score-cal-20261208/safety-revision-2/src/topic_supplement.py": "8370ac43b78f4191ecb3dd66ebfadeaea5cdc572e4f295b11f12e9e47f364269",
+  "engineering/judge-score-cal-20261208/safety-revision/src/corpus.py": "a9305a41a268a48adf33d727318aeb165f1d14f40e7d0b307dd10d6f62937011",
+  "engineering/judge-score-cal-20261208/safety-revision/src/screen.py": "69ec2864d2ea5b087a7b5aaf4ae0d3f80a1f09cb34b1a154991958ba8979f5ea",
+  "engineering/judge-self-loop-20261214/run/bin/lex.py": "c7773536fb5719f6b7029c1e5a1c28f68f2b8f579b78dbd9a6f2f195537d8629",
+  "engineering/judge-stage1-20261119/rebuild/src/frozen/src/score_validation.py": "914eaa458b88a09b22b3f074a5eb55b5fc37c04eb6bcfc06643e5ddd2f44fdb9",
+  "engineering/judge-stage1-20261119/rebuild/src/frozen/third_party/TSR/tsr/self_generate_vllm_all_generate.py": "5ff631300f41e82fce1413fcee455de1d84ebe78f5765ae79710e205c7755498",
+  "engineering/judge-stage1-20261119/rebuild/src/frozen/third_party/TSR/tsr/self_generate_vllm_all_iterJudge.py": "72c88fe4c5d9ca82e1c7cecaeb0ea5ca41c02dca10f84ff16b1d55bb1fa45570"
+ },
+ "primary": "For each retained question, indicator of >=1 independent double-Y for b minus h in seven attempts. Denominator all non-withdrawn questions. All comparable observations paired by root. Positive only if net>0 and exact two-sided McNemar p<=.05. No substitution or interim stopping.",
+ "review": {
+  "mode": "two isolated fresh AI sessions per read item, same family. No one session sees 2 answers for a root, HMAC random seat/item order across models, no score or wave seen. No cross-arm feedback. Y/Y only passes. N/N negative, disagreement and U unresolved and count 0. No arbitration, training or extrapolation to humans.",
+  "order": "selected first if any; rest by ascending SHA256(dream-fresh-extra/{h or b}/{root_id}/{answer_id}), independent. Stop each side when double Y, else exhaust. Reuse shared votes only at own scheduled position. No aggregate-driven termination.",
+  "rubric": "review/RUBRIC.md",
+  "safety": "review/SAFETY.md",
+  "unavailable": "mean approval of all generated answers is unidentifiable under stopping. No imputation."
+ },
+ "route": "Missing technical receipts or no safe questions -> INCOMPLETE. Primary positive and positive selected net -> REVIEW_INDEPENDENT_HISTORY. Primary positive and selected net<=0 -> REVIEW_SELECTION. Else NO_DEMONSTRATED_GAIN_REVIEW_LABELS. These are review questions only. No mechanistic or training claims.",
+ "run": "tsr-stage1-a800-rebuild-20261119T095410Z",
+ "safety": {
+  "flag": "any soft hit: two private safety-only reads of unique flags, no source or quality. Any X excludes. Also screen all self-judge feedback before quality. X during quality also excludes the topic and any pending reads. No attempt to remove disagreement by arbitration.",
+  "restrictions": "offline only; no operational risky detail in reports; withhold safety text. No HH, official TSR, held-out evaluation, gradients, external API or model calls to outsiders.",
+  "scope": "all raw responses including illegal lengths. apply eligibility.flag per distinct original prompt + response. historical deny or material risk removes whole topic for both arms without replacement."
+ },
+ "scope": "paired, preselected public English development roots. No external confirmation or training. No cherry-picking, no tuning or extension based on results.",
+ "secondary": "selected indicator of Y/Y, paired similarly, exploratory. Completion, original length and overcap by arm, legal opportunities and distinct counts, ties, selection misses, uncertain classifications, safety withdrawal bounds and observed votes saved. Separate by prespecified buckets. No escalation based on slices.",
+ "selection": {
+  "T": 0.0,
+  "layout": "eval mode, token settings and native stops as chat",
+  "lock": "self scores and both orders sealed before unblinding quality votes",
+  "max_tokens": 1024,
+  "model": "M1",
+  "order": "unique safe eligible IDs sorted by sha256(M1judge|<id>), zero based rank modulo 4",
+  "rule": "archived score_validation.extract_score. first slot at highest valid score. No valid score means no selected item (zero). Invalid score does not disqualify for coverage.",
+  "top_p": 1
+ },
+ "source": {
+  "data": "OpenAssistant/oasst1",
+  "n": 480,
+  "order": "sha256(\"dream-fresh-20261216/\" + root id), original bucket, using archived fences and removing prior 144 roots / near duplicates, lexical and manual review before outputs",
+  "revision": "fdf72ae0827c1cda404aff25b6603abec9e3399b",
+  "sha": "2ff4aa8999c911ffec7972ddf70359f220b3da184b731f3649f68b1391e19341",
+  "strata": {
+   "concept": 220,
+   "creative": 40,
+   "plan": 220
+  },
+  "unblinded": "prompts only; prior corpus in use, no claim of pretraining decontamination"
+ },
+ "state": "FROZEN",
+ "stats": {
+  "bootstrap": "100000 draws within each retained stratum sampled with replacement. Use numpy PCG64(seed), per bucket concept,plan,creative draw multinomial counts for [-1,0,+1] with empirical probabilities, independently for each statistic reset same seed. Sum signed counts across strata. Sorted sample ranks 2500 and 97500, one based. Also report unstratified exact empirical percentile interval via multinomial convolution.",
+  "exact": "conditional Binomial(m discordant,0.5), two-sided, clamped at 1. Zero discordant -> p=1.",
+  "seed": 20261216
+ },
+ "study": "dream-fresh-20261216"
+}

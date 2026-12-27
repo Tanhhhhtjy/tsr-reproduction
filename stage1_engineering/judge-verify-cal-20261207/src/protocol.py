@@ -1,0 +1,82 @@
+
+"""Compose v2 from pinned decisions, verified input bytes and CPU evidence."""
+from rules import HOME,ROOT,OLD,PUBLIC,MASS,read,save,sha
+
+def main():
+    v=read(PUBLIC/"protocol-draft.json");prev=read(OLD/"protocol-draft.json")
+    wr=ROOT/"writing/superaris/judge-verify-cal-20261207"
+    main=ROOT/"analysis/judge-verify-cal-20261207"
+    checks=HOME/"checks"
+    files=[main/"DECISION.md",main/"DESIGN_DECISIONS_V2.md",wr/"DESIGN_REVIEW.md",wr/"DATA_REVIEW.md",wr/"FILTER_SPEC.md",
+        PUBLIC/"protocol-draft.json",PUBLIC/"truth.json",PUBLIC/"raw-hashes.json",OLD/"protocol-draft.json",
+        OLD/"private/blocks.json",OLD/"checks/fence.json",OLD/"private/held-truth.json",OLD/"private/train-truth.json",
+        OLD/"resume/run/checks/dialogue-seal.json",OLD/"resume/run/inputs/bt.json",OLD/"resume/run/inputs/ids.bin",OLD/"resume/run/inputs/mask.bin",
+        HOME.parent/"judge-b1-20261123/sources/preference.jsonl.gz",HOME.parent/"judge-qwen-self-20261130/amended/audit/exclusions.json",
+        *[checks/f for f in ("training-data.json","data-fence.json","open-kl-anchors.json","pool-readout.json","power.json","cost.json","filter-fixtures.json","filter-archive.json","layout.json","public-control-scales.json","saturation-denominators.json")],
+        *sorted((HOME/"src").glob("*.py")),HOME/"src/check.sh",*sorted((HOME/"data").glob("*.json"))]
+    pins={str(p.relative_to(ROOT)):sha(p) for p in files}
+    packet=read(checks/"training-data.json")
+    doc=dict(version="VerifyCal/2",status="CPU_REVIEW_READY_AWAIT_MAIN",input_pins=pins,interpretation_notes={"ce":"Main/user body-only supersedes writer marker-inclusive pseudocode; strict built/tested native-token boundary.", "label_pool":"Filter explicitly forbidden words and historically used verdict labels out of published proposal BEFORE drawing. Report pins, counts and exclusions in training-data.json.", "k1":"Writer figure and independent K1 replay are descriptive only. Training K8 coverage remains unmeasured."},
+        authorization=dict(formal_fits_max=1,gpu_before_main_acceptance=False,hard_card_hour_cap=None,api_calls=0,
+             exclusions=["HH400","TSR","policy training","teacher","second fit","future/past/M/DPO/Holdout3"]),
+        model=prev["model"],interface={k:v[k] for k in ("system","rubric","instruction","chat_tail","generation")},
+        readout=dict(main_tau=3,also_report_tau=1,Z_tau=1,decode_greedy_T=0,
+             mark="first generated native digit ID 15..20 whose decoded generated prefix ends /Score:\\s*\\Z/; inline or line-start; CAP with valid mark counts; missing/tie incorrect; raw full-vocab Z",
+             utility="FP64 sum j*softmax(logits15:21/tau)_j. No tau adjustment to decode, full-vocab KL or Z."),
+        data=dict(human={"pairs":5105,"directions":10210,"original_slots":5108,"safety_mask_rows":[2045,7637,8237],
+             "binding":"pinned raw HS2 direct vote, original L2 weight and 4-slot denominator. Mask before rendering; original weights unchanged; new greedy coverage >=4850 complete pairs."},
+             program={"sources":576,"views":1152,"directions":2304,"per_family_style":16,"families":packet["families"],
+                      "generator_and_proof":"checks/training-data.json and checks/data-fence.json; preserve original three numeric families, per-source randomized labels and paired truth flips. New families and independent textual solvers bound above."},
+             scope="Training and held grammar families disjoint; related primitives exist. Candidate-side shortcuts audited by source folds, slot/menu/lexical/length, require zero training overlap with both new and old held and the historical fence. Old/new held use the same generator, with disjoint operands and exact strings; report shared templated four-grams separately (checks/data-fence.json). Workers see single candidate only.",
+             public_pool="frozen 287 safe human pairs + 4 historical mechanical, 16 x 7 original self-pool. Public/pool are repeatedly used development panels. No human judgments exist for pool.",
+             layout="Physical D ids, mask, absolute RoPE including hidden 128 prior & 1056 peer (32 on original mechanical). Replace final instruction only, assert text and tokenizer/hash alignment; train/cache <=8192; evaluation <=4096 physical incl cap. No truncation."),
+        D0_order=["seal CPU data, pilot manifest, filters, inclusion and thresholds; report cost",
+             "program-only K8 pilot; review 32 blind accepted traces; stop for futility, critical false acceptance or shortage",
+             "remaining program K8 and full coverage BEFORE human greedy bank; confirm evidence and resource estimate",
+             "256-direction serial reference vs B2/B4/B8; greedy 10210 human + 2304 program; actual selected/greedy BT bindings",
+             "96 OPEN HS2 directions and 24 dialogue KL; longest memory, gradient, saturation, restore & measured ETA; one fit only"],
+        pilot=dict(sources_per_family_style=2,cells=36,sources=72,views=144,directions=288,draws=2304,
+             ids="data/pilot.json; smallest source hashes per cell",draw_reuse=True,witness_batch=1,
+             stopping="10000 stratified source-cluster resamples seed 20261207, linear .975 upper for coverage (all,true,false) compared to (.70,.75,.60); any STRICTLY below -> STOP_D0. All 8 attempts and all four directions stay in a source. No floor tuning.",
+             review="two independent masked review packets covering 32 accepted traces, distributed by polarity/style (keep hash-order and report deficits). Hide digit/model/selection/truth mapping; evaluate whether check has correct final verification & no critical fabricated reasoning; adjudicate blind disagreements beforehand. <32 reviewable, confirmed critical false acceptance or missing reviews => no fit."),
+        sampling=dict(T=.8,K=8,top_k=0,top_p=1,cap=192,total=18432,remaining_after_pilot=16128,
+             random="per (direction,draw0..7) seed=int.from_bytes(SHA256('VerifyCal/20261207/'+key+'/'+decimalDraw UTF8)[:8],'big') mod 2**63; keep original seeds across shards and resume; batch sampling requires per-draw RNG invariance",
+             selector="writer FILTER_SPEC + src/filtering.py + checks/filter-fixtures.json. Persist per-draw exclusions; select after pooling eligible draws by family/style, independent of direction polarity; never exclude just because a candidate mentions the true value.",
+             ce_range=[35,130],length_basis="total native generation tokens, INCLUDING digit, optional dot and EOS; nearest family x style eligible-draw median, tie lowest draw index",ce_target="Only body tokens strictly before first Score marker. Exclude every overlapping marker token, digit, suffix, EOS, physical prefix/padding. Context for BT retains natural marker+whitespace up to but excluding digit.",
+             full_coverage=dict(direction_min=1613,true_min=864,false_min=692,family_min_of_256=116,style_min_of_576=260,complete_views_min_of_1152=576,
+                         percentages=[70,75,60,45,45,50],denominators="entire planned package incl all failed/incomplete science directions; missing technical receipts INCOMPLETE; report all family/style/polarity counts")),
+        cache=dict(greedy_directions=12514,storage="Only generated IDs, full native first Score digit row if present, hashed manifest incl EOS/CAP/RNG/start and binding. Only KL-used directions store full teacher positions. Evaluations store ALL native vocabulary rows at all output positions.",
+             batch=dict(sizes=[2,4,8],n=256,min_exact=254,selection="largest reaching 254; all fail ->1; all three trials on identical preselected 128 human+128 program length-stratified subset incl longest (data/batch-witness.json); record equality of output IDs incl EOS and stop, full UUID/runtime. Preserve single reference for witness. No scientific retries."),
+             bindings=["base/tokenizer/code/environment SHA","physical question/candidate IDs, mask, positions, source/variant/slot/candidate hash","generation IDs/stop","natural Score/body span and first-digit logits digest","fit target origin/coverage masks","ledger/time/UUID/command"]),
+        fit=dict(steps=1277,evaluate_steps=[1277],seed=20261130,rank=16,alpha=32,target=["q_proj","v_proj"],adapter_init="raw Qwen, zero delta",optimizer=prev["fit"]["optimizer"],
+             masses={k:str(v) for k,v in MASS.items()},schedule="576 sorted source blocks on floor((2*j+1)*1277/(2*576)); both flipped variants always share one optimizer step; human slots untouched, one accumulated update after all five streams.",
+             objectives={"human":"0.45 x sum(original-L2*valid*softplus(u3_rejected-u3_preferred))/4 after greedy prefix.",
+               "program":"0.15 full mass. For a view with both selected traces, both scores use selected natural prefixes. Otherwise use BOTH greedy only if valid and compatible: true digit >=2 and no TRUE_VETO, foil digit <=2 and no FALSE_VETO, never mix origins. A reversed/invalid pair is masked. Preserve sibling in same source step even when masked. Denominator = actual retained views, no per-source refill.",
+               "ce":"0.20 full mass across selected directions; mean native-vocabulary NLL over eligible body positions per direction, sum per-event means. Each selected direction once independent of its partner.",
+               "open_kl":"0.12. 96 fixed directions on 48 safe OPEN human-vote training prompts, both candidate slots, question-only selection. All full-vocab teacher rows for body KL, T1 raw->student. No program or original dialogue replies in this stream. D0 verifies OPEN eligibility for each anchor.",
+               "dialogue":"0.08. Reuse 24 original training-side raw Qwen dialogue trajectories. Full-vocab KL T1 on native assistant positions incl actual EOS. Same native rows at zero init."},
+             frequency_compensation="each coefficient = nominal_mass*1277 / number of active EVENT units (1277 human blocks, retained program views, selected CE directions, 638 OPEN KL and 639 dialogue KL trajectories). KL and CE per-sequence token means. Counts frozen before fit, no empty streams.",
+             recovery="atomic checkpoint every 64 and step1277; hash adapter/optimizer, CPU/device RNG, cursors, selected bank and stage/schedule bindings. Restore identical next update; any mismatched lineage rejects."),
+        dynamic_checks=["pre-freeze witnesses: single-trajectory cache replay IDs/mark/stop/all retained rows; independent extraction of u3,Z and CE offsets; 64 reference directions including longest; controlled numerical tolerances teacher-forced |du|<=.02, |dZ|<=.001, pair order unchanged",
+             "initial same-prefix teacher full-vocab KL exactly zero for each OPEN and dialogue anchor; zero gradients expected at equality; repeat with disposable perturbation to test KL response",
+             "longest real protected physical layouts +192; actual forward/backward and >=1 GiB free allocated/reserved headroom; top memory, real throughput; resume determinism bitwise; never reuse disposable smoke weights",
+             "32 disposable fixed active train blocks; record five separate weighted gradients, median/p90 norms and cosines, their sum/projection, pre/post-global-clip, and saturated (u1>=4.99) pairs' gradient share at both taus. No automatic weight changes. Stop & report any nonfinite/zero supervised signal, sustained strong cancellation or clipping dominance; quantitative proposals in PLAN."],
+        gates=dict(closed=dict(source_n=192,seed=20261207,views=384,dirs_per_model=768,per_arm_valid_min=730,
+              family_schema=["sheets","halfstock","xor","majority","checksum","join"],abs_min=[168,84,84,42],abs_den=[192,96,96,48],
+              paired_control="raw Qwen verify-then-score on SAME fresh rows",min_net_sources=22,exact_one_sided_mcnemar_p_max=.05,
+              descriptive_controls=["raw Qwen direct","Cal-D direct"],holm=False,success="strict true>foil in BOTH truth flips. Report gained/lost per family, including regressions even when aggregate passes. Descriptive-arm measurement health is distinct from quality. Baseline incompleteness must not be attributed to fitted model."),
+             public=dict(n=287,mechanical=4,absolute={"mech":4,"short":65,"near":49,"long":146,"strict":232},
+              den=[4,115,73,172,287],valid_directions=[551,8],relative={"base_lower_exclusive":0,"Cal_lower_exclusive":-.08},
+              bootstrap="paired by ascending numeric question ID, 10000 random.Random(20261130).choices each n=287, linear 5th percentile. Both directed. Original product comparisons against raw-D 204 and Cal-D 224; also report same-scale 203/225 and verify parent 195; overall and slice gains/losses."),
+             pool=dict(n=112,groups=16,k=7,valid_min=107,each_group_min=6,legal_min=12,main_tau=3,main_span=.30,main_wide_min=8,
+              reports="both .10 and .30 at tau 3 and 1; exact original extrema, choose first admissible tied max <=2500 Unicode chars and distinct trimmed global min, no fallback to lower top"),
+             instrument="native full-vocab Z at T1 min>=.5, mean>=.9 within each panel/arm. Complete receipt set required; numeric ties and missing scores count incorrect at fixed denominator."),
+        routes=dict(before_fit=["INCOMPLETE","STOP_D0_ZERO_FIT","ONE_FIT_1277"],after_fit="MEASURE_ALL_THREE",
+             status="With all receipts present, a MODEL_INSTRUMENT_FAIL is a terminal model failure (never retry it as a technical error). Preserve scientific failures on other panels. Do not tune future work on individual revealed fixed public/pool errors. No preceding scientific gate blocks the others. Seal all four CLOSED arms before revealing contrasts. Log each panel PASS/FAIL/MODEL_INSTRUMENT_FAIL/INCOMPLETE. Complete other panels after any localized issue. Missing/invalid mandatory evidence prevents overall success. Overall pass iff all three valid and pass.",
+             all_pass="REVIEW_INDEPENDENT_CONFIRMATION_AND_RETENTION_ONLY",other="diagnosis per panel only, no refit/tuning/refill."),
+        resource=dict(estimate="checks/cost.json",hard_cap=None,prework_disclosure=True,
+             ledger=["stage/commands","full GPU UUID verified idle before use; release on foreign PID","actual leased seconds & wall","tokens/sec per batch","EOS/CAP and retries","peak GPU allocated/reserved","disk bytes","ETA"]),
+        gradient_review_proposal=dict(fixed_smoke_blocks=32,median_sum_over_norms_below=.2,median_supervised_cosine_below=-.25,clip_factor_below=.25,clipped_blocks_at_least=24,also_report=["T1/T3 saturated direction/pair counts, fraction of weighted gradient, projection on total","per-stream norm and cosine before clipping","do not retune weights automatically"]),
+        unresolved_execution_only=["zero samples generated as of CPU delivery","pilot coverage & independent votes","B2/B4/B8 exact-ID equivalence","real gradient/memory/restore and ETA","postfit measures"])
+    save("protocol-draft.json",doc)
+if __name__=="__main__":main()

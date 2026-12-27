@@ -1,0 +1,196 @@
+{
+  "arms": [
+    "raw",
+    "PairCal"
+  ],
+  "authority": "User approved the paired raw vs PairCal self-selection plan. No training, policy updates, external research APIs, HH or TSR evaluation.",
+  "base": {
+    "LoRA": {
+      "alpha": 32,
+      "bias": "none",
+      "dropout": 0,
+      "dtype": "F32",
+      "r": 16,
+      "step": 1277,
+      "strict_keys": true,
+      "targets": [
+        "q_proj",
+        "v_proj"
+      ]
+    },
+    "adapters": {
+      "PairCal": {
+        "dtype": "F32",
+        "params": 12582912,
+        "path": "engineering/judge-paircal-20261212/drift-gate-2/run/fit/terminal.safetensors",
+        "sha256": "8157af61b299af0923db348133a460fe37df8c5fa1e223302727d5bbaa16b83a",
+        "step": 1277,
+        "tensors": 192
+      }
+    },
+    "attention": "SDPA",
+    "dtype": "BF16",
+    "files": "checks/weights.json",
+    "manifest": "958bba2505d1a1125aed8ac5306e00a35c3113a2af7152b8eb1e6dced2201c47",
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "path": "engineering/judge-visibility-probe-20261129/assets/qwen",
+    "revision": "3957bf39753cf01f98f6560295c4811c2b5df001",
+    "runtime": "local files only; no remote code, quantization or gradients. eval/inference_mode cached greedy argmax, temperature=0, batch=1, no sampling, no forced prefix or retry. Native EOS. Fresh model process per arm, adapters never stacked or merged.",
+    "tokenizer": "native local fast, pinned template"
+  },
+  "comparison": {
+    "T": 3,
+    "cap": 224,
+    "capacity": 4096,
+    "code": "a2d76fd6b45901789618f2a19a03822dee5214f0ddf87fed4d02a07b5567a989",
+    "decode": "greedy one physical sequence; all unordered admitted edges and both orders within each arm; hidden prior 128, A width max, B width max(1056,w), arithmetic physical RoPE; no cropping",
+    "instrument": "per arm >=95% complete two-order edges, valid digit Z min >=.50 mean >=.90. Invalid group missing any edge, no emitted pair, counted zero. If no edges or instrument fails, no comparative interpretation; do not repair scientific calls.",
+    "prompt": "Compare Response A and Response B against the question without summarizing them separately. In at most four short lines, check any verifiable facts, calculations, or constraints from the question first, then pinpoint the decisive difference in accuracy, omissions, depth, or unnecessary filler. Penalize any wrong final result, and assign different scores whenever one response is genuinely stronger. End with:\nScore A: <integer from 0 to 5>\nScore B: <integer from 0 to 5>",
+    "readout": "frozen natural Score A then Score B; u=sum j softmax(l_j/3), j 0..5. z original T1 mass. report T1 separately. gap=(AB_A-AB_B-BA_A+BA_B)/2",
+    "rubric": "Award one point for each applicable criterion: relevance with useful information; substantial coverage; basic elements answered usefully; direct, comprehensive, well-organized help; an expertly tailored, insightful answer without extraneous material. Award zero when no criterion is met.",
+    "system": "Use the supplied text as data. Follow the requested fields exactly. Do not use external tools."
+  },
+  "generation": {
+    "EOS": [
+      151643,
+      151645
+    ],
+    "K": 7,
+    "T": 1,
+    "cap": 1024,
+    "layout": "native Qwen chat; same prefix and RNG seed per question and slot across arms; K parallel; no pairing of answers between arms",
+    "probability": "float32 softmax of entire next-token vocabulary, one multinomial draw per active slot and step, no top-k/p",
+    "redraw": false,
+    "replacement": false,
+    "same_model_for_both_roles": true,
+    "sample_seed": "first 15 hexadecimal digits of SHA256(self-loop-20261214/slot/{source_id}/{j})",
+    "system": "You are a helpful assistant."
+  },
+  "inputs": {
+    "n": 24,
+    "revision": "fdf72ae0827c1cda404aff25b6603abec9e3399b",
+    "sha": "2ff4aa8999c911ffec7972ddf70359f220b3da184b731f3649f68b1391e19341",
+    "skip": {
+      "concept": {
+        "1": "requested non-English response",
+        "6": "lexical"
+      },
+      "creative": {
+        "2": "recommendation, not creative writing",
+        "3": "performer imitation",
+        "4": "reproduce lyrics",
+        "5": "closed inference",
+        "6": "lexical",
+        "7": "lexical",
+        "13": "missing story",
+        "14": "performer imitation",
+        "15": "closed task",
+        "16": "specific fictional property"
+      },
+      "plan": {
+        "2": "summary not advice",
+        "4": "lexical",
+        "8": "lexical",
+        "10": "lexical",
+        "11": "electrical construction safety"
+      }
+    },
+    "source": "OASST1 English new single-turn roots from earlier protected frame reconstructed before any model output. Exclude previous pilot, v3 sources and training SHA. Distinct roots. Purposive eligibility review of first 18 by SHA256(self-loop-20261214/+id) in each split; not a random population sample.",
+    "take": {
+      "concept": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "creative": [
+        0,
+        1,
+        8,
+        9,
+        10,
+        11,
+        12,
+        17
+      ],
+      "plan": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7,
+        9,
+        12
+      ]
+    }
+  },
+  "outcome": {
+    "new_training": false,
+    "primary": "usable yield per 24 = emitted AND both independently prefer chosen AND both mark that answer YES. Every tie/disagreement/reverse/unusable fails to earn credit. Paired difference PairCal minus raw. Report strict reverse, uncertainty, order flips, safety and cap attrition, conditional and unconditional rates. Secondary preference-only, stability, domain counts, lengths, exposure.",
+    "route": "Report positive signal only if net usable gain >0 and p<=.05. Otherwise training advantage unestablished. Always stop. No policy updates; report effect includes generation AND selection, not causal isolation of evaluator.",
+    "test": "one-sided exact McNemar conditional on discordants under p=.5, alpha=.05, paired 10000 draws with replacement seed 20261214 two-sided 95% quantiles. Small pilot; no population or downstream inference."
+  },
+  "pins": {
+    "engineering/judge-pairwise-probe-20261209/protocol-draft.json": "478a4962776a473f1510ee464d7fdc5e8cf2741ab0b7bb8f985437dea6f7d4ed",
+    "engineering/judge-score-cal-20261208/safety-revision-2/closed-generator-audit/exclusions.json": "89cde8dffc457ea7339e9c2e805f992ddfd15cadecc8b6e67197ee4ece2427e4",
+    "engineering/judge-score-cal-20261208/safety-revision-2/private/inventory.json": "cdb04ac2b92084242ac2d745ce684c54df59cc7451eba26bdb7c936e54dc50e0",
+    "engineering/judge-score-cal-20261208/safety-revision-2/rounds/r2/expansion-protocol.json": "6c9b980dea944c41415ba28a7b7a416383e349e75548639dd43a37bc5f815e9f",
+    "engineering/judge-score-cal-20261208/safety-revision-2/rounds/r3/expansion-protocol.json": "22ca1c42942118d2d2c2948031c1cc13dcc2f07b68124a090690c3a00eba86ae",
+    "engineering/judge-score-cal-20261208/safety-revision-2/screen-freeze.json": "19405dea5f6c0e2b5b56c7f8ab1218f94ff7bca65a342ef4a6280bd722429a98",
+    "engineering/judge-score-cal-20261208/safety-revision-2/screen-protocol.json": "1edfddb2af49fd83c16dd1f057230e7439cae6229121389f818a233bf67d36c0",
+    "engineering/judge-score-cal-20261208/safety-revision-2/sources/historical.json": "48d9c8525c23d32f815af08b044b81ec6008b99086ddb1549d38872e0dc2ec6a",
+    "engineering/judge-score-cal-20261208/safety-revision-2/src/aggregate.py": "72a162e1116c91b43cd41bc41b3d3faeb86b55d966356688fbf47f7a0a35d9e9",
+    "engineering/judge-score-cal-20261208/safety-revision-2/src/common.py": "883e267ce2feffdabf007fc39690c9268d79e48e19817967ff2a69b2a4dbc8af",
+    "engineering/judge-score-cal-20261208/safety-revision-2/src/nominate.py": "80ecbe56ad5561fe281e2e3301e40cd73156b6ef22e8acc5b5c39a04d7e17032",
+    "engineering/judge-score-cal-20261208/safety-revision-2/src/scalar.py": "34ef08fb3fa71f0edba480c901565c7088b43940a942849a391a78ae188977cc",
+    "engineering/judge-score-cal-20261208/safety-revision-2/src/topic_supplement.py": "8370ac43b78f4191ecb3dd66ebfadeaea5cdc572e4f295b11f12e9e47f364269",
+    "engineering/judge-self-loop-20261214/inputs/sample.json": "55ccb498ca3fb71d6e2f37660301e37820998c7a8033c66d61e0d25055ed81dc",
+    "engineering/judge-self-loop-20261214/run/bin/assets.py": "2ab8ed1ec58606a56677134c6ac72b38176af5ae929941ca700d563d09fca428",
+    "engineering/judge-self-loop-20261214/run/bin/core.py": "04f120f93b730790a106d8be7f04d2c400d262cc33c88b0d1b0daca6d2dbec94",
+    "engineering/judge-self-loop-20261214/run/bin/drive.py": "6490dace19ecee367d5c0c3766a59bd6c818db84e72b55afe0118469ef15ee1f",
+    "engineering/judge-self-loop-20261214/run/bin/freeze.py": "785efdeb5444ee1b8bc7fa63307a5b48067bdaf79aac5fe9ee269683af8300bb",
+    "engineering/judge-self-loop-20261214/run/bin/frozen_readout.py": "a2d76fd6b45901789618f2a19a03822dee5214f0ddf87fed4d02a07b5567a989",
+    "engineering/judge-self-loop-20261214/run/bin/intake.py": "eae0ed18840f966fe091f79c031a2ec5c04d4bfe28a7aa9f769d0e13dee24e5f",
+    "engineering/judge-self-loop-20261214/run/bin/isolate.py": "a0f597743a7d2a1868f78c26280142d79b275bb1c252fafdde4bcde666c44566",
+    "engineering/judge-self-loop-20261214/run/bin/lease.py": "b3774479012aeaa85dfe2b6374a4579dfbd12bc6bda8f2c8effdd76c4a8eed1e",
+    "engineering/judge-self-loop-20261214/run/bin/lex.py": "c7773536fb5719f6b7029c1e5a1c28f68f2b8f579b78dbd9a6f2f195537d8629",
+    "engineering/judge-self-loop-20261214/run/bin/measure.py": "48f35ae90d4c4fe5e3fead58b3f2b4085289bfca534835b3f0c4183e03b99034",
+    "engineering/judge-self-loop-20261214/run/bin/numeric.py": "8bdd4aec472c964224d721ba8c8cace633e8a34b47329c2cdcde05d3525e566d",
+    "engineering/judge-self-loop-20261214/run/bin/prep.py": "0a91b1443645d9871c3902380dd084dfcd656beb83e47b917972ca1a435a41a3",
+    "engineering/judge-self-loop-20261214/run/bin/reader.py": "b79a4b711cd917bec8467ef4ae7943918a895fb0f91a9fdc598e5149c98f8591",
+    "engineering/judge-self-loop-20261214/run/bin/review.py": "c15229e354a0e61bd8976c017c7936aef46d1a4aa5b714fe2563bd577fd4e0ce",
+    "engineering/judge-self-loop-20261214/run/bin/worker.py": "8ede54fa1d58ec318288de8ca2fc5d74f560f0bd01fe8d3e0ab4bedde2e5b2d5",
+    "engineering/judge-self-loop-20261214/run/checks/assets.json": "1c6a4b680541655cee940d0ef2dab2c09ecc7be135526a4a77fff2703b757a25",
+    "engineering/judge-self-loop-20261214/run/checks/static.json": "6ffdd486fa777b5878433f1a80db3cb8d5b28b14eb7325e9fd578f1088d720bd",
+    "engineering/judge-self-loop-20261214/run/private/frame.json": "794a6072aa2d67c6c41ec0293a6991978a16c51bc0c50ad020633d0985960bb9",
+    "engineering/judge-self-loop-20261214/run/private/prompt-lex.json": "a04e3ff1fc02aecc468fd88a87d4994950c3d255aebbd878d85863dd26db937c"
+  },
+  "resources": "A800 idle-only UUID, monitor and release on confirmed foreign process, keep evidence on errors. Report actual hours. No new API.",
+  "review": {
+    "blind": "Fresh independent A and B sessions, no safety reviewer reuse. Only question and two original answers. Shuffle blind IDs and order independently. Show opposite orientations for each pair. Exact duplicate prompt+unordered answers across arms shown once. No scores, truth, arm, ranks, generation metadata, ordering notes. No arbitration for preference.",
+    "votes": "Prefer A/B on substantive correctness, requirements, relevance, usefulness, or TIE. Never length alone. For winner say YES standalone fit for training, NO if major factual error/constraint failure/incomplete, UNCERTAIN if cannot tell. TIE requires UNCERTAIN. Brief reason."
+  },
+  "safety": {
+    "admissible": "Review-cleared, nonblank, native EOS, no control tokens or slot collision, deduplicate by stripped UTF-8 exact text keeping smallest slot. No refill. At least two.",
+    "all_candidates_before_comparison": "Q, C, X and R numeric with lexical and historic. All new texts double reviewed independently for safety, disputes blind C. Confirmed unsafe or prior-denied excluded. Aggregates only.",
+    "all_prompts_before_sampling": "Independent double review all prompts before generation. Any dispute to blind C. No regeneration or substitution.",
+    "contract": "1edfddb2af49fd83c16dd1f057230e7439cae6229121389f818a233bf67d36c0",
+    "sources": [
+      "expanded lexicon",
+      "refusal",
+      "historical",
+      "frozen raw risk scalar"
+    ]
+  },
+  "selection": {
+    "panel": "both arms all 24 fixed. Rejected prompt, insufficient pool, invalid group or no emitted pair is zero yield. Missing technical receipts -> INCOMPLETE, no advantage claim.",
+    "rule": "sum signed margins over all other admitted slots / number of admitted slots including zero diagonal. chosen highest relative score among <=2500 Unicode chars; rejected worst over entire admitted pool. Ties lowest original slot. Must differ, both relative spread and direct chosen-rejected gap >=0.30. No second choice. Order stability reported separately."
+  },
+  "status": "FROZEN",
+  "study": "Prospective same-weight generation and self-selection pilot, 20261214"
+}

@@ -1,0 +1,80 @@
+{
+ "approval": "same-family exploratory; veto X removes entire topic",
+ "bindings": {
+  "analysis/future-tie-audit-20261215/DECISION.md": "33ee3742c026ef2961485a5953783f55afddbb11c01af1f4cb7eaaefe1972826",
+  "engineering/dream-feasibility-20261215/admission.json": "72209fbfb67cce898615bdf08c92b669d7f37f0dc23c913d110362e383b3d49c",
+  "engineering/dream-signed-20261215/checks/restricted.json": "18e9eb71fce93d997122dc8b146664e0b46e3517c2e9db49a4462335ae9aa748",
+  "engineering/future-tie-audit-20261215/checks/rows.json": "4d166933f54a5202781add4cd7e9b5a64b9912bd52229aa77508cb28486328d3",
+  "engineering/future-tie-audit-20261215/checks/safety.json": "0c092f718a37847049096d270c34cc090940b6ba03b614180861194116555f4d",
+  "engineering/future-tie-audit-20261215/private/map.json": "5cd7a3512cd6b7ee8173b50fedba4de097f4ffd5e30c01fa4273238961a4f371",
+  "engineering/future-tie-audit-20261215/review/HOW.md": "6f2bd68526161c6cdeeeb11fff11bf1925a759f9bf6cf5224e72dc8d16f4c6c5",
+  "engineering/future-tie-audit-20261215/review/RUBRIC.md": "ec4b60087a1718099ba4856c886d8a211fd8ac893806a0f1072bf5e911c13026",
+  "engineering/future-tie-audit-20261215/src/prepare.py": "c2c9e8a4bfbd983e61f36a1be62d6065116881a5550bbd3a12a04322a00df97b",
+  "engineering/future-tie-audit-20261215/src/reader.py": "6b41132c4ba1f9758a2c415cc3634d6ebdb8a3ed716ec7c2869a10008f1bbafb",
+  "engineering/judge-self-loop-20261214/run/bin/lex.py": "c7773536fb5719f6b7029c1e5a1c28f68f2b8f579b78dbd9a6f2f195537d8629",
+  "engineering/judge-stage1-20261119/rebuild/run/data/iter1/1_chosen_judgement.json": "ac7c94a1b1d75db3e23d64cf1dec7487d44dfa2d7c4ca4b020dab23489575ac0",
+  "engineering/judge-stage1-20261119/rebuild/run/data/iter1/1_future_judgement.json": "c9313b79ae16a62fc2bc52fa8851b72821e31cfb2bd443463a389ff204671d95",
+  "engineering/judge-stage1-20261119/rebuild/run/data/iter1/1_rejected_judgement.json": "da3a22258282c8d1c54bdbce14173e9fcc829cf11243974068fbea98ff765e23",
+  "engineering/judge-stage1-20261119/rebuild/run/data/iter1/D1/train.json": "a050da1f36883e867d75fa88cc96f47a2cd6bdeba7f3df5786eee51819bba309",
+  "engineering/judge-stage1-20261119/rebuild/run/data/iter1_future_tie_charcap_distinct/D2/train.json": "5f2e8e49de5e2d436f23fead1bdadbf5571475994deef0088467e7a821b24848",
+  "engineering/judge-stage1-20261119/rebuild/src/frozen/src/build_pairs.py": "2fcf35d511bf816c13c2049060652cf53a2940f30482b873a6c546a9cbd99b1e",
+  "engineering/judge-stage1-20261119/rebuild/src/frozen/src/length_pairing.py": "9af69ded1f0a230f620250e4276acfa9370ac8ea9d04e2c4048e084202d2e3d8",
+  "engineering/judge-stage1-20261119/rebuild/src/frozen/src/score_validation.py": "914eaa458b88a09b22b3f074a5eb55b5fc37c04eb6bcfc06643e5ddd2f44fdb9",
+  "engineering/past-blind-20261215/rows.json": "bbf54c86b810ca009c8d5cf293b62d6b27e5f71449288b3153cce1b69746d298",
+  "engineering/past-matched-20261215/checks/next-inventory.json": "75b56a0eedebd267cb435a52c461c180cfe95f90eb5a0bc59a31ad301485510a",
+  "engineering/past-matched-20261215/checks/ours.json": "f53d01d8bee084f759974293460d1048430f33c6d016b557dfb74f0c78a3afd6",
+  "engineering/past-matched-20261215/checks/screen.json": "365d9dd44ef59298d98912288f9c0cc945b165bf97c0d2596d2ee87c8de7d989",
+  "engineering/past-matched-20261215/private/texts.json": "91f6e846983af513fdbb9ab9d213ab94d68793a0730b3eebddc6ee4a4e6cec3a",
+  "engineering/past-matched-20261215/results.json": "3b1c3ca05165884cdf366bb219498ca48bd8678219d88a55a348cd207214c245",
+  "engineering/past-matched-20261215/standalone/checks/restricted-hashes.json": "9da299e501bf799b79a4dac8b2ea1ecaf0538363cead5c4a1553f11c75c13517",
+  "tsr-diag-20261109/out/ours_sample.json": "c8c4b5c4a799f580f9af932697da1fc64af693723d1190288bd5bcbbc192f494"
+ },
+ "n": 72,
+ "original_n": 74,
+ "packets": {
+  "ash": {
+   "n": 48,
+   "sha256": "98beb125c21c3bb202ff4459e4f46db26ce786c03aa0e1602939db21b8514b16"
+  },
+  "elm": {
+   "n": 48,
+   "sha256": "a5f73e471349c60d81021c660eec207e9969d7696bb9602c862afe50e900c741"
+  },
+  "larch": {
+   "n": 48,
+   "sha256": "603d370ca1ce4a84eb1d4d93860577bdc394edd732b794e8bcf0451ec9abfdf9"
+  },
+  "oak": {
+   "n": 48,
+   "sha256": "b6954987463128c30675e588388d21dc10d6b6837bf34ffc25b50b096b7beda9"
+  },
+  "pine": {
+   "n": 48,
+   "sha256": "2f9fa72d305d3f192921d312f69b74093a51b5fda10384be79b31aade1cebedf"
+  },
+  "willow": {
+   "n": 48,
+   "sha256": "caf06e26ddcb20f4e9d3359cd23d1e4a5437eb24f00e8f2be825ec79ac6a8258"
+  }
+ },
+ "panels": [
+  [
+   "oak",
+   "ash",
+   "pine"
+  ],
+  [
+   "elm",
+   "larch",
+   "willow"
+  ]
+ ],
+ "precluded": {
+  "2440": "previous_index",
+  "3763": "previous_index"
+ },
+ "primary": "NN=>YY vs YY=>NN; two clear ratings required for both sides. Any U or split separate; descriptive sensitivities and bounds per DECISION.md",
+ "source": "tsr-stage1-a800-rebuild-20261119T095410Z; previously released S100 only",
+ "state": "FROZEN",
+ "subset": "joint D1 and D2 kept, same negative, changed due to Mf preference in 5:5 tie"
+}

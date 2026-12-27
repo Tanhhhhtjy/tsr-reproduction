@@ -1,0 +1,39 @@
+{
+  "protocol": "Frozen B1 label-position decoupling diagnostic",
+  "locked_at": "2026-11-23 before diagnostic forwards",
+  "status": "authorized_diagnostic_no_retraining",
+  "sample": {
+    "failure_cases": "All 65 B1 order-inconsistent public-validation pairs: 52 A/A, 5 B/B and 8 one-direction exact ties",
+    "controls": "20 B1 both-order-correct pairs selected by fixed hash with canonical winner slot and winner-length stratification",
+    "hash_seed": 20261123,
+    "freeze": "Freeze row IDs, preference labels, lengths and sample hash before any diagnostic forward"
+  },
+  "conditions": [
+    {"name": "AB_original", "presentations": ["response_1=A", "response_2=B", "response_2=A", "response_1=B"]},
+    {"name": "XY_neutral", "presentations": ["response_1=X", "response_2=Y", "response_2=X", "response_1=Y"]}
+  ],
+  "readout": {
+    "model": "The exact frozen B1 adapter used in public validation; no optimizer update",
+    "conditions_per_case": "Four forward passes: original AB, original BA, neutral-label AB, neutral-label BA",
+    "prompt": "Preserve candidate texts, conversation, JSON layout and all other wording. Only replace A/B labels and the instruction to answer with the corresponding label pair",
+    "verification": "A/B and X/Y must each be distinct single tokens. Record full vocabulary label mass, both label logits, margins, prefix hash and decoding config",
+    "hardware": "1x A800-40GB, deterministic BF16 eager inference, no external API"
+  },
+  "metrics": [
+    "Order-specific preferred original response and human correctness",
+    "Both-order consistency and combined-margin accuracy for each label scheme",
+    "A/A, B/B, tie and control strata; winner-length and preference-strength strata",
+    "Preferred-longer fraction, mean absolute margin and exact-tie counts"
+  ],
+  "interpretation": [
+    "If neutral X/Y sharply improves order consistency and control accuracy, support a label-letter bias over a pure position or content explanation",
+    "If X/Y does not improve consistency, support position/content/length explanations over the A/B-letter explanation",
+    "If short winners still fail under all label schemes and controls remain correct, support length/content prior rather than letter bias",
+    "If all schemes remain unstable at low margins, record unresolved instability and consider abstention rather than retraining"
+  ],
+  "boundaries": [
+    "No retraining, prompt engineering after outcomes, new external labels, new Holdout-3 or external API",
+    "Preserve all 340 forwards, input/output hashes, sample manifest and independent recomputation",
+    "This is a diagnostic only and does not change the frozen B1 public-gate failure"
+  ]
+}

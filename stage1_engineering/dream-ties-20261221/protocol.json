@@ -1,0 +1,75 @@
+{
+ "allow_api": false,
+ "allow_generated_text": false,
+ "allow_training": false,
+ "control": {
+  "mean_z": 0.9,
+  "min_fact_right": 1,
+  "min_other_right": 1,
+  "min_z": 0.5
+ },
+ "digits": [
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "first_control_repeat": 1,
+ "main": {
+  "bootstrap": 100000,
+  "both_p_le": 0.05,
+  "changed_possible": 71,
+  "comparators": [
+   "first",
+   "shortest"
+  ],
+  "decision": "development review only",
+  "fresh_contrast_only": true,
+  "keep_if_same_grade": true,
+  "labels": "YY pass, NN fail, unresolved separate",
+  "m1_only": true,
+  "minimum_discrete": 5,
+  "old": 138,
+  "old_two_prior_overlap_excluded": 2,
+  "other": 115,
+  "other_readout_no_maximum_effect": true,
+  "pmethod": "exact one-sided discordant McNemar",
+  "report": [
+   "longest",
+   "uniform",
+   "Y+fixed_R_N",
+   "highY+lowN",
+   "highN+lowY",
+   "matched_gap_le100"
+  ],
+  "secondary": "all grade-5 topics delta vs first positive and fresh near AUC > 0.5 with more above than below",
+  "seed": 20261221
+ },
+ "max_different_prompts": 850,
+ "mode": "prior_development_only",
+ "pins": {
+  "analysis/dream-ties-20261221/DECISION.md": "ce4c31b16cc69492ba965024fb95f3b0c18063c3b1bf5dde0409f9b8a0b2b7db",
+  "engineering/dream-ties-20261221/checks/assets.json": "93624412404289a1b036871b471dd225bbb42e6d5ebab9cb4d465044612daf14",
+  "engineering/dream-ties-20261221/checks/binding.json": "59c642f204c64dd700945d10221e43c8b2d48c31cf42ea05229946ff7c73f55d",
+  "engineering/dream-ties-20261221/checks/preflight.json": "4c8b9bd26c9160670fdaf6e3c03ee4c74dd31a73cebc38ffa287d72df16f8ef0",
+  "engineering/dream-ties-20261221/inputs/control-criterion.json": "05421848aecd59cd790b9098a0d2e59a0cb2223d7d0f7b90894ff115d0374432",
+  "engineering/dream-ties-20261221/inputs/ids.json": "d1b0c8bbb6656de90eb7d292c8295631a8559aa4546aaee8cbe09181cf2e6861",
+  "engineering/dream-ties-20261221/inputs/jobs.json": "727781f73fc90db793bef892e44a7ac28e0657cc0acd505f2d921dca9af1e84f",
+  "engineering/dream-ties-20261221/private/controls.json": "d2cb9c9feabbb977a2465be846c2468d280a5960da76ba1335115fab74ac3e25",
+  "engineering/dream-ties-20261221/private/ties.json": "9bca7a5c473200e214a81a9a812210ef544812afb166de64c861758f0b41c5b0",
+  "engineering/dream-ties-20261221/src/bind.py": "b3c42758a6774a9dc7635d8b26ffe29ad1a154c4c653a6cb90eb26cca0187e40",
+  "engineering/dream-ties-20261221/src/checkpoint.py": "c8e0b3ef34c6271322ce1d6fb8cdca9924f2cd3b14ee452302c3bc213f90dda0",
+  "engineering/dream-ties-20261221/src/drive.py": "f3884195b9b22df758b5bfe26f986d0b5fa6824ea503ea49f70db60318977d17",
+  "engineering/dream-ties-20261221/src/freeze.py": "ce4bc035e04fb3666daf595072442e12d1853eeba75881d02e68589218245e1f",
+  "engineering/dream-ties-20261221/src/orig.py": "1bf78259a2cab6a145a7dfc042445d08c590c5758d33fb61b5096074d4ce0ee1",
+  "engineering/dream-ties-20261221/src/policy.py": "7d79ad5c8c547ee0ce629d7d0411c2024deb90e1b9317e542ff2aba7b3a0b78f",
+  "engineering/dream-ties-20261221/src/worker.py": "69e0ac98c426e3ec16e0eec6d83525a8718e713d55f0d88051235892e3962a94",
+  "engineering/judge-stage1-20261119/assets.py": "ccc08c89f6ed57f8839f98e6b47700e075028a0c866e673d50cc949617fd2b22",
+  "engineering/judge-stage1-20261119/j1.py": "9e8a449919dfe09a3b9a037bfd35e79ea4662e35923cfa5b48e01787cd236a43",
+  "engineering/judge-stage1-20261119/replay.py": "a99642666504d5f137e5fe71f65dde4ee3819573f21a6d9b307b5e4af9a01f45",
+  "tsr-collab-qst137-20261108/dl/x/tsr-reproduction-432855015738c2692994a02bcdd47d129fffbcb7/experiments/tsr-singlecopy-20261104-best/source_snapshot/upstream/tsr/self_generate_vllm_all_iterJudge.py": "72c88fe4c5d9ca82e1c7cecaeb0ea5ca41c02dca10f84ff16b1d55bb1fa45570"
+ },
+ "precision": "BF16 eager batch one exact fp32 widening of last row, readout float64 T1",
+ "state": "FROZEN"
+}

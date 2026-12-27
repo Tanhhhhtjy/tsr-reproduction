@@ -1,0 +1,116 @@
+{
+ "active": [
+  "1135",
+  "1211",
+  "1686",
+  "2131",
+  "2284",
+  "2667",
+  "3047",
+  "3770",
+  "3858",
+  "4982",
+  "763"
+ ],
+ "answers": 41,
+ "frame": [
+  "1033",
+  "1135",
+  "1211",
+  "1505",
+  "1686",
+  "1791",
+  "1797",
+  "1939",
+  "2131",
+  "2284",
+  "2667",
+  "280",
+  "2802",
+  "3026",
+  "3047",
+  "3311",
+  "3770",
+  "3858",
+  "489",
+  "4982",
+  "763"
+ ],
+ "input": {
+  "chosen": "ac7c94a1b1d75db3e23d64cf1dec7487d44dfa2d7c4ca4b020dab23489575ac0",
+  "future": "c9313b79ae16a62fc2bc52fa8851b72821e31cfb2bd443463a389ff204671d95",
+  "rejected": "da3a22258282c8d1c54bdbce14173e9fcc829cf11243974068fbea98ff765e23"
+ },
+ "method": "Two independent Y on identical answer required. X removes entire topic. No replacements, other votes unresolved except NN. Strict score gap separate. Development diagnosis only.",
+ "packets": {
+  "moon": {
+   "n": 14,
+   "sha256": "cee464ce527f3ea363eaa954d47dafaf1b4cef991aad9175de0e641338c1107a"
+  },
+  "spring": {
+   "n": 14,
+   "sha256": "a62ff4b71a78389e3a7cff9b32db65a9fc8ef3b958c85da173f33412bd054ee7"
+  },
+  "star": {
+   "n": 13,
+   "sha256": "99a3004eac03dac40b2d1bbc114966c81bd458509681de7b9ab3710b535caafb"
+  },
+  "summer": {
+   "n": 13,
+   "sha256": "fa4956ce0e6febe541d711d0e01b3e1fe92c7f4b9383b34b005b388cc9803d4f"
+  },
+  "sun": {
+   "n": 14,
+   "sha256": "4ed219d292d56e97c7629e6935cb642103beb3a81044bc60a406a009a1ad2cc5"
+  },
+  "winter": {
+   "n": 14,
+   "sha256": "5891f9e545d4956973ff582f77515a24cd04ab363d2957ebb5ef497794566e61"
+  }
+ },
+ "panels": [
+  [
+   "spring",
+   "winter",
+   "summer"
+  ],
+  [
+   "sun",
+   "moon",
+   "star"
+  ]
+ ],
+ "pins": {
+  "analysis/future-below-max-20261215/DECISION.md": "46fa56b09fbdb3e008de58415bfa0bcd02f8b0b8af07f83945a6521bb2d5049c",
+  "engineering/future-below-max-20261215/checks/index.json": "213938f853006b9deef588fbd6f68f22a273cea9e37d4225b2e53745568a7aa9",
+  "engineering/future-below-max-20261215/checks/screen.json": "be1b0ad16ebe57606444ca53b63d73c51a7de57c15b636f338697cb05cd5215c",
+  "engineering/future-below-max-20261215/private/map.json": "4f07e461cff40207ca2fb8c265ee6d29575ad34ac98aff059d046311955d1669",
+  "engineering/future-below-max-20261215/review/HOW.md": "6f2bd68526161c6cdeeeb11fff11bf1925a759f9bf6cf5224e72dc8d16f4c6c5",
+  "engineering/future-below-max-20261215/review/RUBRIC.md": "b6846ebc0973114aadaf4200d544e39fd4b64ec04fd98e4095d52ec8c3c357dc",
+  "engineering/future-below-max-20261215/src/prepare.py": "477dfc606cc005ee07d0428419227f3c8a5ec22a6154e0859f52067b75024621",
+  "engineering/future-below-max-20261215/src/reader.py": "6b41132c4ba1f9758a2c415cc3634d6ebdb8a3ed716ec7c2869a10008f1bbafb",
+  "engineering/future-tie-audit-20261215/SHA256SUMS": "5ae00426a84e6e9f394f40f67cdc5401e00c40e5c24c844fed368cfb0deb0f89",
+  "engineering/future-tie-audit-20261215/checks/rows.json": "4d166933f54a5202781add4cd7e9b5a64b9912bd52229aa77508cb28486328d3",
+  "engineering/future-tie-audit-20261215/options/checks/bounds.json": "cb3e307fcc7e83c11d048ac45ff6e931c81e49cff9933dffd00dd228ce500560",
+  "engineering/future-tie-audit-20261215/options/rows.json": "4b7a472fdab1386e7ca7011c48f52a32b7f904ce33ce892a265264754f341d37",
+  "engineering/future-tie-audit-20261215/protocol.json": "b12f1c4c9c4bbd77df4d065783a9fed7c0050ab6bad460e0f6c4c64e0bd4e255",
+  "engineering/future-tie-audit-20261215/rows.json": "8e5c4191ffe3719a2ec93e737a0fcaa7d71a6064e25fc034c5a991c184dc1c79",
+  "engineering/judge-self-loop-20261214/run/bin/lex.py": "c7773536fb5719f6b7029c1e5a1c28f68f2b8f579b78dbd9a6f2f195537d8629",
+  "engineering/judge-stage1-20261119/rebuild/src/frozen/src/score_validation.py": "914eaa458b88a09b22b3f074a5eb55b5fc37c04eb6bcfc06643e5ddd2f44fdb9"
+ },
+ "pool": "Original M1 + Mf1. Other legal scores below 5, excluding positive and negative texts and any eligible tied copies. Unique stripped texts by question, exact original displayed.",
+ "precluded": [],
+ "state": "FROZEN",
+ "unreviewed_if_no_lower": [
+  "1033",
+  "1505",
+  "1791",
+  "1797",
+  "1939",
+  "280",
+  "2802",
+  "3026",
+  "3311",
+  "489"
+ ]
+}

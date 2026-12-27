@@ -1,0 +1,90 @@
+{
+ "auxiliary": [
+  "raw",
+  "expected",
+  "motion",
+  "body"
+ ],
+ "controls": [
+  "B",
+  "H",
+  "short",
+  "more_likely"
+ ],
+ "decision": "c89eb3e3febba0511713e81f60a91f6fb01e9065dfa3b7055fdab184315d54ff",
+ "if_not_supported": "stop fixed choice formula",
+ "if_supported": "review on disjoint materials only",
+ "input_pins": {
+  "analysis/dream-stability-20261223/DECISION.md": "c89eb3e3febba0511713e81f60a91f6fb01e9065dfa3b7055fdab184315d54ff",
+  "engineering/dream-history-read-20261216/SHA256SUMS": "801952f529fc63073cbcebb93b227d6299506af5720789226a316753c4523c28",
+  "engineering/dream-history-read-20261216/checks/binding.json": "9c7412ceac63515401936d2894bea26c2205a10d67338fd459186c0570d7d773",
+  "engineering/dream-history-read-20261216/checks/independent.json": "618baff2529f6a9cbef8b619ce5f57a3a7d427d2bbcce0614af5c7c34a298d8d",
+  "engineering/dream-history-read-20261216/checks/read-seal.json": "a7b424f21b7a08da99832fefa89bd17a2b34b5a6401714ef7fb6d137c694db2f",
+  "engineering/dream-history-read-20261216/checks/screen.json": "b75b0cd843aea35ec6baffaffaeef10d27008c5b529e8a49d56002671d9aa0c6",
+  "engineering/dream-history-read-20261216/checks/stats.json": "3006c4d07564b2241e5b55213625e9d38b54d8b2ee7b6f5fd5c71abb5242a800",
+  "engineering/dream-history-read-20261216/inputs/layouts.json": "4cd15b67f01f2263478467ed9098d895bdb52f235b4cfa427547bc6c88eb7bfb",
+  "engineering/dream-history-read-20261216/inputs/mapping.json": "7d7f166d8cc4cd79cb508369b200b017c78690a5e50677c9ee3da440db9059b0",
+  "engineering/dream-history-read-20261216/protocol.json": "56df676f61f6a37314a594734a5b1d01fb8ec639ed1667291cb77b0f515fa47c",
+  "engineering/dream-history-read-20261216/raw/M0.json": "bc1533416f9db247cf9ec4373d2ff9dc61bef64de5f8fd7a3ec8e274a5a653ae",
+  "engineering/dream-history-read-20261216/raw/M1.json": "a6713c427690af123764a8293bb0c5ec4d0954c0d7db835107a0462d26a45912",
+  "engineering/dream-history-read-20261216/raw/Mf1.json": "74cf41cd5f8031a0b8e0246d23554c573f3e307e0353513bf0eae08abb8d1f4a",
+  "engineering/dream-history-read-20261216/resource-ledger.json": "cec0b1f941de041eba6299a11d904e8debe2a59c6f7740d65b08ebbe7b1b478d",
+  "engineering/dream-peer-20261218/SHA256SUMS": "29b6adad014a39ab17ffcc124d2c4b386df24daf94f2600e3a0da97ea78360d9",
+  "engineering/dream-roles-20261222/SHA256SUMS": "d1ae7c2425bac940d2ab625136c51321627dabba3eaf5aa00da95c1f27c48b26",
+  "engineering/dream-supply-20261216/SHA256SUMS": "0ed2eed5bd38c4b1b7ce327a67bb5b295250b746aa9193bd517b888181edd108",
+  "engineering/dream-ties-20261221/SHA256SUMS": "eaa935b24324ffb58818279f00252965bcf0afd8f52e4122f8703a38642fc060"
+ },
+ "primary": {
+  "all_require": [
+   "positive paired difference",
+   "one-sided exact McNemar p <= 0.05"
+  ],
+  "declared_stage": "diagnostic only",
+  "target": "single YY",
+  "unit": "prompt"
+ },
+ "prior_results_known": true,
+ "query_new_data": false,
+ "resources": {
+  "api": 0,
+  "generation": 0,
+  "gpu": 0,
+  "new_reviews": 0,
+  "training": 0
+ },
+ "run": "tsr-stage1-a800-rebuild-20261119T095410Z",
+ "sample": {
+  "full": 140,
+  "local_anchors": 43,
+  "primary": 138,
+  "strict_context": 127,
+  "with_R": 137
+ },
+ "scope": "sealed development traces only",
+ "score_code": {
+  "base.py": "f175f1c8b37f5d4b762417212066d3738af776b72337386ebd7bca5f42bab21f",
+  "freeze.py": "a3ea676675de2473c928403cec88ea04d34e3d20eea49e57ba89019098406614",
+  "metric.py": "d26a3badf6a39211b8ecaa8f3106f6a784f2d6e341b31ef0341a31f8b36d866e",
+  "read.py": "33e1c086ce63d655e7deb14b2e4a4c21cd3b59a2ed399e579ad61ea568cbfa29",
+  "test_metric.py": "9cce0cb5cf3700b6a1e05a37c516e77cdf6e7f60a84f3e440ae6a8d93921ea29"
+ },
+ "secondary": {
+  "direct": "Y chosen, N fixed R and two direct wins",
+  "gap_chars": 100,
+  "needs_possible_gt": "H direct confirmed",
+  "reverse": "N chosen, Y fixed R and two direct losses",
+  "token_location": "max sum excess over one window of min(n,24), earliest tie"
+ },
+ "selection": {
+  "aggregator": "mean of point minus center",
+  "center": "expected point under independent uniform re-pairing in the same answer and same bin including self",
+  "dtype": "float64",
+  "key": "excess",
+  "objective": "min",
+  "point": "min(abs(d01),abs(d1f)) if sign reversed else 0",
+  "surprisal_bin": "floor(-M1_logp/log(2))",
+  "tie": "first in archive mapping B then H by slot",
+  "tokens": "suffix[5:-3]"
+ },
+ "status": "FROZEN"
+}

@@ -1,0 +1,60 @@
+{
+ "allow_new_text": false,
+ "batch": 12,
+ "boot_seed": 20261216,
+ "bootstrap": 100000,
+ "branches": {
+  "F": [
+   35913
+  ],
+  "N": [
+   8014,
+   64360
+  ],
+  "S": [
+   69795
+  ]
+ },
+ "common": [
+  10351,
+  8644,
+  25
+ ],
+ "engine": "transformers 4.46.3 torch 2.5.1+cu124 bf16 sdpa",
+ "external": false,
+ "judging_natural_answers": false,
+ "layout": 384,
+ "model": "M1",
+ "physical": 6144,
+ "pins": {
+  "analysis/dream-reference-stress-20261216/DECISION.md": "e7cb533dc9708bb2f8f85c7580d9d13faee39b29f1e463908741a7f7c90c601c",
+  "engineering/dream-disagreement-20261216/checks/assets.json": "559b6a9ddab251702a9b619efc4620080e9f0d714fcd2b9da8556ffd76c00a74",
+  "engineering/dream-disagreement-20261216/protocol.json": "61deb896db3c77d132b19bcb51be4150445c39f05a7dd14f2ec6093a0065c1e7",
+  "engineering/dream-disagreement-20261216/src/design.py": "5b0ad6edf118b252a277555c80fd1c5b3f3bb15e40f6b5c0596fecd775840891",
+  "engineering/dream-menu-20261216/protocol.json": "10ce8ea6794a9920d1d89d007f0df23acff30e96cd52302eb3de7bcc5ad1c50f",
+  "engineering/dream-menu-20261216/src/worker.py": "6d5e26c2d9b746af300b93415b3114199066b858236dfaccddc24a44762d8a0b",
+  "engineering/dream-reference-stress-20261216/checks/binding.json": "e71bda451135b2b15435f54de3bf400e3221d8415eb0acb3bb1b05405ea16313",
+  "engineering/dream-reference-stress-20261216/inputs/layouts.json": "3e45344c6bec0c6c88d775c8108b1a96950a8be56fcae87dafb77fe7eb8c493b",
+  "engineering/dream-reference-stress-20261216/inputs/questions.json": "b3b0a7226213387149b7f3030e0f63e9cc51ce931231af5e3f070d1811a117ac",
+  "engineering/dream-reference-stress-20261216/src/build.py": "be7f2169eb0dcd549f242978b1924d2ff80bb3ee02ca4ecea21ec144e19059d2",
+  "engineering/dream-reference-stress-20261216/src/common_d.py": "c53225d73f9097a29cf2425f08bfb3e9853c84251eb615850d10895486f1c812",
+  "engineering/dream-reference-stress-20261216/src/drive.py": "8a0882f8419f0e34f76a202aeca04888029fd8879ef82c738cde65384a8b5f98",
+  "engineering/dream-reference-stress-20261216/src/evaluate.py": "55285060c839081a5d78b447e81395dbe3e02bccb8c5ff19f6554c0ab1fed0ca",
+  "engineering/dream-reference-stress-20261216/src/tests.py": "6523b48b903542c09230b5365da7720fd3dc0e4687b530e96c83b431f8b89e55",
+  "engineering/dream-reference-stress-20261216/src/validate.py": "a6098813baacf0cc9512575b137ab77a9d44d1fc50b695f235e4fdb02972c993",
+  "engineering/dream-reference-stress-20261216/src/worker.py": "a569be7d8358ba4207f6aa346f57c7636ee3338c8d5951aa353bd11b7034c19d"
+ },
+ "state": "FROZEN",
+ "stats": "See DECISION.md and src/evaluate.py; no interpretation as confirmation. No separate order selection.",
+ "study": "new fixed toy controls only",
+ "tasks": [
+  "read"
+ ],
+ "training": false,
+ "unit": "source quartet",
+ "words": {
+  "F": "FIRST",
+  "N": "NEITHER",
+  "S": "SECOND"
+ }
+}

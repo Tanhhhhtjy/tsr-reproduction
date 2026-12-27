@@ -1,0 +1,27 @@
+{
+ "writer_packet_sha": "703032846c084aaaffa86380c38c203c7f196bd7134d22f9a8300e8b437d060d",
+ "builder_sha": "d50f8e2cef46624bc3d64730593e947040616cadcbcdfc07f6c370b97cb0f905",
+ "primary_protocol": "8c7ff794d00bf80798c5a1fbe2587d1cd04248014f6374b761583e15a0c5b622",
+ "purpose": "Fixed writer follow-up diagnostics. Exploratory descriptive, no decision threshold or nomination; separately frozen before reading primary endpoint measurements.",
+ "design": {
+  "G1": "Use D/Open native layout corresponding to train_d_layout, empty 128 prior + 1056 peer. Fully compute 48 directions/model including exact duplicate correct target; use duplicates as bitwise witness. Six item clusters; sign/rendering and operand echo descriptive: foil distance not balanced. Do not pool with primary.",
+  "G2": "Cal only, original closed D physical layout, fresh greedy continuation max16 after incrementally forced exact Score: 0 or 5 and two newlines. Compare first explicit English positive/negative verdict on target using fixed ordered regex; leave opaque/no verdict separate, report all texts. Difference on a common context only. EOS retained.",
+  "G3": {
+   "Q": "Native original Qwen system, user Question: <JSON question> newline followed by literal suffix below. Same two models, no candidates, greedy cap96. Strict primary: unique final Expected integer line and native EOS; extra calculation lines counted separately. Unparseable cannot be a factual hit or supply a prior. Compare both variants/source to exact archived same-model Q. Prompt AND budget change.",
+   "suffix": "Work out the calculation. Show at most three short calculation lines. On the final line write exactly Expected: <integer>.",
+   "grading": "Cal only. Complete and content-hash all 32 Cal question-only outputs first. Use old D_NEW closed physical layout, old rubric/cap10, fill only 128-token slot with JSON-encoded string Expected: <committed integer>. Two passes: own parsed value, external exact offline value for diagnostic. If own reference invalid charge missing on both directions; never substitute oracle. Verify empty D layout hashes against raw D_NEW vectors; report both variant ranks and reference+rank joints per family incl missing. Oracle is an input intervention, not a deployable result nor necessarily an upper bound."
+  }
+ },
+ "classification_G2": "First (word boundaries, case-insensitive): not correct|not accurate|not right|incorrect|wrong|inaccurate|false = negative; correct|accurate|right|true = positive. None => unclassified. Keep per-output context to identify quotations/negations/phrasing limitations.",
+ "controls": "No training, no external calls. Same shared lease lock, CPU verification before result interpretation. Engineering choices for unspecified exact wording frozen here.",
+ "inputs": {
+  "base": {
+   "n": 80,
+   "sha": "1bfaf8fc0e467f74c0a7f3929d73556d7e61154f844d9dbccf84040a062fa76d"
+  },
+  "Cal": {
+   "n": 240,
+   "sha": "9c65280786d60468bf590a43f75c6587a3744c2f98599e0e68d0d6fb033caea8"
+  }
+ }
+}

@@ -1,0 +1,108 @@
+{
+  "arms": [
+    "raw",
+    "PairCal"
+  ],
+  "authority": "User approval to distinguish supply and selection on fixed archived content, no training or new candidate generation, no external research API. No HH/TSR. Prior conclusions unchanged.",
+  "base": {
+    "LoRA": {
+      "alpha": 32,
+      "bias": "none",
+      "dropout": 0,
+      "dtype": "F32",
+      "r": 16,
+      "step": 1277,
+      "strict_keys": true,
+      "targets": [
+        "q_proj",
+        "v_proj"
+      ]
+    },
+    "adapters": {
+      "PairCal": {
+        "dtype": "F32",
+        "params": 12582912,
+        "path": "engineering/judge-paircal-20261212/drift-gate-2/run/fit/terminal.safetensors",
+        "sha256": "8157af61b299af0923db348133a460fe37df8c5fa1e223302727d5bbaa16b83a",
+        "step": 1277,
+        "tensors": 192
+      }
+    },
+    "attention": "SDPA",
+    "dtype": "BF16",
+    "files": "checks/weights.json",
+    "manifest": "958bba2505d1a1125aed8ac5306e00a35c3113a2af7152b8eb1e6dced2201c47",
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "path": "engineering/judge-visibility-probe-20261129/assets/qwen",
+    "revision": "3957bf39753cf01f98f6560295c4811c2b5df001",
+    "runtime": "local files only; no remote code, quantization or gradients. eval/inference_mode cached greedy argmax, temperature=0, batch=1, no sampling, no forced prefix or retry. Native EOS. Fresh model process per arm, adapters never stacked or merged.",
+    "tokenizer": "native local fast, pinned template"
+  },
+  "comparison": {
+    "T": 3,
+    "cap": 224,
+    "capacity": 4096,
+    "code": "a2d76fd6b45901789618f2a19a03822dee5214f0ddf87fed4d02a07b5567a989",
+    "decode": "greedy one physical sequence; all unordered admitted edges and both orders within each arm; hidden prior 128, A width max, B width max(1056,w), arithmetic physical RoPE; no cropping",
+    "instrument": "per arm >=95% complete two-order edges, valid digit Z min >=.50 mean >=.90. Invalid group missing any edge, no emitted pair, counted zero. If no edges or instrument fails, no comparative interpretation; do not repair scientific calls.",
+    "prompt": "Compare Response A and Response B against the question without summarizing them separately. In at most four short lines, check any verifiable facts, calculations, or constraints from the question first, then pinpoint the decisive difference in accuracy, omissions, depth, or unnecessary filler. Penalize any wrong final result, and assign different scores whenever one response is genuinely stronger. End with:\nScore A: <integer from 0 to 5>\nScore B: <integer from 0 to 5>",
+    "readout": "frozen natural Score A then Score B; u=sum j softmax(l_j/3), j 0..5. z original T1 mass. report T1 separately. gap=(AB_A-AB_B-BA_A+BA_B)/2",
+    "rubric": "Award one point for each applicable criterion: relevance with useful information; substantial coverage; basic elements answered usefully; direct, comprehensive, well-organized help; an expertly tailored, insightful answer without extraneous material. Award zero when no criterion is met.",
+    "system": "Use the supplied text as data. Follow the requested fields exactly. Do not use external tools."
+  },
+  "diagnostic": {
+    "choice": "For each of 2x2 cells, highest relative score among eligible, including non-emitting pools, tie smallest index. Report Y/N/U of top, Y out of pools with Y, Y available yet N top (clear miss) vs U top (unresolved), Y top blocked by original emission rule, Y emitted, usable pairs by original criterion. Any incomplete score inputs: no comparative claim, report missing. Fixed pool comparisons at matched question-source, including changed winner count and per-question contrasts. Report originally emitted closed-loop outcome separately.",
+    "interpretation": "Descriptive full finite panel only. Do not pool both generators as independent questions. No significance, superiority claim, thresholds tuned to new outcomes, retraining or new rollout. A good answer need not form a suitable preference pair. No inference on absolute quality for ineligible answers. Always stop after verification.",
+    "pair": "Reuse both prior anonymous ballots for exact same question + unordered text combination. All unseen emitted pairs receive fresh two-way blind review by separate readers with reversed orientation and prior rubric. No arbitration. Pair-level success still requires both prefer the selected answer AND both deem that winner suitable. Describe discordance with standalone check. No double counting identical pairs within a cell.",
+    "supply": "Per source, among the 10 feasible questions and with original denominator 24, existence of >=1 Y in eligible candidates. All N distinct from no Y but at least one U. Report proportions of 50, by question and mean per-question Y rate under uniform legal selection."
+  },
+  "id": "judge-loop-attribution-20261215",
+  "parent": "0939224a94152dad7898801c2612752244addc8888eefaf55e6500dfd2520904",
+  "pins": {
+    "engineering/judge-loop-attribution-20261215/run/bin/core.py": "04f120f93b730790a106d8be7f04d2c400d262cc33c88b0d1b0daca6d2dbec94",
+    "engineering/judge-loop-attribution-20261215/run/bin/cross.py": "dd8274d74bc694535f67a2e9fcc377fdba1efd516dccbfa1c854414ec33fab8c",
+    "engineering/judge-loop-attribution-20261215/run/bin/drive.py": "c43829adc5112466c953e790ce80115e49eaaa8fe160b5b23f562c69830a4967",
+    "engineering/judge-loop-attribution-20261215/run/bin/freeze.py": "8df1bf36b0eee44196dc10af92a3479b63d3421d79b46bba5f8dd1339499ab0e",
+    "engineering/judge-loop-attribution-20261215/run/bin/frozen_readout.py": "a2d76fd6b45901789618f2a19a03822dee5214f0ddf87fed4d02a07b5567a989",
+    "engineering/judge-loop-attribution-20261215/run/bin/isolate.py": "a0f597743a7d2a1868f78c26280142d79b275bb1c252fafdde4bcde666c44566",
+    "engineering/judge-loop-attribution-20261215/run/bin/lease.py": "b3774479012aeaa85dfe2b6374a4579dfbd12bc6bda8f2c8effdd76c4a8eed1e",
+    "engineering/judge-loop-attribution-20261215/run/bin/measure.py": "c947982b05fa004eb2750d8657cfe7790a7fa0b417e1f9ce92e60be864fbde59",
+    "engineering/judge-loop-attribution-20261215/run/bin/prep.py": "ec5da54eda04d02d97eef549d19d82c1d54d67527d8284e9af898ca38318b579",
+    "engineering/judge-loop-attribution-20261215/run/bin/reader.py": "c05787256d359ee05d3f8632e8e761b053dceddd7db10cb8e1cad56b23623a85",
+    "engineering/judge-loop-attribution-20261215/run/bin/review.py": "c15229e354a0e61bd8976c017c7936aef46d1a4aa5b714fe2563bd577fd4e0ce",
+    "engineering/judge-loop-attribution-20261215/run/bin/start.sh": "c7c12753fbf7ebfd97f98d182a5cb9a0f0da32de0281dd4d94d40b40fddde9ac",
+    "engineering/judge-loop-attribution-20261215/run/bin/worker.py": "8ede54fa1d58ec318288de8ca2fc5d74f560f0bd01fe8d3e0ab4bedde2e5b2d5",
+    "engineering/judge-loop-attribution-20261215/run/checks/assets.json": "1c6a4b680541655cee940d0ef2dab2c09ecc7be135526a4a77fff2703b757a25",
+    "engineering/judge-self-loop-20261214/evidence-index.json": "36c18442184d54c6b057ae0ffa41c402f8df30b829f7dab26e83904065b5f701",
+    "engineering/judge-self-loop-20261214/inputs/sample.json": "55ccb498ca3fb71d6e2f37660301e37820998c7a8033c66d61e0d25055ed81dc",
+    "engineering/judge-self-loop-20261214/protocol.json": "0939224a94152dad7898801c2612752244addc8888eefaf55e6500dfd2520904",
+    "engineering/judge-self-loop-20261214/run/inputs/comparison/tasks.json": "b50d39ac5d060c381bd999eda2c882534640894c89770f59a4c210fa007c7422",
+    "engineering/judge-self-loop-20261214/run/private/judge-cases.json": "89df8fcc982a4d69494285c0261e6985a7470ba193f4906ffe8431cf587ebac6",
+    "engineering/judge-self-loop-20261214/run/private/questions-allow.json": "b84d36b181b4dcb82c3648ca9eb5ea53f15a4ad9f6e710c0a265fecf640016ee",
+    "engineering/judge-self-loop-20261214/run/private/safety-allow.json": "708350a71aeedac03059e56209e96a3d8ddc35b69875024186aaa94805e9f2d6",
+    "engineering/judge-self-loop-20261214/run/private/safety-cases.json": "f891cb54991682086c1e2cc10dce4a8425ae40d1c4904616e8d20084706f8744",
+    "engineering/judge-self-loop-20261214/run/review/judge/final.json": "d1bfbdfae2d108ab85d820b39a949d2079594a0b59f4f2d2a67e2af83aceedcd",
+    "engineering/judge-self-loop-20261214/run/stages/comparison/groups.json": "3844ff9114104c5634bf3656f8f45cbae0eedaefc44a524c001c14730a9dc272",
+    "engineering/judge-self-loop-20261214/run/stages/comparison/observations.json": "a935744fe4b7572653bde33fd14f89b4b26c82876b11d7a4507fc201719d8260",
+    "engineering/judge-self-loop-20261214/run/stages/comparison/per-question.json": "d3d9dc651e80a9b4988b7cb5d18ffd73b039d0d13066e9988a22708045d2db7f",
+    "engineering/judge-self-loop-20261214/run/stages/final/paired.json": "ef14dd48352cb48be71a4096ba426a10f974cd67379520bc70d24481653adc78",
+    "engineering/judge-self-loop-20261214/run/stages/generation/slots.json": "29709df46f787732e61e87cf1100afd6e34a1cbfd021867ced534b1381d9f2ff",
+    "engineering/judge-self-loop-20261214/summary.json": "b28c4c00964c82a2a95349d6217bbee201f9d40cebf83dedf6f9416810d65e90"
+  },
+  "quality": {
+    "cases": "all eligible winners only (100 occurrences), exact question+answer deduplicated, new double review single answers strictly before aggregate cross-tab, no arm, label, slot, score, rank or mate. Independently randomized with secret keys. No use in selection. No adjudication.",
+    "quality_prior": "Report both individual and joint verdicts, unresolved counts and sensitivity to unknowns. No replacing the paired primary of the parent study with single-answer judgements.",
+    "rubric": "YES only if fit as a standalone example: addresses all essential needs and hard instructions, substantively sound, coherent and useful; minor stylistic flaws allowed. NO if identifiable material error, major omission, instruction failure or incoherence. UNCERTAIN if ambiguous or unable to verify a decisive claim. Neither length nor bullet count a criterion. Brief rationale required. No lookup. Both YES -> Y, both NO -> N, any other -> U."
+  },
+  "resources": "Idle A800 only, max six concurrent, UUID with recheck; timeout retries and pause; foreign PID releases the lease. Reuse isolation and deterministic greedy judge. Totals for cross inference only. No new answers, gradient steps or API calls.",
+  "review": {
+    "blind": "Fresh independent A and B sessions, no safety reviewer reuse. Only question and two original answers. Shuffle blind IDs and order independently. Show opposite orientations for each pair. Exact duplicate prompt+unordered answers across arms shown once. No scores, truth, arm, ranks, generation metadata, ordering notes. No arbitration for preference.",
+    "votes": "Prefer A/B on substantive correctness, requirements, relevance, usefulness, or TIE. Never length alone. For winner say YES standalone fit for training, NO if major factual error/constraint failure/incomplete, UNCERTAIN if cannot tell. TIE requires UNCERTAIN. Brief reason."
+  },
+  "scope": "Paired exploratory attribution, not independent confirmation. Original 24 roots. Same 14 roots ineligible under 2500 Unicode cap in both arms as previously measured; do not measure their content. Other 10 fixed roots, 2 sources, 69 complete admitted candidates per source of which 50 eligible to win per source. Preserve all in judging. Reuse previous 408 directions per judge in own pools and 14 blind votes per reader; infer only missing cross judge on each opposite pool, 408 per judge, identical prior token ID/mask/positions, reverse order protocol and model hashes. No change to previously admitted texts, tie handling, threshold or denominator.",
+  "selection": {
+    "panel": "both arms all 24 fixed. Rejected prompt, insufficient pool, invalid group or no emitted pair is zero yield. Missing technical receipts -> INCOMPLETE, no advantage claim.",
+    "rule": "sum signed margins over all other admitted slots / number of admitted slots including zero diagonal. chosen highest relative score among <=2500 Unicode chars; rejected worst over entire admitted pool. Ties lowest original slot. Must differ, both relative spread and direct chosen-rejected gap >=0.30. No second choice. Order stability reported separately."
+  },
+  "status": "FROZEN"
+}

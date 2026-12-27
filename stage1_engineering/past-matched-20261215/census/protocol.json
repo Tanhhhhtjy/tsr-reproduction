@@ -1,0 +1,90 @@
+{
+ "constraints": "All remaining eligible answers without reference to old outcome. Every X excludes the entire question in the extended counts. Previously released data stay as archived.",
+ "packets": {
+  "bay": {
+   "n": 26,
+   "sha256": "1e119b326674c1734882d78210f3a31235510d399923dee46f016f6045700927"
+  },
+  "dune": {
+   "n": 26,
+   "sha256": "3015acbe3f89689a7bd97adce2590f1c2e78e2a7477e3cae7c69124da70bf121"
+  },
+  "dune2": {
+   "n": 26,
+   "sha256": "95d8277ed58ed5bdfd237dd8eb97f501ee6e17f582742af64b5c5d0f09c35f2d"
+  },
+  "dusk": {
+   "n": 26,
+   "sha256": "ca154b0a2e1764ac76dd73fcacf1928597756cf77bcd704bc771e944604fe36f"
+  },
+  "echo": {
+   "n": 26,
+   "sha256": "1bf937933bd6c1ad4ad05735fd7152a5cc278db8d48cd9866fa75747bd2e67a7"
+  },
+  "fern": {
+   "n": 26,
+   "sha256": "c7f434a4d4e60206b9e579d982874f11abd99f37ddbc82d814dea1c448ac8116"
+  },
+  "hill": {
+   "n": 26,
+   "sha256": "e6edaa1f6fd0ab4f628b5c5ef64489a38468627fea68ff07833f478db0cc3855"
+  },
+  "iris": {
+   "n": 25,
+   "sha256": "9107e550174f5538b701a35dea87dfa7722125ffa39f323e2f4f72875fb44e86"
+  },
+  "jade": {
+   "n": 26,
+   "sha256": "114e2a13eefedb585ed84a9dbd23241bd0853992cb5156bd10ed1f6df4888b54"
+  },
+  "lark": {
+   "n": 26,
+   "sha256": "f2617e08bd5e2a83bf07971bc38ba5c4464ddc83ad82baddb23c929fa2940d47"
+  },
+  "lunar": {
+   "n": 26,
+   "sha256": "6eb4a37a823ede87dbe916aae14bd67c24b180be2b779eaa25b6beb54ea5f6b7"
+  },
+  "mars": {
+   "n": 25,
+   "sha256": "3e258d7f42869dbe3a3ac282e343c17d924ce9f0d4a55e9f55dc0ec4ea6ea393"
+  },
+  "mint": {
+   "n": 26,
+   "sha256": "0446c9f9e9f5f8693e03127ffa64bdd803442977c85dfc3af2ce783af30b9e6a"
+  },
+  "pine": {
+   "n": 26,
+   "sha256": "f16d49f54d2ccc94eb1bdfdd499285a088084bc695a916eabf4cd766aef4464d"
+  },
+  "sky": {
+   "n": 26,
+   "sha256": "0fa46fdc56c8ebac152664bdc73c9c49118ed88e45790ada52a739f1c47f35ff"
+  },
+  "snow": {
+   "n": 26,
+   "sha256": "2528b32eb3487f88bd87b0b81fdac990b2b631cf3877b8363ae9f0dc8560fd03"
+  }
+ },
+ "pins": {
+  "census/checks/inventory.json": "bfa9225df83bfcbde29ae059e500be8891384a27c280e94f87c37b6d771f013d",
+  "census/checks/screen.json": "5c822421c16fa5b10de9a4daa8c0d7575c90d0afd9dce3e0758bdf48e36e5500",
+  "census/private/mapping.json": "f25daf3d6b36ae92c21a6caa44024812577929c49e2086f90417a59990a03623",
+  "census/review/RUBRIC.md": "245a00957f40d780942ed6dc7c4f674e256207710eb4adc1dd8703101a7fce09",
+  "census/src/freeze_all.py": "4e3660ce07fbd3e4a4f4bd30526f102c6bdb8292b8eb28583df03987b9ae51c9",
+  "census/src/reader.py": "ffebc8ce61c328a815e738b28e6d13f7488fa2844d7fcbf0ce2b5384d629eaec",
+  "checks/recomputed.json": "0a1f6b09883e9bb1880cd65dc076c29e66c5b7009a1f9b866beb3d9e65e3c223",
+  "protocol.json": "20301b646288ebe87ca9645a113026d228e80457dbc0d874bc538da6226cd9c8",
+  "results.json": "3b1c3ca05165884cdf366bb219498ca48bd8678219d88a55a348cd207214c245",
+  "rows.json": "fcc803e0f000b9b1b8effb0749ac1097e548c2612614e4e44ad5fed33063173d"
+ },
+ "qty": {
+  "duplicates": 6,
+  "known": 203,
+  "remaining": 207
+ },
+ "review": "16 fresh isolated AI reviewers, same family. Each topic shown once per seat at most. Both orders per pair, identical rubric. No new ranking scores.",
+ "science": "0092e9835f4a27d78ad8c1c91a9afe012509ba87640f5d389aa9fb38edc70f27",
+ "state": "FROZEN",
+ "tag": "Descriptive extension, not a new validation set"
+}

@@ -1,0 +1,28 @@
+{
+  "protocol": "Single Answer-suffix repair for the frozen-M1 pairwise probe",
+  "locked_at": "2026-11-20 before format-repair outcomes",
+  "status": "authorized_preflight_and_conditional_replay_no_DPO",
+  "change_from_invalid_probe": "Keep the prior prompt, model, candidates, A/B labels, both orders, probability aggregation and all evaluation rules unchanged. Append exactly two newlines plus 'Answer:' at the end of the user body, after Response B and before the original chat-wrapper user terminator. Do not prefill the assistant answer and do not try any other wording in this run.",
+  "preflight": {
+    "rows": [55, 441, 880, 1353, 2114, 2502, 3220, 3678, 4284, 4886],
+    "forwards": "Both orders for each row, repeated identically for every row",
+    "labels": "Same single-token A/B IDs; normalize within each order and record full-vocabulary mass Z",
+    "pass_condition": "Every Z >=0.5, mean Z >=0.9, and full-vocabulary logits exactly repeat",
+    "failure_action": "STOP; do not try another prompt variant and do not interpret quality"
+  },
+  "conditional_full_replay": {
+    "start_condition": "Only after the preflight passes",
+    "rows": "The same 158 Holdout-2 raw-J1/J1-LC divergent pairs and 142 common selections as the invalid probe",
+    "readout": "Same M1, Answer-suffixed prompt, both orders, deterministic BF16 eager inference; original 10 pairs repeated",
+    "selection": "Average P(A|A,B) and P(B|B,A); A above 0.5, B below 0.5, exact tie falls back to raw J1",
+    "new_external_api_requests": 0,
+    "metrics": "Reuse only existing direct GPT-4o receipts. Compute J2 versus Default/raw J1/J1-LC, lengths, <=20% equal-length values, structural Random length and 1000 prompt bootstraps with seed 20261121; retain the previous 95/43/20/142 strata",
+    "development_go": "All full-replay Z >=0.5 and mean Z >=0.9; versus Default mean >=+0.08, 95% CI lower bound >0, absolute mean length difference <=100, nonempty equal-length subset with positive point estimate; structural Random length difference <=100"
+  },
+  "boundaries": [
+    "No external API calls, training, lambda retuning, new Holdout-3, further prompt variants or DPO",
+    "Keep the invalid original probe artifacts unchanged; write the new format to a separate subdirectory",
+    "No narrative report or Feishu document; preserve machine protocol, prompts, logits, selections, results and independent verification",
+    "A development pass only justifies discussing a fuller independent test, not promotion"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+ "allow_new_text": false,
+ "batch": 6,
+ "batches": 72,
+ "branches": {
+  "F": [
+   35913
+  ],
+  "N": [
+   8014,
+   64360
+  ],
+  "S": [
+   69795
+  ]
+ },
+ "common": [
+  10351,
+  8644,
+  25
+ ],
+ "engine": "transformers 4.46.3 torch 2.5.1+cu124 bf16 sdpa",
+ "external": false,
+ "layout": 512,
+ "mask_probe": 0,
+ "model": "M1",
+ "pins": {
+  "analysis/dream-menu-20261216/DECISION.md": "29c3ee7dd92dd51c01f5db449a4201203c8978603c1545ccda3adaded9c07c55",
+  "engineering/dream-disagreement-20261216/checks/assets.json": "559b6a9ddab251702a9b619efc4620080e9f0d714fcd2b9da8556ffd76c00a74",
+  "engineering/dream-disagreement-20261216/inputs/verify.json": "7903725a37b6583bce1d246e90c811ee8e077d4cb0000c596ce0281208c13fed",
+  "engineering/dream-disagreement-20261216/protocol.json": "61deb896db3c77d132b19bcb51be4150445c39f05a7dd14f2ec6093a0065c1e7",
+  "engineering/dream-disagreement-20261216/raw/verify.json": "45130e66728c883eb1a0cb8e402377921467508711ac5af308a9c3d56860a0d2",
+  "engineering/dream-disagreement-20261216/src/design.py": "5b0ad6edf118b252a277555c80fd1c5b3f3bb15e40f6b5c0596fecd775840891",
+  "engineering/dream-disagreement-20261216/src/drive.py": "8a0882f8419f0e34f76a202aeca04888029fd8879ef82c738cde65384a8b5f98",
+  "engineering/dream-menu-20261216/checks/binding.json": "e2b8ed48fab60b72f58ac249a32bfba1a65f42fb70db6e5010da0bdabf3d7b2f",
+  "engineering/dream-menu-20261216/inputs/fixtures.json": "eb31b320b71fabd2c7496da8cc2ac223b327571fcdc520ce2bfbc218eb492050",
+  "engineering/dream-menu-20261216/inputs/layouts.json": "86d7b3782ab639f3a6a0d32912d687fcc3e817b91e4f472cc6de9cb3ce8ef614",
+  "engineering/dream-menu-20261216/src/analyze.py": "8e070834649d22f703f043f4d0f7f66a155a191b2f2a7a6e3078dce4f95c1cc6",
+  "engineering/dream-menu-20261216/src/common_d.py": "c53225d73f9097a29cf2425f08bfb3e9853c84251eb615850d10895486f1c812",
+  "engineering/dream-menu-20261216/src/drive.py": "8a0882f8419f0e34f76a202aeca04888029fd8879ef82c738cde65384a8b5f98",
+  "engineering/dream-menu-20261216/src/setup.py": "fb2eceede2ae4a8b4b2778b20df87ded56a0fa2a3b8bf1f57a44a80a8cfc3cef",
+  "engineering/dream-menu-20261216/src/tests.py": "6a48fde74d91bff9c5feab10ac0517a8636867a76ab892ae5d7666caac95dbdd",
+  "engineering/dream-menu-20261216/src/worker.py": "6d5e26c2d9b746af300b93415b3114199066b858236dfaccddc24a44762d8a0b"
+ },
+ "replicate": 0,
+ "sampling": false,
+ "stage": "posthoc_mechanism_only",
+ "state": "FROZEN",
+ "statistics": "DECISION.md; default FSN must reproduce all 72 original FIRST branch tokens for interpretation; condition on the observed common prefix. No ranking on real questions or trial revision.",
+ "tasks": [
+  "read"
+ ],
+ "training": false,
+ "words": {
+  "F": "FIRST",
+  "N": "NEITHER",
+  "S": "SECOND"
+ }
+}

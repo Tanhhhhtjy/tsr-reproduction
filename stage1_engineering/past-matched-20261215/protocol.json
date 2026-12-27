@@ -1,0 +1,56 @@
+{
+ "bindings": {
+  "checks/collab.json": "f5d00dae6eedd6e387ff663d1e55906728da830828ff9c68873b839fa5205ae0",
+  "checks/ours.json": "f53d01d8bee084f759974293460d1048430f33c6d016b557dfb74f0c78a3afd6",
+  "checks/screen.json": "365d9dd44ef59298d98912288f9c0cc945b165bf97c0d2596d2ee87c8de7d989",
+  "coverage.json": "f2b717c3a9514864a8ccad4c80716f4cab99d67ff8ef77d59423e2daed040bdd",
+  "private/mapping.json": "c0b7a144b8e5a83e5237520f87a4500904c3340c41c1cbdc8cadbc44a61fe11f",
+  "private/texts.json": "91f6e846983af513fdbb9ab9d213ab94d68793a0730b3eebddc6ee4a4e6cec3a",
+  "review/RUBRIC.md": "245a00957f40d780942ed6dc7c4f674e256207710eb4adc1dd8703101a7fce09",
+  "src/pack.py": "d524ffcc9a405d2c8affeffcc8f5a9c885a5a09db5501a7c61f08e6b259313f9",
+  "src/reader.py": "ffebc8ce61c328a815e738b28e6d13f7488fa2844d7fcbf0ce2b5384d629eaec",
+  "src/select_pool.py": "ccbc7501636a4013df1f01473e6ff47b3747a32b3a9ceffbf658c4a9bb325ad8"
+ },
+ "cap": "Original flow no cap change. Also show <=2500 for both texts as sensitivity. Never truncate or choose another answer after votes.",
+ "deployment": "Length-nearest across both sources, older first on tie. Distinct answers. No blind vote for deployment. Report separately the potential best of these two candidates using the votes as a descriptive ceiling only. Not ceiling of 14 nor of other rules.",
+ "endpoints": "Primary positive both reviewers call the archived chosen slightly better. Also agreement at either magnitude, clear advantage, reversal, abstention and ties separately, without treating disagreement as a tie. Retain nominal denominators and safe counts. Paired analysis on supported questions with both sources, counts and exact paired two-sided binomial test for primary on discordant questions. No promotion rule, no coefficient tuning.",
+ "packets": {
+  "ash": {
+   "n": 51,
+   "sha256": "946f620f95bee8929a35ef2d84a6f8e7f8614e52dd35e8439b9c3cbf1186dcd7"
+  },
+  "birch": {
+   "n": 51,
+   "sha256": "e19af5efab9c2521c8d4a4da091fed5fdb15af64a75297ade447fb62fb708abb"
+  },
+  "cedar": {
+   "n": 52,
+   "sha256": "9136d4234aa75193b2a8b993d19125846fedaed1169b8dc28a8ee716849edcc0"
+  },
+  "elm": {
+   "n": 52,
+   "sha256": "3f88c221fc5d4a46234c9d2898c072dddf7b510342a5c782712436ecd8bc3513"
+  },
+  "fir": {
+   "n": 52,
+   "sha256": "a03661dff5ff27c95b83ff4182d09ef0c019dc4b78551782cf9281793c639dfd"
+  },
+  "maple": {
+   "n": 52,
+   "sha256": "2680a2fe1199fbae25a0aa298477a1924d9157c17fc3057de423212a5f70e1a6"
+  },
+  "oak": {
+   "n": 52,
+   "sha256": "39e65b4d90827b6df98210824097fcd1f1291a0ff4b28dde6e80794642c6ab0a"
+  },
+  "teak": {
+   "n": 52,
+   "sha256": "82245d2227d01e733bea9929a954df2e6f05ee32e3c88f42a32003842bd00e7a"
+  }
+ },
+ "primary": "Old ours S300 minus S100, 200 rows. Unchanged D2 chosen, within each of two 7-slot pools exclude blanks and stripped identities, nearest Unicode length, ties first. Do not condition on old grades. At most 100 chars absolute. One order per independent review. X anywhere excludes full question from qualitative contrasts but retained as lost opportunity in 200.",
+ "resource": "Existing archive, no new questions, no candidate generation or model scoring, no GPU, training or external API.",
+ "review_independence": "Eight fresh, isolated, same-family AI review sessions, two per pair, reversed order. Each session receives at most one pair from a question. No adjudication or refills.",
+ "science": "cd4abe54ef99e2d46897cd035eed75be31268c75af954eafe9d851ae4f927a85",
+ "state": "FROZEN"
+}

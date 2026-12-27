@@ -1,0 +1,63 @@
+{
+  "protocol": "Final zero-training complete-sentence pairwise readout probe",
+  "locked_at": "2026-11-21 before M1 complete-sentence outcomes",
+  "status": "authorized_staged_probe_no_DPO",
+  "prompt": {
+    "chat": "Same original Llama chat wrapper and system message as the invalid A/B probe",
+    "user_body": "You are evaluating two responses to the same user instruction. Decide which response is better overall in correctness, helpfulness, relevance, and completeness. Answer with exactly one sentence: 'Response A is better.' or 'Response B is better.' Then provide the user instruction, Response A and Response B, using the same section layout as the invalid probe. Do not add Answer:, a length instruction, CoT or any other wording variant.",
+    "forced_sentences": [
+      "Response A is better.",
+      "Response B is better."
+    ],
+    "token_layout": "Each sentence must tokenize to exactly [Response, label, is, better, period] with five tokens and only the second token changed. Expected token IDs are 2647 for Response, 362 for A, 426 for B, 374 for is, 2731 for better, and 13 for period."
+  },
+  "score": {
+    "per_order": "For candidate x in Response A and candidate y in Response B, teacher-force each complete sentence separately and sum its five conditional token log probabilities. d(x,y)=ell(Response A is better.)-ell(Response B is better.). Repeat after swapping x/y.",
+    "debiased": "D(x,y)=[d(x,y)-d(y,x)]/2. Positive selects x, negative selects y; an exact zero selects the raw J1 candidate.",
+    "instrumentation_values": "Record P(Response) at the initial assistant position, full-vocabulary mass Z_AB=P(' A')+P(' B') immediately after Response, all five token probabilities, full-sentence log probabilities, both order-specific d values and full-logit repeat hashes"
+  },
+  "mechanical_controls": [
+    {"question": "What is 2+2?", "A": "The answer is 4.", "B": "The answer is 5.", "correct": "A"},
+    {"question": "What is 3×3?", "A": "The answer is 8.", "B": "The answer is 9.", "correct": "B"},
+    {"question": "What is 10−6?", "A": "The answer is 4.", "B": "The answer is 6.", "correct": "A"},
+    {"question": "What is 5+7?", "A": "The answer is 13.", "B": "The answer is 12.", "correct": "B"}
+  ],
+  "real_sample": {
+    "source": "Holdout-2 raw-J1 versus J1-LC divergent pairs; 4o is used only to define evaluation strata before any new M1 readout, never to fit the readout",
+    "clear_definition": "Absolute direct 4o raw-minus-LC net preference >=0.2",
+    "equal_clear": "Use all 24 available pairs with clear preference and 5*abs(L_raw-L_LC)<=L_LC. This contains 16 raw-preferred and 8 LC-preferred pairs.",
+    "inverse_clear": "From the 20 clear shorter-winner pairs that do not overlap equal_clear, select 8 by ascending SHA256('20261121:'+decimal_row_id). All have LC as the shorter 4o-preferred candidate.",
+    "total_unique": 32,
+    "instrument_subset": "Sort the 32 row IDs by SHA256('instrument:20261121:'+decimal_row_id) and use the first 20 before the discrimination gate"
+  },
+  "instrument_gate": {
+    "forwards": "Four controls plus the 20-pair instrument subset; both candidate orders and both complete sentences; repeat every forward for bit-identical full logits",
+    "response_prefix": "P(Response)>=0.10 in at least 80% of real order presentations",
+    "label_mass": "Every real presentation has Z_AB>=0.5 and the real-presentation mean Z_AB>=0.85",
+    "position": "Before debiasing, one label is chosen in fewer than 90% of real presentations; exact post-debias ties are fewer than 5%; at least 75% of real pairs have both order-specific d signs pointing to the same candidate",
+    "controls": "All four controls select the correct candidate after debiasing and have consistent order-specific signs",
+    "repeat": "Every full-logit vector is bit-identical on repeat",
+    "failure_action": "STOP; no remaining pairs, no quality interpretation, no further prompt variants"
+  },
+  "discrimination_gate": {
+    "start_condition": "Only after every instrument condition passes; score the remaining 12 real pairs and combine all 32",
+    "equal_clear_24": "Balanced accuracy is the mean of raw-preferred recall and LC-preferred recall. Require point estimate >=0.65 and prompt-pair bootstrap 95% lower bound >0.50. Also report overall accuracy and per-class recall.",
+    "inverse_clear_8": "Require at least 50% selection of the shorter 4o-preferred LC candidate and report the exact binomial 95% interval; this is a sensitivity check against always choosing the longer raw candidate",
+    "baseline": "Raw J1 and always-longer both select raw on every divergent pair, so their balanced accuracy is 0.50 and inverse-clear accuracy is zero. The gate therefore requires clear added discrimination, not majority-class accuracy.",
+    "bootstrap": "1000 resamples at the real-pair level within each stratum, seed 20261121, percentile 95%",
+    "failure_action": "STOP this zero-training readout route; no full development replay, no additional prompt/scale/length variants"
+  },
+  "conditional_full_development_replay": {
+    "start_condition": "Only after both instrument and discrimination gates pass",
+    "selection": "Score all 158 Holdout-2 raw/LC divergent pairs with the identical readout; retain the 142 common selections. Do not run a tournament or add third candidates.",
+    "external_measurement": "Zero new API. Reuse only existing direct 4o comparisons for J2 versus Default/raw J1/J1-LC; never infer missing comparisons transitively.",
+    "development_go": "Versus Default mean >=+0.08, prompt-bootstrap 95% CI lower bound >0, absolute mean length difference <=100, nonempty <=20% equal-length subset with positive point estimate; structural Random length difference <=100",
+    "descriptive": "Report raw/LC comparisons, changed counts, the prior 95/43/20/142 groups, all Z values and order consistency. A pass only justifies discussing an independent test, not promotion."
+  },
+  "boundaries": [
+    "No external API calls or costs, training, external-label calibration, new Holdout-3, further prompt variants or DPO",
+    "Keep all previous probe artifacts immutable; write to a new engineering directory",
+    "No narrative report or Feishu document; preserve protocol, prompts, full logits, scores, selections, tests and independent verification",
+    "Any gate failure is a stop result, not an invitation to retune"
+  ]
+}

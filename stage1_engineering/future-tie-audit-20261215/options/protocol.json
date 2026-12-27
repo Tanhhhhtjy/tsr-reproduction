@@ -1,0 +1,88 @@
+{
+ "bindings": {
+  "checks/nn-inventory.json": "3d9e1cda602d56eb310735f48730416fafb9f56320b1b1b1729f119658ce7d09",
+  "checks/restricted.json": "6fb38e630c3ef803074e3f249faeb66f37307ee5254059ee3ac3bdcab7047790",
+  "checks/rows.json": "4d166933f54a5202781add4cd7e9b5a64b9912bd52229aa77508cb28486328d3",
+  "options/checks/screen.json": "6bb2f815415cfc9c1341262b7543bda7df25567bfd4dd5b629ff2eea92bdba0a",
+  "options/checks/slots.json": "c4371f2c71bdbdd323f4485b2df0d3196e7044918f0af4bf4b780bf1db5d5317",
+  "options/private/map.json": "abc4e5ac0910ad4516262a9ab46302b980bab2e3a11d35a58d0a589f1f0b31dc",
+  "options/review/HOW.md": "6f2bd68526161c6cdeeeb11fff11bf1925a759f9bf6cf5224e72dc8d16f4c6c5",
+  "options/review/RUBRIC.md": "b6846ebc0973114aadaf4200d544e39fd4b64ec04fd98e4095d52ec8c3c357dc",
+  "options/src/pack.py": "c41ca1c025c28b457bc471d1d2355d2ff56c965273ee5a999728be1e876be0a6",
+  "options/src/reader.py": "6b41132c4ba1f9758a2c415cc3634d6ebdb8a3ed716ec7c2869a10008f1bbafb",
+  "protocol.json": "b12f1c4c9c4bbd77df4d065783a9fed7c0050ab6bad460e0f6c4c64e0bd4e255",
+  "rows.json": "8e5c4191ffe3719a2ec93e737a0fcaa7d71a6064e25fc034c5a991c184dc1c79",
+  "summary.json": "0c7a4f39039aa5987e7388b5518ced7bc1752241f85df255cf2a4e1cc11502e5"
+ },
+ "decision": "a845b2dd8800ae821858a7538dfa3a19d6f74b4657f0c8d9e9dc07ad74605459",
+ "method": "Ancillary developer diagnosis, no new questions or generation. Same-family isolated AI votes. X removes whole question in this audit only, YY on an identical alternative required.",
+ "packets": {
+  "clay": {
+   "n": 55,
+   "sha256": "de180608039ab564063ac5fe42bbdce52eb1645c30fd119c35bd40e9b71676eb"
+  },
+  "cove": {
+   "n": 55,
+   "sha256": "2659fd0bf64f88fda88dd24ea13856f2cd64d6be76dc943077f6184a1a2573f5"
+  },
+  "fern": {
+   "n": 55,
+   "sha256": "ccada291e83ddc378857e63cea1fc027ed4a70bfc5af9329d7bef0bdc7d95db9"
+  },
+  "hazel": {
+   "n": 54,
+   "sha256": "9a142f71df714b9d56cb32e0323d88d375b00bf432f260f9f0d140bb22d80246"
+  },
+  "iris": {
+   "n": 55,
+   "sha256": "ade8154c597482c936936ac679b880bb9c96b9f94cf5441030d7545db3e92980"
+  },
+  "jade": {
+   "n": 55,
+   "sha256": "c284bb8d32799ffc829da2cfe74df0144b12dc7629b020ce1228bd7b27da1250"
+  },
+  "lilac": {
+   "n": 55,
+   "sha256": "b50ba24f0a890eef71f59b0d6405ee568255bb5845aacd35e586cbb47eda6545"
+  },
+  "moss": {
+   "n": 55,
+   "sha256": "8a57b3992882183713dc931c1cdf0ba5294783733e65a538f30442a2dc13b8cb"
+  },
+  "reed": {
+   "n": 55,
+   "sha256": "638b9724f394de6b5eb0a01553df4008b8034584dbdb9e7ebcf17c0ed3cab981"
+  },
+  "sage": {
+   "n": 55,
+   "sha256": "590bb7dd813eac5476edb0ffaf56d0c6126d089d65a9c5af449903b8b691a82b"
+  },
+  "sand": {
+   "n": 55,
+   "sha256": "b37a321948940971dffd5cc5e6aa37284e0b280e390861522953d4c2a21d20e5"
+  },
+  "slate": {
+   "n": 54,
+   "sha256": "15167bb471a93e710f1c0fe030d40fbfd734d1b785997b02a5f9f41c874fc794"
+  }
+ },
+ "status": "FROZEN",
+ "teams": [
+  [
+   "iris",
+   "lilac",
+   "sage",
+   "fern",
+   "reed",
+   "hazel"
+  ],
+  [
+   "moss",
+   "cove",
+   "jade",
+   "sand",
+   "clay",
+   "slate"
+  ]
+ ]
+}

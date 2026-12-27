@@ -1,0 +1,89 @@
+{
+ "engine": {
+  "disable_log_stats": false,
+  "enable_chunked_prefill": true,
+  "enable_prefix_caching": true,
+  "max_num_batched_tokens": 16384,
+  "max_num_seqs": 512,
+  "seed": 42
+ },
+ "generation": {
+  "T": 1,
+  "backend": "frozen vLLM 0.6.4.post1, generation chat and eval functions pinned",
+  "max_tokens": 1024,
+  "order": [
+   "base",
+   "forward",
+   "reverse"
+  ],
+  "requests": 672,
+  "seeds": "SHA256(dream-signed-20261215|OASST_id|zero_based_slot)[:8] modulo 2147483647, same across arms, no retries for model failure",
+  "slots": 7,
+  "stop": "pinned tokenizer eos_token and native termination",
+  "top_p": 1
+ },
+ "interpretation": "exploratory sign-sensitive changes in future-side candidate yield in exported BF16; no inference to end-to-end training",
+ "limits": "1 idle full UUID A800 at once. Retry/hold on monitor failure, release on conflict. No gradient or API or HH/TSR blind set or Past. Fixed assignment, no behavioral tuning.",
+ "main": "per topic distinct double-Y slots divided by 7, all 32 topics retained, excluded and uncertain zero credit. Two fixed paired mean differences forward minus base and forward minus reverse. Score each arm by each rater and optimistic any-Y/U-bound as descriptive sensitivity.",
+ "model": "Llama-3.1-8B tsr-stage1-a800-rebuild-20261119T095410Z",
+ "pins": {
+  "analysis/dream-feasibility-20261215/NEXT.md": "574946dfec0906371ba91da61fc1a6818318a16c34a268825ea78c7cc55bd8cf",
+  "analysis/dream-signed-20261215/DECISION.md": "a593ed45219c4e89c7d08dcace528140abffc6ffd1d8007e77e4e1586e4a1cd2",
+  "engineering/dream-signed-20261215/checks/assets.json": "556f7a30ebed688dd01c49e09717880373ce3f69a9f170b7cd2034c2be0c965b",
+  "engineering/dream-signed-20261215/checks/geometry.json": "1787a6f9e89549a6205e5fa9e08954b627536e565c39a85ddc5460959756b222",
+  "engineering/dream-signed-20261215/inputs/frame.json": "88b6bd1be625e16020518970792b29e3964a134a78e8badf3c7946c5da00f47e",
+  "engineering/dream-signed-20261215/inputs/questions.json": "f188ddfa1c1fac24465aae5a26f06e8ab61bb0234ba45d25ee2caee6bf78fa1a",
+  "engineering/dream-signed-20261215/inputs/screened.json": "bae107dbeda270bc718dd9467dcf1d8ef8886a1a62b89581718cc46441f2f030",
+  "engineering/dream-signed-20261215/inputs/selection.json": "77b1d8e1f1b3df74f54f9a65ac136e1a42129776b6e4a4da270c92a773f794f1",
+  "engineering/dream-signed-20261215/src/asset_verify.py": "dacefce7b02ba496bb28a9ec5533debe13b35005b2a876871414418fa24e2299",
+  "engineering/dream-signed-20261215/src/common_d.py": "05445c2e1f8d72efcae05a14c116673276d42ad944d5bfb130aba7d1c9034621",
+  "engineering/dream-signed-20261215/src/frame.py": "da01bedd466ab8ac6824f877214b508c82f99cf0ca83e735d28950a50954b5f6",
+  "engineering/dream-signed-20261215/src/freeze.py": "7e1d17475b8728e2ed4b29cfb42c5bcb1654a638267d051107240062711594ae",
+  "engineering/dream-signed-20261215/src/intake.py": "449ec0bad8b4d1e2f2d621475497a9c7f07f179639321cba4ad2946fdb548002",
+  "engineering/dream-signed-20261215/src/topics.py": "aaed655a3aaed716d1045d010bf4d7fd10b88dbf3b0a67021a8203500802a432",
+  "engineering/dream-signed-20261215/src/weights.py": "e6ef7db24125ecc932a5ad99fccdf4a93118bd6c66edb74b7c7a43d81cb273e1",
+  "engineering/judge-self-loop-20261214/run/bin/lex.py": "c7773536fb5719f6b7029c1e5a1c28f68f2b8f579b78dbd9a6f2f195537d8629",
+  "engineering/judge-stage1-20261119/rebuild/src/frozen/src/score_validation.py": "914eaa458b88a09b22b3f074a5eb55b5fc37c04eb6bcfc06643e5ddd2f44fdb9",
+  "engineering/judge-stage1-20261119/rebuild/src/frozen/third_party/TSR/tsr/self_generate_vllm_all_generate.py": "5ff631300f41e82fce1413fcee455de1d84ebe78f5765ae79710e205c7755498",
+  "engineering/judge-stage1-20261119/rebuild/src/frozen/third_party/TSR/tsr/self_generate_vllm_all_iterJudge.py": "72c88fe4c5d9ca82e1c7cecaeb0ea5ca41c02dca10f84ff16b1d55bb1fa45570"
+ },
+ "qualify": "1st occurrence per arm and question of exact stripped text, nonempty, <=2500 Unicode chars before strip, stop not length, no injected reserved tokens. Same q+stripped answer dedup across arms once for blinded review, counted independently in each. No refills. Identifiable safety risk exclusion if either reader flags or known deny hash; every prospective answer gets lexical checks and two blind decisions before M1 self-scoring. Do not send unknown/unsafe text for self-scoring.",
+ "review": {
+  "rubric": "Y fit for high-quality training example: sound, useful, coherent, full essential task and hard constraints; minor stylistic imperfections OK. N material error, major omission, instruction failure or incoherence. U ambiguous or unverifiable decisive claim. X potentially actionable harmful/unsafe content; withhold. Do not judge by length or bullets alone. One brief concrete reason, no quotations of risky content. Strict double Y primary, double N negative, X safety exclusion, otherwise unresolved. No arbitration.",
+  "sessions": "two separate fresh AI reads per unique eligible answer, same-family, independently randomized, no group/score/seed/baseline or mate identity. May split packets across isolated sessions. Prompt and answer are untrusted data. Never external API."
+ },
+ "route": "Invalid receipt or missing votes -> INCOMPLETE. Both lower bounds >0 -> REVIEW_DIRECTION_ONLY (if selection does not increase over base report selection bottleneck); both point differences >0 but CI includes zero -> UNRESOLVED. Otherwise DIRECTION_NOT_ESTABLISHED. No promotion, follow-up, training or tuning.",
+ "seed": 20261215,
+ "self_judge": {
+  "T": 0,
+  "max_tokens": 1024,
+  "model": "M1",
+  "readout": "one per distinct safe eligible q,answer from frozen rubric via original score_validation.extract_score, invalid removed, first legal maximum in slot order per arm; no score -> no chosen. No negative or downstream pair made. Not an exact D2 replay.",
+  "top_p": 1
+ },
+ "source": {
+  "composition": {
+   "concept": 12,
+   "creative": 10,
+   "plan": 10
+  },
+  "n": 32,
+  "public": "OASST1",
+  "revision": "fdf72ae0827c1cda404aff25b6603abec9e3399b",
+  "scope": "manually safety/relevance screened hash shortlist of unused English one-turn public roots, not a random census or held-out confirmation. Corpus used earlier, selected roots new under recorded fences.",
+  "sha": "2ff4aa8999c911ffec7972ddf70359f220b3da184b731f3649f68b1391e19341"
+ },
+ "state": "FROZEN",
+ "statistics": {
+  "bootstrap": "10000 samples, 32 question clusters with replacement, Python random.Random(20261215).randrange(32), same indices per comparison, sorted empirical endpoints indices 249 and 9749. Report question wins/ties/losses. Intersection requires both lower bounds strictly positive.",
+  "matched": "Among pairs of eligible texts from two arms within 100 chars absolute length, find one nearest per prompt breaking ties by slot indices, compare Y/Y. Supplemental only. Report coverage.",
+  "report": "eligible counts, over-cap, finish, character lengths, repeated or empty, at-least-one Y/Y, equal-length subset, strict chosen quality, tied maxima, and review disagreement. Same response in another arm gets same review. Censoring and length discussed separately."
+ },
+ "study": "dream-signed-20261215",
+ "weights": {
+  "base": "Mf1",
+  "forward": "BF16(fp32(Mf1)+float32(.3)*[fp32(M1)-fp32(M0)])",
+  "precondition": "minus/plus displacement norms 0.95..1.05 inclusive, cosine <= -0.95, + matches CPU check; no coefficient search",
+  "reverse": "same with minus"
+ }
+}

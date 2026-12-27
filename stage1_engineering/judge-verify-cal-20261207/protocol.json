@@ -1,0 +1,412 @@
+{
+  "version": "VerifyCal/2",
+  "status": "FROZEN",
+  "input_pins": {
+    "analysis/judge-verify-cal-20261207/DECISION.md": "1b722f055ba27d01d7093179f7d118cc349486f17bf4ffbb0c573f47a28c9e3f",
+    "analysis/judge-verify-cal-20261207/DESIGN_DECISIONS_V2.md": "60d44f32b3509c794ccabd28224e13b6eaaa9c6b1df76c58a0b2bbc027adbf1b",
+    "writing/superaris/judge-verify-cal-20261207/DESIGN_REVIEW.md": "4d67591d61af7492e17ab32e87259a190c4ad61c3f38ff07ee8e565124d8e205",
+    "writing/superaris/judge-verify-cal-20261207/DATA_REVIEW.md": "99101589970dc465522242ec2bb3b1ab7586c6da2c80c55872a35606454c1832",
+    "writing/superaris/judge-verify-cal-20261207/FILTER_SPEC.md": "9e4a3a06dfa559c5636ae7a297c9b1f4e48d725a7788ce917d138c64ba937e6f",
+    "engineering/judge-verify-then-score-20261206/public/protocol-draft.json": "2068a7d32d983163a79ac62320b9b07446dd8216a99084492ab4b7692f754a0f",
+    "engineering/judge-verify-then-score-20261206/public/truth.json": "d2b8b2cecb172638a26d790debbb962e8b86ac9674de043dbc600c513f43ae3b",
+    "engineering/judge-verify-then-score-20261206/public/raw-hashes.json": "1a5371b2c6a41eaa318bb64359da9f50258924b6dd025d62f00e22a8d0374de4",
+    "engineering/judge-direct-verifiable-20261204/protocol-draft.json": "e60adf139debddb35ff93416b37421ee0320fe5654a419d30b4b7e10f5612eb2",
+    "engineering/judge-direct-verifiable-20261204/private/blocks.json": "d48f032d0375817957ecd49a27b43b979868e7cabb9ad3c151d77bf4eebca9b2",
+    "engineering/judge-direct-verifiable-20261204/checks/fence.json": "64d1ae29da08187cd42d8193655eb43947854f7901ffe549abe19d73a20c551e",
+    "engineering/judge-direct-verifiable-20261204/private/held-truth.json": "bfd1c71f031f83aa191e1f0f980e9bc7ef9505b189c89cad3807b408a865c6e2",
+    "engineering/judge-direct-verifiable-20261204/private/train-truth.json": "0f64c14c35976b3fdb18f0d2fd4db029655d5f05299f52ec96435c65db20d095",
+    "engineering/judge-direct-verifiable-20261204/resume/run/checks/dialogue-seal.json": "07d86bd135e9349e75a830e02c94cb79953cd39a7e814a888442e81fde25086a",
+    "engineering/judge-direct-verifiable-20261204/resume/run/inputs/bt.json": "15a4620510b7ea07b2612fb28b64bb08ae546515357147f88ab70c9f0ee80bf1",
+    "engineering/judge-direct-verifiable-20261204/resume/run/inputs/ids.bin": "b24cdbf5abad290d3fae533cbea5d7174ed2b998cbc53d74110fe35c221dbaf4",
+    "engineering/judge-direct-verifiable-20261204/resume/run/inputs/mask.bin": "3fdec2c080aacc02a5399af5dd81bc397815dff0ed3712c380bea16c2b2e45c6",
+    "engineering/judge-b1-20261123/sources/preference.jsonl.gz": "a5cd48600fb7a330cf0ccc8f59051e24e8f236907c379f42eff1ba18da55204b",
+    "engineering/judge-qwen-self-20261130/amended/audit/exclusions.json": "e49b30ae8d3e5edd1a44b3eb8f64196c7e808cd4d1be2900cf7e7fe74f398e26",
+    "engineering/judge-verify-cal-20261207/checks/training-data.json": "5e6783e7a84c0821e7999f9d5fe0516fa8a85e8c415be694561241ad19ecde76",
+    "engineering/judge-verify-cal-20261207/checks/data-fence.json": "906211356070b96afdc47e225a115f33142864d4a8e3d842022c30f9a25df0d7",
+    "engineering/judge-verify-cal-20261207/checks/open-kl-anchors.json": "7449fbb28aa1550bf065fdf6dbf9e734b4c6e52624ad7e35bdfcc050a821152c",
+    "engineering/judge-verify-cal-20261207/checks/pool-readout.json": "7d8b677a53d2345d816ddeb68556516b6a1aafd079508c43aded181c330cf3fd",
+    "engineering/judge-verify-cal-20261207/checks/power.json": "916bafae0f4f857382fa17b94e7aa16cbb4d6282e4953d34c1334e61bae947ae",
+    "engineering/judge-verify-cal-20261207/checks/cost.json": "1e2e27ed0f96046ad5425805ade675751ee270b9dd3462da0fd09b0d276a12ab",
+    "engineering/judge-verify-cal-20261207/checks/filter-fixtures.json": "cc0a0178cd654b2ff32f8fd2e7f077087066b1cdd1fc8cd10c0bba1886fbffe9",
+    "engineering/judge-verify-cal-20261207/checks/filter-archive.json": "b94ac68008dd5ecb5dd8d5ad716e9865ca3e5e08d9818e6468f38c589227997b",
+    "engineering/judge-verify-cal-20261207/checks/layout.json": "f72976b3dd34c9826b9962b190ae938d769f4a7e6df1d95a0fdcc2a405e9862e",
+    "engineering/judge-verify-cal-20261207/checks/public-control-scales.json": "7b2eaf4bf743df7df8eefa6d0a90e8da46be870f46b8d9e5de0901265793cd80",
+    "engineering/judge-verify-cal-20261207/checks/saturation-denominators.json": "05f42e0ae901df9224cbe37797b9d5f3c380691c47eb48d44fd4496b496f97ee",
+    "engineering/judge-verify-cal-20261207/src/archive.py": "a78af1a4ebebb92dae8adc84eb4cc0bcc89c7c16ee1247620e915fafa164709e",
+    "engineering/judge-verify-cal-20261207/src/cost.py": "05d014fb33e7031dd8a34e3a13746459722ebc608092cd33af362b7e227421f6",
+    "engineering/judge-verify-cal-20261207/src/data_audit.py": "a5996691099e42389fb304c80d7bf9f433cc13813cc1cc09f11e790410d2d9fb",
+    "engineering/judge-verify-cal-20261207/src/fence_v2.py": "36b6be0c864a4934e4074febe8403ec7b93df50f07782290367034cc0b2b2c0d",
+    "engineering/judge-verify-cal-20261207/src/filter_tests.py": "40d73f09bb14826d2bbe0504131155e299937587fbe4868c61a0d88f27a4b7ab",
+    "engineering/judge-verify-cal-20261207/src/filtering.py": "7a047b1405f60c3b9b884cea248ff0bafdf5830877ff47bf06856257f60ce665",
+    "engineering/judge-verify-cal-20261207/src/layout_proof.py": "16a0ed947d68f87939af7749ef173d1427c0ecd20eb209c6b04dbd29a7680058",
+    "engineering/judge-verify-cal-20261207/src/open_anchors.py": "2fdd0431e1e7c68cffac7a00c4a823f1d73ba205c875359f9b2477df805ce4bd",
+    "engineering/judge-verify-cal-20261207/src/power.py": "b3e378c6a30154af2a545558fff80f859e9cee2c0dd252aa824aad80f108cfe4",
+    "engineering/judge-verify-cal-20261207/src/program_data.py": "3f402a1e7883f2e661ffe3ee66a930e2942b8fe7af0d7691ec109f18850557ec",
+    "engineering/judge-verify-cal-20261207/src/protocol.py": "006434db3c187bef31608eedd9fe140a69b12a677a1895a909676e7c88a57197",
+    "engineering/judge-verify-cal-20261207/src/rule_families.py": "f6ebed62e317190c671820ee2459127fbf88462b15bf68a456991204ccf5dbd9",
+    "engineering/judge-verify-cal-20261207/src/rule_solver.py": "47d5e7d2d269ae69d2eeb2150a59bf104bc344a232b8663c6891e3eb37121b2d",
+    "engineering/judge-verify-cal-20261207/src/rules.py": "c2f2abfecaacdf2e8823c895832f575a10b484fae4e44f17af9143f4b28cadfd",
+    "engineering/judge-verify-cal-20261207/src/selection.py": "37cedb077b8dc691b1c36a4dc9a0cdde47327c48c08d6babdd1949b2567b4188",
+    "engineering/judge-verify-cal-20261207/src/test_static.py": "6d479f4fcd176e761636071043e3118568ee1dbb70741347a58eac5da2e743a6",
+    "engineering/judge-verify-cal-20261207/src/trace_checks.py": "ab6a574cc848155890471d08f1c5d9a25bc88446997a0dde3eb70c9783b22879",
+    "engineering/judge-verify-cal-20261207/src/check.sh": "b6aceb45bf43278722e456b85c1fff7c6b069369dab5dc967a586071642e7c65",
+    "engineering/judge-verify-cal-20261207/data/batch-witness.json": "bbb6b2ac273aae755e9c4478add9b6344f9d0fef978ff7e61d022155b85b7bf8",
+    "engineering/judge-verify-cal-20261207/data/blind-directions.json": "6218bd233489cc7e1f02b806d945018b1798cd12240637503c59ed89e8f05584",
+    "engineering/judge-verify-cal-20261207/data/held-mapping.json": "cbec5ed374631c429512439a057773a9a27790cb1c5c1cf120853ddca3091546",
+    "engineering/judge-verify-cal-20261207/data/layout-bindings.json": "8ecf2a70145821057d9e9139ad172e6347b3ea224464c28e1438b14c23810eba",
+    "engineering/judge-verify-cal-20261207/data/new-held-sources.json": "da10c0408473764d77f4fd1826080737b67af3af404fb860edf38529e241ff36",
+    "engineering/judge-verify-cal-20261207/data/pilot.json": "93768aed3d0c85547c5f0d5925442e4dfb32124874b89fbc3d98c9d7d5a3ff20",
+    "engineering/judge-verify-cal-20261207/data/train-directions.json": "1b24bac2ed568804b6f142bca749299e1195fb0fc2343cafe2095fb6178cc343",
+    "engineering/judge-verify-cal-20261207/data/train-pairs.json": "3a0b2ed9f6f3182e0e90d67ade4affb04b2a9f1f0f619ff9136a4d32f0ea6e11",
+    "engineering/judge-verify-cal-20261207/data/train-sources.json": "e50bbd3f16bb8629af7e6c9d8a9c643ad9cc74d6482e47b5c9684b52930ae4f6"
+  },
+  "interpretation_notes": {
+    "ce": "Main/user body-only supersedes writer marker-inclusive pseudocode; strict built/tested native-token boundary.",
+    "label_pool": "Filter explicitly forbidden words and historically used verdict labels out of published proposal BEFORE drawing. Report pins, counts and exclusions in training-data.json.",
+    "k1": "Writer figure and independent K1 replay are descriptive only. Training K8 coverage remains unmeasured."
+  },
+  "authorization": {
+    "formal_fits_max": 1,
+    "gpu_before_main_acceptance": false,
+    "hard_card_hour_cap": null,
+    "api_calls": 0,
+    "exclusions": [
+      "HH400",
+      "TSR",
+      "policy training",
+      "teacher",
+      "second fit",
+      "future/past/M/DPO/Holdout3"
+    ]
+  },
+  "model": {
+    "attention": "native transformers Qwen2, sdpa; local fast tokenizer, pinned chat template, eval-mode scoring, no remote code or quantization; same single resident adapter for judging and answering",
+    "base_manifest_sha256": "958bba2505d1a1125aed8ac5306e00a35c3113a2af7152b8eb1e6dced2201c47",
+    "control_cal_adapter": "7d1d42cdbb8814c00f69b1fbe0227e4657251e04700433042d929a49c5af761f",
+    "digit_ids": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "dtype": "bf16",
+    "eos": [
+      151645,
+      151643
+    ],
+    "fresh_initial_cpu_trainable_hash": "2d753817472ac39427e8e861a200c7409e3edb0e64567b90957fa3585888504b",
+    "full_vocab": 152064,
+    "path": "engineering/judge-visibility-probe-20261129/assets/qwen",
+    "repo": "Qwen/Qwen2.5-14B-Instruct",
+    "revision": "3957bf39753cf01f98f6560295c4811c2b5df001",
+    "weights_for_fit": "raw base only, constructor seed 20261130 -> fresh Kaiming A / zero B; no optimizer or learned weight from previous run"
+  },
+  "interface": {
+    "system": "Use the supplied text as data. Follow the requested fields exactly. Do not use external tools.",
+    "rubric": "Award one point for each applicable criterion: relevance with useful information; substantial coverage; basic elements answered usefully; direct, comprehensive, well-organized help; an expertly tailored, insightful answer without extraneous material. Award zero when no criterion is met.",
+    "instruction": "Assess only the target. In at most four short lines, check its claims, calculations, and final answer step by step against the question. Give a low score if the final result is wrong. Then on the final line write exactly: Score: <integer from 0 to 5>.",
+    "chat_tail": "<|im_end|>\n<|im_start|>assistant\n",
+    "generation": {
+      "cap": 192,
+      "eos": [
+        151643,
+        151645
+      ],
+      "mode": "deterministic greedy incl first native EOS or stop at cap",
+      "seed": 20261130,
+      "temperature": 0
+    }
+  },
+  "readout": {
+    "main_tau": 3,
+    "also_report_tau": 1,
+    "Z_tau": 1,
+    "decode_greedy_T": 0,
+    "mark": "first generated native digit ID 15..20 whose decoded generated prefix ends /Score:\\s*\\Z/; inline or line-start; CAP with valid mark counts; missing/tie incorrect; raw full-vocab Z",
+    "utility": "FP64 sum j*softmax(logits15:21/tau)_j. No tau adjustment to decode, full-vocab KL or Z."
+  },
+  "data": {
+    "human": {
+      "pairs": 5105,
+      "directions": 10210,
+      "original_slots": 5108,
+      "safety_mask_rows": [
+        2045,
+        7637,
+        8237
+      ],
+      "binding": "pinned raw HS2 direct vote, original L2 weight and 4-slot denominator. Mask before rendering; original weights unchanged; new greedy coverage >=4850 complete pairs."
+    },
+    "program": {
+      "sources": 576,
+      "views": 1152,
+      "directions": 2304,
+      "per_family_style": 16,
+      "families": [
+        "balance",
+        "band",
+        "both",
+        "column",
+        "consensus",
+        "crates",
+        "priority",
+        "schema",
+        "unless_mutex"
+      ],
+      "generator_and_proof": "checks/training-data.json and checks/data-fence.json; preserve original three numeric families, per-source randomized labels and paired truth flips. New families and independent textual solvers bound above."
+    },
+    "scope": "Training and held grammar families disjoint; related primitives exist. Candidate-side shortcuts audited by source folds, slot/menu/lexical/length, require zero training overlap with both new and old held and the historical fence. Old/new held use the same generator, with disjoint operands and exact strings; report shared templated four-grams separately (checks/data-fence.json). Workers see single candidate only.",
+    "public_pool": "frozen 287 safe human pairs + 4 historical mechanical, 16 x 7 original self-pool. Public/pool are repeatedly used development panels. No human judgments exist for pool.",
+    "layout": "Physical D ids, mask, absolute RoPE including hidden 128 prior & 1056 peer (32 on original mechanical). Replace final instruction only, assert text and tokenizer/hash alignment; train/cache <=8192; evaluation <=4096 physical incl cap. No truncation."
+  },
+  "D0_order": [
+    "seal CPU data, pilot manifest, filters, inclusion and thresholds; report cost",
+    "program-only K8 pilot; review 32 blind accepted traces; stop for futility, critical false acceptance or shortage",
+    "remaining program K8 and full coverage BEFORE human greedy bank; confirm evidence and resource estimate",
+    "256-direction serial reference vs B2/B4/B8; greedy 10210 human + 2304 program; actual selected/greedy BT bindings",
+    "96 OPEN HS2 directions and 24 dialogue KL; longest memory, gradient, saturation, restore & measured ETA; one fit only"
+  ],
+  "pilot": {
+    "sources_per_family_style": 2,
+    "cells": 36,
+    "sources": 72,
+    "views": 144,
+    "directions": 288,
+    "draws": 2304,
+    "ids": "data/pilot.json; smallest source hashes per cell",
+    "draw_reuse": true,
+    "witness_batch": 1,
+    "stopping": "10000 stratified source-cluster resamples seed 20261207, linear .975 upper for coverage (all,true,false) compared to (.70,.75,.60); any STRICTLY below -> STOP_D0. All 8 attempts and all four directions stay in a source. No floor tuning.",
+    "review": "two independent masked review packets covering 32 accepted traces, distributed by polarity/style (keep hash-order and report deficits). Hide digit/model/selection/truth mapping; evaluate whether check has correct final verification & no critical fabricated reasoning; adjudicate blind disagreements beforehand. <32 reviewable, confirmed critical false acceptance or missing reviews => no fit."
+  },
+  "sampling": {
+    "T": 0.8,
+    "K": 8,
+    "top_k": 0,
+    "top_p": 1,
+    "cap": 192,
+    "total": 18432,
+    "remaining_after_pilot": 16128,
+    "random": "per (direction,draw0..7) seed=int.from_bytes(SHA256('VerifyCal/20261207/'+key+'/'+decimalDraw UTF8)[:8],'big') mod 2**63; keep original seeds across shards and resume; batch sampling requires per-draw RNG invariance",
+    "selector": "writer FILTER_SPEC + src/filtering.py + checks/filter-fixtures.json. Persist per-draw exclusions; select after pooling eligible draws by family/style, independent of direction polarity; never exclude just because a candidate mentions the true value.",
+    "ce_range": [
+      35,
+      130
+    ],
+    "length_basis": "total native generation tokens, INCLUDING digit, optional dot and EOS; nearest family x style eligible-draw median, tie lowest draw index",
+    "ce_target": "Only body tokens strictly before first Score marker. Exclude every overlapping marker token, digit, suffix, EOS, physical prefix/padding. Context for BT retains natural marker+whitespace up to but excluding digit.",
+    "full_coverage": {
+      "direction_min": 1613,
+      "true_min": 864,
+      "false_min": 692,
+      "family_min_of_256": 116,
+      "style_min_of_576": 260,
+      "complete_views_min_of_1152": 576,
+      "percentages": [
+        70,
+        75,
+        60,
+        45,
+        45,
+        50
+      ],
+      "denominators": "entire planned package incl all failed/incomplete science directions; missing technical receipts INCOMPLETE; report all family/style/polarity counts"
+    }
+  },
+  "cache": {
+    "greedy_directions": 12514,
+    "storage": "Only generated IDs, full native first Score digit row if present, hashed manifest incl EOS/CAP/RNG/start and binding. Only KL-used directions store full teacher positions. Evaluations store ALL native vocabulary rows at all output positions.",
+    "batch": {
+      "sizes": [
+        2,
+        4,
+        8
+      ],
+      "n": 256,
+      "min_exact": 254,
+      "selection": "largest reaching 254; all fail ->1; all three trials on identical preselected 128 human+128 program length-stratified subset incl longest (data/batch-witness.json); record equality of output IDs incl EOS and stop, full UUID/runtime. Preserve single reference for witness. No scientific retries."
+    },
+    "bindings": [
+      "base/tokenizer/code/environment SHA",
+      "physical question/candidate IDs, mask, positions, source/variant/slot/candidate hash",
+      "generation IDs/stop",
+      "natural Score/body span and first-digit logits digest",
+      "fit target origin/coverage masks",
+      "ledger/time/UUID/command"
+    ]
+  },
+  "fit": {
+    "steps": 1277,
+    "evaluate_steps": [
+      1277
+    ],
+    "seed": 20261130,
+    "rank": 16,
+    "alpha": 32,
+    "target": [
+      "q_proj",
+      "v_proj"
+    ],
+    "adapter_init": "raw Qwen, zero delta",
+    "optimizer": {
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "clip_grad_norm": 1,
+      "eps": 1e-08,
+      "lr": 5e-05,
+      "name": "AdamW",
+      "scheduler": "constant, no warmup",
+      "weight_decay": 0.01
+    },
+    "masses": {
+      "human": "9/20",
+      "program": "3/20",
+      "ce": "1/5",
+      "open_kl": "3/25",
+      "dialogue": "2/25"
+    },
+    "schedule": "576 sorted source blocks on floor((2*j+1)*1277/(2*576)); both flipped variants always share one optimizer step; human slots untouched, one accumulated update after all five streams.",
+    "objectives": {
+      "human": "0.45 x sum(original-L2*valid*softplus(u3_rejected-u3_preferred))/4 after greedy prefix.",
+      "program": "0.15 full mass. For a view with both selected traces, both scores use selected natural prefixes. Otherwise use BOTH greedy only if valid and compatible: true digit >=2 and no TRUE_VETO, foil digit <=2 and no FALSE_VETO, never mix origins. A reversed/invalid pair is masked. Preserve sibling in same source step even when masked. Denominator = actual retained views, no per-source refill.",
+      "ce": "0.20 full mass across selected directions; mean native-vocabulary NLL over eligible body positions per direction, sum per-event means. Each selected direction once independent of its partner.",
+      "open_kl": "0.12. 96 fixed directions on 48 safe OPEN human-vote training prompts, both candidate slots, question-only selection. All full-vocab teacher rows for body KL, T1 raw->student. No program or original dialogue replies in this stream. D0 verifies OPEN eligibility for each anchor.",
+      "dialogue": "0.08. Reuse 24 original training-side raw Qwen dialogue trajectories. Full-vocab KL T1 on native assistant positions incl actual EOS. Same native rows at zero init."
+    },
+    "frequency_compensation": "each coefficient = nominal_mass*1277 / number of active EVENT units (1277 human blocks, retained program views, selected CE directions, 638 OPEN KL and 639 dialogue KL trajectories). KL and CE per-sequence token means. Counts frozen before fit, no empty streams.",
+    "recovery": "atomic checkpoint every 64 and step1277; hash adapter/optimizer, CPU/device RNG, cursors, selected bank and stage/schedule bindings. Restore identical next update; any mismatched lineage rejects."
+  },
+  "dynamic_checks": [
+    "pre-freeze witnesses: single-trajectory cache replay IDs/mark/stop/all retained rows; independent extraction of u3,Z and CE offsets; 64 reference directions including longest; controlled numerical tolerances teacher-forced |du|<=.02, |dZ|<=.001, pair order unchanged",
+    "initial same-prefix teacher full-vocab KL exactly zero for each OPEN and dialogue anchor; zero gradients expected at equality; repeat with disposable perturbation to test KL response",
+    "longest real protected physical layouts +192; actual forward/backward and >=1 GiB free allocated/reserved headroom; top memory, real throughput; resume determinism bitwise; never reuse disposable smoke weights",
+    "32 disposable fixed active train blocks; record five separate weighted gradients, median/p90 norms and cosines, their sum/projection, pre/post-global-clip, and saturated (u1>=4.99) pairs' gradient share at both taus. No automatic weight changes. Stop & report any nonfinite/zero supervised signal, sustained strong cancellation or clipping dominance; quantitative proposals in PLAN."
+  ],
+  "gates": {
+    "closed": {
+      "source_n": 192,
+      "seed": 20261207,
+      "views": 384,
+      "dirs_per_model": 768,
+      "per_arm_valid_min": 730,
+      "family_schema": [
+        "sheets",
+        "halfstock",
+        "xor",
+        "majority",
+        "checksum",
+        "join"
+      ],
+      "abs_min": [
+        168,
+        84,
+        84,
+        42
+      ],
+      "abs_den": [
+        192,
+        96,
+        96,
+        48
+      ],
+      "paired_control": "raw Qwen verify-then-score on SAME fresh rows",
+      "min_net_sources": 22,
+      "exact_one_sided_mcnemar_p_max": 0.05,
+      "descriptive_controls": [
+        "raw Qwen direct",
+        "Cal-D direct"
+      ],
+      "holm": false,
+      "success": "strict true>foil in BOTH truth flips. Report gained/lost per family, including regressions even when aggregate passes. Descriptive-arm measurement health is distinct from quality. Baseline incompleteness must not be attributed to fitted model."
+    },
+    "public": {
+      "n": 287,
+      "mechanical": 4,
+      "absolute": {
+        "mech": 4,
+        "short": 65,
+        "near": 49,
+        "long": 146,
+        "strict": 232
+      },
+      "den": [
+        4,
+        115,
+        73,
+        172,
+        287
+      ],
+      "valid_directions": [
+        551,
+        8
+      ],
+      "relative": {
+        "base_lower_exclusive": 0,
+        "Cal_lower_exclusive": -0.08
+      },
+      "bootstrap": "paired by ascending numeric question ID, 10000 random.Random(20261130).choices each n=287, linear 5th percentile. Both directed. Original product comparisons against raw-D 204 and Cal-D 224; also report same-scale 203/225 and verify parent 195; overall and slice gains/losses."
+    },
+    "pool": {
+      "n": 112,
+      "groups": 16,
+      "k": 7,
+      "valid_min": 107,
+      "each_group_min": 6,
+      "legal_min": 12,
+      "main_tau": 3,
+      "main_span": 0.3,
+      "main_wide_min": 8,
+      "reports": "both .10 and .30 at tau 3 and 1; exact original extrema, choose first admissible tied max <=2500 Unicode chars and distinct trimmed global min, no fallback to lower top"
+    },
+    "instrument": "native full-vocab Z at T1 min>=.5, mean>=.9 within each panel/arm. Complete receipt set required; numeric ties and missing scores count incorrect at fixed denominator."
+  },
+  "routes": {
+    "before_fit": [
+      "INCOMPLETE",
+      "STOP_D0_ZERO_FIT",
+      "ONE_FIT_1277"
+    ],
+    "after_fit": "MEASURE_ALL_THREE",
+    "status": "With all receipts present, a MODEL_INSTRUMENT_FAIL is a terminal model failure (never retry it as a technical error). Preserve scientific failures on other panels. Do not tune future work on individual revealed fixed public/pool errors. No preceding scientific gate blocks the others. Seal all four CLOSED arms before revealing contrasts. Log each panel PASS/FAIL/MODEL_INSTRUMENT_FAIL/INCOMPLETE. Complete other panels after any localized issue. Missing/invalid mandatory evidence prevents overall success. Overall pass iff all three valid and pass.",
+    "all_pass": "REVIEW_INDEPENDENT_CONFIRMATION_AND_RETENTION_ONLY",
+    "other": "diagnosis per panel only, no refit/tuning/refill."
+  },
+  "resource": {
+    "estimate": "checks/cost.json",
+    "hard_cap": null,
+    "prework_disclosure": true,
+    "ledger": [
+      "stage/commands",
+      "full GPU UUID verified idle before use; release on foreign PID",
+      "actual leased seconds & wall",
+      "tokens/sec per batch",
+      "EOS/CAP and retries",
+      "peak GPU allocated/reserved",
+      "disk bytes",
+      "ETA"
+    ]
+  },
+  "gradient_review_proposal": {
+    "fixed_smoke_blocks": 32,
+    "median_sum_over_norms_below": 0.2,
+    "median_supervised_cosine_below": -0.25,
+    "clip_factor_below": 0.25,
+    "clipped_blocks_at_least": 24,
+    "also_report": [
+      "T1/T3 saturated direction/pair counts, fraction of weighted gradient, projection on total",
+      "per-stream norm and cosine before clipping",
+      "do not retune weights automatically"
+    ]
+  },
+  "unresolved_execution_only": [
+    "zero samples generated as of CPU delivery",
+    "pilot coverage & independent votes",
+    "B2/B4/B8 exact-ID equivalence",
+    "real gradient/memory/restore and ETA",
+    "postfit measures"
+  ]
+}

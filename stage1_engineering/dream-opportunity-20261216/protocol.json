@@ -1,0 +1,151 @@
+{
+ "acceptance_status": "provisional",
+ "api": 0,
+ "counts": {
+  "AB": 41,
+  "AR": 40,
+  "BH": 140,
+  "BR": 139,
+  "HR": 139
+ },
+ "gpu_seconds": 0,
+ "pairs": 487,
+ "pins": {
+  "analysis/dream-opportunity-20261216/DECISION.md": "9eefe9a8ca0a43daeff088f16d1cf3e7b7968c0c6b55338ba21bbd0668ef8f79",
+  "engineering/dream-disagreement-20261216/SHA256SUMS": "9821d0d0a5caf592b2bc191c7a65831ddf0686308a76be20719ee4b9d0776d26",
+  "engineering/dream-disagreement-20261216/checks/intake.json": "15a44bc2a80167dcea1cb8e99de0cbc932f50ec4801cf772ebfc57cf43a3e07c",
+  "engineering/dream-disagreement-20261216/checks/safe.json": "7f0f14b27441757b142b0cfba31a225ed0fc01dd04c8a73590884ce6cb33cf72",
+  "engineering/dream-disagreement-20261216/private/deny.json": "38b8f5fc150e063faee88cf4149697294909b3da786b2434e872fe7dd091027d",
+  "engineering/dream-disagreement-20261216/private/initial.json": "1a4fdcedddfd0063d87156cc9f64ba07952118aed39983ddfcb8e26477cb4db1",
+  "engineering/dream-disagreement-20261216/rows.json": "fbffc92c32676490427e07581061f1ee6dd77591a2c1da13ccfd885152fd5e73",
+  "engineering/dream-opportunity-20261216/private/links.json": "db704ead945340974627e2086a9c0c27c2753e379653291d0123b0fa09fc28e1",
+  "engineering/dream-opportunity-20261216/private/map.json": "b56d86135b91fc741b2138916e834bb63a3d8dc5caa64e377248b5f874341ea6",
+  "engineering/dream-opportunity-20261216/review/RUBRIC.md": "245a00957f40d780942ed6dc7c4f674e256207710eb4adc1dd8703101a7fce09",
+  "engineering/dream-opportunity-20261216/src/common_d.py": "e418db0783adc1a995653a7aff1f4f3761e54d207d215649ce019adc79fe0c2c",
+  "engineering/dream-opportunity-20261216/src/freeze.py": "b75db6b554ac38576394ef442de96a6fe48657fa708906a0ca71c57112816342",
+  "engineering/dream-opportunity-20261216/src/paired.py": "73e29d1167f97782a5ae6583f15b11264e792288afbe9e5d789c8ea21daa58bd",
+  "engineering/dream-opportunity-20261216/src/reader.py": "ffebc8ce61c328a815e738b28e6d13f7488fa2844d7fcbf0ce2b5384d629eaec",
+  "engineering/dream-supply-20261216/SHA256SUMS": "0ed2eed5bd38c4b1b7ce327a67bb5b295250b746aa9193bd517b888181edd108",
+  "engineering/dream-supply-20261216/checks/opportunity-by-topic.json": "5e9d19716b632ef145680d2ace87f708c0e1bfe46e8a7172ee19083ff6566269",
+  "engineering/dream-supply-20261216/checks/withdrawn.json": "7aad56f657b79d38bb45dcfa936a20ea43c66bb108d9c6e542aaca663d7fca0f",
+  "engineering/dream-supply-20261216/rows.json": "26c6f4414d27389fdfce55a64f34a61b42e6f2fec23318d52e1f8f56eae2efa2",
+  "engineering/judge-stage1-20261119/rebuild/run/data/iter1/1_chosen_judgement.json": "ac7c94a1b1d75db3e23d64cf1dec7487d44dfa2d7c4ca4b020dab23489575ac0",
+  "engineering/judge-stage1-20261119/rebuild/run/data/iter1/1_future_judgement.json": "c9313b79ae16a62fc2bc52fa8851b72821e31cfb2bd443463a389ff204671d95"
+ },
+ "precommit": "analysis/dream-opportunity-20261216/DECISION.md",
+ "review_independence": "isolated same-family sessions",
+ "seats": {
+  "u01": {
+   "n": 49,
+   "sha256": "ced218992b3572528e69c0c8c697cfd84f9c02aeb50aab788ffd95e4738d93f9"
+  },
+  "u02": {
+   "n": 49,
+   "sha256": "9fe2f7f864c2c6f04fe57345308d1054631bbcf9252123f56ccc38e51cefd570"
+  },
+  "u03": {
+   "n": 48,
+   "sha256": "10df051a5bb4bb23eb23b81440249f5add7849b4937f84abde8d8c1858448236"
+  },
+  "u04": {
+   "n": 49,
+   "sha256": "598a7c166026043f34694825884177903ba7255095b5c1344eeecca26a7a0d3c"
+  },
+  "u05": {
+   "n": 48,
+   "sha256": "85f896164d6a8b103695d52392d1d57c8b182dd2bbe4336e6f2d1fd3cb5b5a17"
+  },
+  "u06": {
+   "n": 49,
+   "sha256": "8fbeb7dce993d4ec4913f9ad1166b2e782fac18ce1743d81209a2f4148a92344"
+  },
+  "u07": {
+   "n": 49,
+   "sha256": "a50f90a4db641eee3709546a03613794374bbc4e162fbf3480222965d3a99b17"
+  },
+  "u08": {
+   "n": 49,
+   "sha256": "ced9cedb670f202a11c6909a08b68a66de8e54d05f75835fbd888c7d3f4c49a0"
+  },
+  "u09": {
+   "n": 49,
+   "sha256": "2a92a0461feabe5a208948f85237280110af5898c941eabd7652ac6c1a75307c"
+  },
+  "u10": {
+   "n": 48,
+   "sha256": "dd0dedb4e4e0194f74a1432d8df8dfb4822e09f9c868a9c9d49306f9ef7000a5"
+  },
+  "v01": {
+   "n": 49,
+   "sha256": "49a560160ce00b8a41056f2de9e5d905196ab61e731941543fbf990fd023d0d4"
+  },
+  "v02": {
+   "n": 49,
+   "sha256": "071413a663c4062a985567db56466ec8437eaf30243a9868222ff51272738ba5"
+  },
+  "v03": {
+   "n": 49,
+   "sha256": "a837b2c0ef7ba46fdc2311f71b41c3b31165f514f9bbb9bf682a4762e47a51a5"
+  },
+  "v04": {
+   "n": 48,
+   "sha256": "b44e9fc1144eda9605b5f82955eb98b6b6c0d80defadb3740d944147227972f2"
+  },
+  "v05": {
+   "n": 48,
+   "sha256": "8eda4951deb634ee1ebb450bb5094aa48e769d1597ec9dd68ac826911eefcc74"
+  },
+  "v06": {
+   "n": 49,
+   "sha256": "2628489f2e935a5dca1e8fc6f99f68880ec59fc2e2c1f9b737eaba3aacec5f56"
+  },
+  "v07": {
+   "n": 49,
+   "sha256": "11dd3671b1695213035534386921edc8339480be081c2a422f08b61b096f1731"
+  },
+  "v08": {
+   "n": 49,
+   "sha256": "a2add8e41adee0f948fbdb8ffcca9d6bd64b625f8fed427cf310bd06e8d02923"
+  },
+  "v09": {
+   "n": 48,
+   "sha256": "14e9860c79cb5af73d6e76114a84acb4127f1d10c93a85f038406fcf133ff98b"
+  },
+  "v10": {
+   "n": 49,
+   "sha256": "dcd4c39557e3865889d124ecb6b9284e625b114fff3ec0eb42dd3771def18ea5"
+  }
+ },
+ "seed_binding": "1c1711aac21592eb97b6e59d67d9124129a166cd70454381a9b190b35b458857",
+ "state": "FROZEN",
+ "teams": [
+  [
+   "u01",
+   "u02",
+   "u03",
+   "u04",
+   "u05",
+   "u06",
+   "u07",
+   "u08",
+   "u09",
+   "u10"
+  ],
+  [
+   "v01",
+   "v02",
+   "v03",
+   "v04",
+   "v05",
+   "v06",
+   "v07",
+   "v08",
+   "v09",
+   "v10"
+  ]
+ ],
+ "topics": 140,
+ "total": 974,
+ "training": 0,
+ "unit": "one question"
+}

@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 482" width="1400" height="482">
+  <defs>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="110%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.07"/>
+    </filter>
+    <linearGradient id="hdrStage1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3A7CA5"/>
+      <stop offset="100%" stop-color="#1F4E79"/>
+    </linearGradient>
+    <linearGradient id="hdrStage2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B0413E"/>
+      <stop offset="100%" stop-color="#8F322F"/>
+    </linearGradient>
+    <linearGradient id="hdrStage3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2E6B4E"/>
+      <stop offset="100%" stop-color="#1F4D37"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Canvas Frame -->
+  <rect x="4" y="4" width="1392" height="474" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+
+  <!-- ==================== CARD 1: Stage 1 (x=32..432, y=24..400) ==================== -->
+  <g filter="url(#cardShadow)">
+    <rect x="32" y="24" width="400" height="376" rx="12" fill="#FFFFFF" stroke="#B8D0E8" stroke-width="1.4"/>
+    <rect x="32" y="24" width="400" height="54" rx="12" fill="url(#hdrStage1)"/>
+    <rect x="32" y="64" width="400" height="14" fill="url(#hdrStage1)"/>
+  </g>
+  <circle cx="62" cy="51" r="14" fill="#FFFFFF" fill-opacity="0.20" stroke="#FFFFFF" stroke-width="1.2"/>
+  <text x="62" y="56" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">01</text>
+  <text x="88" y="57" font-size="16.5" font-weight="bold" fill="#FFFFFF">Stage 1：原方向实验闭环</text>
+  <text x="56" y="114.0" font-size="13.5" fill="#1E293B">在自奖励语言模型循环中，同一个模型既生成候选回</text>
+  <text x="56" y="141.2" font-size="13.5" fill="#1E293B">答，又给自己打分筛选正负样本。围绕“未来侧临时</text>
+  <text x="56" y="168.4" font-size="13.5" fill="#1E293B">模型托高正例、过去侧初始模型垫底负例”的原方案，</text>
+  <text x="56" y="195.6" font-size="13.5" fill="#1E293B">本阶段依次完成官方基线纠偏复现、零训练读分与控</text>
+  <text x="56" y="222.8" font-size="13.5" fill="#1E293B">长改造、共享权重判官多路线校准及跨分布盲测，并</text>
+  <text x="56" y="250.0" font-size="13.5" fill="#1E293B">对未来侧与过去侧时间分支开展大规模隔离盲审实测，</text>
+  <text x="56" y="277.2" font-size="13.5" fill="#1E293B">查明局部修补与原时间分支均未带来稳定的跨代净收</text>
+  <text x="56" y="304.4" font-size="13.5" fill="#1E293B">益。</text>
+
+  <!-- Arrow 1 -> 2 (x=432..500) -->
+  <line x1="436" y1="212" x2="490" y2="212" stroke="#B0413E" stroke-width="2.6"/>
+  <polygon points="488,205 498,212 488,219" fill="#B0413E"/>
+  <rect x="435" y="178" width="62" height="24" rx="12" fill="#FDF2F2" stroke="#B0413E" stroke-width="1.1"/>
+  <text x="466" y="194" font-size="11.5" font-weight="bold" fill="#B0413E" text-anchor="middle">追问上限</text>
+
+  <!-- ==================== CARD 2: Stage 2 (x=500..900, y=24..400) ==================== -->
+  <g filter="url(#cardShadow)">
+    <rect x="500" y="24" width="400" height="376" rx="12" fill="#FFFFFF" stroke="#E5B8B7" stroke-width="1.5"/>
+    <rect x="500" y="24" width="400" height="54" rx="12" fill="url(#hdrStage2)"/>
+    <rect x="500" y="64" width="400" height="14" fill="url(#hdrStage2)"/>
+  </g>
+  <circle cx="530" cy="51" r="14" fill="#FFFFFF" fill-opacity="0.20" stroke="#FFFFFF" stroke-width="1.2"/>
+  <text x="530" y="56" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">02</text>
+  <text x="556" y="57" font-size="16.5" font-weight="bold" fill="#FFFFFF">Stage 2：复盘与调研</text>
+  <text x="524" y="114.0" font-size="13.5" fill="#1E293B">复盘前期全链实验账本并系统调研自奖励模型演进轨</text>
+  <text x="524" y="140.0" font-size="13.5" fill="#1E293B">迹后认识到：前期的读分控长、单双候选校准与跨代</text>
+  <text x="524" y="166.0" font-size="13.5" fill="#1E293B">配对只是局部修补。要让同一模型在无外部强教师标</text>
+  <text x="524" y="192.0" font-size="13.5" fill="#1E293B">注下跨代持续变强，现有路线受制于三大瓶颈：</text>
+  <rect x="516" y="254" width="368" height="120" rx="9" fill="#FDF2F2" stroke="#E6B8B7" stroke-width="1.1"/>
+  <circle cx="538" cy="280" r="10.5" fill="#B0413E"/>
+  <text x="538" y="284.2" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="557" y="284.6" font-size="13.2" font-weight="bold" fill="#7F1D1D">满分扎堆同分盲选，池内好稿大量漏失</text>
+  <circle cx="538" cy="314" r="10.5" fill="#B0413E"/>
+  <text x="538" y="318.2" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="557" y="318.6" font-size="13.2" font-weight="bold" fill="#7F1D1D">同权重自评易饱和，客观规则心算受限</text>
+  <circle cx="538" cy="348" r="10.5" fill="#B0413E"/>
+  <text x="538" y="352.2" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="557" y="352.6" font-size="13.2" font-weight="bold" fill="#7F1D1D">跨代配对混杂文风差，偏好难对齐真质量</text>
+
+  <!-- Arrow 2 -> 3 (x=900..968) -->
+  <line x1="904" y1="212" x2="958" y2="212" stroke="#2E6B4E" stroke-width="2.6"/>
+  <polygon points="956,205 966,212 956,219" fill="#2E6B4E"/>
+  <rect x="903" y="178" width="62" height="24" rx="12" fill="#ECFDF5" stroke="#2E6B4E" stroke-width="1.1"/>
+  <text x="934" y="194" font-size="11.5" font-weight="bold" fill="#2E6B4E" text-anchor="middle">分头探索</text>
+
+  <!-- ==================== CARD 3: Stage 3 (x=968..1368, y=24..400) ==================== -->
+  <g filter="url(#cardShadow)">
+    <rect x="968" y="24" width="400" height="376" rx="12" fill="#FFFFFF" stroke="#9BC7B3" stroke-width="1.6"/>
+    <rect x="968" y="24" width="400" height="54" rx="12" fill="url(#hdrStage3)"/>
+    <rect x="968" y="64" width="400" height="14" fill="url(#hdrStage3)"/>
+  </g>
+  <circle cx="998" cy="51" r="14" fill="#FFFFFF" fill-opacity="0.20" stroke="#FFFFFF" stroke-width="1.2"/>
+  <text x="998" y="56" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">03</text>
+  <text x="1024" y="57" font-size="16.5" font-weight="bold" fill="#FFFFFF">Stage 3：下一步计划与分工</text>
+  <text x="992" y="114.0" font-size="13.5" fill="#1E293B">针对上述三项瓶颈，下一步围绕自评判官、未来侧正</text>
+  <text x="992" y="140.0" font-size="13.5" fill="#1E293B">例与过去侧负例三个相对独立的方向分头探索，先基</text>
+  <text x="992" y="166.0" font-size="13.5" fill="#1E293B">于现有封存数据各自验证单点有效性，走通后再串联</text>
+  <text x="992" y="192.0" font-size="13.5" fill="#1E293B">开展多轮自奖励迭代：</text>
+  <rect x="984" y="254" width="368" height="120" rx="9" fill="#F0FDF4" stroke="#B7E1CD" stroke-width="1.1"/>
+  <circle cx="1006" cy="280" r="10.5" fill="#2E6B4E"/>
+  <text x="1006" y="284.2" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="1025" y="284.6" font-size="13.2" font-weight="bold" fill="#14532D">tjy：自评判官改进与整体衔接</text>
+  <circle cx="1006" cy="314" r="10.5" fill="#2E6B4E"/>
+  <text x="1006" y="318.2" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="1025" y="318.6" font-size="13.2" font-weight="bold" fill="#14532D">tzd：未来侧正例探索（参考 Dream-RSI）</text>
+  <circle cx="1006" cy="348" r="10.5" fill="#2E6B4E"/>
+  <text x="1006" y="352.2" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="1025" y="352.6" font-size="13.2" font-weight="bold" fill="#14532D">lcc：过去侧负例构造与训练改进</text>
+
+  <!-- ==================== BOTTOM INHERITANCE CONNECTOR (Stage 1 -> Stage 3) ==================== -->
+  <polyline points="232,400 232,444 1168,444 1168,408" fill="none" stroke="#2E6B4E" stroke-width="2.0" stroke-dasharray="6,4"/>
+  <polygon points="1162,411 1168,401 1174,411" fill="#2E6B4E"/>
+  <rect x="462" y="426" width="476" height="34" rx="17" fill="#FFFFFF" stroke="#84BFA4" stroke-width="1.3"/>
+  <text x="700" y="448" font-size="13" font-weight="bold" fill="#1F4D37" text-anchor="middle">沉淀复用：封存盲审候选池 + 多维偏好与生成保持评测基建</text>
+</svg>

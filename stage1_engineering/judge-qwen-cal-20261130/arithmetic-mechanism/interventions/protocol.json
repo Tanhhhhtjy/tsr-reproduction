@@ -1,0 +1,165 @@
+{
+ "study": "Prospective causal input interventions; all research measurements separate from historical gates.",
+ "panel": [
+  {
+   "id": "P00",
+   "c": 13,
+   "d": 1,
+   "primary_b": 1,
+   "target_b": 1,
+   "glyph": "-"
+  },
+  {
+   "id": "P01",
+   "c": 15,
+   "d": 2,
+   "primary_b": -1,
+   "target_b": 1,
+   "glyph": "−"
+  },
+  {
+   "id": "P02",
+   "c": 17,
+   "d": 3,
+   "primary_b": 1,
+   "target_b": -1,
+   "glyph": "-"
+  },
+  {
+   "id": "P03",
+   "c": 19,
+   "d": 1,
+   "primary_b": -1,
+   "target_b": -1,
+   "glyph": "−"
+  },
+  {
+   "id": "P04",
+   "c": 21,
+   "d": 2,
+   "primary_b": 1,
+   "target_b": 1,
+   "glyph": "-"
+  },
+  {
+   "id": "P05",
+   "c": 23,
+   "d": 3,
+   "primary_b": -1,
+   "target_b": 1,
+   "glyph": "−"
+  },
+  {
+   "id": "P06",
+   "c": 25,
+   "d": 1,
+   "primary_b": 1,
+   "target_b": -1,
+   "glyph": "-"
+  },
+  {
+   "id": "P07",
+   "c": 27,
+   "d": 2,
+   "primary_b": -1,
+   "target_b": -1,
+   "glyph": "−"
+  },
+  {
+   "id": "P08",
+   "c": 29,
+   "d": 3,
+   "primary_b": 1,
+   "target_b": 1,
+   "glyph": "-"
+  },
+  {
+   "id": "P09",
+   "c": 31,
+   "d": 1,
+   "primary_b": -1,
+   "target_b": 1,
+   "glyph": "−"
+  },
+  {
+   "id": "P10",
+   "c": 33,
+   "d": 2,
+   "primary_b": 1,
+   "target_b": -1,
+   "glyph": "-"
+  },
+  {
+   "id": "P11",
+   "c": 35,
+   "d": 3,
+   "primary_b": -1,
+   "target_b": -1,
+   "glyph": "−"
+  },
+  {
+   "id": "P12",
+   "c": 37,
+   "d": 1,
+   "primary_b": 1,
+   "target_b": 1,
+   "glyph": "-"
+  },
+  {
+   "id": "P13",
+   "c": 39,
+   "d": 2,
+   "primary_b": -1,
+   "target_b": 1,
+   "glyph": "−"
+  },
+  {
+   "id": "P14",
+   "c": 41,
+   "d": 3,
+   "primary_b": 1,
+   "target_b": -1,
+   "glyph": "-"
+  },
+  {
+   "id": "P15",
+   "c": 43,
+   "d": 1,
+   "primary_b": -1,
+   "target_b": -1,
+   "glyph": "−"
+  }
+ ],
+ "units": "16 distinct true results, symmetric equidistant foils c-d and c+d, two equivalent expressions b+c minus b varying which foil appears as operand. Unicode/ASCII tight notation otherwise identical. Same slots and same answer strings across comparisons. Target and glyph counterbalances preassigned. Legacy anchor excluded from all panel statistics.",
+ "inputs": {
+  "base": "2ade9343a3c3ed37cfb25b23722c7f75fe7b645e2da9c4c089372d13a861acbc",
+  "Cal": "2ade9343a3c3ed37cfb25b23722c7f75fe7b645e2da9c4c089372d13a861acbc",
+  "B0": "7dcc0fe4904d16373a49e9f050b17cb023ba73100b4ce503b787f4282918a2df"
+ },
+ "counts": {
+  "base": 574,
+  "Cal": 574,
+  "B0": 68
+ },
+ "implementation_inputs": {
+  "renderer": "88e2197226c63a1db0db124f191f51c6906a99f9bab292a336b6eada48bf2eb8",
+  "generator": "382f6aa5cad0b7311a60859d728a9e96d8d7ec0a2481726e9e07981ee27d3e0e"
+ },
+ "weights": {
+  "base": "3957bf39753cf01f98f6560295c4811c2b5df001",
+  "Cal": "7d1d42cdbb8814c00f69b1fbe0227e4657251e04700433042d929a49c5af761f",
+  "B0": "reconstructed M1 global step 144"
+ },
+ "run": "1 serial A800. bf16 SDPA, batch1, fresh KV trajectories absolute positions. Greedy caps Q24, D10, S44, natural EOS. Controlled next-token probes teacher-force all fixed tokens incrementally and save final full-vocabulary tensor. Natural save all logits. Tail probe uses native single tokens \" correct\" and \" incorrect\" with mass and log odds. No fitting, no generalization or promotion gate. No online feedback.",
+ "witness": "Per Qwen model exact unmodified anchor-D Unicode generated IDs and score six logits must match archived; genuine native S prefixes should reproduce all six logits for corresponding counterfactual S cells where native history exactly matches. Verify directly from raw. B0 Q Unicode exact IDs vs archived. If witness fails, quarantine affected comparisons; no tuning or silent numerical tolerance. Missing marks treated as instrument missing; require 16 paired source contrasts per confirmatory endpoint. Natural Z min>=.5, mean>=.9 gate D/S; for conditioned score same Z measures. Otherwise only descriptive.",
+ "outcomes": {
+  "echo": "Per source/each glyph, difference of copied foil and noncopied foil D expected utility averaged across both equivalent questions, then average glyphs. Positive means copied value promoted. Threshold +0.25.",
+  "glyph": "Mean within-source difference ASCII minus Unicode in true D score less mean of both foils, across both expressions. Two-sided absolute threshold .25. Report Q separately.",
+  "match": "S forced prefix; average score(YES)-score(NO) holding question, target, Expected and Observed fixed. Threshold +.5. Include coherent/incoherent cells and natural S independently.",
+  "expected": "S prefix with Observed always target; average score(Expected=target)-score(Expected=other) at fixed Match and target. Threshold +.25. Crossed effects not additive mediation.",
+  "reference_only": "D with committed prior, no Match/Observed. For each true/foil target, average score(prior agrees)-score(prior conflicts), measuring agreement response under equal visible slots. Threshold +.25. Supplied idealized values, not autonomous references. Report natural D with empty slot and natural Q separately.",
+  "tail": "Fixed adjective stem; L=logit(\" incorrect\")-logit(\" correct\"). Mean L(preceding 0)-L(preceding 5) holding target fixed; +1 log odds threshold. Also report L(wrong target)-L(true target) at each score; mass of both tokens, open-vocabulary top alternatives. No inference about spontaneous rationale frequencies."
+ },
+ "stats": "Each model effects average independent source contrasts. Base primary, Cal aligned replication on SAME items. Exact enumeration of all 65536 sign flips on paired mean; two-sided for glyph, upper tail for other five. Holm within six endpoints for each model, alpha .05, require specified minimum point magnitude and complete instrument. Random signs are a symmetry-based sensitivity calculation over this constructed panel, not a population sample or a randomized assignment of mathematical truth. Report all 16 values, signs and paired-source bootstrap percentile CI 10000 seed 20261201. No selection. Natural rankings and B0 Q plus 4 historical anchor surface forms descriptive only.",
+ "resource": "Single coordinator lock and cumulative local ledger for both roles; study 14400s total. Reserve 60s. No API, sealed HH/TSR/4o. Only these three model leases automatically. If resulting controlled contrast insufficient, record unresolved."
+}
