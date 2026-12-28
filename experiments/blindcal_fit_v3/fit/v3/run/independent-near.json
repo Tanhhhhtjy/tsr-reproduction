@@ -1,0 +1,29 @@
+{
+  "all_rows": true,
+  "available": 26,
+  "batches": 144,
+  "before_balance": {
+    "equal": 26
+  },
+  "bytes": 1086345216,
+  "candidate_counts": {
+    "0": 82,
+    "1": 12,
+    "2": 9,
+    "3": 10,
+    "4": 175
+  },
+  "classes": {
+    "logic": 2,
+    "number": 24
+  },
+  "digest": "313859d301cb6576f01ada839606ce626fe1b9f028c927a2cda71ede75e4e115",
+  "kept": 26,
+  "parsed": 1152,
+  "possible": 81,
+  "requests": 1152,
+  "seal": "1cc65efa8540b41fa09864ec66e15bd6ac5e42ca8920e4e4ad8e025c4cbbd60e",
+  "stage": "neighbors",
+  "tokens": 3572,
+  "valid": false
+}

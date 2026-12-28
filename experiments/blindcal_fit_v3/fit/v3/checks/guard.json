@@ -1,0 +1,20 @@
+{
+  "active": {
+    "job": [
+      2,
+      "eval",
+      2
+    ],
+    "master": 1603632,
+    "observed": 1798467600.2090793,
+    "pair": 2092470,
+    "pair_argv_sha": "5ead8460b44bdaf25a864a77056dd5ac6efcbe6794bac0ea9bccf4caa57c1b7c",
+    "wave": 1779167,
+    "wave_argv_sha": "14b594059dc1bf4d56244b354d0f1985658c4d18b2234917a49560e592bab993"
+  },
+  "cuda": false,
+  "pipes": true,
+  "ready": true,
+  "retained_d2": "de216fcd77fb28067805c9efdffda7954426449dcf323f8877975a46dc008d80",
+  "tag": "cpu-1798467583202875983"
+}

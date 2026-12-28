@@ -1,0 +1,2 @@
+{"available_gib":404.25376892089844,"clock":"2026-12-28T14:29:35.345848+00:00","full_chain":true,"next_job":[3,"train",0],"observed_utc":"2026-12-28T14:29:13.237655+00:00","owner":{"job":[3,"train",0],"master":1603632,"matched":true,"pair":2158463,"wave":2152535}}
+{"all_directions":1152,"cache":"5f9c51d8203b4bc18f3476466a617b26833b6731cd8aae72f3b4ede00497b4e9","gate_n":true,"missing":["record"],"n_atomic_roots":288,"protocol_route":"BLOCKED_NEAR_SUPPLY","valid":true}

@@ -1,0 +1,392 @@
+{
+  "api_count": 0,
+  "cache": "5f9c51d8203b4bc18f3476466a617b26833b6731cd8aae72f3b4ede00497b4e9",
+  "checkpoints": 0,
+  "d2": "de216fcd77fb28067805c9efdffda7954426449dcf323f8877975a46dc008d80",
+  "directions_s": 33.567482990765306,
+  "distinct_raw_directions": 1152,
+  "families": {
+    "balance": {
+      "all_bad": 12,
+      "all_good": 8,
+      "any_chars_pass": 4,
+      "any_lengths_pass": 4,
+      "correct": 40,
+      "directions": 96,
+      "incorrect": 56,
+      "kept": 4,
+      "mixed": 4,
+      "pairs": 12,
+      "roots": 24
+    },
+    "band": {
+      "all_good": 24,
+      "any_chars_pass": 0,
+      "any_lengths_pass": 0,
+      "correct": 96,
+      "directions": 96,
+      "incorrect": 0,
+      "kept": 0,
+      "pairs": 0,
+      "roots": 24
+    },
+    "both": {
+      "all_good": 24,
+      "any_chars_pass": 0,
+      "any_lengths_pass": 0,
+      "correct": 96,
+      "directions": 96,
+      "incorrect": 0,
+      "kept": 0,
+      "pairs": 0,
+      "roots": 24
+    },
+    "column": {
+      "all_bad": 2,
+      "all_good": 20,
+      "any_chars_pass": 2,
+      "any_lengths_pass": 2,
+      "correct": 83,
+      "directions": 96,
+      "incorrect": 13,
+      "kept": 2,
+      "mixed": 2,
+      "pairs": 5,
+      "roots": 24
+    },
+    "consensus": {
+      "all_good": 24,
+      "any_chars_pass": 0,
+      "any_lengths_pass": 0,
+      "correct": 96,
+      "directions": 96,
+      "first_label": 10,
+      "incorrect": 0,
+      "kept": 0,
+      "pairs": 0,
+      "roots": 24,
+      "second_label": 14
+    },
+    "courier": {
+      "all_bad": 13,
+      "any_chars_pass": 6,
+      "any_lengths_pass": 6,
+      "correct": 22,
+      "directions": 96,
+      "incorrect": 74,
+      "kept": 6,
+      "mixed": 11,
+      "pairs": 19,
+      "roots": 24
+    },
+    "crates": {
+      "all_bad": 16,
+      "all_good": 6,
+      "any_chars_pass": 2,
+      "any_lengths_pass": 2,
+      "correct": 28,
+      "directions": 96,
+      "incorrect": 68,
+      "kept": 2,
+      "mixed": 2,
+      "pairs": 6,
+      "roots": 24
+    },
+    "gallery": {
+      "all_bad": 14,
+      "all_good": 4,
+      "any_chars_pass": 6,
+      "any_lengths_pass": 6,
+      "correct": 28,
+      "directions": 96,
+      "incorrect": 68,
+      "kept": 6,
+      "mixed": 6,
+      "pairs": 20,
+      "roots": 24
+    },
+    "priority": {
+      "all_good": 24,
+      "any_chars_pass": 0,
+      "any_lengths_pass": 0,
+      "correct": 96,
+      "directions": 96,
+      "incorrect": 0,
+      "kept": 0,
+      "pairs": 0,
+      "roots": 24
+    },
+    "schema": {
+      "all_good": 24,
+      "any_chars_pass": 0,
+      "any_lengths_pass": 0,
+      "correct": 96,
+      "directions": 96,
+      "first_label": 12,
+      "incorrect": 0,
+      "kept": 0,
+      "pairs": 0,
+      "roots": 24,
+      "second_label": 12
+    },
+    "studio": {
+      "all_bad": 20,
+      "any_chars_pass": 4,
+      "any_lengths_pass": 4,
+      "correct": 8,
+      "directions": 96,
+      "incorrect": 88,
+      "kept": 4,
+      "mixed": 4,
+      "pairs": 12,
+      "roots": 24
+    },
+    "unless_mutex": {
+      "all_bad": 5,
+      "all_good": 17,
+      "any_chars_pass": 2,
+      "any_lengths_pass": 2,
+      "correct": 71,
+      "directions": 96,
+      "incorrect": 25,
+      "kept": 2,
+      "mixed": 2,
+      "pairs": 7,
+      "roots": 24
+    }
+  },
+  "fit_attempts": 0,
+  "fit_steps": 0,
+  "full_panel_reads": 0,
+  "gate": {
+    "count": true,
+    "logic": true,
+    "number": true,
+    "passed": false,
+    "record": false
+  },
+  "kinds": {
+    "logic": {
+      "all_bad": 5,
+      "all_good": 89,
+      "any_chars_pass": 2,
+      "any_lengths_pass": 2,
+      "correct": 359,
+      "directions": 384,
+      "incorrect": 25,
+      "kept": 2,
+      "mixed": 2,
+      "pairs": 7,
+      "roots": 96
+    },
+    "number": {
+      "all_bad": 77,
+      "all_good": 38,
+      "any_chars_pass": 24,
+      "any_lengths_pass": 24,
+      "correct": 209,
+      "directions": 576,
+      "incorrect": 367,
+      "kept": 24,
+      "mixed": 29,
+      "pairs": 74,
+      "roots": 144
+    },
+    "record": {
+      "all_good": 48,
+      "any_chars_pass": 0,
+      "any_lengths_pass": 0,
+      "correct": 192,
+      "directions": 192,
+      "first_label": 22,
+      "incorrect": 0,
+      "kept": 0,
+      "pairs": 0,
+      "roots": 48,
+      "second_label": 26
+    }
+  },
+  "lease": {
+    "after_s": 122.23980903625488,
+    "allocated_gpu_h": 0.06031993707021077,
+    "allocation_under_1s": false,
+    "armed": "2026-12-28T22:20:13.712+08:00",
+    "downstream": {
+      "job": [
+        3,
+        "train",
+        0
+      ],
+      "master": 1603632,
+      "matched": true,
+      "pair": 2158463,
+      "wave": 2152535
+    },
+    "entry_under_1s": true,
+    "evidence_foreign_free": 10,
+    "exits": [
+      0,
+      0
+    ],
+    "first_selection_cst": "2026-12-28T22:27:18.162+08:00",
+    "full_handoff_check": true,
+    "memory_after": 404.25376892089844,
+    "n_tracked": 25,
+    "no_foreign": true,
+    "no_own_pids_after": true,
+    "outcome": "BLOCKED_NEAR_SUPPLY",
+    "protocol": "5f9c51d8203b4bc18f3476466a617b26833b6731cd8aae72f3b4ede00497b4e9",
+    "ram_at_exit": 405.2976760864258,
+    "release_skew_us": 6.67572021484375,
+    "resumed": "2026-12-28T22:29:13.237+08:00",
+    "returned": "2026-12-28T22:27:10.997+08:00",
+    "seconds_to_selection": 7.164653062820435,
+    "segment": 1,
+    "snapshot_hashes": {
+      "granted.json": "fb411473f1f2fe4b03e4729218cb0eecb2c9f041d73df2586d879683efeb65da",
+      "monitor.jsonl": "16ce81cb5cc151c106b5425313be928de1ec47a057ca2896e5ae973a39e81158",
+      "post-ancestry.json": "03c4163ca1fdadf101b5f5453ee340c67ad447097ad886cddaa149aee65b4a96",
+      "post.json": "1717c2c93211685ccb51020ab6015072d3b7ff34365af5c471ffda40ff682ee4",
+      "post.jsonl": "fd4a2a3896ab4b10b917fcb8223fe793b195a13dd50374b6067e5f0fa1a238eb",
+      "return.json": "ca8ffae48e0e7384137a23cb63727a3fffbed0ffd923aa56ce79f71f76d0820a",
+      "wait.jsonl": "b16b03d73cfacf856037b3b76a987bc6972ee31625f44649f85dbabd22187fc8"
+    },
+    "stages": {
+      "neighbors": {
+        "end_shards": 1798468020.983336,
+        "start_stage": 1798467986.664409
+      }
+    },
+    "timing_exception": true,
+    "trigger": "2026-12-28T22:25:22.421+08:00",
+    "upstream": {
+      "job": [
+        2,
+        "eval",
+        2
+      ],
+      "master": 1603632,
+      "observed": 1798467613.7206407,
+      "pair": 2092470,
+      "pair_argv_sha": "5ead8460b44bdaf25a864a77056dd5ac6efcbe6794bac0ea9bccf4caa57c1b7c",
+      "wave": 1779167,
+      "wave_argv_sha": "14b594059dc1bf4d56244b354d0f1985658c4d18b2234917a49560e592bab993"
+    },
+    "wait_s": 308.70587599556893,
+    "wall_s": 108.5758867263794,
+    "worker": {
+      "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961": {
+        "allocated_s": 0.9950590133666992,
+        "dispatch_s": 0.0038759708404541016,
+        "entry_s": 0.003911495208740234,
+        "generated": {
+          "neighbors": 592
+        },
+        "loaded_cst": "2026-12-28T22:26:26.496+08:00",
+        "model_load_s": 62.872042786329985,
+        "pid": 2137889,
+        "reserve_GiB": 28.0,
+        "reserve_cst": "2026-12-28T22:25:23.417+08:00",
+        "returned_cst": "2026-12-28T22:27:10.270+08:00",
+        "under_one_s": true
+      },
+      "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0": {
+        "allocated_s": 1.021712064743042,
+        "dispatch_s": 0.0038661956787109375,
+        "entry_s": 0.0039060115814208984,
+        "generated": {
+          "neighbors": 560
+        },
+        "loaded_cst": "2026-12-28T22:26:26.522+08:00",
+        "model_load_s": 62.933174724690616,
+        "pid": 2137888,
+        "reserve_GiB": 28.0,
+        "reserve_cst": "2026-12-28T22:25:23.443+08:00",
+        "returned_cst": "2026-12-28T22:27:10.270+08:00",
+        "under_one_s": false
+      }
+    }
+  },
+  "native": {
+    "blind": 0,
+    "extract": 0,
+    "neighbors": 1152,
+    "pair": 0
+  },
+  "panels": {
+    "closed": "NOT_RUN",
+    "multiple_temperature": "NOT_RUN",
+    "public": "NOT_RUN",
+    "short_appendix": "NOT_RUN",
+    "single_temperature": "NOT_RUN",
+    "training_monitor": "NOT_RUN"
+  },
+  "raw_peak_GiB": 28.125,
+  "readback": {
+    "all_rows": true,
+    "available": 26,
+    "batches": 144,
+    "before_balance": {
+      "equal": 26
+    },
+    "bytes": 1086345216,
+    "candidate_counts": {
+      "0": 82,
+      "1": 12,
+      "2": 9,
+      "3": 10,
+      "4": 175
+    },
+    "classes": {
+      "logic": 2,
+      "number": 24
+    },
+    "digest": "313859d301cb6576f01ada839606ce626fe1b9f028c927a2cda71ede75e4e115",
+    "kept": 26,
+    "parsed": 1152,
+    "possible": 81,
+    "requests": 1152,
+    "seal": "1cc65efa8540b41fa09864ec66e15bd6ac5e42ca8920e4e4ad8e025c4cbbd60e",
+    "stage": "neighbors",
+    "tokens": 3572,
+    "valid": false
+  },
+  "receipts": {
+    "checks/gradient.json": "da3fdac979b0b60d074b1c888f2baeff993f093ce864656c9e21bbcfd398fcd9",
+    "checks/scheduler.json": "293498b13742084c23670fa6aa81420f86a7c38cfbcfbb561fb995d496187457",
+    "private/near-kept.json": "07f4f41c7a328362d9d7334ee5b89dfc9b9f7c19b16222e80edda80374b69ffa",
+    "run/independent-near.json": "ce502bf6b5bd3bddbfd6d28c271b8004b25a71cb520fd3988bb3114357db57b1",
+    "run/seals/neighbors.json": "1cc65efa8540b41fa09864ec66e15bd6ac5e42ca8920e4e4ad8e025c4cbbd60e",
+    "run/segments/01/devices/post-ancestry.json": "03c4163ca1fdadf101b5f5453ee340c67ad447097ad886cddaa149aee65b4a96",
+    "run/segments/01/lease-final.json": "cf17beb24710a819b23c554751a63421a6121cdb8e8e0cf5e918fede0903353c",
+    "run/supply-audit.json": "90fba7f3df428cf76b79fc9b3ffe4dbab825093e7281a4e904b1d389035bab71",
+    "run/supply.json": "028f46e336f18acce17596f3442c501e66e06a54739c105fdc06e2f358849d63"
+  },
+  "reference_fp32": false,
+  "resource": {
+    "D2": 0.44464690989918176,
+    "Fit_part1": 0.06031993707021077,
+    "total_gpu_h": 0.5049668469693925
+  },
+  "sample_seconds": 34.31892704963684,
+  "sampler": "preassigned T1 K4 cap24 full vocab",
+  "scope": "First Fit cache lease; no eligibility waiver or restart",
+  "source": "Qwen/Qwen2.5-14B-Instruct BF16 base",
+  "spec_sha": "964f6018f16e70e181d21595b8b97910f6852cba7829bbd30a895e76c6b5e314",
+  "status": "BLOCKED_NEAR_SUPPLY",
+  "teacher_claim_tapes": 1152,
+  "teacher_verdict_tapes": 1152,
+  "totals": {
+    "all_bad": 82,
+    "all_good": 175,
+    "any_chars_pass": 26,
+    "any_lengths_pass": 26,
+    "correct": 760,
+    "directions": 1152,
+    "incorrect": 392,
+    "kept": 26,
+    "mixed": 31,
+    "pairs": 81,
+    "roots": 288
+  }
+}

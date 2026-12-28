@@ -1,0 +1,101 @@
+{
+  "after_s": 122.23980903625488,
+  "allocated_gpu_h": 0.06031993707021077,
+  "allocation_under_1s": false,
+  "armed": "2026-12-28T22:20:13.712+08:00",
+  "downstream": {
+    "job": [
+      3,
+      "train",
+      0
+    ],
+    "master": 1603632,
+    "matched": true,
+    "pair": 2158463,
+    "wave": 2152535
+  },
+  "entry_under_1s": true,
+  "evidence_foreign_free": 10,
+  "exits": [
+    0,
+    0
+  ],
+  "first_selection_cst": "2026-12-28T22:27:18.162+08:00",
+  "full_handoff_check": true,
+  "memory_after": 404.25376892089844,
+  "n_tracked": 25,
+  "no_foreign": true,
+  "no_own_pids_after": true,
+  "outcome": "BLOCKED_NEAR_SUPPLY",
+  "protocol": "5f9c51d8203b4bc18f3476466a617b26833b6731cd8aae72f3b4ede00497b4e9",
+  "ram_at_exit": 405.2976760864258,
+  "release_skew_us": 6.67572021484375,
+  "resumed": "2026-12-28T22:29:13.237+08:00",
+  "returned": "2026-12-28T22:27:10.997+08:00",
+  "seconds_to_selection": 7.164653062820435,
+  "segment": 1,
+  "snapshot_hashes": {
+    "granted.json": "fb411473f1f2fe4b03e4729218cb0eecb2c9f041d73df2586d879683efeb65da",
+    "monitor.jsonl": "16ce81cb5cc151c106b5425313be928de1ec47a057ca2896e5ae973a39e81158",
+    "post-ancestry.json": "03c4163ca1fdadf101b5f5453ee340c67ad447097ad886cddaa149aee65b4a96",
+    "post.json": "1717c2c93211685ccb51020ab6015072d3b7ff34365af5c471ffda40ff682ee4",
+    "post.jsonl": "fd4a2a3896ab4b10b917fcb8223fe793b195a13dd50374b6067e5f0fa1a238eb",
+    "return.json": "ca8ffae48e0e7384137a23cb63727a3fffbed0ffd923aa56ce79f71f76d0820a",
+    "wait.jsonl": "b16b03d73cfacf856037b3b76a987bc6972ee31625f44649f85dbabd22187fc8"
+  },
+  "stages": {
+    "neighbors": {
+      "end_shards": 1798468020.983336,
+      "start_stage": 1798467986.664409
+    }
+  },
+  "timing_exception": true,
+  "trigger": "2026-12-28T22:25:22.421+08:00",
+  "upstream": {
+    "job": [
+      2,
+      "eval",
+      2
+    ],
+    "master": 1603632,
+    "observed": 1798467613.7206407,
+    "pair": 2092470,
+    "pair_argv_sha": "5ead8460b44bdaf25a864a77056dd5ac6efcbe6794bac0ea9bccf4caa57c1b7c",
+    "wave": 1779167,
+    "wave_argv_sha": "14b594059dc1bf4d56244b354d0f1985658c4d18b2234917a49560e592bab993"
+  },
+  "wait_s": 308.70587599556893,
+  "wall_s": 108.5758867263794,
+  "worker": {
+    "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961": {
+      "allocated_s": 0.9950590133666992,
+      "dispatch_s": 0.0038759708404541016,
+      "entry_s": 0.003911495208740234,
+      "generated": {
+        "neighbors": 592
+      },
+      "loaded_cst": "2026-12-28T22:26:26.496+08:00",
+      "model_load_s": 62.872042786329985,
+      "pid": 2137889,
+      "reserve_GiB": 28.0,
+      "reserve_cst": "2026-12-28T22:25:23.417+08:00",
+      "returned_cst": "2026-12-28T22:27:10.270+08:00",
+      "under_one_s": true
+    },
+    "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0": {
+      "allocated_s": 1.021712064743042,
+      "dispatch_s": 0.0038661956787109375,
+      "entry_s": 0.0039060115814208984,
+      "generated": {
+        "neighbors": 560
+      },
+      "loaded_cst": "2026-12-28T22:26:26.522+08:00",
+      "model_load_s": 62.933174724690616,
+      "pid": 2137888,
+      "reserve_GiB": 28.0,
+      "reserve_cst": "2026-12-28T22:25:23.443+08:00",
+      "returned_cst": "2026-12-28T22:27:10.270+08:00",
+      "under_one_s": false
+    }
+  }
+}

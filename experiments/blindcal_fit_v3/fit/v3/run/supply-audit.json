@@ -1,0 +1,249 @@
+{
+  "all": {
+    "all_bad": 82,
+    "all_good": 175,
+    "any_chars_pass": 26,
+    "any_lengths_pass": 26,
+    "correct": 760,
+    "directions": 1152,
+    "incorrect": 392,
+    "kept": 26,
+    "mixed": 31,
+    "pairs": 81,
+    "roots": 288
+  },
+  "by_family_unchanged": true,
+  "counts": {
+    "balance": {
+      "all_bad": 12,
+      "all_good": 8,
+      "any_chars_pass": 4,
+      "any_lengths_pass": 4,
+      "correct": 40,
+      "directions": 96,
+      "incorrect": 56,
+      "kept": 4,
+      "mixed": 4,
+      "pairs": 12,
+      "roots": 24
+    },
+    "band": {
+      "all_good": 24,
+      "any_chars_pass": 0,
+      "any_lengths_pass": 0,
+      "correct": 96,
+      "directions": 96,
+      "incorrect": 0,
+      "kept": 0,
+      "pairs": 0,
+      "roots": 24
+    },
+    "both": {
+      "all_good": 24,
+      "any_chars_pass": 0,
+      "any_lengths_pass": 0,
+      "correct": 96,
+      "directions": 96,
+      "incorrect": 0,
+      "kept": 0,
+      "pairs": 0,
+      "roots": 24
+    },
+    "column": {
+      "all_bad": 2,
+      "all_good": 20,
+      "any_chars_pass": 2,
+      "any_lengths_pass": 2,
+      "correct": 83,
+      "directions": 96,
+      "incorrect": 13,
+      "kept": 2,
+      "mixed": 2,
+      "pairs": 5,
+      "roots": 24
+    },
+    "consensus": {
+      "all_good": 24,
+      "any_chars_pass": 0,
+      "any_lengths_pass": 0,
+      "correct": 96,
+      "directions": 96,
+      "first_label": 10,
+      "incorrect": 0,
+      "kept": 0,
+      "pairs": 0,
+      "roots": 24,
+      "second_label": 14
+    },
+    "courier": {
+      "all_bad": 13,
+      "any_chars_pass": 6,
+      "any_lengths_pass": 6,
+      "correct": 22,
+      "directions": 96,
+      "incorrect": 74,
+      "kept": 6,
+      "mixed": 11,
+      "pairs": 19,
+      "roots": 24
+    },
+    "crates": {
+      "all_bad": 16,
+      "all_good": 6,
+      "any_chars_pass": 2,
+      "any_lengths_pass": 2,
+      "correct": 28,
+      "directions": 96,
+      "incorrect": 68,
+      "kept": 2,
+      "mixed": 2,
+      "pairs": 6,
+      "roots": 24
+    },
+    "gallery": {
+      "all_bad": 14,
+      "all_good": 4,
+      "any_chars_pass": 6,
+      "any_lengths_pass": 6,
+      "correct": 28,
+      "directions": 96,
+      "incorrect": 68,
+      "kept": 6,
+      "mixed": 6,
+      "pairs": 20,
+      "roots": 24
+    },
+    "priority": {
+      "all_good": 24,
+      "any_chars_pass": 0,
+      "any_lengths_pass": 0,
+      "correct": 96,
+      "directions": 96,
+      "incorrect": 0,
+      "kept": 0,
+      "pairs": 0,
+      "roots": 24
+    },
+    "schema": {
+      "all_good": 24,
+      "any_chars_pass": 0,
+      "any_lengths_pass": 0,
+      "correct": 96,
+      "directions": 96,
+      "first_label": 12,
+      "incorrect": 0,
+      "kept": 0,
+      "pairs": 0,
+      "roots": 24,
+      "second_label": 12
+    },
+    "studio": {
+      "all_bad": 20,
+      "any_chars_pass": 4,
+      "any_lengths_pass": 4,
+      "correct": 8,
+      "directions": 96,
+      "incorrect": 88,
+      "kept": 4,
+      "mixed": 4,
+      "pairs": 12,
+      "roots": 24
+    },
+    "unless_mutex": {
+      "all_bad": 5,
+      "all_good": 17,
+      "any_chars_pass": 2,
+      "any_lengths_pass": 2,
+      "correct": 71,
+      "directions": 96,
+      "incorrect": 25,
+      "kept": 2,
+      "mixed": 2,
+      "pairs": 7,
+      "roots": 24
+    }
+  },
+  "kinds": {
+    "logic": {
+      "all_bad": 5,
+      "all_good": 89,
+      "any_chars_pass": 2,
+      "any_lengths_pass": 2,
+      "correct": 359,
+      "directions": 384,
+      "incorrect": 25,
+      "kept": 2,
+      "mixed": 2,
+      "pairs": 7,
+      "roots": 96
+    },
+    "number": {
+      "all_bad": 77,
+      "all_good": 38,
+      "any_chars_pass": 24,
+      "any_lengths_pass": 24,
+      "correct": 209,
+      "directions": 576,
+      "incorrect": 367,
+      "kept": 24,
+      "mixed": 29,
+      "pairs": 74,
+      "roots": 144
+    },
+    "record": {
+      "all_good": 48,
+      "any_chars_pass": 0,
+      "any_lengths_pass": 0,
+      "correct": 192,
+      "directions": 192,
+      "first_label": 22,
+      "incorrect": 0,
+      "kept": 0,
+      "pairs": 0,
+      "roots": 48,
+      "second_label": 26
+    }
+  },
+  "losses": [
+    {
+      "char_pass": 0,
+      "family": "courier",
+      "source_sha": "1773324576221cd9961c24854d910be288774eacd5c5ee8b6e950e0946d9edce",
+      "token_and_char_pass": 0
+    },
+    {
+      "char_pass": 0,
+      "family": "courier",
+      "source_sha": "c3545cff01bd16a420a9ec04d66b2f5cfd2401e0c5233378c35604f7b29cc849",
+      "token_and_char_pass": 0
+    },
+    {
+      "char_pass": 0,
+      "family": "courier",
+      "source_sha": "0c3f967999ac00d03b65df0f83a5f832cbe5e09b2bbbe7d7fe7fb7e7b8ae1017",
+      "token_and_char_pass": 0
+    },
+    {
+      "char_pass": 0,
+      "family": "courier",
+      "source_sha": "49613a97135dd50797637543c07911c5c0d832a2f835a1e882166f69418007ed",
+      "token_and_char_pass": 0
+    },
+    {
+      "char_pass": 0,
+      "family": "courier",
+      "source_sha": "a32ecea867cb934cf49ec6d620b63a85b6193bd110df31246b97985d548a132c",
+      "token_and_char_pass": 0
+    }
+  ],
+  "original_hash": "293d572ea5c796a89b6148a2228c13b49c3ad179a907b3478dce88dfbd1e1d87",
+  "per_root_digest": "aad2000c2030fb80fd3e5001684da18ac9f9e2e33e3aab0b190873b0a3439d56",
+  "program_base": {
+    "logic": 192,
+    "number": 288,
+    "record": 96
+  },
+  "record_gold_check": "Independent key set and equality-of-states evaluation, blinded from model votes. All 48 gold labels verified.",
+  "script": "cf938caeaf352104bb0fd744f1b6ea5b790e00821867d359c22154d3847d581d",
+  "v3_hash": "1fe1c7437679a9c7017e889ae3b856bb051b28788579b76e125c28a1a2db5199"
+}
