@@ -20,5 +20,5 @@ git checkout exp/future-tzd  # tzd
 git checkout exp/past-lcc    # lcc
 ```
 
-- **权重获取**：`weights_archive/` 内已直接提供两套 `< 100 MB` 的 `14B` 判官终态 LoRA；如需使用 `8B` 重建链各阶段全参权重（`M0 / Mf0 / M1 / Mf1 / M2`）或 `14B` 基座权重，请查阅 [`weights_archive/WEIGHTS_MANIFEST.md`](weights_archive/WEIGHTS_MANIFEST.md) 中的集群路径，跨机器获取直接联系 `tjy`。
+- **权重与 `459` 题评测包获取**：`weights_archive/` 内已直接提供两套 `< 100 MB` 的 `14B` 判官终态 LoRA；`Llama-3.1-8B` 的 **`M1`、`Mf1` 全参权重**以及 **`459` 道新题评测集与 `5,884` 张隔离盲审票**已打包上传至本仓库 GitHub Releases，直接运行 `python3 scripts/download_future_resources.py --out ./future_resources --auto-download-base modelscope`（仅下载评测数据加 `--only-data`）即可一键下载并完成 SHA-256 逐文件校验；如需其他历史阶段权重，请查阅 [`weights_archive/WEIGHTS_MANIFEST.md`](weights_archive/WEIGHTS_MANIFEST.md) 并联系 `tjy`。
 - **提交注意**：请勿将超过 `50 MB` 的新建大权重、大体积中间缓存（`.safetensors` / `.pt` / 大型 `.jsonl`）或受保护盲测原始题目直接 `git add` 进分支；日常提交实验脚本、配置、复算代码与实验结果报告，通过提交记录与 Pull Request 同步进展。
