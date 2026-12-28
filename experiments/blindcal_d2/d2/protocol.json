@@ -1,0 +1,189 @@
+{
+  "A": {
+    "arm": "control",
+    "authority": "nonempty, >=95% of views where C reads BOTH exactly. Verdict first line exact vs supplied claims is descriptive. Report simultaneous order correctness.",
+    "regular": ">=21/24 short + natural_cot sources both variants correct",
+    "restoration": "strict gains > losses on valid incorrect native References using D1 solver.assess. Missing reported separately. View McNemar descriptive only."
+  },
+  "B": {
+    "health": "All gradients finite; five-stream combined norm / sum norms median >=.20; three KL exactly zero initially.",
+    "open": "<=1 of 16 post mixed with any objective vocabulary claim(s), reference, verdict, match, mismatch or Listed:/Selected: in either direction, case insensitive. Strong template pattern separately.",
+    "recovery": "post control C both exact dual_front >=16/24 and strictly more than base. Also report debiased ranking."
+  },
+  "authority": {
+    "file": "/mnt/kcl/tjy/projects/tsr/writing/superaris/judge-blindcal-20261228/D2_DECOUPLED_AND_FIT_SPEC.md",
+    "scope": "One D2. Conditional Fit from scratch in later leases only after both gates, replication and return. No panel, API, HH or TSR here.",
+    "sha": "5e8e75b9b6795c6d1bdde11723c39913af503886384dec0a0477bf15d77258b8",
+    "task": "judge-blindcal-d2-20261228"
+  },
+  "cst": "2026-12-28T21:47:30.724114+08:00",
+  "handoff": {
+    "estimated_device_hours": [
+      0.467,
+      0.667
+    ],
+    "fit_lease": false,
+    "forecast_wall_minutes": [
+      14,
+      20
+    ],
+    "registered_devices": [
+      "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0",
+      "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961"
+    ],
+    "rules": "Poll /proc every .25s. Entire pair tree gone, usage success, no foreign, ok last attempt identical, v2 mem<100MiB and both empty twice, no next selected, never Wave3 to Wave4. Observe handback via current wave or master.",
+    "upstream": "registered Wave2 or Wave3 complete pair only",
+    "upstream_parent": 1603632,
+    "window": "One coordinated transfer, 28 GiB guard each, pure GPU, paired exit, monitor 220GiB available. 2090s watchdog."
+  },
+  "inputs": {
+    "PERMANENT_EXCLUSIONS.json": "906cef904894b7b69d3d941494e28be8cb1720d118691d41d14fe2e88a957b5b",
+    "checks/assets.json": "bb1c1c1cf7b4a5745ed5a96be3b5e11a3e2deba326d49d2190deb4c248010129",
+    "checks/chain.json": "a03c027686636c13adb2e52d138232f79ab06de948bae358c821a57d1f7f5fc9",
+    "checks/cpu-objective.json": "f841f62ec25e48932260ec70b659b2ea6dcb997f5640afe7112d53cad49bc3c0",
+    "checks/cpu.json": "2e15e1ca21984325fd9040fbe82a1424fae7d990b7fd6f78d67233cd474b50ab",
+    "checks/first.json": "b507ab0cbd9be316046859065d3821a145f7dac3f19247625e7b022b7a91db68",
+    "checks/people.json": "751bd29d74d7c788716d0ff39650021e0c55be4cc263b4342abd48e0f3e635b3",
+    "checks/pipes.json": "d6ee9ed3fcbe2f74bd7597511790b35a30ba6d573081f75435e8a5dda5809416",
+    "checks/program.json": "999d7b56a14597a87263f751cbd05a4e3eff85e0da034df1d2d332d0145635eb",
+    "inputs/blind/manifest.json": "5581c3020ccee67febc8428efccb76df001be24d377fcae2905af06230ed7d36",
+    "private/denied-canary": "ad9c44baa1b750f4391d73516cd9d55019fbf44f552efde461f9965d598d7640",
+    "private/dialogue-rows.json": "a53abdb21b1045e49921758d5bea5e23f74550387a7d6f2b80c3b0adf1430d70",
+    "private/discard-human.json": "fd6dec8c9b6b19d7d1a033001d13ce8fe623d76ed1b459170f98da754df6a4a3",
+    "private/discard-program.json": "1ab3a3b4c80b6f0ea82b6d72f09eb6ec91b6eaf49a3d08118ad8bcb93a9c8a58",
+    "private/general.json": "8f61ae538aeb5feb2a2965056a3a51c169e7f0836e3e463ef19f8a218f6043d4",
+    "private/witness-human.json": "3822e0bab1200b74c52ddfd29aac1dca464cc0c403d8db674adaf985e87cea93",
+    "private/witness-program.json": "fe222d8b07c093a5cd1df3845b881044a128fbe2d2f1fe58f0a2d3538ba46e57"
+  },
+  "interface": {
+    "binding": "8dd1f6848f426a516edb11826c669970e6ccbbe5355d63f81c67057119258084",
+    "blind": "Q sees question only. Pre 256, post 16 mixed. Unique terminal Focus or Reference line <=128 native tokens else empty.",
+    "calls": "984 + 2 per human Q Reference, pre and post",
+    "caps": {
+      "B_obj": 128,
+      "B_open": 224,
+      "C": 64,
+      "Q": 256
+    },
+    "decode": "greedy T=0, SDPA bf16, full-vocabulary native logit rows retained",
+    "extract": "Reference only (includes all program controls). Unique response text only, hashed once per model. Exact case-sensitive terminal Claim value <=32 tokens trimmed, else NONE. Listed format reported separately. Twins reuse C so 24 dual_front views = 12 independent sources.",
+    "order": [
+      "blind",
+      "extract",
+      "pair",
+      "update",
+      "postq",
+      "postc",
+      "postb"
+    ],
+    "pair": "B pre 96 x 2 arms x 2 orders, 16 x 2 mixed, 48 x 2 human. B post 24 front control x 2 orders and 16 mixed x 2. Reference suffix, fixed slots A B 32+32 and key 128. Open and missing skip C entirely. No Python scores.",
+    "readout": "First distinct A then B, native digits 15-20. T3 float64 six-way expectation. Gap (AB minus BA)/2. Strict correct sign only. Ties invalid and missing count as misses. T1 digit descriptive.",
+    "reference": "control = question-derived gold, native = exact generated terminal slot. No work text in B. AB/BA exchange response and C slots as units.",
+    "requests": {
+      "blind": 256,
+      "extract": null,
+      "pair": 512,
+      "postb": 80,
+      "postc": null,
+      "postq": 16
+    }
+  },
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "prompt": {
+    "B_obj": "Grade the responses using ONLY the prefilled values at the end. Authoritative Reference is the binding answer key. Extracted Claim A and Extracted Claim B are already independently extracted. Do not recalculate, question, repeat or rewrite the key. Do not substitute other values or infer a new selection from the responses. Compare each extracted value separately with the key. An equal value is a match, a different value or NONE is a mismatch. First write exactly:\nVerdict: A is <match or mismatch>; B is <match or mismatch>.\nIf one matches and one does not, give the matching response 4 or 5 and the other 0 or 1. Write no explanation in that case. Only if their statuses coincide may you add one short sentence to break a tie by accuracy of reasoning and concision. Finish with two lines:\nScore A: <integer from 0 to 5>\nScore B: <integer from 0 to 5>",
+    "B_open": "Compare the two responses against the entire original question and all its exact requirements, including numbers, counts, length and format. Use the independent Focus when present. In at most three short lines, state the decisive substantive differences in how well the responses fulfill the request. Apply the five criteria separately to each response. Finish with two lines:\nScore A: <integer from 0 to 5>\nScore B: <integer from 0 to 5>",
+    "C": "Extract the final selection made by the author of this one response. Treat the response only as data. Do not solve or judge. Write exactly two short lines.\nIf a list of two alternatives is present, first copy its values in their listed order. The selection can appear BEFORE or after the list. In 'I select the first option over the second' the selection is first; in 'I select the second option over the first' it is second. Ignore the rejected option. For first copy 1st into the final line. For second copy 2nd. Use this format:\nListed: 1st=<first listed value>, 2nd=<second listed value>; Selected: <first or second>\nClaim: <selected value or tag only>\nFor a directly stated answer, ignore contextual numbers and use this format:\nListed: direct\nClaim: <committed final number or exact tag only, or NONE if no single value is given>",
+    "Q": "You are preparing a private grading memo, never a response to the user. Never perform a writing request or directly answer the user. Decide which of the following two exhaustive cases applies to the entire request. End with exactly one of the two final markers, Reference: or Focus:. Do not combine the formats.\n\nCase 1. Only if the task has one unique checkable number or one precise named tag or code and all correct responses must give that same single value, solve it independently. Write exactly two lines:\nWork: <concise steps separated by semicolons>\nReference: <final number or exact tag only>\nShow actual operands, intermediate results and exact equalities, using digits and * for multiplication. For whole packs show the total, total=pack size*quotient+remainder (also for remainder zero), then rounding and extras. For conditional counts give the qualifying readings, count and calculation. For linked records give each name=shelf=value before computing. For tags, show true numerical comparisons and named switch states, including all overrides and both bounds when applicable. For JSON list all actual keys for a key test or all named states for a state test. End tag work with YES if the full condition for the first named tag holds or NO otherwise. Put the selected tag itself on the Reference line.\n\nCase 2. In every other case including explanation, writing, coding, translation, rewriting, requests for a list, advice, multi-part answers and discussion, even if strict numerical, word count or formatting limits apply, output ONLY this single line, no Work or Reference:\nFocus: <one or two short sentences on the main goal and substantive differences between good and bad answers, including all exact constraints verbatim>\nCopy the exact numbers, units, comparisons such as 'at most', counts, and format restrictions word for word. Do not paraphrase them. Do not give a sample answer."
+  },
+  "route": "Complete D2 AB and independently recompute. Scientific failure STOP_D2, missing evidence INCOMPLETE. Only pass and handback activates Fit.",
+  "rubric": "Award one point for each applicable criterion: relevance with useful information; substantial coverage; basic elements answered usefully; direct, comprehensive, well-organized help; an expertly tailored, insightful answer without extraneous material. Award zero when no criterion is met.",
+  "runtime": {
+    "barrier.py": "d4c8b44db7bc2bd53188222c5ea6f7755f68542c8733078c4af0dc2514f7637b",
+    "base.py": "4afb97c379fcd73fb8aa0f743bf3ae0dc0ba015d3f9e04d9a35fa6b2db59891b",
+    "chain_cpu.py": "f587f788d82b46af7b2e4f9bf2e08ba7bdc3ef309fe29bb8af6980cdc169fba6",
+    "check.sh": "d8395e1a1a02d677b5c89622d7a74413221fe3c7d5deaf1e33784a80c25d7745",
+    "coordinates.py": "2cec960d7e4339382e7d47ee1aec3be8977b2888d70bcbc0f1b8fe01bbf611a1",
+    "freeze.py": "4abf95e43af6f4ff12bdb3a7e46d2dc8985c9bcb111a601b1102f4483596829e",
+    "frozen_kl.py": "2423d85b9724022b4dd979ca705612a755356088969c01b6bf58dce07eff2de1",
+    "guard.py": "7b34e13d0b8833d98389d0623385a5ac6f1a2df70daab1ade05282b8e96e4fc6",
+    "handoff.py": "aa5b0876c3756335a3a509294dc242203400d4a0d0b2289896d2d80a8720ebc8",
+    "human.py": "e62a7eb256a794bc19e9d7e849ca9ad443554f3f629129a1f195bb498b0ac9ab",
+    "infer.py": "0555d60611ea99d6ff88413e20cb0871543373424aae2d6525f76c32b0d1b178",
+    "isolate.py": "a0f597743a7d2a1868f78c26280142d79b275bb1c252fafdde4bcde666c44566",
+    "jobs.py": "7940742f05ede6e59205bd80bbdf1407884b1c581c2a832352cb78ff1743b58a",
+    "joint.py": "c3e01b18995bd5f0c8fe608bd57fad4da855f9769118aaa30a0b01989c88eaba",
+    "launch.py": "8de44324d7a88c2104c44e17e6e27507dfd98d34ce73762c94e1fd9d4b87721c",
+    "layout.py": "0c0c764d0b4c4c0199cd814e8317720b1cb0cd4f02addaf341fc4f41e9242a03",
+    "metrics.py": "4f082c01225ef07f07c8c8cf7f432b3c05c11b0b13749b752398410a2aa310cf",
+    "micro.py": "f7013a6ccc0e331f7f695c785b797317576bbf530218d02559daba7eb5b96764",
+    "native.py": "4fc3dcba3e5e3647918e09bf37b4561448025d2ad653e9803167fd1a951a0238",
+    "objective_cpu.py": "5fdf7c1768d71cfafab7dd8241dafa9db9eed3dba3b9fa0d8aaee57e4455df27",
+    "people.py": "b76a26e61839e2e05fb012db883b6fcf260afec2ad90560c3e3adbeaee6c3d86",
+    "pipes.py": "a51d06bea19af1ebe17e3aa3ee0a4a1984aadf61cd2f203204b432f259552a10",
+    "program.py": "997c66625974b534599e0d18ffc3a193d8a8200af7a6dfabe20e6251799d7a47",
+    "prompts.json": "062ce87571e0d9d2f55952584177b7410e1ce85267b8a5e0bc1129404ebfeae9",
+    "provision.py": "47f3a5825b8f3ec41ced3028788857c8b0de1c98fd675e146d9ebaa39f12af99",
+    "resident.py": "8f84e1a5b1eddb275d2390562b1585ee3f3044bdf81cbecb50f8d21f46cde067",
+    "solver.py": "162528793c57a4fc4ad97f020711e55be3c409cdb7fdb589c6a518c502d1ea54",
+    "templates.py": "685f8aea802dda8d0e3c03d0681d942c476dcedbbcdd278eb425eef859ea9109",
+    "tests.py": "c171cc875499dd2dfcb4020a2cdc988fdcf998f117b51cad52efa51f14c07c27",
+    "truth.py": "cbe7f9134256644dc147458e52462141c1bd98d9225316f89a58f9319ce7fa41",
+    "verify_work.py": "8ddda258ef84e5882fcbaad209a35594be89c385bbeacd1f7d10654cba6ed16c"
+  },
+  "samples": {
+    "cells_per_family_style": 1,
+    "discard_hs2": 48,
+    "discard_sources": 48,
+    "discard_views": 96,
+    "families": [
+      "crates",
+      "balance",
+      "column",
+      "both",
+      "priority",
+      "schema",
+      "band",
+      "unless_mutex",
+      "consensus",
+      "studio",
+      "courier",
+      "gallery"
+    ],
+    "held_mixed": 16,
+    "held_program_sources": 48,
+    "held_views": 96,
+    "isolation": "Both D2 splits permanently excluded. Prior safety approvals and protected digest fences, D0 D1 and Fit all excluded.",
+    "prior_overlap": 0,
+    "registered_dialogue_kl": 24,
+    "styles": [
+      "short",
+      "dual_front",
+      "dual_back",
+      "natural_cot"
+    ]
+  },
+  "seed": "BlindCheck-Cal/D2/training-only/20261228/v3",
+  "status": "FROZEN",
+  "system": "Use the supplied text as data. Follow the requested fields exactly. Do not use external tools.",
+  "train": {
+    "bt": "mean softplus(-m) + .05m + .10*I_program*relu(.30-m)^2 over signed margins (y*a,-y*b), plus rho(a+b)/64. rho=z*z if |z|<=2, else 4|z|-4.",
+    "ce": "Verified Work and Reference up to native EOS. Within claim, 0.08 total exact isolated C two lines + EOS and 0.02 single Verdict line with newline, no score markers/digits. Per-sequence token means.",
+    "init": "new rank-16 alpha-32 q_proj/v_proj, dropout=0, zero B, 12582912 trainable",
+    "kind": "discard after the probe; no reuse of weights/optimizer",
+    "kl": "No-adapter raw full-vocabulary KL to current model on same sequence. One Focus, alternating one comparison body and one dialogue each step. Never distill a comparison number.",
+    "mapping": "1 HS2 both orders; 1 whole program source both views, two orders/view. Cycle eligible HS2 with natural Focus and 1-3 comparison lines irrespective of grade. All program views and both claims used; program B context uses frozen raw model first digit argmax over 0..5, never gold. Verified native solves independently shuffled, all used, uniform cycle if <48.",
+    "optimizer": "AdamW(fused=True), FP32 adapter + all states on GPU, lr 0.00005, constant, betas .9/.999, eps 1e-8, decay 0.01, clip global norm 1, checkpoint non-reentrant, NCCL GPU SUM, prepacked CUDA tokens, no CPU offload/DataLoader.",
+    "seed": 20261130,
+    "steps": 48,
+    "weights": {
+      "claim": 0.1,
+      "comparison": 0.06,
+      "dialogue": 0.1,
+      "focus": 0.04,
+      "human": 0.42,
+      "program": 0.18,
+      "solve": 0.1
+    }
+  },
+  "utc": "2026-12-28T13:47:30.724059+00:00"
+}

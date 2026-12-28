@@ -1,0 +1,21 @@
+{
+  "checks": [
+    "full_argmax",
+    "bad_sha",
+    "bad_argmax",
+    "BF16",
+    "F32",
+    "arithmetic",
+    "gates"
+  ],
+  "code": {
+    "fixture.py": "99c49740c297e6ab53448935ae92953dcf67634c1c9b428f75072f9d4df006e4",
+    "raw_replay.py": "b92864dd7313de3eec35cc0a310ce9594584fae1a201a96f4eacaf1d43180d55",
+    "verify.py": "142fde8b5388adc126cdaddd8ee774b4c1d4736987f40665bf455c267dd0eda6"
+  },
+  "joint_routes": 4,
+  "parsers": 24,
+  "protocol": "de216fcd77fb28067805c9efdffda7954426449dcf323f8877975a46dc008d80",
+  "real_inference": false,
+  "synthetic_only": true
+}

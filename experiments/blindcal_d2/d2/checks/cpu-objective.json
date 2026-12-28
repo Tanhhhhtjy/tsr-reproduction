@@ -1,0 +1,27 @@
+{
+  "cuda": false,
+  "finite_difference_max": 6.130351781763466e-11,
+  "fit": 0,
+  "four_term_grad": [
+    0.009223844856023788,
+    0.010186265222728252,
+    0.13871273398399353,
+    0.11374092102050781
+  ],
+  "gradient_max_diff": 3.725290298461914e-09,
+  "initial": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "interop_threads": 1,
+  "kind": "tiny synthetic adjoint only",
+  "optimizer_steps": 0,
+  "partial_derivatives": 384,
+  "perturbed": [
+    7.550247903794849e-06,
+    1.2733992249061775e-05,
+    7.550247903794849e-06
+  ],
+  "torch_threads": 1
+}

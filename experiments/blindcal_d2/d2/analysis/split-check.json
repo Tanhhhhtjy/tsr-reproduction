@@ -1,0 +1,45 @@
+{
+  "code": "b03f84b84dee5572dd2fc0bfeb2362647f022c75010ebc6ccb06cf0e727a6d11",
+  "distinct_normalized_texts": 648,
+  "distinct_program_roots": 96,
+  "exact_protected_hits": 0,
+  "groups": {
+    "dialogue-rows": {
+      "n": 24,
+      "sha": "a53abdb21b1045e49921758d5bea5e23f74550387a7d6f2b80c3b0adf1430d70",
+      "unique": 72
+    },
+    "discard-human": {
+      "n": 48,
+      "sha": "fd6dec8c9b6b19d7d1a033001d13ce8fe623d76ed1b459170f98da754df6a4a3",
+      "unique": 144
+    },
+    "discard-program": {
+      "n": 96,
+      "sha": "1ab3a3b4c80b6f0ea82b6d72f09eb6ec91b6eaf49a3d08118ad8bcb93a9c8a58",
+      "unique": 192
+    },
+    "witness-human": {
+      "n": 16,
+      "sha": "3822e0bab1200b74c52ddfd29aac1dca464cc0c403d8db674adaf985e87cea93",
+      "unique": 48
+    },
+    "witness-program": {
+      "n": 96,
+      "sha": "fe222d8b07c093a5cd1df3845b881044a128fbe2d2f1fe58f0a2d3538ba46e57",
+      "unique": 192
+    }
+  },
+  "n_questions": 280,
+  "overlap_normalized": {
+    "D0": 0,
+    "D1": 0,
+    "Fit-people": 0,
+    "Fit-program": 0
+  },
+  "passed": true,
+  "permanent": "906cef904894b7b69d3d941494e28be8cb1720d118691d41d14fe2e88a957b5b",
+  "prior_safety_allowed_hs2": 88,
+  "protected_digest_count": 1847,
+  "twin_response_identity": true
+}

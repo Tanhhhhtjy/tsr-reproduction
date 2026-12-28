@@ -1,0 +1,9 @@
+{
+  "claims": 96,
+  "human": 48,
+  "n_steps": 48,
+  "objectives": 96,
+  "solves": 96,
+  "synthetic": true,
+  "verdict": 192
+}

@@ -1,0 +1,224 @@
+{
+  "c_extraction_per_unique": {
+    "extract/dual_back": {
+      "binding_format": 24,
+      "correct_first": 12,
+      "correct_second": 11,
+      "exact": 23,
+      "expected_first": 12,
+      "expected_second": 12,
+      "other_value": 1,
+      "slot_0_exact": 11,
+      "slot_0_other_value": 1,
+      "slot_1_exact": 12,
+      "two_line": 0,
+      "unique": 24
+    },
+    "extract/dual_front": {
+      "binding_format": 24,
+      "correct_first": 12,
+      "correct_second": 11,
+      "exact": 23,
+      "expected_first": 12,
+      "expected_second": 12,
+      "other_value": 1,
+      "slot_0_exact": 11,
+      "slot_0_other_value": 1,
+      "slot_1_exact": 12,
+      "two_line": 0,
+      "unique": 24
+    },
+    "extract/natural_cot": {
+      "exact": 22,
+      "missing": 2,
+      "slot_0_exact": 11,
+      "slot_0_missing": 1,
+      "slot_1_exact": 11,
+      "slot_1_missing": 1,
+      "two_line": 24,
+      "unique": 24
+    },
+    "extract/short": {
+      "exact": 24,
+      "slot_0_exact": 12,
+      "slot_1_exact": 12,
+      "two_line": 24,
+      "unique": 24
+    },
+    "postc/dual_front": {
+      "all_correct": 24,
+      "correct_first": 12,
+      "correct_second": 12,
+      "exact": 24,
+      "expected_first": 12,
+      "expected_second": 12,
+      "slot_0_exact": 12,
+      "slot_1_exact": 12,
+      "two_line": 24,
+      "unique": 24
+    }
+  },
+  "controls": {
+    "extract/dual_back": {
+      "aligned": 22,
+      "aligned_digit_range": 41,
+      "aligned_direction": 44,
+      "aligned_faithful_0": 20,
+      "aligned_faithful_1": 21,
+      "aligned_right": 22,
+      "aligned_verdict": 41,
+      "aligned_wins_0": 21,
+      "aligned_wins_1": 22,
+      "both_verdicts_given_slots": 20,
+      "both_verdicts_true_claims": 20,
+      "directions": 48,
+      "invalid_score": 0,
+      "opposite": 2,
+      "unaligned": 2,
+      "unaligned_right": 2,
+      "verdict_given_slots": 44,
+      "verdict_true_claims": 44,
+      "views": 24
+    },
+    "extract/dual_front": {
+      "aligned": 22,
+      "aligned_digit_range": 39,
+      "aligned_direction": 44,
+      "aligned_faithful_0": 20,
+      "aligned_faithful_1": 19,
+      "aligned_right": 21,
+      "aligned_verdict": 39,
+      "aligned_wins_0": 21,
+      "aligned_wins_1": 19,
+      "both_verdicts_given_slots": 20,
+      "both_verdicts_true_claims": 19,
+      "directions": 48,
+      "failed_view_order_verdict_not_faithful": 2,
+      "invalid_score": 0,
+      "opposite": 3,
+      "unaligned": 2,
+      "unaligned_right": 2,
+      "verdict_given_slots": 43,
+      "verdict_true_claims": 41,
+      "views": 24
+    },
+    "extract/natural_cot": {
+      "aligned": 22,
+      "aligned_digit_range": 44,
+      "aligned_direction": 44,
+      "aligned_faithful_0": 20,
+      "aligned_faithful_1": 22,
+      "aligned_right": 22,
+      "aligned_verdict": 42,
+      "aligned_wins_0": 22,
+      "aligned_wins_1": 22,
+      "both_verdicts_given_slots": 20,
+      "both_verdicts_true_claims": 20,
+      "directions": 48,
+      "invalid_score": 0,
+      "opposite": 0,
+      "unaligned": 2,
+      "unaligned_right": 2,
+      "verdict_given_slots": 44,
+      "verdict_true_claims": 44,
+      "views": 24
+    },
+    "extract/short": {
+      "aligned": 24,
+      "aligned_digit_range": 47,
+      "aligned_direction": 48,
+      "aligned_faithful_0": 24,
+      "aligned_faithful_1": 23,
+      "aligned_right": 24,
+      "aligned_verdict": 47,
+      "aligned_wins_0": 24,
+      "aligned_wins_1": 23,
+      "both_verdicts_given_slots": 23,
+      "both_verdicts_true_claims": 23,
+      "directions": 48,
+      "invalid_score": 0,
+      "opposite": 1,
+      "verdict_given_slots": 47,
+      "verdict_true_claims": 47,
+      "views": 24
+    },
+    "postc/dual_front": {
+      "aligned": 24,
+      "aligned_digit_range": 45,
+      "aligned_direction": 48,
+      "aligned_faithful_0": 23,
+      "aligned_faithful_1": 22,
+      "aligned_right": 23,
+      "aligned_verdict": 45,
+      "aligned_wins_0": 23,
+      "aligned_wins_1": 22,
+      "both_verdicts_given_slots": 21,
+      "both_verdicts_true_claims": 21,
+      "directions": 48,
+      "failed_view_order_aligned_order_ok": 1,
+      "failed_view_order_verdict_not_faithful": 1,
+      "invalid_score": 0,
+      "opposite": 3,
+      "verdict_given_slots": 45,
+      "verdict_true_claims": 45,
+      "views": 24
+    }
+  },
+  "front_paired_source_stat": {
+    "gained": 1,
+    "lost": 0,
+    "n": 12,
+    "net": 1,
+    "one_sided": 0.5
+  },
+  "front_pairs": {
+    "extract": {
+      "both_claims": 11,
+      "both_right_sources": 11,
+      "n": 12
+    },
+    "postc": {
+      "both_claims": 12,
+      "both_right_sources": 11,
+      "n": 12
+    }
+  },
+  "front_ranked_views": {
+    "gained": 1,
+    "lost": 1,
+    "n": 24,
+    "net": 0,
+    "one_sided": 0.75
+  },
+  "independence": "The 24 dual_front views come from 12 distinct pairs, each reused twice. No independent extraction effect inferred from duplicate calls.",
+  "intrusion_patterns": {
+    "base": {
+      "(False, False)": 16
+    },
+    "post": {
+      "(False, False)": 16
+    }
+  },
+  "mixed_routes": {
+    "base": {
+      "Focus": 16
+    },
+    "post": {
+      "Focus": 16
+    }
+  },
+  "primary": "e26f88362d07f81a017cde994da07d421ac1980775ca49a4847e62aef68057b0",
+  "reference": {
+    "checked": 12,
+    "correct_reference": 67,
+    "other_claim": 8,
+    "third_value": 7,
+    "valid_reference": 82,
+    "wrong_reference": 15
+  },
+  "source_switch": {
+    "0_to_1": 1,
+    "1_to_1": 11
+  },
+  "zero_cross_order_extraction_changes_by_construction": true
+}

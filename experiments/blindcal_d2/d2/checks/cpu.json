@@ -1,0 +1,115 @@
+{
+  "checked_files": {
+    "barrier.py": "d4c8b44db7bc2bd53188222c5ea6f7755f68542c8733078c4af0dc2514f7637b",
+    "base.py": "4afb97c379fcd73fb8aa0f743bf3ae0dc0ba015d3f9e04d9a35fa6b2db59891b",
+    "chain_cpu.py": "f587f788d82b46af7b2e4f9bf2e08ba7bdc3ef309fe29bb8af6980cdc169fba6",
+    "check.sh": "d8395e1a1a02d677b5c89622d7a74413221fe3c7d5deaf1e33784a80c25d7745",
+    "coordinates.py": "2cec960d7e4339382e7d47ee1aec3be8977b2888d70bcbc0f1b8fe01bbf611a1",
+    "freeze.py": "4abf95e43af6f4ff12bdb3a7e46d2dc8985c9bcb111a601b1102f4483596829e",
+    "frozen_kl.py": "2423d85b9724022b4dd979ca705612a755356088969c01b6bf58dce07eff2de1",
+    "guard.py": "7b34e13d0b8833d98389d0623385a5ac6f1a2df70daab1ade05282b8e96e4fc6",
+    "handoff.py": "aa5b0876c3756335a3a509294dc242203400d4a0d0b2289896d2d80a8720ebc8",
+    "human.py": "e62a7eb256a794bc19e9d7e849ca9ad443554f3f629129a1f195bb498b0ac9ab",
+    "infer.py": "0555d60611ea99d6ff88413e20cb0871543373424aae2d6525f76c32b0d1b178",
+    "isolate.py": "a0f597743a7d2a1868f78c26280142d79b275bb1c252fafdde4bcde666c44566",
+    "jobs.py": "7940742f05ede6e59205bd80bbdf1407884b1c581c2a832352cb78ff1743b58a",
+    "joint.py": "c3e01b18995bd5f0c8fe608bd57fad4da855f9769118aaa30a0b01989c88eaba",
+    "launch.py": "8de44324d7a88c2104c44e17e6e27507dfd98d34ce73762c94e1fd9d4b87721c",
+    "layout.py": "0c0c764d0b4c4c0199cd814e8317720b1cb0cd4f02addaf341fc4f41e9242a03",
+    "metrics.py": "4f082c01225ef07f07c8c8cf7f432b3c05c11b0b13749b752398410a2aa310cf",
+    "micro.py": "f7013a6ccc0e331f7f695c785b797317576bbf530218d02559daba7eb5b96764",
+    "native.py": "4fc3dcba3e5e3647918e09bf37b4561448025d2ad653e9803167fd1a951a0238",
+    "objective_cpu.py": "5fdf7c1768d71cfafab7dd8241dafa9db9eed3dba3b9fa0d8aaee57e4455df27",
+    "people.py": "b76a26e61839e2e05fb012db883b6fcf260afec2ad90560c3e3adbeaee6c3d86",
+    "pipes.py": "a51d06bea19af1ebe17e3aa3ee0a4a1984aadf61cd2f203204b432f259552a10",
+    "program.py": "997c66625974b534599e0d18ffc3a193d8a8200af7a6dfabe20e6251799d7a47",
+    "prompts.json": "062ce87571e0d9d2f55952584177b7410e1ce85267b8a5e0bc1129404ebfeae9",
+    "provision.py": "47f3a5825b8f3ec41ced3028788857c8b0de1c98fd675e146d9ebaa39f12af99",
+    "resident.py": "8f84e1a5b1eddb275d2390562b1585ee3f3044bdf81cbecb50f8d21f46cde067",
+    "solver.py": "162528793c57a4fc4ad97f020711e55be3c409cdb7fdb589c6a518c502d1ea54",
+    "templates.py": "685f8aea802dda8d0e3c03d0681d942c476dcedbbcdd278eb425eef859ea9109",
+    "tests.py": "c171cc875499dd2dfcb4020a2cdc988fdcf998f117b51cad52efa51f14c07c27",
+    "truth.py": "cbe7f9134256644dc147458e52462141c1bd98d9225316f89a58f9319ce7fa41",
+    "verify_work.py": "8ddda258ef84e5882fcbaad209a35594be89c385bbeacd1f7d10654cba6ed16c"
+  },
+  "contracts": {
+    "D2A_boundaries": 108,
+    "D2B_boundaries": 240,
+    "digits": 36
+  },
+  "cpu_only": true,
+  "d2_generated": 0,
+  "lease": {
+    "cases": 2048
+  },
+  "passed": true,
+  "physical": {
+    "exercised": {
+      "pair/all_reference": {
+        "B": 512,
+        "C": 224,
+        "batches": 65,
+        "caps": {
+          "B_obj": 2576,
+          "B_open": 0
+        }
+      },
+      "pair/fallback": {
+        "B": 512,
+        "C": 96,
+        "batches": 65,
+        "caps": {
+          "B_obj": 731,
+          "B_open": 2565
+        }
+      },
+      "pair/open": {
+        "B": 512,
+        "C": 96,
+        "batches": 65,
+        "caps": {
+          "B_obj": 731,
+          "B_open": 2565
+        }
+      },
+      "postb/all_reference": {
+        "B": 80,
+        "C": 56,
+        "batches": 11,
+        "caps": {
+          "B_obj": 1969,
+          "B_open": 0
+        }
+      },
+      "postb/fallback": {
+        "B": 80,
+        "C": 24,
+        "batches": 11,
+        "caps": {
+          "B_obj": 730,
+          "B_open": 1958
+        }
+      },
+      "postb/open": {
+        "B": 80,
+        "C": 24,
+        "batches": 11,
+        "caps": {
+          "B_obj": 730,
+          "B_open": 1958
+        }
+      }
+    },
+    "only_questions": 256
+  },
+  "solver": {
+    "bad_remainder": 16,
+    "block_cases": 9,
+    "cap": 192,
+    "missing_predicate": 96,
+    "positive": 192,
+    "reject": 1344,
+    "wrong_branch": 96,
+    "wrong_operand": 96
+  }
+}

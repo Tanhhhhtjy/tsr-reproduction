@@ -1,0 +1,26 @@
+{
+  "audit": "Training tensors, labels, cross-slot binding and CE endpoints verified. No backward replay.",
+  "code": "b83d057ea50acb6184208e595308d42927c86122dd53e775c1a8b20c392ba448",
+  "full_work_verified": {
+    "eligibility_unparsed": 1,
+    "empty_step": 37,
+    "no_reference": 15,
+    "ok": 12,
+    "predicate_operand": 1,
+    "quoted_text": 1,
+    "switch": 4,
+    "weak_or_wrong_bound": 3,
+    "wrong_branch": 8,
+    "wrong_final": 14
+  },
+  "general_kl": 24,
+  "held_overlap": 0,
+  "open_full_tape_directions": 94,
+  "open_keep": 47,
+  "program_verdict": 192,
+  "protocol": "de216fcd77fb28067805c9efdffda7954426449dcf323f8877975a46dc008d80",
+  "score_digits_in_direct_ce": 0,
+  "solves": 12,
+  "source_count": 48,
+  "unique_C": 96
+}

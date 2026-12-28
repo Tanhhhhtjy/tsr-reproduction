@@ -1,0 +1,79 @@
+{
+  "by_family": {
+    "balance": {
+      "accepted": 8,
+      "literal_correct": 8,
+      "total": 8
+    },
+    "band": {
+      "accepted": 4,
+      "literal_correct": 8,
+      "total": 8
+    },
+    "both": {
+      "empty": 3,
+      "literal_correct": 8,
+      "total": 8
+    },
+    "column": {
+      "total": 8
+    },
+    "consensus": {
+      "empty": 8,
+      "literal_correct": 8,
+      "total": 8
+    },
+    "courier": {
+      "literal_correct": 1,
+      "total": 8
+    },
+    "crates": {
+      "empty": 8,
+      "literal_correct": 8,
+      "only_trailing_semicolon": 8,
+      "total": 8
+    },
+    "gallery": {
+      "empty": 7,
+      "literal_correct": 7,
+      "total": 8
+    },
+    "priority": {
+      "literal_correct": 8,
+      "total": 8
+    },
+    "schema": {
+      "empty": 5,
+      "literal_correct": 5,
+      "total": 8
+    },
+    "studio": {
+      "empty": 3,
+      "literal_correct": 3,
+      "total": 8
+    },
+    "unless_mutex": {
+      "empty": 3,
+      "literal_correct": 3,
+      "total": 8
+    }
+  },
+  "changes_to_gate": 0,
+  "changes_to_supervision": 0,
+  "offline_only_one_trailing_delimiter_removed": {
+    "mapping_or_total": 7,
+    "ok": 8,
+    "predicate_operand": 1,
+    "total": 3,
+    "wrong_branch": 18
+  },
+  "source": "507c0d219fc23caf8055515d947582c4d9808c68784c70a9ab3e04ef91b3e747",
+  "total": {
+    "accepted": 12,
+    "directions": 96,
+    "empty": 37,
+    "literal_correct": 67,
+    "one_extra_trailing_semicolon": 37
+  },
+  "verification": "239e7222c0b3acd0d99e46471fb224930fa55b28bf9f16c714bcb96fd93dc34d"
+}

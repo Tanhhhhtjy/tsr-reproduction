@@ -1,0 +1,10 @@
+{
+  "batches": 32,
+  "caps": [
+    256
+  ],
+  "manifest": "5581c3020ccee67febc8428efccb76df001be24d377fcae2905af06230ed7d36",
+  "max_physical": 612,
+  "max_with_cap": 868,
+  "n": 256
+}

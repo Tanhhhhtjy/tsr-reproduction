@@ -1,0 +1,57 @@
+{
+  "cards": [
+    {
+      "n_full": 36,
+      "n_zero": 0,
+      "peak_allocated_GiB": 31.84943199157715,
+      "peak_reserved_GiB": 33.970703125,
+      "sampled_gpu_pct": {
+        "maximum": 100,
+        "mean": 69.57943925233644,
+        "median": 61,
+        "minimum": 12,
+        "n": 107
+      },
+      "step_s": {
+        "maximum": 7.391140474006534,
+        "mean": 4.437179681631581,
+        "median": 4.2223378657363355,
+        "minimum": 3.329867078922689,
+        "n": 48
+      },
+      "uid": "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0"
+    },
+    {
+      "n_full": 53,
+      "n_zero": 0,
+      "peak_allocated_GiB": 29.16917371749878,
+      "peak_reserved_GiB": 33.509765625,
+      "sampled_gpu_pct": {
+        "maximum": 100,
+        "mean": 79.18691588785046,
+        "median": 99,
+        "minimum": 19,
+        "n": 107
+      },
+      "step_s": {
+        "maximum": 7.386088343337178,
+        "mean": 4.431456085081057,
+        "median": 4.212588029447943,
+        "minimum": 3.32343215867877,
+        "n": 48
+      },
+      "uid": "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961"
+    }
+  ],
+  "first": "2026-12-28T13:59:40.329877+00:00",
+  "human_blind_field_reasons": {
+    "not_terminal": 1,
+    "ok": 47
+  },
+  "last": "2026-12-28T14:03:15.829856+00:00",
+  "moment_bytes_per_device": 100664064,
+  "overhead_note": "NVML v2 at 2s cadence, one Python thread only, starts after grant with both exclusive PIDs",
+  "protocol": "de216fcd77fb28067805c9efdffda7954426449dcf323f8877975a46dc008d80",
+  "sampler_update_interval": "488444cfc9a73301f9a7e18341f63547edb37be9eaf23ac29f000b7a4b48f11e",
+  "scope": "update interval only, later start through earlier step 48, inclusive. NVML utilization sample, not FLOP efficiency."
+}
