@@ -1,0 +1,30 @@
+{
+  "K": 4,
+  "blinded_input": "c6a23494cfeaffca0bb314aef9112857e3e12373428671c6bc703171a26b522d",
+  "by_family": {
+    "balance": 24,
+    "band": 24,
+    "both": 24,
+    "column": 24,
+    "consensus": 24,
+    "courier": 24,
+    "crates": 24,
+    "gallery": 24,
+    "priority": 24,
+    "schema": 24,
+    "studio": 24,
+    "unless_mutex": 24
+  },
+  "fit_lease_required": true,
+  "generated": 0,
+  "instruction": "Give only the final answer to the question. Write one number or the exact tag, with no reasoning or additional claims.",
+  "join_key": "4c25928acca9228c8aa4a427f5a242998017b68ea3f0f96799683b092d1f71f9",
+  "largest": 168,
+  "max_output": 24,
+  "raw_model_only": true,
+  "root_n": 288,
+  "script": "293d572ea5c796a89b6148a2228c13b49c3ad179a907b3478dce88dfbd1e1d87",
+  "selection": "min absolute length gap, no free assertions, <=1 per parent, 36..72 total; no refill",
+  "temperature": 1.0,
+  "total_predeclared_samples": 1152
+}

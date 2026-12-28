@@ -1,0 +1,268 @@
+{
+  "certified_work_limits": [
+    1,
+    163,
+    576
+  ],
+  "fixtures": [
+    {
+      "all_views_once": true,
+      "anchors": 384,
+      "drop_failed_predictions": false,
+      "events": {
+        "claim": 612,
+        "compare": 384,
+        "dialogue": 384,
+        "focus": 384,
+        "human": 1536,
+        "program": 612,
+        "solve": 1
+      },
+      "nonempty_solve_roots": 1,
+      "paired_roots": 288,
+      "shares": {
+        "claim": "1/10",
+        "compare": "3/50",
+        "dialogue": "1/10",
+        "focus": "1/25",
+        "human": "21/50",
+        "program": "9/50",
+        "solve": "1/10"
+      },
+      "steps": 384
+    },
+    {
+      "all_views_once": true,
+      "anchors": 384,
+      "drop_failed_predictions": false,
+      "events": {
+        "claim": 612,
+        "compare": 384,
+        "dialogue": 384,
+        "focus": 384,
+        "human": 1536,
+        "program": 612,
+        "solve": 163
+      },
+      "nonempty_solve_roots": 140,
+      "paired_roots": 288,
+      "shares": {
+        "claim": "1/10",
+        "compare": "3/50",
+        "dialogue": "1/10",
+        "focus": "1/25",
+        "human": "21/50",
+        "program": "9/50",
+        "solve": "1/10"
+      },
+      "steps": 384
+    },
+    {
+      "all_views_once": true,
+      "anchors": 384,
+      "drop_failed_predictions": false,
+      "events": {
+        "claim": 612,
+        "compare": 384,
+        "dialogue": 384,
+        "focus": 384,
+        "human": 1536,
+        "program": 612,
+        "solve": 576
+      },
+      "nonempty_solve_roots": 288,
+      "paired_roots": 288,
+      "shares": {
+        "claim": "1/10",
+        "compare": "3/50",
+        "dialogue": "1/10",
+        "focus": "1/25",
+        "human": "21/50",
+        "program": "9/50",
+        "solve": "1/10"
+      },
+      "steps": 384
+    },
+    {
+      "all_views_once": true,
+      "anchors": 384,
+      "drop_failed_predictions": false,
+      "events": {
+        "claim": 615,
+        "compare": 384,
+        "dialogue": 384,
+        "focus": 384,
+        "human": 1536,
+        "program": 615,
+        "solve": 1
+      },
+      "nonempty_solve_roots": 1,
+      "paired_roots": 288,
+      "shares": {
+        "claim": "1/10",
+        "compare": "3/50",
+        "dialogue": "1/10",
+        "focus": "1/25",
+        "human": "21/50",
+        "program": "9/50",
+        "solve": "1/10"
+      },
+      "steps": 384
+    },
+    {
+      "all_views_once": true,
+      "anchors": 384,
+      "drop_failed_predictions": false,
+      "events": {
+        "claim": 615,
+        "compare": 384,
+        "dialogue": 384,
+        "focus": 384,
+        "human": 1536,
+        "program": 615,
+        "solve": 163
+      },
+      "nonempty_solve_roots": 140,
+      "paired_roots": 288,
+      "shares": {
+        "claim": "1/10",
+        "compare": "3/50",
+        "dialogue": "1/10",
+        "focus": "1/25",
+        "human": "21/50",
+        "program": "9/50",
+        "solve": "1/10"
+      },
+      "steps": 384
+    },
+    {
+      "all_views_once": true,
+      "anchors": 384,
+      "drop_failed_predictions": false,
+      "events": {
+        "claim": 615,
+        "compare": 384,
+        "dialogue": 384,
+        "focus": 384,
+        "human": 1536,
+        "program": 615,
+        "solve": 576
+      },
+      "nonempty_solve_roots": 288,
+      "paired_roots": 288,
+      "shares": {
+        "claim": "1/10",
+        "compare": "3/50",
+        "dialogue": "1/10",
+        "focus": "1/25",
+        "human": "21/50",
+        "program": "9/50",
+        "solve": "1/10"
+      },
+      "steps": 384
+    },
+    {
+      "all_views_once": true,
+      "anchors": 384,
+      "drop_failed_predictions": false,
+      "events": {
+        "claim": 648,
+        "compare": 384,
+        "dialogue": 384,
+        "focus": 384,
+        "human": 1536,
+        "program": 648,
+        "solve": 1
+      },
+      "nonempty_solve_roots": 1,
+      "paired_roots": 288,
+      "shares": {
+        "claim": "1/10",
+        "compare": "3/50",
+        "dialogue": "1/10",
+        "focus": "1/25",
+        "human": "21/50",
+        "program": "9/50",
+        "solve": "1/10"
+      },
+      "steps": 384
+    },
+    {
+      "all_views_once": true,
+      "anchors": 384,
+      "drop_failed_predictions": false,
+      "events": {
+        "claim": 648,
+        "compare": 384,
+        "dialogue": 384,
+        "focus": 384,
+        "human": 1536,
+        "program": 648,
+        "solve": 163
+      },
+      "nonempty_solve_roots": 140,
+      "paired_roots": 288,
+      "shares": {
+        "claim": "1/10",
+        "compare": "3/50",
+        "dialogue": "1/10",
+        "focus": "1/25",
+        "human": "21/50",
+        "program": "9/50",
+        "solve": "1/10"
+      },
+      "steps": 384
+    },
+    {
+      "all_views_once": true,
+      "anchors": 384,
+      "drop_failed_predictions": false,
+      "events": {
+        "claim": 648,
+        "compare": 384,
+        "dialogue": 384,
+        "focus": 384,
+        "human": 1536,
+        "program": 648,
+        "solve": 576
+      },
+      "nonempty_solve_roots": 288,
+      "paired_roots": 288,
+      "shares": {
+        "claim": "1/10",
+        "compare": "3/50",
+        "dialogue": "1/10",
+        "focus": "1/25",
+        "human": "21/50",
+        "program": "9/50",
+        "solve": "1/10"
+      },
+      "steps": 384
+    }
+  ],
+  "formal_steps_executed": 0,
+  "immutable_twin_blocks": 288,
+  "monitor": "f005acc087dd18be434a0b4c724b324cfb5502f270f78616ebfd59298210533c",
+  "monitors_outside_first_64_and_anchors": true,
+  "near_limits": [
+    36,
+    39,
+    72
+  ],
+  "negative_fixtures": {
+    "reject_cap": 288,
+    "reject_content": 2880,
+    "unchanged_payload": 72
+  },
+  "samples_generated": 0,
+  "simulation_only": true,
+  "source_hashes": {
+    "dialogue": "600fd9ae693abfa4986d9da7bed4a032b0dea7287b97ed607d66dd756ae97f85",
+    "human": "7e80d4a97a0ea7cebb63330acf7c4261d8ddd940181247cbd74d3611c978ffa6",
+    "program": "b8debaa7f69855343b25a8d419e3f07d354d500ebc76ed09b5e9219ae933ebea"
+  },
+  "static_plan": "ae06cf706e25fd69d39abd5c45e73f9b454710584b8705db43184710a77a89ad",
+  "test": "085aec113afd1cb394a075b148fc8a15ebee3c8c03c045963b6dedfe9bec07cb",
+  "validated_real_targets": 0,
+  "version": "ad045e224bb9b453b3b895c5fdf47a53dfd6874694ccf1fd70b676687d0da742"
+}

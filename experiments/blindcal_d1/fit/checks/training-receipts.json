@@ -1,0 +1,27 @@
+{
+  "gram_relative_error": 7.652273626736713e-09,
+  "hashes": {
+    "check_receipts.py": "05cded85949d596f753835f4c7ea0a95f1694b234f776e1b4f806fcbeddc791b",
+    "fit_plan.py": "ad045e224bb9b453b3b895c5fdf47a53dfd6874694ccf1fd70b676687d0da742",
+    "fit_runtime.py": "bff326bb0a3092ef4c0fd6d3f55bd185bfd2ab0262fa76fa5535d241f79490bd",
+    "training_receipts.py": "c3343bcf2745b21db147e0b4293cb0e478463c2cf0659f4b60c77f53facdb491"
+  },
+  "negative_rejections": {
+    "all_states_cuda": 1,
+    "clip_factor": 1,
+    "coefficient": 1,
+    "duplicate": 1,
+    "gram": 1,
+    "missing": 1,
+    "moment_bytes": 1,
+    "rank": 1,
+    "ratio_5": 1,
+    "step": 1,
+    "stream_norm": 1,
+    "uuid": 1,
+    "wrong_digit": 1
+  },
+  "rows": 14,
+  "synthetic": true,
+  "train_updates": 0
+}

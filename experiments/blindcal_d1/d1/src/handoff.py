@@ -1,0 +1,243 @@
+"""A single user-authorized transfer, no recurring service or writes to the donor."""
+import sys,traceback,csv
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+from base import *
+from guard import *
+def ancestors(pid):
+    out=[]
+    for _ in range(15):
+        if pid<2 or pid in out:break
+        out.append(pid)
+        try:
+            pid=int((Path('/proc')/str(pid)/'stat').read_text().rsplit(')',1)[1].split()[1])
+        except (IndexError,OSError,ValueError):break
+    return out
+def start_child(rank,uid,tag,proto,dry=False):
+    w=D/'work'/str(rank)
+    env={k:v for k,v in os.environ.items() if k in ['USER','HOME','LANG','PATH','SHELL','LD_LIBRARY_PATH','TZ']}
+    env.update(CUDA_VISIBLE_DEVICES='',CUDA_DEVICE_ORDER='PCI_BUS_ID',CUBLAS_WORKSPACE_CONFIG=':4096:8',DUAL_LEASE=tag,
+        GUARD_PID=str(os.getpid()),ROUTE_PIN=proto,HF_HUB_OFFLINE='1',TRANSFORMERS_OFFLINE='1',PYTORCH_NVML_BASED_CUDA_CHECK='1',
+        TOKENIZERS_PARALLELISM='false',PYTHONDONTWRITEBYTECODE='1',OMP_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1',MKL_NUM_THREADS='1',CUDA_MODULE_LOADING='LAZY',
+        TORCH_NUM_THREADS='1',NUMEXPR_NUM_THREADS='1',RAYON_NUM_THREADS='1',BLIS_NUM_THREADS='1',
+        NCCL_SOCKET_IFNAME='=lo',NCCL_IB_DISABLE='1',TORCH_NCCL_ASYNC_ERROR_HANDLING='1')
+    for n in ['TMPDIR','HF_HOME','XDG_CACHE_HOME','CUDA_CACHE_PATH','TRITON_CACHE_DIR','TORCHINDUCTOR_CACHE_DIR']:env[n]=str(w)
+    cmd=[str(PY),'-IBu',str(HERE/'resident.py'),str(rank)]
+    if dry:cmd.append('--dry-pipes')
+    with (D/'logs'/(tag+'-'+str(rank)+'.log')).open('xb') as out:
+        proc=subprocess.Popen(cmd,cwd=w,env=env,stdout=out,stderr=subprocess.STDOUT,stdin=subprocess.PIPE,start_new_session=True,bufsize=0)
+    emit('cpu_prepare',rank=rank,pid=proc.pid,cmd=cmd)
+    return proc
+def paired(procs,byte):
+    times=[]
+    for p in procs:
+        os.write(p.stdin.fileno(),byte)
+        times.append(time.time())
+    return times
+def wait_trigger(get,processes):
+    start=time.monotonic();index=0;stamp=-100;tracked=set(PIDS);tries=0
+    while True:
+        lap=time.monotonic();index+=1
+        ensure(all(p.poll() is None for p in processes),'resident left before trigger')
+        try:
+            gone=tree(tracked)
+            if not all(gone.values()):
+                if lap-stamp>=60:
+                    info=dict(utc=utc(),tree=gone,poll=index,cuda=False,phase='no_device_query')
+                    logline(D/'devices/wait.jsonl',info);stamp=lap
+                    status('WAIT_WAVE1_PROC',observation=info,requests=sum(NREQ.values()),workers=[p.pid for p in processes],gpu_hours=0,forecast_min=[18,22])
+                time.sleep(max(0,.25-time.monotonic()+lap))
+                continue
+            waves=wave2()
+            if waves['selected']:raise RuntimeError('Wave 2 already selected, never entered CUDA')
+            last=receipt()
+            if any(foreign(v)for v in last):raise RuntimeError('foreign reported in upstream receipt')
+            if not any(ok_line(v)for v in last) and any(type(z.get('code')) is int and z['code']!=0 for z in last):
+                raise RuntimeError('donor exit not successful')
+            dev=get()
+            if any(len(s['pids'])for s in dev)and any(ok_line(v)for v in last):
+                emit('yield_successor',gpu=dev)
+                raise RuntimeError('another CUDA owner arrived first')
+            if trigger(gone,last,dev,waves):
+                t=time.time()
+                # One more complete triple check before the paired pipe write.
+                fin=tree(tracked);last2=receipt();fresh=get();waves2=wave2()
+                if trigger(fin,last2,fresh,waves2):
+                    when=paired(processes,b'G')
+                    return dict(wall=t,detected=iso(t),gpu=dev,second=fresh,pids=sorted(tracked),pid_absent=gone,second_absent=fin,
+                       usage=last,second_usage=last2,wave=waves,second_wave=waves2,location=[str(p)for p in USAGE],poll_count=index,
+                       wait_s=time.monotonic()-start,dispatch_s=[x-t for x in when],activation=when)
+            if lap-stamp>=2:
+                logline(D/'devices/wait.jsonl',dict(utc=utc(),tree=gone,poll=index,usage=last,wave=waves,gpu=dev));stamp=lap
+        except OSError as e:
+            if tries%40==0:emit('retry_before',error=repr(e))
+            tries+=1
+        time.sleep(max(0,.25-(time.monotonic()-lap)))
+def observe(mark,upstream_parent):
+    # Read-only confirmation after our CUDA contexts are gone. Do not use utilization to *acquire*.
+    start=time.monotonic();stamp=-100;first=None;empty=None;confirmed=None;memory=None;busy=None;n=0;raw=None
+    while True:
+        b=time.monotonic();n+=1
+        t=dict(utc=utc(),wall=time.time(),since_return=time.time()-mark,ram=ram())
+        try:
+            def query(k):
+                out=subprocess.run(['nvidia-smi','--query-'+k,'--format=csv,noheader,nounits'],capture_output=True,text=True,timeout=12,check=True)
+                return list(csv.reader(out.stdout.splitlines(),skipinitialspace=True))
+            info={u:[int(a),int(g)]for u,a,g in query('gpu=uuid,memory.used,utilization.gpu')if u in UIDS}
+            pids={u:[]for u in UIDS}
+            for u,p in query('compute-apps=gpu_uuid,pid'):
+                if u in UIDS:pids[u].append(ancestors(int(p)))
+            w=wave2()
+            match=all(any(upstream_parent in group for group in pids[u])for u in UIDS)
+            t.update(used=info,pids=pids,wave2=w,matched=match,at_end=time.time())
+            if w.get('selected')and not raw:raw=t
+            if match and w.get('selected'):
+                if first is None:first=t
+                if all(info[u][0]>=512 for u in UIDS)and confirmed is None:confirmed=t
+                if confirmed and all(info[u][1]>0 for u in UIDS)and busy is None:busy=t
+            if all(not pids[u]and info[u][0]<100 for u in UIDS)and empty is None:empty=t
+            if t['ram']>=220 and memory is None:memory=t
+        except Exception as e:t.update(error=str(e))
+        logline(D/'devices/post.jsonl',t)
+        if b-stamp>=15:
+            stamp=b;status('WATCH_RETURN',observation=t,requests=sum(NREQ.values()),return_wall=mark)
+        if busy and memory:break
+        if (b-start>120 and not Path('/proc',str(upstream_parent)).exists()and not confirmed) or b-start>1500:break
+        time.sleep(max(0,(1.0 if b-start<180 else 3.)-(time.monotonic()-b)))
+    result=dict(duration=time.monotonic()-start,n=n,upstream_parent=upstream_parent,
+        vacant_pair=empty,selection=raw,first=first,confirmed=confirmed,active=busy,mem_available_ge_220=memory)
+    write(D/'devices/post.json',result)
+    return result
+
+def main():
+    ensure(not os.environ.get('CUDA_VISIBLE_DEVICES'))
+    lk=(D/'devices/guard.lock').open('a');fcntl.flock(lk,fcntl.LOCK_EX|fcntl.LOCK_NB)
+    ensure(not (D/'devices/granted.json').exists(),'prior transfer')
+    pin2=hashfile(D/'protocol.json');ensure(pin2==os.environ['ROUTE_PIN'])
+    f=verify_pin()
+    owner=f['handoff']['upstream_parent']
+    ensure(owner>1 and (not Path('/proc',str(PIDS[0])).exists()or ancestors(PIDS[0])[1:2]==[owner]))
+    ensure(f['inputs']['checks/assets.json']==hashfile(D/'checks/assets.json'))
+    for name,(h,n,m) in read(D/'checks/assets.json')['files'].items():
+        st=(MODEL/name).stat();ensure(st.st_size==n and st.st_mtime_ns==m,'model changed')
+    fn=[]
+    def get():
+        try:
+            if not fn:fn.append(nv())
+            return fn[0]()
+        except ValueError:raise
+        except Exception as e:
+            raise OSError("device telemetry unavailable")from e
+    tag=str(time.time_ns());procs=[];cpu=None;locklist=[]
+    grant=None;reason=None;lastlog=0;paused=False;active='CPU_WARMUP'
+    def at(rank,key):return D/'signals'/(tag+'-'+str(rank)+'-'+key+'.json')
+    def done(key):return all(at(i,key).exists() for i in range(2))
+    def meter(t,state,final=False):
+        nonlocal lastlog
+        now=time.time()
+        meta={}
+        counts=Counter();el=Counter()
+        for i in range(2):
+            pf=D/'records'/('rows-'+str(i)+'.jsonl')
+            if pf.exists():
+                for l in pf.read_bytes().splitlines():
+                    try:r=json.loads(l)
+                    except ValueError:continue
+                    counts[r['stage']]+=1;el[i]+=1
+        n=sum(counts.values());elapsed=now-grant['wall']
+        progress=[read(p) for p in sorted((D/'training').glob('progress-*.json'))]
+        ix=min([x['i']for x in progress],default=0)
+        rem=(elapsed*(sum(NREQ.values())-n)/n if n>0 else None)
+        if rem is not None and ix <48:rem+=max([x['eta_s']for x in progress],default=230.)
+        if state=='OBSERVE_RETURN':rem=0.
+        for i,p in enumerate(procs):
+            meta[str(i)]=dict(uuid=UIDS[i],pid=p.pid,elapsed_s=elapsed,progress=el[i],exit=p.poll())
+        info=dict(utc=utc(),active=active,state=state,total_new=sum(NREQ.values()),number=n,completed=dict(counts),remaining_s=rem,
+            lease=tag,protocol=pin2,wall_s=elapsed,lanes=meta,ram_available_gib=ram(),gpu=t,
+            gpu_hours=2*elapsed/3600,external_api=0,disposable_steps=ix,formal_steps=0)
+        logline(D/'devices/monitor.jsonl',info);save(D/'resource-ledger.json',info)
+        status(state,info=info);lastlog=time.monotonic()
+    def step(tick=.25):
+        nonlocal lastlog,paused
+        t0=time.monotonic()
+        for p in procs:
+            if p.poll() is not None:raise RuntimeError('resident exited '+str(p.pid)+' '+str(p.returncode))
+        try:obs=get()
+        except Exception as e:
+            if not paused:
+                for p in procs:p.send_signal(signal.SIGSTOP)
+                emit('telemetry_paused',reason=repr(e));paused=True
+            time.sleep(tick);return False
+        collision=own_foreign(obs,procs)
+        if any(collision):
+            for p in procs:
+                if p.poll() is None:p.kill()
+            emit('yield_foreign',snapshot=obs,collision=collision)
+            raise RuntimeError('foreign CUDA owner, children released')
+        if paused:
+            for p in procs:p.send_signal(signal.SIGCONT)
+            emit('resumed_clear');paused=False
+        if time.monotonic()-lastlog>=10:meter(obs,'RUNNING')
+        time.sleep(max(0,tick-(time.monotonic()-t0)))
+        return True
+    try:
+        for i,u in enumerate(UIDS):
+            l=(D/'devices'/(u+'.lock')).open('a');fcntl.flock(l,fcntl.LOCK_EX|fcntl.LOCK_NB);locklist.append(l)
+            procs.append(start_child(i,u,tag,pin2))
+        status(active,lease=tag,pids=[p.pid for p in procs])
+        while not done('ready'):
+            ensure(all(p.poll() is None for p in procs),'preload failed')
+            time.sleep(.1)
+        emit('armed',owner=owner,poll_seconds=.25,lease=tag,uuids=UIDS,pids=[p.pid for p in procs],utc_armed=utc(),no_device_query_until_tree_exit=True)
+        grant=wait_trigger(get,procs)
+        active='reserve'
+        write(D/'devices/granted.json',grant)
+        emit('activate',grant=grant)
+        while not done('reserve'):
+            if wave2()['selected']:raise RuntimeError('Wave 2 selected; releasing')
+            step(.08)
+        if wave2()['selected']:raise RuntimeError('Wave 2 selected at reserve')
+        while True:
+            if not step(.02):continue
+            try:obs=get()
+            except Exception:continue
+            if not any(own_foreign(obs,procs)) and all(v['pids']==[p.pid] for p,v in zip(procs,obs)):break
+        paired(procs,b'L')
+        emit('reserved_both',snapshot=obs)
+        active='load'
+        while not done('loaded'):step()
+        for st,cmd in [(Q,b'Q'),(B,b'B'),('update',b'M'),(T,b'T'),(U,b'U')]:
+            active=st
+            ensure((D/'signals'/((st if st!='update' else 'train')+'.json')).is_file())
+            paired(procs,cmd);emit('start_stage',stage=st)
+            while not done(st):step(.25)
+            active=st+'-barrier'
+            emit('end_shards',stage=st)
+            with (D/'logs'/('barrier-'+st+'.log')).open('ab')as out:
+                cpu=subprocess.Popen([str(PY),'-IBu',str(HERE/'barrier.py'),st],stdin=subprocess.DEVNULL,stdout=out,stderr=subprocess.STDOUT,cwd=D)
+            while cpu.poll() is None:step()
+            ensure(cpu.returncode==0,'CPU barrier failed '+st)
+            emit('barrier_ok',stage=st)
+        active='return'
+        times=paired(procs,b'X')
+        for p in procs:ensure(p.wait(timeout=12)==0,'bad worker exit')
+        release=time.time()
+        ret=dict(utc=utc(),lease=tag,requested=times,both_exited=release,elapsed=release-grant['wall'],ram_gib=ram(),
+           exits=[p.returncode for p in procs],pids=[p.pid for p in procs],uuids=UIDS)
+        write(D/'devices/return.json',ret);emit('both_returned',**{'receipt':ret})
+        try:snap=get()
+        except Exception:snap=[]
+        meter(snap,'OBSERVE_RETURN')
+        observe(release,owner)
+        emit('observation_done')
+        status('CPU_REPLAY_READY',grant=grant['wall'],returned=release,lease=tag,requests=sum(NREQ.values()))
+    except BaseException as e:
+        for p in procs:
+            if p.poll() is None:p.kill()
+        for p in procs:p.wait()
+        if cpu is not None and cpu.poll() is None:cpu.kill();cpu.wait()
+        traceback.print_exc()
+        emit('blocked',stage=active,reason=repr(e))
+        status('BLOCKED',stage=active,error=repr(e),lease=tag,start=grant['wall'] if grant else None)
+        raise
+if __name__=='__main__':main()

@@ -1,0 +1,6 @@
+{
+  "binary": "1ee9ddb18bc3a162cd56cea46630dad0dc39ac2764b633731cbec586c284c769",
+  "command": "g++ -std=c++17 -O1 -pipe",
+  "source": "7e6de63d2b76d493ee89e7ae2ce852acd4e557ad007fe38cbe48b0de91f2abda",
+  "threads": 1
+}

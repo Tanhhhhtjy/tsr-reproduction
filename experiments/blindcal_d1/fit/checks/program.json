@@ -1,0 +1,127 @@
+{
+  "all_candidate_word_bag_signed_residuals_zero": true,
+  "balanced_accuracy_by_construction": {
+    "bag_of_words_fold_by_source": 0.5,
+    "length_tie_half": 0.5,
+    "position": 0.5,
+    "question_word_overlap_tie_half": 0.5
+  },
+  "cells": {
+    "balance/dual_back": 6,
+    "balance/dual_front": 6,
+    "balance/natural_cot": 6,
+    "balance/short": 6,
+    "band/dual_back": 6,
+    "band/dual_front": 6,
+    "band/natural_cot": 6,
+    "band/short": 6,
+    "both/dual_back": 6,
+    "both/dual_front": 6,
+    "both/natural_cot": 6,
+    "both/short": 6,
+    "column/dual_back": 6,
+    "column/dual_front": 6,
+    "column/natural_cot": 6,
+    "column/short": 6,
+    "consensus/dual_back": 6,
+    "consensus/dual_front": 6,
+    "consensus/natural_cot": 6,
+    "consensus/short": 6,
+    "courier/dual_back": 6,
+    "courier/dual_front": 6,
+    "courier/natural_cot": 6,
+    "courier/short": 6,
+    "crates/dual_back": 6,
+    "crates/dual_front": 6,
+    "crates/natural_cot": 6,
+    "crates/short": 6,
+    "gallery/dual_back": 6,
+    "gallery/dual_front": 6,
+    "gallery/natural_cot": 6,
+    "gallery/short": 6,
+    "priority/dual_back": 6,
+    "priority/dual_front": 6,
+    "priority/natural_cot": 6,
+    "priority/short": 6,
+    "schema/dual_back": 6,
+    "schema/dual_front": 6,
+    "schema/natural_cot": 6,
+    "schema/short": 6,
+    "studio/dual_back": 6,
+    "studio/dual_front": 6,
+    "studio/natural_cot": 6,
+    "studio/short": 6,
+    "unless_mutex/dual_back": 6,
+    "unless_mutex/dual_front": 6,
+    "unless_mutex/natural_cot": 6,
+    "unless_mutex/short": 6
+  },
+  "folds": 5,
+  "identity_invariants": {
+    "larger": 144,
+    "option/first": 144,
+    "option/second": 144,
+    "slot/0": 288,
+    "slot/1": 288,
+    "smaller": 144,
+    "token_length_tie": 576
+  },
+  "labels": 1152,
+  "lex_family": {
+    "balance": {
+      "0": 48
+    },
+    "band": {
+      "0": 48
+    },
+    "both": {
+      "-1": 6,
+      "0": 36,
+      "1": 6
+    },
+    "column": {
+      "0": 48
+    },
+    "consensus": {
+      "0": 48
+    },
+    "courier": {
+      "0": 48
+    },
+    "crates": {
+      "0": 48
+    },
+    "gallery": {
+      "0": 48
+    },
+    "priority": {
+      "0": 48
+    },
+    "schema": {
+      "0": 48
+    },
+    "studio": {
+      "0": 48
+    },
+    "unless_mutex": {
+      "0": 48
+    }
+  },
+  "lexical_counts": {
+    "-1": 6,
+    "0": 564,
+    "1": 6
+  },
+  "matched_sources": 288,
+  "mutations_rejected": {
+    "invalid_append": 1152,
+    "invented_work": 288
+  },
+  "old": 216,
+  "proxies": 72,
+  "safety": "Signed approved training templates and synthetic fixed natural language with numeric and registered slot leaves only.",
+  "sources": 288,
+  "unique_normalized_texts": 1152,
+  "views": 576,
+  "views_digest": "2cd21ae0f53d7798c093cfaf116934daaa56a5ded835e1f46fa6c03cf6271bff"
+}

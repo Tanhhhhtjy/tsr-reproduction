@@ -1,0 +1,55 @@
+{
+  "checked_views": 96,
+  "manual_totals": {
+    "A": false,
+    "B": false,
+    "agree": 37,
+    "aligned": 42,
+    "dual_post": 4,
+    "dual_pre": 1,
+    "eligible": false,
+    "focus": 1,
+    "gained": 7,
+    "intrude": 2,
+    "lost": 0,
+    "regular": 19
+  },
+  "max_abs_diff": 1.3322676295501878e-15,
+  "primary": "4a3a4e3b8fb4e731e8f330285683300784824248a28a286cae0bbbd9e3a09dc0",
+  "protocol": "2500c507ee1bfe3f126e27d50ce9cbdabbff18a7a108e7f367004328f93d2375",
+  "raw": {
+    "all_argmax": true,
+    "bindings": true,
+    "bytes": 13807183104,
+    "counts": {
+      "blind": 256,
+      "pair": 512,
+      "postb": 80,
+      "postq": 16,
+      "tokens": 45399
+    },
+    "directions": "a1a946efc00881881911671480b8f065a5854a876ef7cf573b81613cdd09dbe2",
+    "protocol": "2500c507ee1bfe3f126e27d50ce9cbdabbff18a7a108e7f367004328f93d2375",
+    "source": "03b9af2dca2928bd8cb4a6927d9ca8162f57358d4a6bb3f56cd8604f24967a94",
+    "total": 864
+  },
+  "source": "fc1e59da860908132cd8d2ef9d4d9c7389bbbadc790036730eafb6381e3d88df",
+  "success": true,
+  "training": {
+    "ce_tokens": 4752,
+    "cpu_check": "Gram, scalar losses, two replica hashes and step receipts, no recomputation of backward",
+    "gram_median": 0.7434001347129611,
+    "held_leak": false,
+    "identical_initial_and_final_hashes_and_recorded_step_norms": true,
+    "initial_kl": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "prefix_count": 192,
+    "retained_program": 96,
+    "step_count": 48,
+    "worst_ratio_deviation": 1.4818755054157862e-06
+  },
+  "utc": "2026-12-28T12:29:15.088599+00:00"
+}

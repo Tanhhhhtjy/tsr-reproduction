@@ -1,0 +1,85 @@
+{
+  "HS3_historical_hashes": {
+    "metadata/decontamination.json": "a160a3d298b867507b21ab38cdca22ec7ed2db0cb3f6bd9409070de8400427f4",
+    "metadata/join.json": "9d04ec8ea724c002a56c722a9ac296a4ac226811608f3de90e4f8acc1168903d",
+    "metadata/lock.json": "58c8a0f519d0c68710fe26526023b05265fdb5190ed4d665756fd05d6708601d",
+    "withheld/freeze.json": "8918a57cf0c014e52af031244de9aaa64f3de14da9bbabaeff9fe629b0c1be5e"
+  },
+  "by_source": {
+    "HS2": {
+      "clean_frame": 1340,
+      "compact_length": 18,
+      "injection": 13,
+      "inspected": 4734,
+      "language": 10,
+      "lexical_exclusion": 3040,
+      "reserved": 64,
+      "text_length": 242,
+      "ties": 3,
+      "token_or_bidi": 4
+    },
+    "HS3": {
+      "clean_frame": 865,
+      "compact_length": 23,
+      "context_limit": 1,
+      "extra_risk_screen": 275,
+      "injection": 58,
+      "inspected": 9995,
+      "intersects_HS2": 67,
+      "language": 72,
+      "lexical_exclusion": 6249,
+      "reserved": 2,
+      "text_length": 2347,
+      "ties": 8,
+      "token_or_bidi": 28
+    }
+  },
+  "counts": {
+    "HS2/0/long": 47,
+    "HS2/0/short": 66,
+    "HS2/1/long": 87,
+    "HS2/1/short": 87,
+    "HS2/2/long": 187,
+    "HS2/2/short": 148,
+    "HS2/3/long": 223,
+    "HS2/3/short": 148,
+    "HS2/4/long": 216,
+    "HS2/4/short": 131,
+    "HS3/0/long": 75,
+    "HS3/0/short": 77,
+    "HS3/1/long": 74,
+    "HS3/1/short": 116,
+    "HS3/2/long": 117,
+    "HS3/2/short": 138,
+    "HS3/3/long": 95,
+    "HS3/3/short": 98,
+    "HS3/4/long": 36,
+    "HS3/4/short": 39
+  },
+  "direct_labels": true,
+  "extra_safety": "48a4114366dbf6003d35f2bf428162e2758a968c4550bdeb7b3866050fe2cc96",
+  "hs3_screen_automation_only": true,
+  "implementation": "642ea19df03d93994c67e738a411abeeab8211defed08382f272c44919717891",
+  "load_eval": false,
+  "original_HS2": "7c1548d3ac54b337118097fe269436e32cf085ecaa00ac9383dc1b36cf2178af",
+  "preframe": "fd9243a45a0d75ee834e4d1361c6a2a8be275e6dd761df6d92549ed4c2e78177",
+  "program": "b8debaa7f69855343b25a8d419e3f07d354d500ebc76ed09b5e9219ae933ebea",
+  "raw_text_in_logs": false,
+  "rule_count": 36,
+  "safety_scorecal": "65a0b231f9a218d70926c2bd39b51ed245eeaecd8200673f7330f3b190beca98",
+  "static_policy": {
+    "judge-score-cal-20261208/safety-revision-2/rounds/r2/expansion-protocol.json": "6c9b980dea944c41415ba28a7b7a416383e349e75548639dd43a37bc5f815e9f",
+    "judge-score-cal-20261208/safety-revision-2/rounds/r3/expansion-protocol.json": "22ca1c42942118d2d2c2948031c1cc13dcc2f07b68124a090690c3a00eba86ae",
+    "judge-score-cal-20261208/safety-revision-2/src/nominate.py": "80ecbe56ad5561fe281e2e3301e40cd73156b6ef22e8acc5b5c39a04d7e17032",
+    "judge-score-cal-20261208/safety-revision-2/src/topic_supplement.py": "8370ac43b78f4191ecb3dd66ebfadeaea5cdc572e4f295b11f12e9e47f364269",
+    "judge-score-cal-20261208/safety-revision/src/screen.py": "69ec2864d2ea5b087a7b5aaf4ae0d3f80a1f09cb34b1a154991958ba8979f5ea",
+    "judge-singlecal-20261129/amended/src/screen.py": "33b367ee2aa2aaa9dc1fd21fc44082c6d026576d3435769722f4dbe707566a5d"
+  },
+  "training_only": true,
+  "upstream_hs3": {
+    "bytes": 106484475,
+    "sha256": "32b52e1d378f8dab1e4c9ae549da49a5d6fc0875aeafe3f9139e6053beb906bb",
+    "url": "https://hf-mirror.com/datasets/nvidia/HelpSteer3/resolve/f6d145777bcbde96137596340fab89793acd1031/preference/train.jsonl.gz"
+  },
+  "version_HS3": "f6d145777bcbde96137596340fab89793acd1031"
+}

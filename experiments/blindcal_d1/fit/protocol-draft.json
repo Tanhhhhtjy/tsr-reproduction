@@ -1,0 +1,345 @@
+{
+  "authorization": "D1 A and B both pass, independent replay, hardware return, newly confirmed full pair.py boundary only; never reuse D1",
+  "check_digests": {
+    "archive.json": "84e1ddf2800d5a10816a9248a12eb7bba6594271280389d08ae200ef9bab6f12",
+    "assembly-final.json": "8a867a277567d8f18dd042d9658466b3f6bb7e6e6cc877495b26c4e4a74a1794",
+    "dedup.json": "50491f8201a2f25aecf7c14889910e69bbee86915f46c59f4d841771c540cd31",
+    "episode.json": "7edefa35198a38dfc0d8336b1f379eef95634aa1de7daa740c2be19096797589",
+    "expansion.json": "82c34bcc24af87ebf946fd52686b8c9efa1ad3bce63a8c655cd73554fe8f0acd",
+    "extra.json": "ce477c542290747ddbe60b4bfa7e1a74304697865c668562c91e4b4159526783",
+    "gradient.json": "44a8dd40d729b7ede62fa4b5bf19621bb44c6f37f125dbd9eccdf64a1e4b2f54",
+    "hs2-recheck.json": "96f3381c987cda3eb3668e563ba66f6fa7b25a89914d9eca9e84db098f1ec164",
+    "near-build.json": "7213245ef54ee4ac2c141ed3fec8da22d8684841aa129ec6f608473847210764",
+    "near-design.json": "4764680ef2d2eb6e6f92a521e5034c3e33ef5bda54dfceb3a3c13818d13fa2f4",
+    "panels.json": "878e98dcf7b1ab8ef13e673a7d7bbef67bfc7eb23f9f43075b99f0ec81f48c30",
+    "people.json": "5f42e5b34e711dfe8000726dd028bcf27ccdc42106eebbf8d3848b0b44150940",
+    "program.json": "1b41312a56d533e8b1314a4d925ece00f529e59d2592ae736f0f8eea236cc91f",
+    "proof-grammar.json": "0d5ad77b84e9b9478e321be4dab92306d024e7a415513204b42608f03615a434",
+    "provisional.json": "b01204082d23297d1e4ee26f613fdf328e73f38431f0ba89ed302c8a87b6ceb5",
+    "recount.json": "b3bf5f3f9d9a034b27bfcf9a27568992a480656bff643ac8f6985f3e1a23c402",
+    "schedule.json": "6e0ed4cb7d861683f68706084ae7436c44adbfec5050fc930cb513fa7b16860e",
+    "screen.json": "2f920377e6eec07c8b60b7adc6deb3545b0943c29abdfec447d91d0220cf84e3",
+    "training-receipts.json": "69ba29a55e8f4f3ff8625e1150acdd806a576fbca9d26b73cad9fa7fab130e15"
+  },
+  "code": {
+    "assembly.py": "7492c99496aa21c318ce181641523010791711a8c27f344b96c5cd4c5f46909f",
+    "check.sh": "bfa67095b8240b0d6c34ff9b89f2e237253e950f98202cf18101981d7c3b4a83",
+    "check_archive.py": "c16a7a33d0ec2da75bb2cae59e12974828e8ee2e2a5057c2222930a9f1613f6a",
+    "check_assembly.py": "f5008a177d58a8f8f56523fe8dcef3ab6b554ea97db88733e4e594127bc3eef3",
+    "check_episode.py": "9d1c68f70c8fdaf53954c3af33fa0f558b8b08f61803cbe3718e304c3604738b",
+    "check_gradient.py": "da019e37f965dd7b37768e40a57f738873757ff82f1e553aaccc3f22692c8eb6",
+    "check_panels.py": "345ba757e0c35ff18aa51f53f37f7c19f9f9693a8bb863e18e3afa6d2bff399a",
+    "check_receipts.py": "05cded85949d596f753835f4c7ea0a95f1694b234f776e1b4f806fcbeddc791b",
+    "check_streams.py": "085aec113afd1cb394a075b148fc8a15ebee3c8c03c045963b6dedfe9bec07cb",
+    "check_truth.py": "0a8c732fe784fd7f39a69ad073db744db0a8b8fa95bf82bae4c0a3ab4f59d663",
+    "choose.py": "a5e84c8769d22f1da3030185731c9eccd5da665e33059e34c2200eac6ff79c38",
+    "dedup.py": "2df0c042fde6afc7cd76d0e487b74c76947db7fc105ee8b54a0d71576cdb90e9",
+    "expand.py": "a4d89c9619f15d7b2896cff0d07de70015c9f1ee277013f674674cba16ab928c",
+    "final_frame.py": "527d7874872881a329fea36103735e1a5749ea69eabbaeca359d80e67e7dbbb1",
+    "fit_common.py": "4fe0325f05d7119191d72195dd2432989ac95261d25a6d1f690c0d4701606832",
+    "fit_people.py": "9971a02ac2ff3f8c6f24eb80879452e09be8987ee2c50bf4c67b21daeba3b7f8",
+    "fit_plan.py": "ad045e224bb9b453b3b895c5fdf47a53dfd6874694ccf1fd70b676687d0da742",
+    "fit_runtime.py": "bff326bb0a3092ef4c0fd6d3f55bd185bfd2ab0262fa76fa5535d241f79490bd",
+    "hs2_recheck.py": "dab2185e3823ea5108ff919b024609837a8f5946a2005617be955dac6b334e3c",
+    "human_source.py": "642ea19df03d93994c67e738a411abeeab8211defed08382f272c44919717891",
+    "manifest.py": "8e742e0e8eefd3ba7a23f28e509d05668104dd5024037792386a5205b32f4d61",
+    "native_sampling.py": "9630626184b14411e11fba803895fccdc4d2c5523e87e8c84156a3f9e0651d56",
+    "natural_cache.py": "b7551dd24d829abbbf34d87e0e1ad776a73e69c6f9386fd22a2eebf9330bc675",
+    "neighbors.py": "293d572ea5c796a89b6148a2228c13b49c3ad179a907b3478dce88dfbd1e1d87",
+    "paired_monitor.py": "cfcc60747cc2229f9cc2a4d91f7adb01c826a601d40d6c2b7ae13230755389e8",
+    "panel_archive.py": "90705c6353cea9b6e31068e3ad386f76fb50f129715f849125c2de50703c9847",
+    "panel_episode.py": "b7350b1fb7a78a4c504961348206828e838d3e453f6e8d58a705a6b30c2efcdc",
+    "panel_math.py": "0ebcd6ddaabb2ccb55dfb23feb77cfb0096932c0a007f256d0ab8ab8e6720e68",
+    "read_screen.py": "5582fe4a4ecae6312b46955f8114bee908d2ad708726fbaab59670b1942aaf16",
+    "recount.py": "7965a3a8a074e2dcd4f76b8d3d4a3d42eaa872de9b09d2d4d547b1a1c5ea5925",
+    "release.py": "4ca67aedadd61ae6655031a5bfecc2d1a90d08ba20edfc1c2a616645a6d1143c",
+    "safety.py": "48a4114366dbf6003d35f2bf428162e2758a968c4550bdeb7b3866050fe2cc96",
+    "training_receipts.py": "c3343bcf2745b21db147e0b4293cb0e478463c2cf0659f4b60c77f53facdb491",
+    "verify_work.py": "25661f10ac345984641c21f4ba451a890669f52b61fe05fd23cde21b5e0808f6"
+  },
+  "hard_neighbors": {
+    "K": 4,
+    "N": 288,
+    "T": 1,
+    "instruction": "Give only the final answer to the question. Write one number or the exact tag, with no reasoning or additional claims.",
+    "limit": 24,
+    "no_refill": true,
+    "pass_supply": "36..72, all 3 classes, answer only, matched carrier, length ratio >=.8 on characters and tokens",
+    "slots": "one hash-selected variant per root, max one pair per root"
+  },
+  "hardware": {
+    "fused": true,
+    "inputs": "staged CUDA tensors",
+    "loader_workers": 0,
+    "never_use_utilization_for_admission": true,
+    "offload": false,
+    "reduce": "NCCL SUM",
+    "replicas": 2,
+    "state": "FP32 CUDA only, 100664064 bytes including counters",
+    "threads": 1
+  },
+  "human": {
+    "corpus": {
+      "HS2": 1152,
+      "HS3": 384
+    },
+    "counts_per_winning_length": {
+      "HS2": [
+        44,
+        85,
+        150,
+        156,
+        141
+      ],
+      "HS3": [
+        36,
+        36,
+        56,
+        46,
+        18
+      ]
+    },
+    "kl_boundary": "longest full token wholly before Score A. No score or EOS in comparison KL",
+    "length_bins_right_closed": [
+      50,
+      150,
+      400,
+      900,
+      null
+    ],
+    "scope": "Two prior decisions on HS2 supplemented by new automated checks. HS3 English direct non-ties, full-text automated screening and a label-blind engineering topic/fragment review of all 384. No additional independent human safety vote claimed.",
+    "ticket": "direct preferences only; signed original winners; blind natural Focus + <=3 natural lines"
+  },
+  "launch_allowed": false,
+  "lease": null,
+  "optimization": {
+    "alpha": 32,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "clip": 1.0,
+    "digit_temperature": 3,
+    "epsilon": 1e-08,
+    "formal_runs": 1,
+    "kl": "raw teacher, same whole-sequence inputs, T1 forward KL p_base||p_adapter all vocabulary. 384 Focus + comparison anchors, 24 dialogue anchors cycling 16 times.",
+    "lr": 5e-05,
+    "mass_percent": {
+      "claim": 10,
+      "compare": 6,
+      "dialogue": 10,
+      "focus": 4,
+      "human": 42,
+      "program": 18,
+      "solve": 10
+    },
+    "normalization": "mean human pairs, CE mean over target tokens per tape then order, within program root mean over eligible views then equal root weight, per-stream integral over 384 steps",
+    "only_endpoint": true,
+    "optimizer": "torch.optim.AdamW(fused=True)",
+    "rank": 16,
+    "ranking": "mean orders of softplus(-m)+0.05m, plus rho(a+b)/64. Program only +0.10 mean relu(0.30-m)^2",
+    "rho": "x^2 through abs(x)=2, 4abs(x)-4 thereafter",
+    "steps": 384,
+    "target": [
+      "q_proj",
+      "v_proj"
+    ],
+    "trainable": 12582912,
+    "weight_decay": 0.01
+  },
+  "panels": {
+    "action": "all required, no score trade. Passing authorizes review only",
+    "closed": {
+      "discrete": [
+        84,
+        96
+      ],
+      "dual": [
+        84,
+        96
+      ],
+      "mcnemar_one_sided_max": 0.05,
+      "min_net": 22,
+      "natural": [
+        42,
+        48
+      ],
+      "reference": 100,
+      "source_both": [
+        168,
+        192
+      ]
+    },
+    "counts": {
+      "anchor": [
+        8,
+        8
+      ],
+      "closed": [
+        730,
+        768
+      ],
+      "diverse": [
+        367,
+        386
+      ],
+      "pool": [
+        599,
+        630
+      ],
+      "public": [
+        518,
+        544
+      ]
+    },
+    "diverse_main": {
+      "additional_brief_reporting_only": 108,
+      "consensus": [
+        29,
+        39
+      ],
+      "different_source_reporting_only": 169,
+      "strict_same": [
+        116,
+        193
+      ],
+      "wide": [
+        78,
+        193
+      ],
+      "wide_reversal_max": 0.2
+    },
+    "endpoint": {
+      "both_right_gain_min": 0,
+      "both_wrong_growth_max": 2,
+      "compatible_loss_max": 3,
+      "max_lost": 4,
+      "n_human": 32,
+      "n_program": 32,
+      "net_gain_min": 0,
+      "source": "paired_monitor.py and signed PairCal endpoint",
+      "strict_same_gain_min": 3
+    },
+    "instrument_T3": "native T1 six-digit mass min .50 and mean .90 separately",
+    "public": {
+      "anchors": [
+        8,
+        8
+      ],
+      "bootstrap_n": 10000,
+      "bootstrap_seed": 20261130,
+      "complete": [
+        259,
+        272
+      ],
+      "controls": [
+        "raw_D",
+        "Cal_D",
+        "paired_raw"
+      ],
+      "long": [
+        141,
+        165
+      ],
+      "near": [
+        47,
+        69
+      ],
+      "opposite_max": 54,
+      "short": [
+        61,
+        107
+      ],
+      "strictly_greater_than_05_quantiles": [
+        0.0,
+        -0.08,
+        -0.03
+      ]
+    },
+    "same_temperature": {
+      "constrained_dual_gap_ge_030": [
+        6,
+        10
+      ],
+      "strict_reversal_le": [
+        157,
+        315
+      ],
+      "wide": [
+        63,
+        315
+      ],
+      "wide_reversal_max": 0.2
+    }
+  },
+  "program": {
+    "b_cap": 224,
+    "claim_and_rank": "all 576 plus retained real nearest pairs, both orders. Two lines before Score A. Score B preceded by unadapted model argmax among 6 digits conditioned on exact claims. Never force the winner digit.",
+    "implementation": "D1 exact physical interface",
+    "n_sources_per_cell": 6,
+    "q_cap": 256,
+    "styles": [
+      "short",
+      "dual_front",
+      "dual_back",
+      "natural_cot"
+    ],
+    "terminal_note_cap": 128,
+    "training_families": [
+      "crates",
+      "balance",
+      "column",
+      "both",
+      "priority",
+      "schema",
+      "band",
+      "unless_mutex",
+      "consensus",
+      "studio",
+      "courier",
+      "gallery"
+    ],
+    "verified_CE": "native complete Work+Reference+EOS accepted by verify_work only; unverified work is never a target",
+    "views": 576
+  },
+  "required_before_fit": [
+    "raw training-only supply verified",
+    "actual activation and numerical/checkpoint witnesses",
+    "signed and replayed gradient and memory tests under CUDA",
+    "unchanged exposure, eligibility and gate receipts"
+  ],
+  "restrictions": [
+    "no protected data in CPU package",
+    "HS2/3 direct human vote training only",
+    "no external API",
+    "no TSR",
+    "no HH",
+    "no change to old controls",
+    "no test access before final checkpoint"
+  ],
+  "source": "Qwen/Qwen2.5-14B-Instruct raw BF16, offline, fresh seed 20261130. Never D1 adapter.",
+  "state": "CPU_PREPARATION_ONLY",
+  "study": "BlindCheck-Cal-v2-Fit",
+  "train_pins": {
+    "claim-teachers.json": "d6cf73538f1b01cee301520361d1b87a7be71d908b299de27b5f98e1c09944e8",
+    "final-screen.json": "e1ac963c6e957943b1dd265a2315e857eb4a16198a15fd061a35b8177ec20bd1",
+    "monitor.json": "f005acc087dd18be434a0b4c724b324cfb5502f270f78616ebfd59298210533c",
+    "near-index.json": "4c25928acca9228c8aa4a427f5a242998017b68ea3f0f96799683b092d1f71f9",
+    "near-inputs.json": "c6a23494cfeaffca0bb314aef9112857e3e12373428671c6bc703171a26b522d",
+    "people.json": "7e80d4a97a0ea7cebb63330acf7c4261d8ddd940181247cbd74d3611c978ffa6",
+    "program.json": "b8debaa7f69855343b25a8d419e3f07d354d500ebc76ed09b5e9219ae933ebea",
+    "safety-quarantine.json": "88a09918b5e5063b0e0a0204daaf694c7a16a097f53d0c28513b0a5d817c121e",
+    "static-steps.json": "ae06cf706e25fd69d39abd5c45e73f9b454710584b8705db43184710a77a89ad"
+  },
+  "upstream": {
+    "D0_excluded": "05f4cc9baad3acc6994160201035773b400fd656cc9dbdaa024cc170a21b202b",
+    "D1": "2500c507ee1bfe3f126e27d50ce9cbdabbff18a7a108e7f367004328f93d2375",
+    "D1_excluded": "645b307f4f0f562635eb49f3c631d664f12ba7af6a4f1cd44f63f77b9a7e1a73",
+    "backbone_ledger": "bb1c1c1cf7b4a5745ed5a96be3b5e11a3e2deba326d49d2190deb4c248010129",
+    "closure": "a58373788f18e0508db1592887b8f180a28efaa6db4a370be32f167aa4e969ec",
+    "fit_prep_grammar": "25661f10ac345984641c21f4ba451a890669f52b61fe05fd23cde21b5e0808f6",
+    "interface": "f431680482102a227f4efe389beaa6c808a2ac3196109d2b2fe9f0041a47fcb7",
+    "objective": "d11c7f7e77e6fdb2365ff17f2169c502d713cdf1d14ee1806710a909370f8785",
+    "user_spec": "07d6a3aaf9d107625bc026c977c90102746a6e02076ebc4cebe5d81a6c0842a3"
+  }
+}

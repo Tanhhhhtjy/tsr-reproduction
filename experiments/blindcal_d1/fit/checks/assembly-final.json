@@ -1,0 +1,27 @@
+{
+  "actual_program_coverage_pending": true,
+  "fit_lease_allowed": false,
+  "fixture_near_count": 72,
+  "fixture_only": true,
+  "fixture_steps": 384,
+  "forced_bad_first_work": 288,
+  "full_program": 576,
+  "generated_sequences": 0,
+  "historical_parser": "2bb7f534cdc97206e96568a64e4deded3d1beb02a2aad940daff14db699ca3f5",
+  "human_bt": 1536,
+  "label_free_q_layout_hash": "f4e2a71d91ed93f5ee0e3c5d7db8610eb3363d1e341be20f22c27c490bf6087d",
+  "observed_neighbor_pairs": null,
+  "open_directions": 3072,
+  "optimizer_steps": 0,
+  "prefix_checks": 30,
+  "q_rows": 2112,
+  "raw_model_loaded": false,
+  "retained_bad_first_program": 288,
+  "seeded_inverse_cdf_checks": 192,
+  "versions": {
+    "assembly.py": "7492c99496aa21c318ce181641523010791711a8c27f344b96c5cd4c5f46909f",
+    "check_assembly.py": "f5008a177d58a8f8f56523fe8dcef3ab6b554ea97db88733e4e594127bc3eef3",
+    "native_sampling.py": "9630626184b14411e11fba803895fccdc4d2c5523e87e8c84156a3f9e0651d56",
+    "natural_cache.py": "b7551dd24d829abbbf34d87e0e1ad776a73e69c6f9386fd22a2eebf9330bc675"
+  }
+}

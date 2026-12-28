@@ -1,0 +1,18 @@
+{
+  "closed": 192,
+  "code": {
+    "check_archive.py": "c16a7a33d0ec2da75bb2cae59e12974828e8ee2e2a5057c2222930a9f1613f6a",
+    "check_episode.py": "9d1c68f70c8fdaf53954c3af33fa0f558b8b08f61803cbe3718e304c3604738b",
+    "panel_archive.py": "90705c6353cea9b6e31068e3ad386f76fb50f129715f849125c2de50703c9847",
+    "panel_episode.py": "b7350b1fb7a78a4c504961348206828e838d3e453f6e8d58a705a6b30c2efcdc"
+  },
+  "complete_separation": true,
+  "diverse": 301,
+  "feasible": 10,
+  "mechanical": 4,
+  "negative_controls": 7,
+  "pool": 15,
+  "public": 272,
+  "real_panel_reads": 0,
+  "synthetic_inputs": true
+}

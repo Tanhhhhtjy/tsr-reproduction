@@ -1,0 +1,81 @@
+{
+  "active_samples": 28,
+  "admission_sha": "269ad9cd82d07a8314baecbb8062d6a73b684d11681f06fa3eb9567c8e92fd53",
+  "expected_parent": 292445,
+  "first_both_own": {
+    "ram": 402.73204040527344,
+    "since_return": 89.15581893920898,
+    "used": {
+      "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961": [
+        21,
+        0
+      ],
+      "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0": [
+        4311,
+        1
+      ]
+    },
+    "utc": "2026-12-28T12:27:54.019156+00:00"
+  },
+  "first_busy": {
+    "ram": 402.62011337280273,
+    "since_return": 90.15628623962402,
+    "used": {
+      "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961": [
+        3165,
+        15
+      ],
+      "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0": [
+        4311,
+        1
+      ]
+    },
+    "utc": "2026-12-28T12:27:55.019604+00:00"
+  },
+  "first_device_memory": {
+    "ram": 402.62011337280273,
+    "since_return": 90.15628623962402,
+    "used": {
+      "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961": [
+        3165,
+        15
+      ],
+      "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0": [
+        4311,
+        1
+      ]
+    },
+    "utc": "2026-12-28T12:27:55.019604+00:00"
+  },
+  "gpu_MiB_observed_peak": [
+    9473,
+    9503
+  ],
+  "note": "Post-hoc attribution using a single live /proc tree snapshot and exact PID chains in contemporaneous GPU logs. No job completion inferred.",
+  "observed_pair_wave_master": [
+    1831399,
+    1779167,
+    1603632
+  ],
+  "original_lease": "cdd22603a5d3845097a79be0ef8a8d782e3d1849f77841ccf4b75f82da634992",
+  "original_owner_criterion_preserved": true,
+  "original_pid_match": false,
+  "owners": "c401a392e50676f899c1b0b16b3b3985072626ef5f7d113ad0d33ce55c9a44f1",
+  "protocol": "2500c507ee1bfe3f126e27d50ce9cbdabbff18a7a108e7f367004328f93d2375",
+  "selected": {
+    "ram": 403.7553367614746,
+    "since_return": 7.1026835441589355,
+    "used": {
+      "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961": [
+        4,
+        0
+      ],
+      "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0": [
+        4,
+        0
+      ]
+    },
+    "utc": "2026-12-28T12:26:31.966017+00:00"
+  },
+  "verified_wave2_resume": true
+}

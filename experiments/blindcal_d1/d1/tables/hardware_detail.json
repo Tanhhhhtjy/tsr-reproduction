@@ -1,0 +1,68 @@
+{
+  "cards": [
+    {
+      "n_full": 81,
+      "n_zero": 2,
+      "peak_allocated_GiB": 31.371809482574463,
+      "peak_reserved_GiB": 32.728515625,
+      "sampled_gpu_pct": {
+        "maximum": 100,
+        "mean": 80.0253164556962,
+        "median": 100.0,
+        "minimum": 0,
+        "n": 158
+      },
+      "step_s": {
+        "maximum": 7.213219485245645,
+        "mean": 6.472543513945614,
+        "median": 6.36367379501462,
+        "minimum": 6.288326536305249,
+        "n": 48
+      },
+      "uid": "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0"
+    },
+    {
+      "n_full": 143,
+      "n_zero": 2,
+      "peak_allocated_GiB": 30.828768253326416,
+      "peak_reserved_GiB": 32.447265625,
+      "sampled_gpu_pct": {
+        "maximum": 100,
+        "mean": 96.67721518987342,
+        "median": 100.0,
+        "minimum": 0,
+        "n": 158
+      },
+      "step_s": {
+        "maximum": 7.213674336671829,
+        "mean": 6.468826781104629,
+        "median": 6.355748442932963,
+        "minimum": 6.283332752995193,
+        "n": 48
+      },
+      "uid": "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961"
+    }
+  ],
+  "first": "2026-12-28T12:18:56.288258+00:00",
+  "human_blind_field_reasons": {
+    "missing": 7,
+    "multiple": 1,
+    "not_terminal": 1,
+    "ok": 39
+  },
+  "last": "2026-12-28T12:24:14.034609+00:00",
+  "moment_bytes_per_device": 100664064,
+  "overhead_note": {
+    "correction": "Started analysis/utilization.py once directly. No worker or guard was interrupted or restarted.",
+    "error": "KeyError on missing lease field in initial CLI status printer before NVML loop",
+    "first_utc": "2026-12-28T12:07:39.784531+00:00",
+    "lease_from_armed_event": "1798452066914198841",
+    "missing": "No independent utilization snapshots before this point. Reservation and ownership tracked by resident logs and guard.",
+    "ownership_gates_changed": false,
+    "scope": "auxiliary foreground observer only",
+    "seconds_after_grant": 6.600299835205078
+  },
+  "protocol": "2500c507ee1bfe3f126e27d50ce9cbdabbff18a7a108e7f367004328f93d2375",
+  "sampler_update_interval": "82bea00c18edbc403e752a106716388010a0cffe90db18c20414fbe878fd7667",
+  "scope": "update interval only, later start through earlier step 48, inclusive. NVML utilization sample, not FLOP efficiency."
+}

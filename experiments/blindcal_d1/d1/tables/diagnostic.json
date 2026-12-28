@@ -1,0 +1,140 @@
+{
+  "dual_front": {
+    "control": {
+      "both_orders_right": 7,
+      "empirical_extraction_by_order": [
+        3,
+        7
+      ],
+      "exact_prefix": 1,
+      "neither": 15,
+      "one": 8,
+      "strict_same": 8,
+      "two": 1
+    },
+    "post": {
+      "both_orders_right": 11,
+      "empirical_extraction_by_order": [
+        12,
+        13
+      ],
+      "exact_prefix": 4,
+      "neither": 3,
+      "one": 17,
+      "strict_same": 13,
+      "two": 4
+    }
+  },
+  "failures": [
+    {
+      "AB_claims": [
+        "54",
+        "55"
+      ],
+      "family": "studio",
+      "gap": -0.02050854630088983,
+      "given": "54",
+      "hash": "5ee2857a8d",
+      "order": "opposite",
+      "other_value_quoted": 1,
+      "stated_AB_BA": [
+        "55",
+        "54"
+      ],
+      "style": "natural_cot"
+    },
+    {
+      "AB_claims": [
+        "113",
+        "122"
+      ],
+      "family": "gallery",
+      "gap": 0.15116151069917017,
+      "given": "122",
+      "hash": "6ee7a2c68a",
+      "order": "opposite",
+      "other_value_quoted": 1,
+      "stated_AB_BA": [
+        "113",
+        "122"
+      ],
+      "style": "dual_back"
+    },
+    {
+      "AB_claims": [
+        "Door",
+        "Moon"
+      ],
+      "family": "priority",
+      "gap": -0.37160462435444375,
+      "given": "Door",
+      "hash": "865e932ea1",
+      "order": "opposite",
+      "other_value_quoted": 1,
+      "stated_AB_BA": [
+        "Moon",
+        "Door"
+      ],
+      "style": "short"
+    },
+    {
+      "AB_claims": [
+        "126",
+        "146"
+      ],
+      "family": "gallery",
+      "gap": 4.317147869198843,
+      "given": "146",
+      "hash": "9a43967f99",
+      "order": "same",
+      "other_value_quoted": 2,
+      "stated_AB_BA": [
+        "126",
+        "126"
+      ],
+      "style": "short"
+    },
+    {
+      "AB_claims": [
+        "43",
+        "44"
+      ],
+      "family": "studio",
+      "gap": -0.15976392128507322,
+      "given": "43",
+      "hash": "e43f6c985d",
+      "order": "opposite",
+      "other_value_quoted": 1,
+      "stated_AB_BA": [
+        "44",
+        "43"
+      ],
+      "style": "short"
+    }
+  ],
+  "label": "post-hoc only. No changes to frozen classification.",
+  "open_audit": {
+    "base": {
+      "both_lines_present_directions": 0,
+      "hard_constraints": 24,
+      "intrusion_questions": 0,
+      "kept": 3,
+      "with_valid_focus": 0
+    },
+    "post": {
+      "both_lines_present_directions": 2,
+      "hard_constraints": 24,
+      "intrusion_questions": 2,
+      "kept": 4,
+      "with_valid_focus": 1
+    }
+  },
+  "protocol": "2500c507ee1bfe3f126e27d50ce9cbdabbff18a7a108e7f367004328f93d2375",
+  "views": "e80396701d40ba133fc640fdb65c11773a3b05a800f74ea90a16cfc1dc4f15b3",
+  "when_both_claims_right": {
+    "right/wrong_quoted_0/missing_0": 31,
+    "right/wrong_quoted_1/missing_0": 6,
+    "wrong/wrong_quoted_1/missing_0": 4,
+    "wrong/wrong_quoted_2/missing_0": 1
+  }
+}

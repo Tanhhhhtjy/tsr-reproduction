@@ -1,0 +1,79 @@
+{
+  "checked_files": {
+    "assets.py": "6b47b785a45f48e0c9463a520e6f936cd5eca1ecaaf516d79f51456f8ca43202",
+    "barrier.py": "cb3f6b785eaaaf6bb143e853ca89b6411ce41617e5a1d9f2850d7e5d02e8b0cc",
+    "base.py": "00de93ff85783e4b4f8f239e5f5b0f1572b2a1d519a0c5b6136cb1b4a85f1ba9",
+    "chain_cpu.py": "365bee1c4853a7bea9792e149d84c1934c11deda9cd0f41f0ffe2af8a475a75a",
+    "check.sh": "7b37059bc81df5d0763102c8ed8df698071a42d2b537c3f2882dcfe5e6f6ac23",
+    "coordinates.py": "9f2f4e4631e9a1862c7ad472e5304bf6b87e6b9110354a09a25bbb78c2a5a407",
+    "freeze.py": "c0f2705bbd765d64903998d07ad692fde1461528d30d412deb64731bd9cdbc85",
+    "frozen_kl.py": "2423d85b9724022b4dd979ca705612a755356088969c01b6bf58dce07eff2de1",
+    "guard.py": "d04a7804852a1be56c9c7fe0db87d37a3813703b818b01948f9b3ac349e52b84",
+    "handoff.py": "98d6f31eecdcee6aca2bcfd67212588f2b717c9b8f0941f2b9d469c3f6d790f4",
+    "human.py": "e62a7eb256a794bc19e9d7e849ca9ad443554f3f629129a1f195bb498b0ac9ab",
+    "human_bank.py": "a49175cc7c6d5ebbb08bd360ad7755534339d710044a243f8d9691003b60af65",
+    "infer.py": "67aa85ae91df0b951dfd50e3518fa0ddb0250532d25bb20248bfdc0ab5d93af1",
+    "isolate.py": "a0f597743a7d2a1868f78c26280142d79b275bb1c252fafdde4bcde666c44566",
+    "jobs.py": "d3d466f30b9b16417503eb96c997657dd87dc487997e78e973bae35952ae1f5f",
+    "joint.py": "d11c7f7e77e6fdb2365ff17f2169c502d713cdf1d14ee1806710a909370f8785",
+    "launch.py": "a6e49736b4445e54a22b74034b0656ccb171ea47228eaa9ef7373f03ab358569",
+    "layout.py": "6454dbbf2e95215ace6a9f0aae15bf28a9be815f8ff4750fa0cb6fbfc2125604",
+    "metrics.py": "6fddc44ec375f036d2843acd95e467b42a18798e92d7f6c84b703455119ef37c",
+    "micro.py": "f7013a6ccc0e331f7f695c785b797317576bbf530218d02559daba7eb5b96764",
+    "native.py": "4fc3dcba3e5e3647918e09bf37b4561448025d2ad653e9803167fd1a951a0238",
+    "objective_cpu.py": "c587cd7748864be05ecf2705655e6681bc40cbf275011425953541247d351953",
+    "people.py": "3c5d652eea648ebba3b221e739962c573e1d2a8a56d4f9709178978822d549d8",
+    "pipes.py": "a51d06bea19af1ebe17e3aa3ee0a4a1984aadf61cd2f203204b432f259552a10",
+    "program.py": "997c66625974b534599e0d18ffc3a193d8a8200af7a6dfabe20e6251799d7a47",
+    "prompts.json": "f431680482102a227f4efe389beaa6c808a2ac3196109d2b2fe9f0041a47fcb7",
+    "resident.py": "74116361370968f840da42ec06c12af87ba76a6fb81a9f9c910267ed37cbe0ac",
+    "solver.py": "162528793c57a4fc4ad97f020711e55be3c409cdb7fdb589c6a518c502d1ea54",
+    "split.py": "7f9e45b92c89a8ec2d22a437101c9c238c0d404efef1724cb75842faf8e8bc8e",
+    "templates.py": "c9d5c8fda451f3878fd02150331ca0839930eb3e7709dc3424750453d82c1dde",
+    "tests.py": "326ac8e4f700b0bd0c8cab7a780136941353e65242a56612e96111efd0b885d5",
+    "truth.py": "cbe7f9134256644dc147458e52462141c1bd98d9225316f89a58f9319ce7fa41"
+  },
+  "cpu_only": true,
+  "d1_generated": 0,
+  "formal": 0,
+  "lease": {
+    "cases": 2048,
+    "fake_tree": 3,
+    "foreign_release": 1,
+    "smi_or_nvml_calls_while_waiting": 0,
+    "trigger_dispatch": 1
+  },
+  "metrics": {
+    "D1A_boundaries": 108,
+    "D1B_boundaries": 96,
+    "digits": 36
+  },
+  "passed": true,
+  "physical": {
+    "all_layouts": {
+      "blind": 256,
+      "pair": 512,
+      "postb": 80,
+      "postq": 16
+    },
+    "maximum_pair_cap": 2670,
+    "only_questions": 256,
+    "pre_post_orientations": 48,
+    "prefix_by_style": {
+      "dual_back": 96,
+      "dual_front": 96,
+      "natural_cot": 96,
+      "short": 96
+    }
+  },
+  "solver": {
+    "bad_remainder": 16,
+    "block_cases": 9,
+    "cap": 192,
+    "missing_predicate": 96,
+    "positive": 192,
+    "reject": 1344,
+    "wrong_branch": 96,
+    "wrong_operand": 96
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "blind_layouts": 1536,
+  "domain": "Assembled train, prior protected digests, D0/D1 fences and existing HS3 signed decontamination. No new cross-reads of sealed panels.",
+  "duplicate_components": 0,
+  "hs2_exact_plus_winner": 1152,
+  "hs3_exact_plus_winner": 384,
+  "layout_hash": "34a18c832a2277fc7757cc82490dc90b905e7d0fb394b4d659b99bf01122f98d",
+  "length_strata": 10,
+  "long_wins": 768,
+  "maximum_input_plus_224": 3407,
+  "near_between_pairs": 0,
+  "near_inside_pairs": 39,
+  "ok": true,
+  "original_rows": 1536,
+  "overlaps": 0,
+  "pair_layouts": 3072,
+  "paired_variants": "b8debaa7f69855343b25a8d419e3f07d354d500ebc76ed09b5e9219ae933ebea",
+  "prompts_and_answers": 5690,
+  "proof_script": "7965a3a8a074e2dcd4f76b8d3d4a3d42eaa872de9b09d2d4d547b1a1c5ea5925",
+  "short_wins": 768,
+  "train_people": "7e80d4a97a0ea7cebb63330acf7c4261d8ddd940181247cbd74d3611c978ffa6"
+}

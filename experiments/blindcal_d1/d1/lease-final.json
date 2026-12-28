@@ -1,0 +1,257 @@
+{
+  "all_tracked_absent": true,
+  "allocated_gpu_hours": 0.6287106329864925,
+  "api_calls": 0,
+  "armed": "2026-12-28T18:01:09.304+08:00",
+  "both_free": [
+    {
+      "pids": [],
+      "used": 3538944,
+      "uuid": "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0"
+    },
+    {
+      "pids": [],
+      "used": 3538944,
+      "uuid": "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961"
+    }
+  ],
+  "both_vacant_observed": true,
+  "disposable_models": 1,
+  "elapsed_to_resumed": null,
+  "entered_under_1s": true,
+  "exclusive_observed": true,
+  "exits": [
+    0,
+    0
+  ],
+  "first_available": {
+    "at_end": 1798460785.3207736,
+    "matched": false,
+    "pids": {
+      "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961": [],
+      "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0": []
+    },
+    "ram": 403.86251068115234,
+    "since_return": 0.09796524047851562,
+    "used": {
+      "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961": [
+        4,
+        100
+      ],
+      "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0": [
+        4,
+        100
+      ]
+    },
+    "utc": "2026-12-28T12:26:24.961319+00:00",
+    "wall": 1798460784.961336,
+    "wave2": {
+      "exists": true,
+      "n": 19,
+      "readable": true,
+      "selected": false,
+      "selected_hashes": [],
+      "sha": "50902f6c823f612c12bf27ecbd1b6c175c9bbddfa948cd3691aa2af8a58c3894"
+    }
+  },
+  "formal_models_fitted": 0,
+  "gpu_MiB_at_resume": null,
+  "gpu_MiB_peaks_visible_for_owner": {
+    "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961": null,
+    "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0": null
+  },
+  "grant_sha": "ba7d1193d48c16bd238778c9e5b3b574563f5a224c98a339da18cf6dd216fc02",
+  "lease": "1798452066914198841",
+  "lease_seconds": 1131.6791393756866,
+  "n_polls": 30289,
+  "no_own_pids_after": true,
+  "observation_samples_during_load_and_work": 109,
+  "own_telemetry": "c650e0766f0d6671148201ed1f6bc37c1e309d4c18f79d9a5951e160b2d32eae",
+  "pause_events": [],
+  "poll_seconds": 0.25,
+  "post_activation": null,
+  "post_seconds": 120.43622726667672,
+  "protocol": "2500c507ee1bfe3f126e27d50ce9cbdabbff18a7a108e7f367004328f93d2375",
+  "ram_at_exit_GiB": 403.84935760498047,
+  "release_dispatch_skew_s": 1.2636184692382812e-05,
+  "resumed": false,
+  "resumed_cst": null,
+  "return_sha": "76fdea7de7cf85c334cea73274acb42d1fe0de59cbfd1e55e984206fa38c632b",
+  "returned": "2026-12-28T20:26:24.863+08:00",
+  "selection": {
+    "at_end": 1798460792.2784255,
+    "matched": false,
+    "pids": {
+      "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961": [],
+      "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0": []
+    },
+    "ram": 403.7553367614746,
+    "since_return": 7.1026835441589355,
+    "used": {
+      "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961": [
+        4,
+        0
+      ],
+      "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0": [
+        4,
+        0
+      ]
+    },
+    "utc": "2026-12-28T12:26:31.966017+00:00",
+    "wall": 1798460791.966054,
+    "wave2": {
+      "exists": true,
+      "n": 20,
+      "readable": true,
+      "selected": true,
+      "selected_hashes": [
+        "a8c812caa31546a96ad9375b69411b21347cdc3b695d97fb7a1157c2e172e878"
+      ],
+      "sha": "269ad9cd82d07a8314baecbb8062d6a73b684d11681f06fa3eb9567c8e92fd53"
+    }
+  },
+  "stages": {
+    "blind": {
+      "barrier_s": 14.612023830413818,
+      "caps": 0,
+      "finish": "2026-12-28T20:10:52.395+08:00",
+      "n": 256,
+      "n_batches": 32,
+      "peak_allocated_GiB": 29.473968982696533,
+      "peak_reserved_GiB": 30.244140625,
+      "sealed": "2026-12-28T20:11:07.007+08:00",
+      "seconds": 111.19672417640686,
+      "start": "2026-12-28T20:09:01.198+08:00",
+      "tokens": 10335,
+      "tokens_per_s_2gpu": 92.94338548682558
+    },
+    "pair": {
+      "barrier_s": 12.784239053726196,
+      "caps": 0,
+      "finish": "2026-12-28T20:17:46.936+08:00",
+      "n": 512,
+      "n_batches": 87,
+      "peak_allocated_GiB": 31.321721076965332,
+      "peak_reserved_GiB": 32.546875,
+      "sealed": "2026-12-28T20:17:59.720+08:00",
+      "seconds": 399.9197909832001,
+      "start": "2026-12-28T20:11:07.016+08:00",
+      "tokens": 29509,
+      "tokens_per_s_2gpu": 73.78729601616446
+    },
+    "postb": {
+      "barrier_s": 0.5161900520324707,
+      "caps": 0,
+      "finish": "2026-12-28T20:26:23.474+08:00",
+      "n": 80,
+      "n_batches": 14,
+      "peak_allocated_GiB": 31.371809482574463,
+      "peak_reserved_GiB": 32.841796875,
+      "sealed": "2026-12-28T20:26:23.990+08:00",
+      "seconds": 83.5260169506073,
+      "start": "2026-12-28T20:24:59.948+08:00",
+      "tokens": 4652,
+      "tokens_per_s_2gpu": 55.695221319495424
+    },
+    "postq": {
+      "barrier_s": 6.019695997238159,
+      "caps": 0,
+      "finish": "2026-12-28T20:24:53.920+08:00",
+      "n": 16,
+      "n_batches": 2,
+      "peak_allocated_GiB": 31.371809482574463,
+      "peak_reserved_GiB": 32.728515625,
+      "sealed": "2026-12-28T20:24:59.939+08:00",
+      "seconds": 30.80951499938965,
+      "start": "2026-12-28T20:24:23.110+08:00",
+      "tokens": 903,
+      "tokens_per_s_2gpu": 29.309127391907627
+    },
+    "update": {
+      "barrier_s": 7.0236170291900635,
+      "finish": "2026-12-28T20:24:16.076+08:00",
+      "n": 48,
+      "sealed": "2026-12-28T20:24:23.100+08:00",
+      "seconds": 376.34572196006775,
+      "start": "2026-12-28T20:17:59.731+08:00"
+    }
+  },
+  "telemetry": "7582733772b9f2da879c8915f3b01c3425c68abf2caf6f5d91813f386b3386f0",
+  "tracked": [
+    1287209,
+    1287241,
+    1287244,
+    1287795,
+    1287796
+  ],
+  "trigger": "2026-12-28T20:07:33.184+08:00",
+  "upstream_parent": 292445,
+  "usage_digest": [
+    {},
+    {
+      "code": 0,
+      "digest": "2a0e7f78efccdd40f8b7da742ba72d629cd5874abcb7893dc01292ba90b8bdda",
+      "foreign": false,
+      "trial": 0
+    }
+  ],
+  "wait_seconds": 7583.877501684241,
+  "worker": {
+    "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961": {
+      "allocated": 0.9903059005737305,
+      "arm_cst": "2026-12-28T18:01:09.208+08:00",
+      "dispatch": 0.003743410110473633,
+      "end_cst": "2026-12-28T20:26:23.998+08:00",
+      "entry": 0.003786802291870117,
+      "groups": {
+        "blind": 136,
+        "pair": 262,
+        "postb": 41,
+        "postq": 8
+      },
+      "levels": {
+        "blind": 27.68518304824829,
+        "loaded": 27.65393304824829,
+        "pair": 27.68518304824829,
+        "postb": 27.76330852508545,
+        "postq": 27.76330852508545,
+        "return": 27.76330852508545,
+        "update": 27.76330852508545
+      },
+      "loaded_cst": "2026-12-28T20:09:01.158+08:00",
+      "model_load": 86.78474537935108,
+      "pid": 1442868,
+      "reserve_GiB": 28.0,
+      "reserve_cst": "2026-12-28T20:07:34.174+08:00",
+      "under_one_second": true
+    },
+    "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0": {
+      "allocated": 0.9858107566833496,
+      "arm_cst": "2026-12-28T18:01:09.208+08:00",
+      "dispatch": 0.0037314891815185547,
+      "end_cst": "2026-12-28T20:26:23.998+08:00",
+      "entry": 0.0037789344787597656,
+      "groups": {
+        "blind": 120,
+        "pair": 250,
+        "postb": 39,
+        "postq": 8
+      },
+      "levels": {
+        "blind": 27.68518304824829,
+        "loaded": 27.65393304824829,
+        "pair": 27.68518304824829,
+        "postb": 27.76330852508545,
+        "postq": 27.76330852508545,
+        "return": 27.76330852508545,
+        "update": 27.76330852508545
+      },
+      "loaded_cst": "2026-12-28T20:09:01.082+08:00",
+      "model_load": 86.74229386169463,
+      "pid": 1442866,
+      "reserve_GiB": 28.0,
+      "reserve_cst": "2026-12-28T20:07:34.170+08:00",
+      "under_one_second": true
+    }
+  }
+}

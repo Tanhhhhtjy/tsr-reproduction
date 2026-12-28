@@ -1,0 +1,16 @@
+{
+  "all_argmax": true,
+  "bindings": true,
+  "bytes": 13807183104,
+  "counts": {
+    "blind": 256,
+    "pair": 512,
+    "postb": 80,
+    "postq": 16,
+    "tokens": 45399
+  },
+  "directions": "a1a946efc00881881911671480b8f065a5854a876ef7cf573b81613cdd09dbe2",
+  "protocol": "2500c507ee1bfe3f126e27d50ce9cbdabbff18a7a108e7f367004328f93d2375",
+  "source": "03b9af2dca2928bd8cb4a6927d9ca8162f57358d4a6bb3f56cd8604f24967a94",
+  "total": 864
+}

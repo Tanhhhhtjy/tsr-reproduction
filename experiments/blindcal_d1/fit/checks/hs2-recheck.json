@@ -1,0 +1,25 @@
+{
+  "counts": {
+    "HS2/0/long": 3,
+    "HS2/0/short": 2,
+    "HS2/1/long": 8,
+    "HS2/1/short": 3,
+    "HS2/2/long": 7,
+    "HS2/2/short": 8,
+    "HS2/3/long": 13,
+    "HS2/3/short": 11,
+    "HS2/4/long": 10,
+    "HS2/4/short": 12
+  },
+  "fully_rechecked_hs2": 77,
+  "implementation": "dab2185e3823ea5108ff919b024609837a8f5946a2005617be955dac6b334e3c",
+  "origin": "fd9243a45a0d75ee834e4d1361c6a2a8be275e6dd761df6d92549ed4c2e78177",
+  "rationale": "Generic noun alone, unit previously accepted via full HS2 census. All nominations and both answers rechecked. No exclusion, evaluation or HS3 bypass.",
+  "receipt": "4a1d3b0d932a952bd7da6fae0685ba56fd823c96636a93773513ea7a9d03231a",
+  "rejected": {
+    "additional_context": 16,
+    "additional_flag": 431,
+    "targeted": 82
+  },
+  "screen": "229963b855c403162439825712127a55cb53bac102393dc36bda9409c963ca9c"
+}

@@ -1,0 +1,28 @@
+{
+  "counts": {
+    "D1/HS2_prior_census+extra": 1034,
+    "HS2 prior census + added length window with unchanged filters": 52,
+    "HS2 prior census general-context recheck": 66,
+    "HS3_all_text_lexical_precheck_not_final": 384
+  },
+  "draw": "ae4c248e6ab273d4438908bfeae7358910918a5a534ff7e4d96098c5e6916805",
+  "mapping": "5f202b67755df359edfcc2514b7940d77e918fab3da60474ea55688561cb8e9b",
+  "new_review": 94,
+  "packet": "f12b96edcd1793c7cd3784111c104ff8f0ddc0ffcdd1be73d1fcd51fbd0b0c7a",
+  "quotas": {
+    "HS2": [
+      44,
+      85,
+      150,
+      156,
+      141
+    ],
+    "HS3": [
+      36,
+      36,
+      56,
+      46,
+      18
+    ]
+  }
+}

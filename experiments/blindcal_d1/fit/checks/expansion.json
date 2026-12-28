@@ -1,0 +1,41 @@
+{
+  "buckets": {
+    "HS2": [
+      46,
+      88,
+      155,
+      161,
+      146
+    ],
+    "HS3": [
+      72,
+      69,
+      110,
+      90,
+      33
+    ]
+  },
+  "counts": {
+    "HS2": 596,
+    "HS3": 374
+  },
+  "extra": {
+    "HS2/0/long": 1,
+    "HS2/0/short": 6,
+    "HS2/1/long": 3,
+    "HS2/1/short": 4,
+    "HS2/2/long": 5,
+    "HS2/2/short": 6,
+    "HS2/3/long": 12,
+    "HS2/3/short": 7,
+    "HS2/4/long": 13,
+    "HS2/4/short": 10
+  },
+  "extra_fence_docs": 24131,
+  "extra_near_drop": 13,
+  "method": "a4d89c9619f15d7b2896cff0d07de70015c9f1ee277013f674674cba16ab928c",
+  "new_pass": 67,
+  "prior_candidates": 2240,
+  "prior_removed": 75,
+  "review_expanded": "8212f0721c328fe0e4782beb38eeae72f165bfbe6f706d91a2969a3577fceefd"
+}

@@ -1,0 +1,74 @@
+{
+  "audit_sha256": "e1ac963c6e957943b1dd265a2315e857eb4a16198a15fd061a35b8177ec20bd1",
+  "corpus": {
+    "HS2": 1152,
+    "HS3": 384
+  },
+  "data_source": {
+    "D1/HS2_prior_census+extra": 1037,
+    "HS2 prior census + added length window with unchanged filters": 49,
+    "HS2 prior census general-context recheck": 66,
+    "HS3_all_text_lexical_precheck_not_final": 384
+  },
+  "hidden_excluded": 7,
+  "implementation": "9971a02ac2ff3f8c6f24eb80879452e09be8987ee2c50bf4c67b21daeba3b7f8",
+  "largest_blind": 1383,
+  "largest_pair": 3183,
+  "length_quotas_per_side": {
+    "HS2": [
+      44,
+      85,
+      150,
+      156,
+      141
+    ],
+    "HS3": [
+      36,
+      36,
+      56,
+      46,
+      18
+    ]
+  },
+  "private_triage_in_final": 499,
+  "private_triage_reviewed": 551,
+  "quota_by_bin": {
+    "HS2/0/long": 44,
+    "HS2/0/short": 44,
+    "HS2/1/long": 85,
+    "HS2/1/short": 85,
+    "HS2/2/long": 150,
+    "HS2/2/short": 150,
+    "HS2/3/long": 156,
+    "HS2/3/short": 156,
+    "HS2/4/long": 141,
+    "HS2/4/short": 141,
+    "HS3/0/long": 36,
+    "HS3/0/short": 36,
+    "HS3/1/long": 36,
+    "HS3/1/short": 36,
+    "HS3/2/long": 56,
+    "HS3/2/short": 56,
+    "HS3/3/long": 46,
+    "HS3/3/short": 46,
+    "HS3/4/long": 18,
+    "HS3/4/short": 18
+  },
+  "reported_as_evaluation": false,
+  "safety": "Two prior decisions on HS2 supplemented by new automated checks. HS3 English direct non-ties, full-text automated screening and a label-blind engineering topic/fragment review of all 384. No additional independent human safety vote claimed.",
+  "sealed_panel_access": false,
+  "sha256": "7e80d4a97a0ea7cebb63330acf7c4261d8ddd940181247cbd74d3611c978ffa6",
+  "stratified_by": "corpus, unsigned length difference, winning length, then domain, multi-turn, direct preference intensity, winning slot",
+  "topics": {
+    "HS2/HS2": 1152,
+    "HS3/general": 293,
+    "HS3/stem": 91
+  },
+  "training_sha": "fbb843eec730436b0c2e53c1902503622850ee043986ba3ce70c3105e44e3087",
+  "winning_position": {
+    "HS2/0": 549,
+    "HS2/1": 603,
+    "HS3/0": 197,
+    "HS3/1": 187
+  }
+}

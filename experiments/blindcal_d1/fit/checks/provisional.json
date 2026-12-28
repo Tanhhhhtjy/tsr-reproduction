@@ -1,0 +1,82 @@
+{
+  "counts": [
+    [
+      [
+        "HS2",
+        "HS2",
+        false
+      ],
+      945
+    ],
+    [
+      [
+        "HS2",
+        "HS2",
+        true
+      ],
+      207
+    ],
+    [
+      [
+        "HS3",
+        "general",
+        false
+      ],
+      200
+    ],
+    [
+      [
+        "HS3",
+        "general",
+        true
+      ],
+      83
+    ],
+    [
+      [
+        "HS3",
+        "stem",
+        false
+      ],
+      67
+    ],
+    [
+      [
+        "HS3",
+        "stem",
+        true
+      ],
+      34
+    ]
+  ],
+  "eligible": 2240,
+  "hidden": "617acd42fb6b617183e85f42263470f66cf87efac16bbe5b5e6e48552c52c40a",
+  "hold": 704,
+  "hs2_selected_prior_extra": 69,
+  "implementation": "a5e84c8769d22f1da3030185731c9eccd5da665e33059e34c2200eac6ff79c38",
+  "keymap": "dd7a89a3a20e677f0b2ca26c255ddb557eda97a7a7a2b26f4bf8fe8a3c6a2411",
+  "n_by_origin": {
+    "HS2": 1152,
+    "HS3": 384
+  },
+  "n_review": 453,
+  "ordered_keys": "be3e5a074b4078af704bd74e9f41ec1389a09ffe9de857772fe35442827381ac",
+  "prepared": "59e129652f0671e13738c8df2d98fdd6f6cd43fa598b1186734d0bbad72a868f",
+  "screened_by_prior_census": 1152,
+  "stats_bucket": {
+    "HS2": [
+      48,
+      85,
+      150,
+      154,
+      139
+    ],
+    "HS3": [
+      36,
+      36,
+      56,
+      46,
+      18
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "adapted_model_loaded": false,
+  "archive_reads": 0,
+  "hashes": {
+    "check_episode.py": "9d1c68f70c8fdaf53954c3af33fa0f558b8b08f61803cbe3718e304c3604738b",
+    "check_panels.py": "345ba757e0c35ff18aa51f53f37f7c19f9f9693a8bb863e18e3afa6d2bff399a",
+    "paired_monitor.py": "cfcc60747cc2229f9cc2a4d91f7adb01c826a601d40d6c2b7ae13230755389e8",
+    "panel_episode.py": "b7350b1fb7a78a4c504961348206828e838d3e453f6e8d58a705a6b30c2efcdc",
+    "panel_math.py": "0ebcd6ddaabb2ccb55dfb23feb77cfb0096932c0a007f256d0ab8ab8e6720e68"
+  },
+  "measurements": {
+    "abstract_counts": {
+      "anchor": 8,
+      "brief": 216,
+      "closed": 768,
+      "diverse": 386,
+      "pool": 630,
+      "public": 544
+    },
+    "blind": {
+      "classes": {
+        "Focus": 225,
+        "Reference": 225,
+        "none": 225
+      },
+      "digest": "70126379ce89df3b46d71108785d299d1aa5559407c1fa4b0cafb5bcc6a1ba6d",
+      "native_block_max": 6
+    },
+    "both_orders_including_brief": 2552,
+    "logit_fixture_total": 6,
+    "max_input_plus_cap_synthetic_only": 1798,
+    "monitor_32_plus_32": true,
+    "negative_controls": 13,
+    "question_only": 675,
+    "route_controls": [
+      "REVIEW_INDEPENDENT_CONFIRMATION_AND_RETENTION_ONLY",
+      "INCOMPLETE",
+      "STOP_SCIENTIFIC",
+      "INCOMPLETE"
+    ],
+    "sha": "afa47266e97887ac982a3da8c982c68c038d8417ec2f530f1dffb66be927a803",
+    "six_logit_domains_passed": 4
+  },
+  "synthetic_only": true
+}

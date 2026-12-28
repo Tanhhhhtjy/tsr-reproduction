@@ -1,0 +1,52 @@
+{
+  "active_fit_lease": false,
+  "actual_gpu_samples": 0,
+  "actual_panel_reads": 0,
+  "algebra_checks": [
+    576,
+    576,
+    5136
+  ],
+  "both_orders": 1152,
+  "conditions_pending": [
+    "D1 checks",
+    "new full-job boundary agreement",
+    "observed T=1 supply and valid natural comparison supply",
+    "CUDA runtime checks, fit and evaluation"
+  ],
+  "corrective_hard_failures_retained_in_fixture": 288,
+  "cross_pair_overlap": 0,
+  "d1": "2500c507ee1bfe3f126e27d50ce9cbdabbff18a7a108e7f367004328f93d2375",
+  "directions_in_synthetic_replay": 2552,
+  "even_by_winner_per_bin": {
+    "HS2": [
+      44,
+      85,
+      150,
+      156,
+      141
+    ],
+    "HS3": [
+      36,
+      36,
+      56,
+      46,
+      18
+    ]
+  },
+  "evidence_files": 19,
+  "formal_fit_steps": 0,
+  "gradient_cpu_fixture_max_error": 1.4901161193847656e-08,
+  "human": {
+    "HS2": 1152,
+    "HS3": 384
+  },
+  "n_scripts": 34,
+  "program_views": 576,
+  "protocol_draft": "d38604de89ef4791a5f35e913c85baa29116a2c27e3d388fae9c72b85f351b63",
+  "protocol_gates": 3060,
+  "replay_includes_reporting_only": 216,
+  "source_count": 288,
+  "status": "CPU_PREPARED_CONDITIONAL",
+  "trial_schedules": 9
+}
