@@ -1,0 +1,16 @@
+{
+  "pool_sha": "4acdb649e898d8cb2dedaac8e11482f3510e7acdff510293f67d34984a1c0163",
+  "historical_excluded": 339,
+  "shortlist": 1650,
+  "skipped_indices": "27ef5ad179db518201c1126c10fe9ed44d2392d5654e1fddf642333e17840023",
+  "n": 768,
+  "n_source": {
+    "qa4": 395,
+    "qa3": 373
+  },
+  "hashes": {
+    "questions": "b54b83437444a3eafb5e20cfa31c398e952b14066897b1d96cf4f8e2bde8013d",
+    "anchor": "801477a688492d297af08ffc5cec0c11487373772bc5f670ce85ab999c0c7024",
+    "extension": "d2a2194ec6f1f129c55a3f0eef9b0e846542c8078baa9b64200d9d5e40407f24"
+  }
+}

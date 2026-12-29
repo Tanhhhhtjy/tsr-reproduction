@@ -1,0 +1,130 @@
+{
+  "n_files": 179,
+  "workers": 30,
+  "gpu_counts": {
+    "2": 7,
+    "4": 7,
+    "1": 8,
+    "0": 8
+  },
+  "worker_seconds": {
+    "first": 1916.8,
+    "native": 3347.6,
+    "draw": 3351.3,
+    "best": 3739.2,
+    "grade": 8731.8,
+    "fit": 260.6
+  },
+  "hours": 5.9298,
+  "seeds": {
+    "42": {
+      "adapter": "5b89ff4b5081489c2a82f971f08ff68e09656ca39912e31e4717611c3a5df415",
+      "train_seconds": 114.384,
+      "n": 696,
+      "steps": 87
+    },
+    "43": {
+      "adapter": "75ce391ade66ef340c750508fc9164eb17ecfc0045daf6f3a18506148b5bec9c",
+      "train_seconds": 114.88,
+      "n": 696,
+      "steps": 87
+    },
+    "44": {
+      "adapter": "f02ca9878934690e835418930a0e72e9a5306b3281c424feb979a6944e82d716",
+      "train_seconds": 114.378,
+      "n": 696,
+      "steps": 87
+    }
+  },
+  "generated": 32256,
+  "native": 32256,
+  "external": 90098,
+  "batches": {
+    "grade-G-0-56": {
+      "n": 18080,
+      "invalid": 1,
+      "generated": 1202460,
+      "inputs": 12916812,
+      "physical": 0
+    },
+    "grade-Q-0-50": {
+      "n": 16143,
+      "invalid": 4,
+      "generated": 323582,
+      "inputs": 10910537,
+      "physical": 1
+    },
+    "grade-Q-50-100": {
+      "n": 16144,
+      "invalid": 4,
+      "generated": 324717,
+      "inputs": 10923515,
+      "physical": 2
+    },
+    "grade-G-56-100": {
+      "n": 14207,
+      "invalid": 2,
+      "generated": 956507,
+      "inputs": 10186819,
+      "physical": 4
+    },
+    "first-G-0-100": {
+      "n": 3660,
+      "invalid": 0,
+      "generated": 284874,
+      "inputs": 3656485,
+      "physical": 0
+    },
+    "first-Q-70-85": {
+      "n": 549,
+      "invalid": 105,
+      "generated": 17600,
+      "inputs": 528799,
+      "physical": 1
+    },
+    "first-Q-85-100": {
+      "n": 549,
+      "invalid": 109,
+      "generated": 17496,
+      "inputs": 526660,
+      "physical": 2
+    },
+    "first-Q-0-70": {
+      "n": 2562,
+      "invalid": 555,
+      "generated": 83642,
+      "inputs": 2432142,
+      "physical": 4
+    },
+    "best_G-G-0-57": {
+      "n": 5187,
+      "invalid": 0,
+      "generated": 396516,
+      "inputs": 4984516,
+      "physical": 0
+    },
+    "best_Q-Q-0-50": {
+      "n": 4552,
+      "invalid": 980,
+      "generated": 145615,
+      "inputs": 4178208,
+      "physical": 1
+    },
+    "best_Q-Q-50-100": {
+      "n": 4552,
+      "invalid": 934,
+      "generated": 145830,
+      "inputs": 4177695,
+      "physical": 2
+    },
+    "best_G-G-57-100": {
+      "n": 3913,
+      "invalid": 0,
+      "generated": 299759,
+      "inputs": 3771981,
+      "physical": 4
+    }
+  },
+  "protocol_sha": "8c968f2dde68f326d5809559d3fe49a412a922596555d30475cdfe9ae2aa2f65",
+  "manifest_sha": "c236322ea1a1c91eea34ffe8dc43dc48f3c1488c7fdd8dd3ffb76b0f2a6aa0f8"
+}

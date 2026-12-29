@@ -4,6 +4,12 @@
 > - 模型权重与 `14B` 判官终态 LoRA 索引：[`weights_archive/WEIGHTS_MANIFEST.md`](weights_archive/WEIGHTS_MANIFEST.md) ｜ 阶段分析与工程代码归档：`analysis/`、`stage1_engineering/`
 > - 下一步三人并行开发分支（`exp/judge-tjy`、`exp/future-tzd`、`exp/past-lcc`）说明：[`COLLABORATION.md`](COLLABORATION.md)
 
+## Future 分支进展 · B 组长短答联合训练
+
+在 768 道新开放题上，每题同样采样 7 次，B42 相比原 Mf1 **多生成 439 份合格候选，少用 16.34% 的输出 token**。超长率从 15.68% 降至 4.41%，每 10 万个输出 token 的合格候选从约 115 份增至 164 份。
+
+M1 首轮未覆盖的 219 题中，原 Mf1 补上 48 题，M1 再抽 7 次补上 56 题，B 的三个训练种子分别补上 **59、65、60 题**。后续与 Judge、Past 联调采用 B42。[查看方法、对照结果与复核数据](experiments/future-tzd-group-b/README.md)
+
 ## Best configuration on the official source
 
 This branch adds the best completed TSR configuration directly to the official code. Use **`scripts/run_best.sh`** after preparing a fresh run; it calls this checkout's native generators, formatters and SFT/DPO trainers. See [configuration, fixes, launch instructions and storage policy](docs/BEST_PROFILE.md).

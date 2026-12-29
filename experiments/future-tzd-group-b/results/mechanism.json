@@ -1,0 +1,319 @@
+{
+  "ceiling": {
+    "all": {
+      "M1": {
+        "score_hist": [
+          6,
+          36,
+          177,
+          288,
+          261
+        ],
+        "perfect": 261,
+        "clear": 549,
+        "n": 768,
+        "two_or_more_pass": 461
+      },
+      "More": {
+        "score_hist": [
+          5,
+          40,
+          154,
+          307,
+          262
+        ],
+        "perfect": 262,
+        "clear": 569,
+        "n": 768,
+        "two_or_more_pass": 490
+      },
+      "A": {
+        "score_hist": [
+          22,
+          34,
+          174,
+          285,
+          253
+        ],
+        "perfect": 253,
+        "clear": 538,
+        "n": 768,
+        "two_or_more_pass": 447
+      },
+      "B": {
+        "score_hist": [
+          4,
+          39,
+          158,
+          313,
+          254
+        ],
+        "perfect": 254,
+        "clear": 567,
+        "n": 768,
+        "two_or_more_pass": 490
+      },
+      "B43": {
+        "score_hist": [
+          1,
+          40,
+          145,
+          309,
+          273
+        ],
+        "perfect": 273,
+        "clear": 582,
+        "n": 768,
+        "two_or_more_pass": 513
+      },
+      "B44": {
+        "score_hist": [
+          4,
+          34,
+          154,
+          312,
+          264
+        ],
+        "perfect": 264,
+        "clear": 576,
+        "n": 768,
+        "two_or_more_pass": 507
+      }
+    },
+    "hard": {
+      "M1": {
+        "score_hist": [
+          6,
+          36,
+          177,
+          0,
+          0
+        ],
+        "perfect": 0,
+        "clear": 0,
+        "n": 219,
+        "two_or_more_pass": 0
+      },
+      "More": {
+        "score_hist": [
+          4,
+          38,
+          121,
+          50,
+          6
+        ],
+        "perfect": 6,
+        "clear": 56,
+        "n": 219,
+        "two_or_more_pass": 20
+      },
+      "A": {
+        "score_hist": [
+          9,
+          32,
+          130,
+          44,
+          4
+        ],
+        "perfect": 4,
+        "clear": 48,
+        "n": 219,
+        "two_or_more_pass": 12
+      },
+      "B": {
+        "score_hist": [
+          3,
+          37,
+          120,
+          54,
+          5
+        ],
+        "perfect": 5,
+        "clear": 59,
+        "n": 219,
+        "two_or_more_pass": 19
+      },
+      "B43": {
+        "score_hist": [
+          1,
+          37,
+          116,
+          53,
+          12
+        ],
+        "perfect": 12,
+        "clear": 65,
+        "n": 219,
+        "two_or_more_pass": 28
+      },
+      "B44": {
+        "score_hist": [
+          4,
+          32,
+          123,
+          49,
+          11
+        ],
+        "perfect": 11,
+        "clear": 60,
+        "n": 219,
+        "two_or_more_pass": 33
+      }
+    },
+    "miss14": {
+      "M1": {
+        "score_hist": [
+          5,
+          35,
+          123,
+          0,
+          0
+        ],
+        "perfect": 0,
+        "clear": 0,
+        "n": 163,
+        "two_or_more_pass": 0
+      },
+      "More": {
+        "score_hist": [
+          4,
+          38,
+          121,
+          0,
+          0
+        ],
+        "perfect": 0,
+        "clear": 0,
+        "n": 163,
+        "two_or_more_pass": 0
+      },
+      "A": {
+        "score_hist": [
+          7,
+          30,
+          106,
+          19,
+          1
+        ],
+        "perfect": 1,
+        "clear": 20,
+        "n": 163,
+        "two_or_more_pass": 2
+      },
+      "B": {
+        "score_hist": [
+          3,
+          35,
+          104,
+          20,
+          1
+        ],
+        "perfect": 1,
+        "clear": 21,
+        "n": 163,
+        "two_or_more_pass": 2
+      },
+      "B43": {
+        "score_hist": [
+          1,
+          35,
+          96,
+          25,
+          6
+        ],
+        "perfect": 6,
+        "clear": 31,
+        "n": 163,
+        "two_or_more_pass": 6
+      },
+      "B44": {
+        "score_hist": [
+          4,
+          32,
+          105,
+          16,
+          6
+        ],
+        "perfect": 6,
+        "clear": 22,
+        "n": 163,
+        "two_or_more_pass": 10
+      }
+    }
+  },
+  "explanations": {
+    "A_gain": {
+      "n": 26,
+      "other_has_content_pass": 5,
+      "primary_one_hit": 22,
+      "selected": 5,
+      "repeat_B_seeds": 9
+    },
+    "A_loss": {
+      "n": 15,
+      "other_has_content_pass": 0,
+      "primary_one_hit": 13,
+      "selected": 3,
+      "repeat_B_seeds": 3
+    },
+    "More_gain": {
+      "n": 21,
+      "other_has_content_pass": 1,
+      "primary_one_hit": 19,
+      "selected": 4,
+      "repeat_B_seeds": 5
+    },
+    "More_loss": {
+      "n": 18,
+      "other_has_content_pass": 1,
+      "primary_one_hit": 15,
+      "selected": 5,
+      "repeat_B_seeds": 6
+    }
+  },
+  "common_token_prefix": {
+    "budget": 2048,
+    "hard": 238,
+    "paired": {
+      "A": {
+        "n": 238,
+        "score": 27.7311,
+        "control": 21.4286,
+        "wins": 32,
+        "losses": 17,
+        "ties": 189,
+        "difference": [
+          6.3025,
+          0.4202,
+          12.1849
+        ],
+        "new": 66,
+        "ref": 51,
+        "both": 34,
+        "neither": 155,
+        "p": 0.04438416098714981
+      },
+      "More": {
+        "n": 238,
+        "score": 27.7311,
+        "control": 22.2689,
+        "wins": 30,
+        "losses": 17,
+        "ties": 191,
+        "difference": [
+          5.4622,
+          0.0,
+          11.3445
+        ],
+        "new": 66,
+        "ref": 53,
+        "both": 36,
+        "neither": 155,
+        "p": 0.07894069368148848
+      }
+    }
+  },
+  "raw_hard": 201,
+  "only_B_vs_both": 13,
+  "only_B_vs_both_all_seeds": 2
+}

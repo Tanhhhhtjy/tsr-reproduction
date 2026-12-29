@@ -1,0 +1,17 @@
+{
+  "version": "B-confirmation-1",
+  "sample_sha": "2a7c9561c8d2fff4f7fe90367537f54aff1f05488a07c4d51982d48fa66889dd",
+  "n": 768,
+  "draws": 7,
+  "seed42": "5b89ff4b5081489c2a82f971f08ff68e09656ca39912e31e4717611c3a5df415",
+  "train_file": "a9923e1f3679dea4cd6ea7739c345fe77597e7b1e74d2b69e9bdb7b241ea7a43",
+  "train_code": "c22481510bc1185720b9b7c0a81ca06decd255b19da7b4953bf54518b77841ee",
+  "generator": "c8d37b1c123717c79968c4a4b49ebb81290bd359b99f520c75bbfac2df59695f",
+  "objective": "Can B (dual on Mf1) supply usable positive answers that M1 repeatedly misses, versus both unmodified Mf1 and seven matched additional M1 samples, without excess length?",
+  "arms": "M1 anchor, More same M1 new draws, A original rebuilt Mf1, B archived dual seed 42 primary, B43/B44 same Mf1 and same 696 rows trained from scratch at seeds 43/44. No best-seed selection. Each answer uses an unmodified prompt, original system, temperature 1.0, top-p 1, 1024 generated tokens. Same extension seeds across arms. Per-arm budget 7 completions per question. Report output tokens as well.",
+  "quality": "Independent, single-answer blinded GPT-OSS-120B and Qwen3.6-27B-FP8. Ordinal scores 0/1/2/3/4 from unacceptable to excellent. Both >=3, nonempty, normal stop, <=2500 Unicode characters required. Missing/uncertain never passes. Sensitivities: dual quality without length and stop, one model at a time. These are automatic proxy judgements, not human labels.",
+  "primary": "On the questions with no qualifying anchor answer in 7 attempts, compare any pass among 7 from B42 against A and against More. Matched unit question, one outcome per arm. Report paired gains losses, exact two-sided McNemar with Holm correction for these two contrasts, 95% question bootstrap. Evidence for stable breakthrough requires positive differences vs both with Holm p<.05 and positive direction in both replications. Otherwise state uncertainty or negative result. Compare outside-cap frequency. No artificial length noninferiority margin.",
+  "best": "Pick the highest single-judge ordinal grade among eligible drafts from each separate pool of 7. Resolve ties by a predeclared, arm-independent seeded permutation. The OTHER judge compares selected drafts blind in both orders. Swap selector and judge and average all four decisions. B42 vs A and More in all 768 questions, and on hard subset. Win 1, loss 0, tie or invalid 0.5. Include one-sided absence as loss and bilateral absence as tie, report both-present too. This estimates selected best-of-7, no oracle quality claim.",
+  "audit": "Also compare first draw directly for B42 versus A and More. Evaluate M1 self-judge actual positive choice from M1 plus each arm, same maximum-score and length priorities, without M0. Compare B vs A and More directly on those selections and measure externally accepted picks on hard prompts. Report diagnostic strict pairs with M1 negatives separately. No claim of M2 gain.",
+  "robustness": "Report per-seed coverage, same question resampling of the three-seed average, raw content vs capped gains, repeat hits >=2, the conditional slice where M1 misses 14/14 (descriptive only), judge calibration and order effects. Separate discovery from selection and training. Analyze B-only rescues and reverse cases from saved answers, audit factual or logical issues and omissions, do not claim a causal training mechanism. Secondary contrasts exploratory."
+}
