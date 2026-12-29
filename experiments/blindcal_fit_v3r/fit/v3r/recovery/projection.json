@@ -1,0 +1,171 @@
+{
+  "allocation_hard_limit_s": 2100,
+  "approval_needed": true,
+  "assumptions": "Use the 29 sealed first-pass batches. Assume 832 independent C calls, 832 objective comparisons and 1848 open directions. Vary mean effective batch sizes. Fit training mean decode lengths except D2 for B_obj. All decode rates use D2 post-training batch seconds per padded step, not a guarantee. Add 10 s release slack.",
+  "authority": false,
+  "barriers_s": 35.741130999999996,
+  "last_new_batch_by_s": 2015,
+  "loaded_labels": false,
+  "no_inference": true,
+  "opening_s": 77.16620326042175,
+  "preliminary": true,
+  "prior_fit_training": {
+    "blind": {
+      "256": {
+        "average_longest": 119.32926829268293,
+        "batches": 82,
+        "calls": 2112,
+        "gpu_s": 1122.0726469242945,
+        "padded_steps": 9785,
+        "sec_per_batch": 13.683812767369446,
+        "sec_per_step": 0.11467272835199739
+      }
+    },
+    "extract": {
+      "64": {
+        "average_longest": 27,
+        "batches": 4,
+        "calls": 106,
+        "gpu_s": 14.66563170030713,
+        "padded_steps": 108,
+        "sec_per_batch": 3.6664079250767827,
+        "sec_per_step": 0.1357928861139549
+      }
+    },
+    "pair": {
+      "128": {
+        "average_longest": 58.833333333333336,
+        "batches": 6,
+        "calls": 106,
+        "gpu_s": 38.534032807685435,
+        "padded_steps": 353,
+        "sec_per_batch": 6.4223388012809055,
+        "sec_per_step": 0.1091615660274375
+      },
+      "224": {
+        "average_longest": 117.95135135135135,
+        "batches": 185,
+        "calls": 3030,
+        "gpu_s": 2266.678566019982,
+        "padded_steps": 21821,
+        "sec_per_batch": 12.252316573080984,
+        "sec_per_step": 0.10387601695705889
+      }
+    }
+  },
+  "scenarios": {
+    "compact": {
+      "batches": {
+        "B_obj": 35,
+        "B_open": 116,
+        "C": 26,
+        "Q": 29
+      },
+      "decode_multiplier": 1.0,
+      "effective_batch": [
+        32,
+        24,
+        16
+      ],
+      "estimated_min": 24.364679958873605,
+      "estimated_s": 1461.8807975324164,
+      "seconds": {
+        "B_obj": 66.76321455091238,
+        "B_open": 971.1921509161597,
+        "C": 50.48265690293657,
+        "Q": 250.5354409019861
+      },
+      "under_2015s": true
+    },
+    "intermediate": {
+      "batches": {
+        "B_obj": 38,
+        "B_open": 154,
+        "C": 30,
+        "Q": 29
+      },
+      "decode_multiplier": 1.0,
+      "effective_batch": [
+        28,
+        22,
+        12
+      ],
+      "estimated_min": 29.858426341570784,
+      "estimated_s": 1791.505580494247,
+      "seconds": {
+        "B_obj": 70.47228202596307,
+        "B_open": 1289.3413038024878,
+        "C": 58.249219503388346,
+        "Q": 250.5354409019861
+      },
+      "under_2015s": true
+    },
+    "long": {
+      "batches": {
+        "B_obj": 42,
+        "B_open": 185,
+        "C": 35,
+        "Q": 29
+      },
+      "decode_multiplier": 1.15,
+      "effective_batch": [
+        24,
+        20,
+        10
+      ],
+      "estimated_min": 39.530430510662335,
+      "estimated_s": 2371.82583063974,
+      "seconds": {
+        "B_obj": 89.5739795224741,
+        "B_open": 1790.844836904884,
+        "C": 80.3839229146759,
+        "Q": 288.115757037284
+      },
+      "under_2015s": false
+    }
+  },
+  "training_side_d2": {
+    "postb": {
+      "128": {
+        "average_longest": 23,
+        "batches": 6,
+        "calls": 48,
+        "gpu_s": 22.254404850304127,
+        "padded_steps": 138,
+        "sec_per_batch": 3.709067475050688,
+        "sec_per_step": 0.16126380326307338
+      },
+      "224": {
+        "average_longest": 109.8,
+        "batches": 5,
+        "calls": 32,
+        "gpu_s": 77.93752207048237,
+        "padded_steps": 549,
+        "sec_per_batch": 15.587504414096475,
+        "sec_per_step": 0.1419626995819351
+      }
+    },
+    "postc": {
+      "64": {
+        "average_longest": 27.666666666666668,
+        "batches": 3,
+        "calls": 24,
+        "gpu_s": 11.937494367361069,
+        "padded_steps": 83,
+        "sec_per_batch": 3.979164789120356,
+        "sec_per_step": 0.1438252333416996
+      }
+    },
+    "postq": {
+      "256": {
+        "average_longest": 99,
+        "batches": 2,
+        "calls": 16,
+        "gpu_s": 27.71380288526416,
+        "padded_steps": 198,
+        "sec_per_batch": 13.85690144263208,
+        "sec_per_step": 0.13996870144072807
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "b_count": 2680,
+  "bytes_capacity_available": true,
+  "code": "a179311cb595d5155f1b062b277837a9764bde4c6ed4bafd10460ccadc0f5c7c",
+  "fit_count": 1,
+  "label_joins": 0,
+  "model_update_allowed": false,
+  "outputs": 0,
+  "plan": {
+    "adapter_receipt": "4ddb51db643c2df1e58108541a99014712c2c1ff1a1d10e1c34aa1b7f82d0079",
+    "model": "133d8d002902da4a820a5d5d04864475702691adff28f3840a8c64445168c862",
+    "pin": "d837d6981b5416b27c38ea16a09097901b71beae72a133d2bdea052cb2ea530b"
+  },
+  "precheck_grants_lease": false,
+  "prior_contract": "measure",
+  "q_batches": 29,
+  "q_count": 739,
+  "raw_bytes_capacity_upper": 293348048896,
+  "runner": "0d4ecc33d9d9376544dfe44b6b33b4630b469403810b4a3171a3a64bb3463ccf",
+  "stages": [
+    "postq",
+    "postc",
+    "postb"
+  ],
+  "training_complete": true,
+  "verified": true
+}

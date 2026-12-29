@@ -1,0 +1,29 @@
+{
+  "additional_approval_received": false,
+  "cpu_only": true,
+  "evidence": {
+    "controller-replay.json": "6afc273728ecdc7ec3f7aa707952c7aedef6a45c4fe9c568f65607b2984e690a",
+    "cpu-gate.json": "90514a98f3dfcfb2fb437e923e49d6d6e01a8976b27ba7cce42510b84b42abfe",
+    "endpoint-ready.json": "6f760bda7a006a86be32b86477c7fc91aea967bfecb74b701f2fe94cfe14892f",
+    "return-owner.json": "60eb08a2cdc612a15cd9b6f1cd7a3400a86bfa75e384d4178c6a66e7fff12c58",
+    "return-pair-ended.json": "855f8e59d3d8354268407d947dea23dc7dd98850de7524f87475d7bfe19cbdcd"
+  },
+  "last_pair_exited": "2026-12-29T08:42:35.542051+08:00",
+  "last_receipt": "a6728656751fd16440c51c3b54134a8b374e5e9622e7627bbb55b2ca387e9d87",
+  "no_allocation_created": true,
+  "observed": {
+    "job": [
+      4,
+      "eval",
+      1
+    ],
+    "master": 2772561,
+    "pair": 3668451,
+    "wave": 2772579
+  },
+  "original_attempts_used": 5,
+  "owner_and_wave_exited_by": "2026-12-29T08:49:37.874877+08:00",
+  "track": 61,
+  "validates_refusal": true,
+  "verified": true
+}
