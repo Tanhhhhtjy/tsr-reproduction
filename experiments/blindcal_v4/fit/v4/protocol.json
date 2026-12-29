@@ -1,0 +1,210 @@
+{
+  "admission": {
+    "eligible_focus_min": 1152,
+    "min_each_family": 24,
+    "min_native": 1383,
+    "n": 1536,
+    "n_family": 12,
+    "previous_extractions": 106,
+    "program_min": 461,
+    "program_views": 576,
+    "reused_neighbors": 26,
+    "selected_focus": 384
+  },
+  "caps": {
+    "B_obj": 128,
+    "B_open": 224,
+    "C": 64,
+    "Q": 384
+  },
+  "d3": "1aeb8dcae9fef06bae23a23a10117d2817bb2edb29f70a66e54236763d2c1963",
+  "decode": "greedy, EOS or cap; full BF16 vocabulary ledger; paired T=3 expectation; only terminal Reference value forwarded; C candidate-only",
+  "eligibility": "1690 accepted, 89 permanent exclusions, exact quotas from remaining 1601, 65 unused HS2 reserves, exact-match bucket reuse after exhaustion",
+  "inputs": {
+    "checks/contract.json": "9a61ed6d87cb2a12c4a9689aa157748027d1369413f629feaac0517d1ce7652e",
+    "checks/dry-cache.json": "12be4fe030ac338b4147befa934348046d5cce36ee4ab69a5005168296b193b5",
+    "checks/dry-layout.json": "725b06d6080936fd9a2c306ddee68a21aa87b839c3a885c684360a8d36d7cf59",
+    "checks/dry-measure.json": "8599f400ca3ec670bace2901f137b4d2dbc9540c75b2537c31de85347f529052",
+    "checks/dry-train.json": "9292c78a4f547d97d1114155712bbf292e2564b86de7e7a0ed1b8d048db5931c",
+    "checks/initial-supply.json": "5a7a8e3c5b1f5b5a3e5100719fb7d2d4ab850c7f1b98fbbda83357852c9b9e3e",
+    "checks/initial.json": "725b06d6080936fd9a2c306ddee68a21aa87b839c3a885c684360a8d36d7cf59",
+    "checks/panels.json": "fda493c39f9729f1e3fb3ee8e82c30cd0ce45a315c4abeb1f285b483c2072498",
+    "checks/people.json": "c054708a58ab1da71788aad2bce2cea15f9e0bb51966221d3f6efe751fc711b1",
+    "checks/reuse.json": "e1d63676df6cbe14e19da24f193b38cbc406f0a8e5f2eeba40961d32020866d2",
+    "private/monitor.json": "8171cf3d12bf1b465af7d8967c58e78378c4f9c7b71e2c0aa1ae58f8ea6a4cb5",
+    "private/near-kept.json": "07f4f41c7a328362d9d7334ee5b89dfc9b9f7c19b16222e80edda80374b69ffa",
+    "private/near-teachers.json": "9e644347198923bdc1746245c557edb2003795231daff80dbc3be6fd73308e2e",
+    "private/people.json": "e32c97e11fae83d3ce02b8cbeaa3777e5540adedcf8820d6986b7473229a51b8",
+    "private/program-teachers.json": "0191f4e2ea6d1248765c61da94fe896924b500f63faec34e6fbb7e0688afd0ae",
+    "private/program.json": "b8debaa7f69855343b25a8d419e3f07d354d500ebc76ed09b5e9219ae933ebea",
+    "private/reserves.json": "717e6b8b59cdb0097167d9d5885ef5b09c4eacb9aa07d759adbf60a5981b40a7",
+    "private/reused-extractions.json": "735b8b0c9acdcedfa27db9c27fd2472e129c53f51506508eae55c0610b00c9f0",
+    "run/inputs/blind/manifest.json": "59ca6e3f29804a958a7b362a0ad31b1351f328fa8da2722f2e7c97cdd83a5123"
+  },
+  "lease": {
+    "absolute_max_with_owner_confirmation": 6,
+    "active_donor": [
+      "wave6_ungated",
+      "wave5_full_meta"
+    ],
+    "boundary": "whole pair tree exited + successful receipt + no foreign + idle both <100MiB + no successor selection, or authorized donor READY/GO",
+    "exclude_wave7": true,
+    "exclude_wave_transition": true,
+    "handback": "both, MemAvailable >=220GiB and donor re-occupancy required",
+    "seconds_max": 2100,
+    "segments_planned": 5
+  },
+  "measurement": {
+    "anchors": 4,
+    "monitor": 64,
+    "original_panels": [
+      192,
+      272,
+      15,
+      24
+    ],
+    "other_checks": [
+      "loss<=4",
+      "gain>=loss",
+      "both_correct_delta>=0",
+      "both_wrong_delta<=2",
+      "program_compatible_delta>=-3"
+    ],
+    "previous_thresholds": "unchanged v3r, PairCal",
+    "same": "before<50: delta>=3; otherwise after>=52 AND delta>=0",
+    "seal": [
+      "739 blind notes",
+      "unique reference branch candidate C",
+      "2680 directions",
+      "BF16 independent replay",
+      "label join"
+    ],
+    "steps": [
+      384
+    ]
+  },
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "objective": {
+    "C": 0.08,
+    "compare_kl": 0.1,
+    "dialogue_kl": 0.1,
+    "focus_kl": 0.04,
+    "huber_delta": 2,
+    "human": 0.42,
+    "margin_weight": 0.1,
+    "program": 0.18,
+    "program_margin": 0.3,
+    "q_ce": false,
+    "q_obj_kl": 0.06,
+    "rho_normalizer": 48,
+    "soft": 0.05,
+    "verdict": 0.02
+  },
+  "optimizer": {
+    "all_inputs_and_state": "CUDA",
+    "clip": 1.0,
+    "lr": 5e-05,
+    "name": "fused AdamW",
+    "offload": false,
+    "weight_decay": 0.01
+  },
+  "origin": "base only, fresh zero increment, r16 alpha32 q/v, seed 20261130",
+  "prompts": {
+    "B_obj": "d4c249b9c97ae9efb988e2a0a5a59d2de13e67a733e445c4fd8dbf4b12bdd4fb",
+    "B_open": "a54b89a16e169c1e682ee33b88e732ba0e5881cef010d9c6e1bf4462f7c8176f",
+    "C": "c5173f8842284caad430883b0ef672b2cb5deeb47e46c7566b03780b72e5330e",
+    "Q": "0b3ed70dc514bcdf8b78fe9b441c115a001047b0c2380a0208cc798ea886c91c"
+  },
+  "protected": [
+    "HH375",
+    "TSR",
+    "new baseline",
+    "external APIs",
+    "remote push",
+    "main"
+  ],
+  "quota": {
+    "HS2": {
+      "long": [
+        39,
+        81,
+        164,
+        186,
+        184
+      ],
+      "short": [
+        39,
+        81,
+        140,
+        138,
+        100
+      ]
+    },
+    "HS3": {
+      "long": [
+        36,
+        36,
+        56,
+        46,
+        18
+      ],
+      "short": [
+        36,
+        36,
+        56,
+        46,
+        18
+      ]
+    }
+  },
+  "release": "No further steps after acceptance or any scientific stop.",
+  "require": "FIT_AFTER_CONFIRMED_HANDOFF",
+  "runtime": {
+    "assemble3.py": "31127556d589205c7b5ccdff2d2a4d7cbf327786cb40c170034341349fe5d0a8",
+    "audit_io.py": "b0c3fd42620bf44a9beb5d36317834e5602b4d649bff0d6157747ce4456ba31d",
+    "audit_sampling.py": "fb8558769b3c408c3d12c5b94b6c9a0a7771cafcf9f1fd68b0f74610f2660e98",
+    "cache3.py": "92701c932f21be70edf71e12488e9e0f81b644eda2b1a07f61efeb36dd864436",
+    "check_panels.py": "00c54d5a1a69fd562e8d3e5f0bf4e2def397cf3c35be01611fba5586ef644b65",
+    "check_train.py": "1e5ce9f93934e6299ad27be7a88b783e39a1496a6e1b497c03408d92965c2f75",
+    "engine3.py": "62711ff6a006bb1efc23970412615fd973065fea6ecc337d2c70ed222d0210ad",
+    "fit_common.py": "9acff3d0fc173722fdd883d61b65ebbd696d3a33dc0a97440c91006bb173d1ed",
+    "fit_plan.py": "d789cd069dcce82b98f7ed247cb0355256617d49a817138629625f548c290a23",
+    "freeze.py": "2a088b57c0dd5468241273766d3befec899d511f9d188f8776f3a8855d1772ae",
+    "independent_panels.py": "b26f800dc591ee694b45946aa5407157425fb3d247c3e82c6bba35529314bc77",
+    "measure_barrier.py": "8834e80ec9af3d2a890d250dced21f80c103d7a9453f7fc53ec13b6e57afe00d",
+    "natural_cache.py": "b7551dd24d829abbbf34d87e0e1ad776a73e69c6f9386fd22a2eebf9330bc675",
+    "operation.py": "e1c8b66c553565dd93ac96f5eea22d62d4917c9e80fab4d9fb24de94ed2230dc",
+    "paired_monitor.py": "d7b716e6edcb0acf6437cfe6879723d5e923b5362192b42fa1a68a9d3cb26716",
+    "panel_archive.py": "f979ae83e3709347cdd15d4e2471eae2c1b588aa8905994d04b1eacaafa65f30",
+    "panel_episode.py": "c98e274a76009641f90b10025ba72a7183fcfa2f3b6335c7c22857b7a90e8bbb",
+    "panel_math.py": "74cfbc2a9d8639253154fe1f3fa036a4c45c62e0848224197bba46e3159dba60",
+    "reserve.py": "c6d049e9a37db413dd19e1a6cd70d8a18ffa2f6cd7a548dacea3c263bdb8e101",
+    "reuse.py": "a00648afab0c77d941d99b73c6b4028a8e82af0cfb708c06569216e44ec25c0d",
+    "score_post.py": "3951335e8040350fd93eb9fe8661e651e4e4ba807bf7d4e70f9c861e4ec00356",
+    "strata.py": "fd461247d801c4ffa401d4a81d7087aa9dedef0af61d0db92c4b53bdfe90f26c",
+    "supply.py": "0066c15fe5e9d676e182947a37df48afb18b3b6af6fdd74958c5a3855390a4da",
+    "test_contract.py": "dd64018d49d20d3b4e1aea9ae4dbc390ac1ddc990541ffec530cad1a3501e56b",
+    "worker.py": "38d490c961dc6cdb42c1525429f841a3a143f08c145f6d3f9acb725eff9e8a9a"
+  },
+  "schedule": {
+    "at_most_one_root": true,
+    "formal_fits": 1,
+    "human": [
+      "HS2",
+      "HS2",
+      "HS2",
+      "HS3"
+    ],
+    "joint_twins": true,
+    "normalization": "per participating source then per eligible variant; require exact integral shares",
+    "resumption": "GPU parameters and full Adam state only",
+    "steps": 384
+  },
+  "spec": "2e47bc9d0a2bef35b40977e3057495fd647ba04a6bd0e471fd4d99991c55fe94",
+  "stage": "v4",
+  "state": "frozen",
+  "uuid": [
+    "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0",
+    "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961"
+  ]
+}

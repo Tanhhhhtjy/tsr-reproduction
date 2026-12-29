@@ -1,0 +1,61 @@
+{
+  "available": 398.58068466186523,
+  "both_exited": 1798525488.0788682,
+  "card_hours": 0.16880698495441013,
+  "exits": [
+    0,
+    0
+  ],
+  "full_handoff_check": false,
+  "lease": "1798522519491724169",
+  "mode": "d3",
+  "outcome": "STOP_D3",
+  "pids": [
+    311873,
+    311874
+  ],
+  "protocol": "1aeb8dcae9fef06bae23a23a10117d2817bb2edb29f70a66e54236763d2c1963",
+  "reason": null,
+  "return_proof": {
+    "closed": 1798525488.100506,
+    "confirmed": false,
+    "free_read": 1798525488.0999925,
+    "last": {
+      "chains": {
+        "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961": [],
+        "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0": []
+      },
+      "detached": true,
+      "donor": false,
+      "gib": 397.15092849731445,
+      "snapshot": [
+        {
+          "pids": [],
+          "used": 3538944,
+          "uuid": "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0"
+        },
+        {
+          "pids": [],
+          "used": 3538944,
+          "uuid": "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961"
+        }
+      ],
+      "time": 1798525668.0020945
+    },
+    "memory_at_handoff": 398.58045959472656,
+    "upstream_at": null,
+    "upstream_delay": null
+  },
+  "return_requests": [
+    1798525485.8614564,
+    1798525485.8614664
+  ],
+  "seconds": 303.85257291793823,
+  "segment": 1,
+  "start": 1798525184.2262952,
+  "utc": "2026-12-29T06:24:48.078883+00:00",
+  "uuid": [
+    "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0",
+    "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961"
+  ]
+}

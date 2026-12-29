@@ -1,0 +1,59 @@
+{
+  "eligible": false,
+  "estimates": {
+    "base_Q": {
+      "both": 16,
+      "cap": 0,
+      "family": {
+        "courier": {
+          "double": 4,
+          "views": 12
+        },
+        "net_packs": {
+          "double": 6,
+          "views": 14
+        },
+        "odd3": {
+          "double": 0,
+          "views": 0
+        },
+        "quorum4": {
+          "double": 3,
+          "views": 8
+        },
+        "studio": {
+          "double": 3,
+          "views": 11
+        },
+        "unless_mutex": {
+          "double": 0,
+          "views": 6
+        }
+      },
+      "views": 51
+    }
+  },
+  "failed": [
+    "G1.double>=40",
+    "G1.views>=86"
+  ],
+  "gates": {
+    "G1": {
+      "CAP<=1": true,
+      "double>=40": false,
+      "views>=86": false
+    },
+    "G2": {},
+    "G3": {}
+  },
+  "tapes": {
+    "blind": {
+      "cap": 0,
+      "directions": 256,
+      "hash": "b667c5fdfbb62a21f862405da05eccc7c4dd40915422261a383b0ed8b323b945",
+      "tokens": 20576
+    }
+  },
+  "verification": true,
+  "verified_utc": "2026-12-29T06:26:49.976800+00:00"
+}

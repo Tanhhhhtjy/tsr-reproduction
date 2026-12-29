@@ -1,0 +1,14 @@
+{
+  "actual_sockets": 0,
+  "bound_ownership_controls": 2,
+  "cpu_only": true,
+  "driver": "1fc4d67c929467d9e0885d66a725295e2cab12c265560264fba0a33cf13c4049",
+  "receipt_controls": 6,
+  "skipped_wave_transitions": 2,
+  "socket_simulation": [
+    "accepted",
+    "wrong_owner",
+    "no_grant",
+    "collision"
+  ]
+}

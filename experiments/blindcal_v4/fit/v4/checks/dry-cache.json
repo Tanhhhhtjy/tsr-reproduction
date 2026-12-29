@@ -1,0 +1,11 @@
+{
+  "cuda": false,
+  "exit_codes": [
+    0,
+    0
+  ],
+  "landlock": true,
+  "mode": "cache",
+  "root": "/mnt/kcl/tjy/projects/tsr/engineering/judge-blindcal-20261228/fit/v4/run/segments/dry-1798520210309178068",
+  "tag": "dry-1798520210309178068"
+}

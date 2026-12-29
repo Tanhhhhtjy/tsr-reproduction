@@ -1,0 +1,18 @@
+{
+  "additional": "distinct general HS2 answer tokens by hash only, neither winner nor response used as CE",
+  "constraints": 16,
+  "dialogues": 24,
+  "exclusion": "839e8cea10779d087fbb46cb00cbfd4d770a9c788ad336ede547b3bbec43065f",
+  "hard": 16,
+  "micro": 48,
+  "no_prior_overlap": true,
+  "normalized_unique": 719,
+  "prior_safety": "65a0b231f9a218d70926c2bd39b51ed245eeaecd8200673f7330f3b190beca98",
+  "screen": "7c1548d3ac54b337118097fe269436e32cf085ecaa00ac9383dc1b36cf2178af",
+  "split_counts": {
+    "(0, 0)": 12,
+    "(0, 1)": 12,
+    "(1, 0)": 12,
+    "(1, 1)": 12
+  }
+}

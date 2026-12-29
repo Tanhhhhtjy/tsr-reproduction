@@ -1,0 +1,102 @@
+{
+  "files": {
+    "LICENSE": [
+      "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+      11343,
+      1795966433849606253
+    ],
+    "README.md": [
+      "7ea9d73d5e0a0381121db8bfb04dee739c7b8d3c6cb25af7121e75c9d7cac94c",
+      6010,
+      1795966433791441027
+    ],
+    "config.json": [
+      "0f2085dbbe2ee251bd6a6a0797d84a6ce34436044d629aa3cba793b43d311a9e",
+      663,
+      1795966433036150586
+    ],
+    "generation_config.json": [
+      "ea35dfb6fc5051b01114f9b995820d55dab01ed33ee490f6378b442af82c09f9",
+      242,
+      1795966433103006790
+    ],
+    "merges.txt": [
+      "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      1671839,
+      1795966433573942074
+    ],
+    "model-00001-of-00008.safetensors": [
+      "b477be7572f0ab3ae3cbba38d508cc33e70600b2045669c4ad848051c3432094",
+      3885154816,
+      1795967702676986995
+    ],
+    "model-00002-of-00008.safetensors": [
+      "eb356aacae443e30f52712b1e98fadf206976365e2f5ee886321b0bb38c7cea8",
+      3995327992,
+      1795967725736767482
+    ],
+    "model-00003-of-00008.safetensors": [
+      "cee9dbdf738ce61adb21c70ad5c5585747caaab6457c9ffc3bfa20d73127c2c6",
+      3995328080,
+      1795967807545890038
+    ],
+    "model-00004-of-00008.safetensors": [
+      "b1201a6edcac8ef96a37040524fe37a5a84e446513ed40491e764a37302385fa",
+      3995338432,
+      1795967886657791790
+    ],
+    "model-00005-of-00008.safetensors": [
+      "fbbda3cdee31895d0c57d617449af5579d219df34f3d63f7a23acbfe7fb0a647",
+      3979624824,
+      1795967939651049264
+    ],
+    "model-00006-of-00008.safetensors": [
+      "f7ac652aa101717c97cfeccf5109985cca5b04529b57d3f4d2ec7a802266296b",
+      3995328080,
+      1795968012964288045
+    ],
+    "model-00007-of-00008.safetensors": [
+      "e9115e615b575acb6e8b3a06524b32cbf7f680f07517125e4334f62c3f4acb0d",
+      3995328080,
+      1795968061188833271
+    ],
+    "model-00008-of-00008.safetensors": [
+      "a77f603d8368749c19d3ac9cf2a300e476edcc794ea41af8e473ee12935eadb8",
+      1698703696,
+      1795968082678997762
+    ],
+    "model.safetensors.index.json": [
+      "46627f7a9e851d9cede6a7a4c49999082148ced9c22d2b9cfaaa5ba8b65dc68f",
+      47472,
+      1795966433163035327
+    ],
+    "tokenizer.json": [
+      "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      7031645,
+      1795966433369286395
+    ],
+    "tokenizer_config.json": [
+      "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+      7305,
+      1795966433461175408
+    ],
+    "vocab.json": [
+      "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      2776833,
+      1795966433726491811
+    ]
+  },
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "model_dir": "/mnt/kcl/tjy/projects/tsr/engineering/judge-visibility-probe-20261129/assets/qwen",
+  "pinned_by": "a655842885e03546eb60f711235fa1494f97a9fd1ddd09723e70707e4dcafb82",
+  "python": "/mnt/kcl/tjy/projects/tsr/engineering/judge-stage1-20261119/rebuild/env/bin/python",
+  "versions": {
+    "accelerate": "1.1.1",
+    "numpy": "2.0.2",
+    "safetensors": "0.5.2",
+    "scipy": "1.15.3",
+    "tokenizers": "0.20.3",
+    "torch": "2.5.1",
+    "transformers": "4.46.3"
+  }
+}

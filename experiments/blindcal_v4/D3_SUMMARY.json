@@ -1,0 +1,408 @@
+{
+  "counts": {
+    "blind": {
+      "cap": 0,
+      "directions": 256,
+      "hash": "b667c5fdfbb62a21f862405da05eccc7c4dd40915422261a383b0ed8b323b945",
+      "tokens": 20576
+    }
+  },
+  "decided_utc": "2026-12-29T06:26:49.976800+00:00",
+  "directions": 256,
+  "discarded": false,
+  "disposable_state": "never_created",
+  "disposable_steps": 0,
+  "estimates": {
+    "base_Q": {
+      "both": 16,
+      "cap": 0,
+      "family": {
+        "courier": {
+          "double": 4,
+          "views": 12
+        },
+        "net_packs": {
+          "double": 6,
+          "views": 14
+        },
+        "odd3": {
+          "double": 0,
+          "views": 0
+        },
+        "quorum4": {
+          "double": 3,
+          "views": 8
+        },
+        "studio": {
+          "double": 3,
+          "views": 11
+        },
+        "unless_mutex": {
+          "double": 0,
+          "views": 6
+        }
+      },
+      "views": 51
+    }
+  },
+  "evaluated_monitoring_pairs": 0,
+  "evaluated_panels": 0,
+  "evidence_index": "966fed50e202d3a91359628bfd78dd497330306959081b54c62bd05faa76e47b",
+  "external_api_calls": 0,
+  "failed": [
+    "G1.double>=40",
+    "G1.views>=86"
+  ],
+  "fit_protocol": "b12468db058621a4334045abcf231a9652487d7f24298d7cebd9ce03c866498f",
+  "fit_v4_executed": false,
+  "formal_at_decision": 0,
+  "formal_fits": 0,
+  "full_handoff_check": true,
+  "gates": {
+    "G1": {
+      "CAP<=1": true,
+      "double>=40": false,
+      "views>=86": false
+    },
+    "G2": {},
+    "G3": {}
+  },
+  "independent_sha": "e2de8530da92e36bf9640824143e2e7f6e97dbb88473f2aae27c1f6661c37833",
+  "post_slices": null,
+  "posthoc": {
+    "division_denominators": {
+      "rem_0": 16,
+      "rem_1": 8,
+      "rem_larger": 8
+    },
+    "errors_sha": "c1cef3788c048a0aa29a1cf9a63746a6eb9a973626b6c567e4740586675f7114",
+    "families": {
+      "courier": {
+        "correct": 12,
+        "sum_of_eligible_values_instead_of_count": 4
+      },
+      "net_packs": {
+        "correct": 14,
+        "rounded_down_remainder_one": 1,
+        "rounded_up_exact": 1
+      },
+      "odd3": {
+        "focus_instead_of_reference": 16
+      },
+      "quorum4": {
+        "correct": 8,
+        "focus_instead_of_reference": 8
+      },
+      "studio": {
+        "correct": 11,
+        "rounded_down_remainder_one": 1,
+        "rounded_up_exact": 4
+      },
+      "unless_mutex": {
+        "correct": 6,
+        "focus_instead_of_reference": 10
+      }
+    },
+    "groups": {
+      "arithmetic": {
+        "both": 13,
+        "correct": 37,
+        "outcomes": {
+          "correct": 37,
+          "rounded_down_remainder_one": 2,
+          "rounded_up_exact": 5,
+          "sum_of_eligible_values_instead_of_count": 4
+        },
+        "sources": 24,
+        "views": 48
+      },
+      "tag": {
+        "both": 3,
+        "correct": 14,
+        "outcomes": {
+          "correct": 14,
+          "focus_instead_of_reference": 34
+        },
+        "sources": 24,
+        "views": 48
+      }
+    },
+    "hypothetical_ceiling_fixed_other_group": {
+      "only_arithmetic_perfect": {
+        "both": 27,
+        "views": 62
+      },
+      "only_tag_perfect": {
+        "both": 37,
+        "views": 85
+      }
+    },
+    "meaning": "Output signatures and arithmetic bounds only. No rerouting, new predictions or changes to the result.",
+    "program_sha": "b2e15030fdf0d10378b7811f2cff65d0df29f7a10af7234e862fd9b4b2dfd373",
+    "source_sha": "49abeb88b6cf4e38d424afb6e8e760826ea9306dae5796a6843e099e03930b97",
+    "stage": "G1"
+  },
+  "pre_slices": {
+    "all": {
+      "both": 16,
+      "cap": 0,
+      "correct": 51,
+      "endings": {
+        "correct": 51,
+        "missing": 34,
+        "wrong_value": 11
+      },
+      "n": 48,
+      "neither": 13,
+      "one": 19,
+      "same_final_different_gold": 7,
+      "tokens": 9495,
+      "views": 96
+    },
+    "family": {
+      "courier": {
+        "both": 4,
+        "cap": 0,
+        "correct": 12,
+        "endings": {
+          "correct": 12,
+          "wrong_value": 4
+        },
+        "n": 8,
+        "neither": 0,
+        "one": 4,
+        "same_final_different_gold": 0,
+        "tokens": 2361,
+        "views": 16
+      },
+      "net_packs": {
+        "both": 6,
+        "cap": 0,
+        "correct": 14,
+        "endings": {
+          "correct": 14,
+          "wrong_value": 2
+        },
+        "n": 8,
+        "neither": 0,
+        "one": 2,
+        "same_final_different_gold": 2,
+        "tokens": 2135,
+        "views": 16
+      },
+      "odd3": {
+        "both": 0,
+        "cap": 0,
+        "correct": 0,
+        "endings": {
+          "missing": 16
+        },
+        "n": 8,
+        "neither": 8,
+        "one": 0,
+        "same_final_different_gold": 0,
+        "tokens": 857,
+        "views": 16
+      },
+      "quorum4": {
+        "both": 3,
+        "cap": 0,
+        "correct": 8,
+        "endings": {
+          "correct": 8,
+          "missing": 8
+        },
+        "n": 8,
+        "neither": 3,
+        "one": 2,
+        "same_final_different_gold": 0,
+        "tokens": 1277,
+        "views": 16
+      },
+      "studio": {
+        "both": 3,
+        "cap": 0,
+        "correct": 11,
+        "endings": {
+          "correct": 11,
+          "wrong_value": 5
+        },
+        "n": 8,
+        "neither": 0,
+        "one": 5,
+        "same_final_different_gold": 5,
+        "tokens": 2062,
+        "views": 16
+      },
+      "unless_mutex": {
+        "both": 0,
+        "cap": 0,
+        "correct": 6,
+        "endings": {
+          "correct": 6,
+          "missing": 10
+        },
+        "n": 8,
+        "neither": 2,
+        "one": 6,
+        "same_final_different_gold": 0,
+        "tokens": 803,
+        "views": 16
+      }
+    },
+    "style": {
+      "dual_back": {
+        "both": 4,
+        "cap": 0,
+        "correct": 12,
+        "endings": {
+          "correct": 12,
+          "missing": 10,
+          "wrong_value": 2
+        },
+        "n": 12,
+        "neither": 4,
+        "one": 4,
+        "same_final_different_gold": 1,
+        "tokens": 2171,
+        "views": 24
+      },
+      "dual_front": {
+        "both": 5,
+        "cap": 0,
+        "correct": 15,
+        "endings": {
+          "correct": 15,
+          "missing": 7,
+          "wrong_value": 2
+        },
+        "n": 12,
+        "neither": 2,
+        "one": 5,
+        "same_final_different_gold": 2,
+        "tokens": 2598,
+        "views": 24
+      },
+      "natural_cot": {
+        "both": 3,
+        "cap": 0,
+        "correct": 11,
+        "endings": {
+          "correct": 11,
+          "missing": 9,
+          "wrong_value": 4
+        },
+        "n": 12,
+        "neither": 4,
+        "one": 5,
+        "same_final_different_gold": 2,
+        "tokens": 2347,
+        "views": 24
+      },
+      "short": {
+        "both": 4,
+        "cap": 0,
+        "correct": 13,
+        "endings": {
+          "correct": 13,
+          "missing": 8,
+          "wrong_value": 3
+        },
+        "n": 12,
+        "neither": 3,
+        "one": 5,
+        "same_final_different_gold": 2,
+        "tokens": 2379,
+        "views": 24
+      }
+    }
+  },
+  "prior_diagnostic_exclusions": "839e8cea10779d087fbb46cb00cbfd4d770a9c788ad336ede547b3bbec43065f",
+  "protocol": "1aeb8dcae9fef06bae23a23a10117d2817bb2edb29f70a66e54236763d2c1963",
+  "q": "0b3ed70dc514bcdf8b78fe9b441c115a001047b0c2380a0208cc798ea886c91c",
+  "resource": {
+    "advance_s": 0.008852958679199219,
+    "available_at_proof": 395.9900817871094,
+    "available_at_release": 398.58068466186523,
+    "both_gone": "2026-12-29T14:24:48.078+08:00",
+    "exit_delay_s": 0.14659953117370605,
+    "exited_processes_checked": 217,
+    "extra_card_seconds": 0,
+    "extra_delay_s": 199.87760734558105,
+    "extra_evidence": "devices/confirmed-owner.json",
+    "first_free": "2026-12-29T14:24:48.099+08:00",
+    "followup_confirmed": true,
+    "from_wave": "wave6_ungated",
+    "full_handoff_check": true,
+    "gpu_hours": 0.16880698495441013,
+    "handoff_basis": "Two later independent CPU observations of both UUIDs and the same successor job ancestry",
+    "handshake_delay": 199.87760734558105,
+    "job": [
+      "train",
+      1
+    ],
+    "lease": "1798522519491724169",
+    "mode": "boundary",
+    "next": [
+      "eval",
+      0
+    ],
+    "own_exit_status": [
+      0,
+      0
+    ],
+    "owned_again": "2026-12-29T14:28:07.956+08:00",
+    "owner": 310812,
+    "pair_pid": 311149,
+    "primary_controller_exit": 1,
+    "primary_observer_passed": false,
+    "primary_observer_timeout_s": 180,
+    "prior_no_grant_count": 1,
+    "proof_sha": "a68a7498debfb3be15367f27a789cf4f30770829d8fdab49a212bf7cac843b12",
+    "received_by_pair": 448697,
+    "remaining": [
+      {
+        "pids": [
+          454400
+        ],
+        "used": 445579264,
+        "uuid": "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0"
+      },
+      {
+        "pids": [
+          453307
+        ],
+        "used": 1479475200,
+        "uuid": "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961"
+      }
+    ],
+    "reserve_s_after_grant": [
+      1.0204823017120361,
+      1.0057735443115234
+    ],
+    "second_observation_at": "2026-12-29T14:28:08.971+08:00",
+    "seconds": 303.85257291793823,
+    "selected_at": "2026-12-29T14:24:55.409+08:00",
+    "selected_delay_s": 7.330307960510254,
+    "start": "2026-12-29T14:19:44.226+08:00",
+    "stop_issue_span_us": 10,
+    "uuid": [
+      "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0",
+      "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961"
+    ]
+  },
+  "route": "STOP_D3",
+  "spec": "2e47bc9d0a2bef35b40977e3057495fd647ba04a6bd0e471fd4d99991c55fe94",
+  "stop_utc": "2026-12-29T06:24:45.357257+00:00",
+  "study": "BlindCheck-Cal v4 | D3",
+  "tokens": 20576,
+  "unmeasured": [
+    "G2",
+    "G3",
+    "fit_cache",
+    "fit_384",
+    "four_panels",
+    "monitor64"
+  ],
+  "verified": true
+}

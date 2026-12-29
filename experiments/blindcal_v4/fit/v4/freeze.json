@@ -1,0 +1,14 @@
+{
+  "d3": "1aeb8dcae9fef06bae23a23a10117d2817bb2edb29f70a66e54236763d2c1963",
+  "protocol": "b12468db058621a4334045abcf231a9652487d7f24298d7cebd9ce03c866498f",
+  "spec": "2e47bc9d0a2bef35b40977e3057495fd647ba04a6bd0e471fd4d99991c55fe94",
+  "static": {
+    "d3_runtime_sha": "9a69deed0a88edc4fe59222704eccd3bf43325b78b8a55fbb8798b9e673115ba",
+    "devices": [],
+    "ready": true,
+    "runtime_sha": "1e1ed0a2acaaf5c0eca50e735a4e66e9d23b89a4a92afb2953859dadc31adbeb",
+    "spec": "2e47bc9d0a2bef35b40977e3057495fd647ba04a6bd0e471fd4d99991c55fe94",
+    "test_sha": "9a61ed6d87cb2a12c4a9689aa157748027d1369413f629feaac0517d1ce7652e"
+  },
+  "utc": "2026-12-29T05:06:47.293673+00:00"
+}

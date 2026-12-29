@@ -1,0 +1,12 @@
+{
+  "bank_sha": "735b8b0c9acdcedfa27db9c27fd2472e129c53f51506508eae55c0610b00c9f0",
+  "blind_or_test_rows_loaded": 0,
+  "candidate_prompt_sha": "c5173f8842284caad430883b0ef672b2cb5deeb47e46c7566b03780b72e5330e",
+  "eos": 106,
+  "near_file": "07f4f41c7a328362d9d7334ee5b89dfc9b9f7c19b16222e80edda80374b69ffa",
+  "near_pairs": 26,
+  "raw_bytes_each_token": 304128,
+  "rereads_generated": 0,
+  "source_seal": "972b9cf182edc62eb01477edf1482fc6420068367e85ff354ef3a42a8373dade",
+  "tokens": 1552
+}

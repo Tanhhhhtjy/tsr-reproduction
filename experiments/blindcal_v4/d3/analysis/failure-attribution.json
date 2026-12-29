@@ -1,0 +1,73 @@
+{
+  "division_denominators": {
+    "rem_0": 16,
+    "rem_1": 8,
+    "rem_larger": 8
+  },
+  "errors_sha": "c1cef3788c048a0aa29a1cf9a63746a6eb9a973626b6c567e4740586675f7114",
+  "families": {
+    "courier": {
+      "correct": 12,
+      "sum_of_eligible_values_instead_of_count": 4
+    },
+    "net_packs": {
+      "correct": 14,
+      "rounded_down_remainder_one": 1,
+      "rounded_up_exact": 1
+    },
+    "odd3": {
+      "focus_instead_of_reference": 16
+    },
+    "quorum4": {
+      "correct": 8,
+      "focus_instead_of_reference": 8
+    },
+    "studio": {
+      "correct": 11,
+      "rounded_down_remainder_one": 1,
+      "rounded_up_exact": 4
+    },
+    "unless_mutex": {
+      "correct": 6,
+      "focus_instead_of_reference": 10
+    }
+  },
+  "groups": {
+    "arithmetic": {
+      "both": 13,
+      "correct": 37,
+      "outcomes": {
+        "correct": 37,
+        "rounded_down_remainder_one": 2,
+        "rounded_up_exact": 5,
+        "sum_of_eligible_values_instead_of_count": 4
+      },
+      "sources": 24,
+      "views": 48
+    },
+    "tag": {
+      "both": 3,
+      "correct": 14,
+      "outcomes": {
+        "correct": 14,
+        "focus_instead_of_reference": 34
+      },
+      "sources": 24,
+      "views": 48
+    }
+  },
+  "hypothetical_ceiling_fixed_other_group": {
+    "only_arithmetic_perfect": {
+      "both": 27,
+      "views": 62
+    },
+    "only_tag_perfect": {
+      "both": 37,
+      "views": 85
+    }
+  },
+  "meaning": "Output signatures and arithmetic bounds only. No rerouting, new predictions or changes to the result.",
+  "program_sha": "b2e15030fdf0d10378b7811f2cff65d0df29f7a10af7234e862fd9b4b2dfd373",
+  "source_sha": "49abeb88b6cf4e38d424afb6e8e760826ea9306dae5796a6843e099e03930b97",
+  "stage": "G1"
+}

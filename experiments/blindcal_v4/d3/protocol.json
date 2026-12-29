@@ -1,0 +1,170 @@
+{
+  "D3_data": {
+    "dev_sources": 48,
+    "dev_views": 96,
+    "dialogue": 24,
+    "disposable_steps": 48,
+    "families": [
+      "courier",
+      "studio",
+      "unless_mutex",
+      "quorum4",
+      "odd3",
+      "net_packs"
+    ],
+    "micro_human": 48,
+    "micro_sources": 48,
+    "micro_views": 96,
+    "mixed": 16,
+    "permanently_excluded": true,
+    "styles": [
+      "short",
+      "dual_front",
+      "dual_back",
+      "natural_cot"
+    ]
+  },
+  "caps": {
+    "B_obj": 128,
+    "B_open": 224,
+    "C": 64,
+    "Q": 384
+  },
+  "decode": "greedy, EOS or cap; full BF16 vocabulary ledger; paired T=3 expectation; only terminal Reference value forwarded; C candidate-only",
+  "exit": "At first failure STOP_D3, no formal fit. All passed and release verified: FIT_AFTER_CONFIRMED_HANDOFF.",
+  "gates": {
+    "G1": {
+      "max_cap": 1,
+      "min_correct": 86,
+      "min_double": 40
+    },
+    "G2": {
+      "max_drop": 1,
+      "min_double": 40,
+      "min_dual_both_claims": 22,
+      "min_end_double": 39
+    },
+    "G3": {
+      "finite": true,
+      "initial_KLs": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_intrusion_post": 1,
+      "max_intrusion_pre": 1,
+      "min_native": 44
+    }
+  },
+  "independent_reader": {
+    "src/audit_io.py": "b0c3fd42620bf44a9beb5d36317834e5602b4d649bff0d6157747ce4456ba31d",
+    "src/audit_sampling.py": "fb8558769b3c408c3d12c5b94b6c9a0a7771cafcf9f1fd68b0f74610f2660e98",
+    "src/fit_common.py": "9acff3d0fc173722fdd883d61b65ebbd696d3a33dc0a97440c91006bb173d1ed"
+  },
+  "input_key": "ff8737b008da329a69d3cadc9b4840af56e21831ce2fe68c4972c44c7bca81f4",
+  "inputs": {
+    "PERMANENT_EXCLUSIONS.json": "839e8cea10779d087fbb46cb00cbfd4d770a9c788ad336ede547b3bbec43065f",
+    "checks/assets.json": "bb1c1c1cf7b4a5745ed5a96be3b5e11a3e2deba326d49d2190deb4c248010129",
+    "checks/dry-d3.json": "e596eecc89cea6bb4063e94e1f107ab757e9c503242364d6c17da8947f158c16",
+    "checks/first.json": "4b4466eeb5454e666013fcf27695f7eeb90191abdfdc2b94aa07cadf521a61c1",
+    "checks/people.json": "66cff0d358c81965d9b43c4db0b3e51513bcc139d2dc35370681ec24c962808e",
+    "checks/program.json": "874442e95ee3e45defcfb8b83c68765a75407a0fb7940bb3bdeae22a83708464",
+    "inputs/blind/manifest.json": "4b2a9a53aa2c8b2f510688a40357cee32e46563c75cee7145d144bec5a8b45af",
+    "private/dialogue-rows.json": "d1d623fcbcec6993ff29944f565642d094587c7121c29e17d9847ed0c38a10de",
+    "private/discard-human.json": "b628ce0286ce5704dfff8d9f0826268a7af45cb0ef902901313bee75f7df4ee1",
+    "private/discard-program.json": "e76cbf5e5f40489881b21d5ccf9adee5a2b7ea5e5b7776648310b81c225c4fe8",
+    "private/general.json": "1bca70126196f16eafc26f14d4f078bd66753c86f0b692c3216dd62f5ab53a7e",
+    "private/witness-human.json": "952e3b471d0017d3cd536c93bb734328e565bed70f9c2c3455086af3e14d3d4d",
+    "private/witness-program.json": "b2e15030fdf0d10378b7811f2cff65d0df29f7a10af7234e862fd9b4b2dfd373"
+  },
+  "lease": {
+    "absolute_max_with_owner_confirmation": 6,
+    "active_donor": [
+      "wave6_ungated",
+      "wave5_full_meta"
+    ],
+    "boundary": "whole pair tree exited + successful receipt + no foreign + idle both <100MiB + no successor selection, or authorized donor READY/GO",
+    "exclude_wave7": true,
+    "exclude_wave_transition": true,
+    "handback": "both, MemAvailable >=220GiB and donor re-occupancy required",
+    "seconds_max": 2100,
+    "segments_planned": 5
+  },
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "objective": {
+    "C": 0.08,
+    "compare_kl": 0.1,
+    "dialogue_kl": 0.1,
+    "focus_kl": 0.04,
+    "huber_delta": 2,
+    "human": 0.42,
+    "margin_weight": 0.1,
+    "program": 0.18,
+    "program_margin": 0.3,
+    "q_ce": false,
+    "q_obj_kl": 0.06,
+    "rho_normalizer": 48,
+    "soft": 0.05,
+    "verdict": 0.02
+  },
+  "optimizer": {
+    "all_inputs_and_state": "CUDA",
+    "clip": 1.0,
+    "lr": 5e-05,
+    "name": "fused AdamW",
+    "offload": false,
+    "weight_decay": 0.01
+  },
+  "origin": "base only, fresh zero increment, r16 alpha32 q/v, seed 20261130",
+  "prompts": {
+    "B_obj": "d4c249b9c97ae9efb988e2a0a5a59d2de13e67a733e445c4fd8dbf4b12bdd4fb",
+    "B_open": "a54b89a16e169c1e682ee33b88e732ba0e5881cef010d9c6e1bf4462f7c8176f",
+    "C": "c5173f8842284caad430883b0ef672b2cb5deeb47e46c7566b03780b72e5330e",
+    "Q": "0b3ed70dc514bcdf8b78fe9b441c115a001047b0c2380a0208cc798ea886c91c"
+  },
+  "protected": [
+    "HH375",
+    "TSR",
+    "new baseline",
+    "external APIs",
+    "remote push",
+    "main"
+  ],
+  "runtime": {
+    "barrier.py": "2dfeeeafa9633812d5d50844fb337d6127951e7dafa1dc1e4a04f3904d635a2d",
+    "base.py": "869ac9b024a4feee0b141756629cdcee3485b97eb9cc49e2a0c330be90ed7fe8",
+    "coordinates.py": "2cec960d7e4339382e7d47ee1aec3be8977b2888d70bcbc0f1b8fe01bbf611a1",
+    "frozen_kl.py": "2423d85b9724022b4dd979ca705612a755356088969c01b6bf58dce07eff2de1",
+    "gates.py": "67e9ab025ff5fd365effdd892531f29d48ff2c2897e5db44895f23b27185412f",
+    "guard.py": "1fc4d67c929467d9e0885d66a725295e2cab12c265560264fba0a33cf13c4049",
+    "human.py": "e62a7eb256a794bc19e9d7e849ca9ad443554f3f629129a1f195bb498b0ac9ab",
+    "infer.py": "fa0ad320d00ba52d27ec82ddd3e207c98e18d5b71d9168220d84e3d4158fa6b1",
+    "init_cpu.py": "7a4d08a2b1dee3017167b63ed7653ce132c8beb9d2bbf884fc6ee87f7972083b",
+    "isolate.py": "a0f597743a7d2a1868f78c26280142d79b275bb1c252fafdde4bcde666c44566",
+    "jobs.py": "49a295e1eba33cac03e3e9e844765060b44076cbce41858bfe7fc0fbac5ac615",
+    "joint.py": "958060ded89eeed3333db35a69475733542f0a28004670ac448b366b9168c648",
+    "layout.py": "d800b4ed80298b5e6bad7a210b1fcef7fd699cc663754c0de0b8e40840e2512f",
+    "lease.py": "6313a968db12db80888f57655ced92ac0bae8e10a5bfc28e622802408618d36e",
+    "micro.py": "0d2a1f1782d53fae86182d18ff0ebeb702ec10bd2bc60777f10ee6fc3caa32fd",
+    "native.py": "4fc3dcba3e5e3647918e09bf37b4561448025d2ad653e9803167fd1a951a0238",
+    "packed.py": "0a9848087e69058c28c71e0d6df4b60bb185f8b214e2cedb40e2ef09df74c392",
+    "people.py": "eeede19d1d03519ff9cbe4851ab0ae45861213187b4ecd071058c3aa7e32bcc5",
+    "program.py": "c0b6bf4e0c72460f42c584d91b67803902dca24b44a66ac966799f6e4b262284",
+    "prompts.json": "58661ba28fb575c71719dcbd17cfe7f4634d851cdd35f4fb1ade4a9a6601768d",
+    "provision.py": "a80858e04c1120f54e2e6274bcaab56eb519c1625c976358fcf827ce0f36cbf9",
+    "resident.py": "34884f8d37d09558297f8284c92d6046f013c1ad422618e5039c966e1e56a368",
+    "safety.py": "042385ff3f87723e72b4f842ec087bf418f041e84d73b508b44ad1070ebf1877",
+    "solver.py": "162528793c57a4fc4ad97f020711e55be3c409cdb7fdb589c6a518c502d1ea54",
+    "templates.py": "214062a0b6d8f306a7ce37c3b49a07e58afea00667fd221efca69c4e5d35e723",
+    "truth.py": "e5aa8a86ccaa06105bd22749a074e9440927728538de603c2a734a8e7bfbf29f",
+    "verify.py": "376b5d0966399220d12e497a795c1a9079a9403c118fdef1c9045b6bc95c5fe6"
+  },
+  "spec": "2e47bc9d0a2bef35b40977e3057495fd647ba04a6bd0e471fd4d99991c55fe94",
+  "stage": "D3",
+  "state": "frozen",
+  "uuid": [
+    "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0",
+    "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961"
+  ]
+}

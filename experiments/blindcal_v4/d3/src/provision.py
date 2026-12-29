@@ -1,0 +1,79 @@
+"""Training-side D3 splits. Only digest registries are consulted for protected panels."""
+import sys,re,random
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+from program import *
+def urls(r):
+    return {th(norm(t)) for t in (r['question'],*r.get('candidates',[]),*re.split(r'(?i)<extra_id_1>(?:User|Assistant)\s*\n',r['question'])) if t.strip()}
+def registry():
+    old=read(D0/'PERMANENT_EXCLUSIONS.json')
+    assert hashfile(D0/'PERMANENT_EXCLUSIONS.json')=='05f4cc9baad3acc6994160201035773b400fd656cc9dbdaa024cc170a21b202b'
+    assert hashfile(D1/'protocol.json')=='2500c507ee1bfe3f126e27d50ce9cbdabbff18a7a108e7f367004328f93d2375'
+    assert hashfile(FIT/'protocol-draft.json')=='d38604de89ef4791a5f35e913c85baa29116a2c27e3d388fae9c72b85f351b63'
+    d1=read(D1/'PERMANENT_EXCLUSIONS.json')
+    assert hashfile(D1/'PERMANENT_EXCLUSIONS.json')==read(D1/'protocol.json')['inputs']['PERMANENT_EXCLUSIONS.json']
+    ban=set(old['normalized_text_sha256']+d1['normalized_text_sha256'])
+    train=read(FIT/'private/program.json');hp=read(FIT/'private/people.json')
+    assert idh(train)==read(D1/'checks/program-splits.json')['reservations']['fit'] and len(train)==576
+    assert hashfile(FIT/'private/people.json')==read(FIT/'checks/people.json')['sha256'] and len(hp)==1536
+    for x in [*train.values(),*hp.values(),*read(D0/'private/human.json').values(),*read(D1/'private/witness-human.json').values(),*read(D1/'private/discard-human.json').values()]:ban.update(urls(x))
+    prior=Tokenizer.from_file(str(MODEL/'tokenizer.json'))
+    for t in read(D1/'private/general.json').values():
+        for v in [prior.decode(t['prefix'],skip_special_tokens=False).split('<|im_start|>user\n')[-1].split('<|im_end|>')[0],prior.decode(t['target'])]:ban.add(th(norm(v)))
+    roots=set(old['ancestors']+old['program_sources']+d1['program_roots']+d1['program_sources']+[z['root']for z in train.values()]+list(read(VER/'data/pilot.json')))
+    # These ledgers carry digest strings, no sealed questions or predictions.
+    pp=E/'judge-pairwise-probe-20261209/pair-index.jsonl'
+    dd=E/'judge-diverse-pool-20261212/resumed/release/comparison-layouts.jsonl'
+    a=[json.loads(v)for v in pp.read_bytes().splitlines()]
+    b=[json.loads(v)for v in dd.read_bytes().splitlines()]
+    sig={t for u in a for t in [u['question_sha256'],*u['candidate_sha256']]}|{t for u in b for t in u['texts']}
+    assert len(a)==975 and len(b)==602 and all(re.fullmatch('[a-f0-9]{64}',t) for t in sig)
+    # Diverse questions were all taken from those same protected public and pool questions.
+    d2=read(D.parent/'d2/PERMANENT_EXCLUSIONS.json')
+    ban.update(d2['normalized_text_sha256']);roots.update(d2['program_sources']+d2['program_roots'])
+    for filename in ['human-eligible','review-expanded','../v3r/private/near-kept']:
+        for row in read(FIT/'private'/(filename+'.json')).values():ban.update(urls(row))
+    return ban,roots,sig,dict(fences={str(z.relative_to(ROOT)):hashfile(z) for z in (pp,dd,D0/'PERMANENT_EXCLUSIONS.json',D1/'PERMANENT_EXCLUSIONS.json',FIT/'private/program.json',FIT/'private/people.json',D1/'private/general.json',VER/'checks/data-fence.json')},panel_digests=len(sig),held_pair_rows=len(a),diverse_layouts=len(b),normalized_prior=len(ban))
+def names(s):
+    return {th(norm(t))for r in s['rows']for t in (r['question'],*r['slots'])}
+def unpack(rows):
+    out={}
+    for s in rows:
+        for r in s['rows']:
+            checks=[claim(r['question'],a)for a in r['slots']]
+            out[r['id']]=dict(source=s['source'],root=s.get('parent_source',s['source']),style=s['style'],
+                family=s['family'],variant=r['variant'],winner=r['slot'],claims=[t[1]for t in checks],
+                positions=[t[2]for t in checks],gold=r['value'],question=r['question'],candidates=r['slots'])
+    return out
+def create():
+    clear_devices()
+    used,roots,sig,prov=registry()
+    mask,z,safe=supply();safe_p={p['view']for b in mask for p in b['program']if p['safety_allowed']}
+    assert len(safe_p)==1152
+    old=read(VER/'data/train-sources.json');known=set().union(*(names(x)for x in old))|used
+    tk=Tokenizer.from_file(str(MODEL/'tokenizer.json'))
+    stats={}
+    def ok(s):return all(th(x) not in sig for r in s['rows'] for x in (r['question'],*r['slots']))
+    for j,nm in enumerate(['witness','discard']):
+        rows=[]
+        for f in (OLD if nm=='discard' else ()):
+            for sty in STYLES:
+                items=sorted((x for x in old if x['source']not in roots and x.get('parent_source')not in roots and x['family']==f and x['style']==sty and not used&names(x) and ok(x) and sum(map(lexical,x['rows']))==0),key=lambda s:order('select',nm,s['source']))
+                ensure(items,(nm,f,sty))
+                item=next((t for t in items if t['rows'][0]['slot']==(STYLES.index(sty)+OLD.index(f)+j)%2),items[0])
+                for r in item['rows']:assert r['id'] in safe_p and z[r['id']]['question']==th(r['question'])and z[r['id']]['targets']==list(map(th,r['slots']))
+                used.update(names(item));roots.update([item['source'],item.get('parent_source',item['source'])]);rows.append(item)
+        for f in (PROXY if nm=='discard' else ('studio','courier','unless_mutex','odd3','quorum4','net_packs')):
+            for i in (range(8,12)if nm=='discard'else range(8)):
+                for a in range(8192):
+                    t=proxy(f,i,a)
+                    if not t or not ok(t) or names(t)&known or len(names(t))!=4 or any(map(lexical,t['rows'])):continue
+                    if any(len({len(tk.encode(y,add_special_tokens=False).ids)for y in r['slots']})!=1 for r in t['rows']):continue
+                    used.update(names(t));known.update(names(t));rows.append(t);break
+                else:raise RuntimeError((nm,f,i))
+        result=inspect(rows,tk)
+        store=unpack(rows);write(PRIV/(nm+'-program.json'),store)
+        stats[nm]=dict(**result,views_digest=idh(store))
+    write(D/'checks/program.json',dict(**prov,groups=stats,overlap=0))
+    print('program checks',[(k,v['sources'],v['views'])for k,v in stats.items()])
+if __name__=='__main__':create()
