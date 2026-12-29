@@ -1,0 +1,225 @@
+{
+  "amendment": "544d9f3ba9231d712a6a929437ab8f76c3d00d0c3f2e6ecb50e4d924c12dc0db",
+  "base_cache": "0078556f11f9ec40fdd1aa28d46a168435c4670134aec08c249a338df406b76d",
+  "d2": "de216fcd77fb28067805c9efdffda7954426449dcf323f8877975a46dc008d80",
+  "d2_passing": "3533aaf52ef3c3188879dab27cec8df44fb39ba35fcd7ec837860b1f70a4e7e4",
+  "interleave": "All 4 human slots in one block. All program twins and their native hard pair, if any, in the same block.",
+  "leases": {
+    "each": "clean exit full pair + ok usage + vacancy + no next admission",
+    "leases": 5,
+    "seconds": 2100,
+    "skip": "wave3 eval1->wave4",
+    "upstream_parent": 1603632,
+    "uuid": [
+      "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0",
+      "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961"
+    ]
+  },
+  "modules": {
+    "checks/gradient.json": "8b641b94575e0b42b2117de05cc8b129c56b86474756f04a8dc45cc58a17f994",
+    "checks/proof-grammar.json": "1c07417a68b8213179d07ca2ec90c3fb22ca787225c4f2a16e6821001fca2a08",
+    "checks/scheduler.json": "293498b13742084c23670fa6aa81420f86a7c38cfbcfbb561fb995d496187457",
+    "checks/worker-preload.json": "acc820670ef59f42ecafbd2fd3f3c9079fe209c656378097537cb7546f5a9fbb",
+    "src/activate_fit.py": "80a0e1da36423bc9df8f499eac97acd13c5dcb111ae0595f983de5441c131e89",
+    "src/assemble3.py": "fff649200d3073b69f83db389a1cd50ef63f1d44f71c68b3c9dd76a5b5619265",
+    "src/audit_admission.py": "f30ea80f81c781b1bb36e21cebccff75a3f89929ad18b5201afcd456772673f9",
+    "src/audit_io.py": "e12fd4d581311ce0f0a7427f8bf29ea878fc49cb54d53444a49787fd5669273a",
+    "src/audit_lease.py": "d4f09a01b1b13d219c987cb425bd36b7d293d1cd90dfcaf90d8de17b6ba78623",
+    "src/audit_sampling.py": "313859d301cb6576f01ada839606ce626fe1b9f028c927a2cda71ede75e4e115",
+    "src/check_gradient3.py": "a3441de41dfe2edd82b1b01461fc7dab6db73e9dea50f368fe6cdcc2c9a3d548",
+    "src/check_train.py": "58753d8994cf89c77877199a7e8cb4d9b7b77277f6b2cd4245f15797580d2085",
+    "src/check_truth3.py": "7e94176a0671fa015a4a119a91c793568fa5facf78eeb1a01b9b50b7b7fb3521",
+    "src/dual_owner.py": "13dc8e61902f5718c212157baa18eb4500aeb37438dbb6092bd6456f766d92b3",
+    "src/engine3.py": "6a6fcdd2923a4e4e6843978e904c7785f0dfec3dc5c615d67b35cc7bb61a2ac6",
+    "src/freeze_fit.py": "2c66888af0e9d7a427d9d44429f1ff17d112e8cf9c55b1aed094c958400f5ae4",
+    "src/post_return.py": "6ddee755fa6b513e67bf777e02e9471545c2ff696cc60b7cc58407bd5db98182",
+    "src/postcheck.py": "f8c4dcac70c9783ab9606e60b6fbb0d946440be044e19e73a8089b5de9d8607a",
+    "src/relay.py": "7d19d626cd4ef1230f38b419b894e94ca6417131390e1954f0d7dfdc2bb26353",
+    "src/return_chain.py": "7b38af989c3b51488d077d599f9ac8e921f5515e86ce6a11ee52201154921402",
+    "src/test_scheduling.py": "b908d492b9ea2ffb9f37caee3a1825ca0627eb1f75f1c4e594144009db69c332",
+    "src/update_worker.py": "c5e31810ac9738c9c7fbd99b3ad75099a5dc17700704d135142505b9be617e6a"
+  },
+  "name": "BlindCheck-Cal-v3",
+  "named_shares": {
+    "compare": 0.06,
+    "dialogue": 0.1,
+    "extract": 0.08,
+    "focus": 0.04,
+    "human": 0.42,
+    "program": 0.18,
+    "solve": 0.1,
+    "verdict": 0.02
+  },
+  "numbers": "T3 six logits per order. A digit for B context is frozen from the adapter-disabled conditional model for teachers. Never CE any digit.",
+  "panels": {
+    "action": "all required, no score trade. Passing authorizes review only",
+    "closed": {
+      "discrete": [
+        84,
+        96
+      ],
+      "dual": [
+        84,
+        96
+      ],
+      "mcnemar_one_sided_max": 0.05,
+      "min_net": 22,
+      "natural": [
+        42,
+        48
+      ],
+      "reference": 100,
+      "source_both": [
+        168,
+        192
+      ]
+    },
+    "counts": {
+      "anchor": [
+        8,
+        8
+      ],
+      "closed": [
+        730,
+        768
+      ],
+      "diverse": [
+        367,
+        386
+      ],
+      "pool": [
+        599,
+        630
+      ],
+      "public": [
+        518,
+        544
+      ]
+    },
+    "diverse_main": {
+      "additional_brief_reporting_only": 108,
+      "consensus": [
+        29,
+        39
+      ],
+      "different_source_reporting_only": 169,
+      "strict_same": [
+        116,
+        193
+      ],
+      "wide": [
+        78,
+        193
+      ],
+      "wide_reversal_max": 0.2
+    },
+    "endpoint": {
+      "both_right_gain_min": 0,
+      "both_wrong_growth_max": 2,
+      "compatible_loss_max": 3,
+      "max_lost": 4,
+      "n_human": 32,
+      "n_program": 32,
+      "net_gain_min": 0,
+      "source": "paired_monitor.py and signed PairCal endpoint",
+      "strict_same_gain_min": 3
+    },
+    "instrument_T3": "native T1 six-digit mass min .50 and mean .90 separately",
+    "public": {
+      "anchors": [
+        8,
+        8
+      ],
+      "bootstrap_n": 10000,
+      "bootstrap_seed": 20261130,
+      "complete": [
+        259,
+        272
+      ],
+      "controls": [
+        "raw_D",
+        "Cal_D",
+        "paired_raw"
+      ],
+      "long": [
+        141,
+        165
+      ],
+      "near": [
+        47,
+        69
+      ],
+      "opposite_max": 54,
+      "short": [
+        61,
+        107
+      ],
+      "strictly_greater_than_05_quantiles": [
+        0.0,
+        -0.08,
+        -0.03
+      ]
+    },
+    "same_temperature": {
+      "constrained_dual_gap_ge_030": [
+        6,
+        10
+      ],
+      "strict_reversal_le": [
+        157,
+        315
+      ],
+      "wide": [
+        63,
+        315
+      ],
+      "wide_reversal_max": 0.2
+    }
+  },
+  "precheck": "All cached raw full-vocab logits, coordinates and first-stage exposure. Longest human and program gradient with no step. Three exact zero KLs. Checkpoint roundtrip. Two ranks on CUDA only.",
+  "prior_supply": "51b0fc08e8b8dcc530c984530cd9724bf90e998aa011a06b80ceee8beef01d8d",
+  "purpose": "one zero-increment calibration, 384 updates, normalized by question source",
+  "schedule": {
+    "alpha": 32,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "clip": 1.0,
+    "digit_temperature": 3,
+    "epsilon": 1e-08,
+    "formal_runs": 1,
+    "kl": "raw teacher, same whole-sequence inputs, T1 forward KL p_base||p_adapter all vocabulary. 384 Focus + comparison anchors, 24 dialogue anchors cycling 16 times.",
+    "lr": 5e-05,
+    "mass_percent": {
+      "claim": 10,
+      "compare": 6,
+      "dialogue": 10,
+      "focus": 4,
+      "human": 42,
+      "program": 18,
+      "solve": 10
+    },
+    "normalization": "mean human pairs, CE mean over target tokens per tape then order, within program root mean over eligible views then equal root weight, per-stream integral over 384 steps",
+    "only_endpoint": true,
+    "optimizer": "torch.optim.AdamW(fused=True)",
+    "rank": 16,
+    "ranking": "mean orders of softplus(-m)+0.05m, plus rho(a+b)/64. Program only +0.10 mean relu(0.30-m)^2",
+    "rho": "x^2 through abs(x)=2, 4abs(x)-4 thereafter",
+    "steps": 384,
+    "target": [
+      "q_proj",
+      "v_proj"
+    ],
+    "trainable": 12582912,
+    "weight_decay": 0.01
+  },
+  "stages": [
+    "train",
+    "four_panels_and_monitor"
+  ],
+  "start_F32": "2d753817472ac39427e8e861a200c7409e3edb0e64567b90957fa3585888504b",
+  "step_lease": "2040s deadline including preflight; pause at a completed optimizer step before tail. No optimizer reset on restore.",
+  "test_access_before_last": false,
+  "thresholds": "0ebcd6ddaabb2ccb55dfb23feb77cfb0096932c0a007f256d0ab8ab8e6720e68"
+}

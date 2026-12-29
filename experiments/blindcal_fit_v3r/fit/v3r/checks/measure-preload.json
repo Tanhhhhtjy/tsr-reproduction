@@ -1,0 +1,12 @@
+{
+  "code": "0d4ecc33d9d9376544dfe44b6b33b4630b469403810b4a3171a3a64bb3463ccf",
+  "cuda": false,
+  "pids": [
+    2323845,
+    2325041
+  ],
+  "pipes": true,
+  "protocol": "0078556f11f9ec40fdd1aa28d46a168435c4670134aec08c249a338df406b76d",
+  "ready": true,
+  "tag": "cpu-1798471787045477732"
+}

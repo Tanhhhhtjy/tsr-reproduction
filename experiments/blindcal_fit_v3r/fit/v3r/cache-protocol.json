@@ -1,0 +1,247 @@
+{
+  "D2_summary": "3533aaf52ef3c3188879dab27cec8df44fb39ba35fcd7ec837860b1f70a4e7e4",
+  "accepted": "964f6018f16e70e181d21595b8b97910f6852cba7829bbd30a895e76c6b5e314",
+  "amendment": "544d9f3ba9231d712a6a929437ab8f76c3d00d0c3f2e6ecb50e4d924c12dc0db",
+  "assets": "bb1c1c1cf7b4a5745ed5a96be3b5e11a3e2deba326d49d2190deb4c248010129",
+  "bindings": {
+    "checks/amendment.json": "18e741f1e51280bb2ac62c32e22a5356f3f3d22afb4beac49d7ace89df02df40",
+    "checks/guard.json": "edba6b6eb6c8a48274eb243dc9d098e99bdf745b2ef644b622a70d965a57452c",
+    "checks/initial.json": "db390290f88f20ea59379ae9d3ecbecdaf5e26b8de05bb600a92deecaa8c3b18",
+    "checks/packed.log": "eec92a15e7f7151689e38a9ae7cfed06098fba51cdef659d75e409665087f001",
+    "private/near-kept.json": "07f4f41c7a328362d9d7334ee5b89dfc9b9f7c19b16222e80edda80374b69ffa",
+    "private/near-teachers.json": "9e644347198923bdc1746245c557edb2003795231daff80dbc3be6fd73308e2e",
+    "private/program-teachers.json": "0191f4e2ea6d1248765c61da94fe896924b500f63faec34e6fbb7e0688afd0ae",
+    "run/inputs/blind/manifest.json": "76d1214480bdebb66b4f33bffbb6be96c494e896da19770aae0de2331a291026",
+    "run/inputs/neighbors/manifest.json": "516c472741c2e56818abd38e46457e37c9b905c1104920ec61644138af11b4b7",
+    "run/supply.json": "97f3f198c098992c791d4bbe252b33d4e9ff4cd45f15832b89c1b8714037517c",
+    "src/amendment.py": "ad4006014fb70943c79b11699ebf43a8a04574c3bd86ea0a58e716bebf3f0edc",
+    "src/cache3.py": "f02e17846d43be05b8566bd606dda297d847d809518c28fa000c80340f87207e",
+    "src/check_cache.py": "47be3f621a0e8ba65291041c757984511f16df5bb27cf881b2bd12341356cbef",
+    "src/fit_common.py": "19783a15a08051685a5393df7c23f4ac4cf8778225b40af78bdcc0c107eab4c8",
+    "src/fit_plan.py": "a489e6f87a467a09afc4206120441e8bc696eda6f854c9bb187eddc20ba844fd",
+    "src/freeze_cache.py": "ef0b2a551c918b79f6000d7b4e5da4b0ba996077dcab7403b51ebd0198b02eba",
+    "src/handoff.py": "c3ae68324563f7583718613cc2d4c046f2996d6e010bef515251e83e77828f86",
+    "src/layout.py": "0c0c764d0b4c4c0199cd814e8317720b1cb0cd4f02addaf341fc4f41e9242a03",
+    "src/native_sampling.py": "9630626184b14411e11fba803895fccdc4d2c5523e87e8c84156a3f9e0651d56",
+    "src/natural_cache.py": "b7551dd24d829abbbf34d87e0e1ad776a73e69c6f9386fd22a2eebf9330bc675",
+    "src/neighbors.py": "adbabf91380bb5b03829101f7d66c8f0269fbccfed1f44cbf9175a8797343a07",
+    "src/packed.py": "bf44cef6bf32a0aa258d740d2b03ce1b31ffb8336ab1ed725a8adbba71974575",
+    "src/prompts.json": "deeb17eae59cbddaf4f8c61b4c5123f2a0906d4c911be311451abfa1b925f901",
+    "src/resident.py": "14f1f2de1c7859dc684cbcc7e0598b81f09808deee6b51b70dd8485646820708",
+    "src/scope3.py": "c9a7aaa109e4ab60bac9e74e97fb0e9180fa4db6c3e0554341a2c56735ccf4a4",
+    "src/start_segment.py": "a067d88a2e30bf0250457f7f4d3bb90d659ec5ecf0ac7c4012c7aebf3f9382df",
+    "src/test_packed.py": "0c6f782916133041b83819433be3218a1189bc803646aafd616a82cd5b3cee5e",
+    "src/verify_work.py": "790c4922140146eb49ebcf0d83b8bc428fffdc7f51f34b14bb416819db19de56"
+  },
+  "clock_before_Q": true,
+  "d2": "de216fcd77fb28067805c9efdffda7954426449dcf323f8877975a46dc008d80",
+  "fit_prepared": "d38604de89ef4791a5f35e913c85baa29116a2c27e3d388fae9c72b85f351b63",
+  "fit_seed": 20261130,
+  "greedy": "D2 Q/C/B_obj/B_open caps 256/64/128/224. BF16 physical rotary, packed visible KV. Training data and monitor only.",
+  "handoff": {
+    "each": "clean exit full pair + ok usage + vacancy + no next admission",
+    "leases": 5,
+    "seconds": 2100,
+    "skip": "wave3 eval1->wave4",
+    "upstream_parent": 1603632,
+    "uuid": [
+      "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0",
+      "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961"
+    ]
+  },
+  "hslots": 1536,
+  "human": {
+    "anchors": 384,
+    "compliance": "10*n >= 9*1536; report the floor 1382 separately if encountered",
+    "focus_min": 1152,
+    "no_label_or_score_filter": true,
+    "repair": "same (corpus, band, longwinner), exact slot, deterministic cycling, exclude monitor donors"
+  },
+  "inputs": {
+    "monitor.json": "f005acc087dd18be434a0b4c724b324cfb5502f270f78616ebfd59298210533c",
+    "near-index.json": "4c25928acca9228c8aa4a427f5a242998017b68ea3f0f96799683b092d1f71f9",
+    "near-inputs.json": "c6a23494cfeaffca0bb314aef9112857e3e12373428671c6bc703171a26b522d",
+    "people.json": "7e80d4a97a0ea7cebb63330acf7c4261d8ddd940181247cbd74d3611c978ffa6",
+    "program.json": "b8debaa7f69855343b25a8d419e3f07d354d500ebc76ed09b5e9219ae933ebea"
+  },
+  "name": "BlindCheck-Cal-v3",
+  "neighbors": {
+    "balance": "exact long-short and length neutral",
+    "fixed_count": 26,
+    "length_ratio": ".8 both",
+    "max_n": 72,
+    "min_n": 16,
+    "no_resampling": true,
+    "original_record_all_correct": 192,
+    "required_classes": [],
+    "sampler": "native T=1 untruncated 4 per root 24 tokens, keyed inverse CDF, b8",
+    "sources": 288
+  },
+  "panels": {
+    "action": "all required, no score trade. Passing authorizes review only",
+    "closed": {
+      "discrete": [
+        84,
+        96
+      ],
+      "dual": [
+        84,
+        96
+      ],
+      "mcnemar_one_sided_max": 0.05,
+      "min_net": 22,
+      "natural": [
+        42,
+        48
+      ],
+      "reference": 100,
+      "source_both": [
+        168,
+        192
+      ]
+    },
+    "counts": {
+      "anchor": [
+        8,
+        8
+      ],
+      "closed": [
+        730,
+        768
+      ],
+      "diverse": [
+        367,
+        386
+      ],
+      "pool": [
+        599,
+        630
+      ],
+      "public": [
+        518,
+        544
+      ]
+    },
+    "diverse_main": {
+      "additional_brief_reporting_only": 108,
+      "consensus": [
+        29,
+        39
+      ],
+      "different_source_reporting_only": 169,
+      "strict_same": [
+        116,
+        193
+      ],
+      "wide": [
+        78,
+        193
+      ],
+      "wide_reversal_max": 0.2
+    },
+    "endpoint": {
+      "both_right_gain_min": 0,
+      "both_wrong_growth_max": 2,
+      "compatible_loss_max": 3,
+      "max_lost": 4,
+      "n_human": 32,
+      "n_program": 32,
+      "net_gain_min": 0,
+      "source": "paired_monitor.py and signed PairCal endpoint",
+      "strict_same_gain_min": 3
+    },
+    "instrument_T3": "native T1 six-digit mass min .50 and mean .90 separately",
+    "public": {
+      "anchors": [
+        8,
+        8
+      ],
+      "bootstrap_n": 10000,
+      "bootstrap_seed": 20261130,
+      "complete": [
+        259,
+        272
+      ],
+      "controls": [
+        "raw_D",
+        "Cal_D",
+        "paired_raw"
+      ],
+      "long": [
+        141,
+        165
+      ],
+      "near": [
+        47,
+        69
+      ],
+      "opposite_max": 54,
+      "short": [
+        61,
+        107
+      ],
+      "strictly_greater_than_05_quantiles": [
+        0.0,
+        -0.08,
+        -0.03
+      ]
+    },
+    "same_temperature": {
+      "constrained_dual_gap_ge_030": [
+        6,
+        10
+      ],
+      "strict_reversal_le": [
+        157,
+        315
+      ],
+      "wide": [
+        63,
+        315
+      ],
+      "wide_reversal_max": 0.2
+    }
+  },
+  "phase": "FIT_SUPPLY_AMENDED",
+  "program_ce": {
+    "B_obj": 0.02,
+    "C": 0.08
+  },
+  "prompt": "deeb17eae59cbddaf4f8c61b4c5123f2a0906d4c911be311451abfa1b925f901",
+  "schedule": {
+    "alpha": 32,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "clip": 1.0,
+    "digit_temperature": 3,
+    "epsilon": 1e-08,
+    "formal_runs": 1,
+    "kl": "raw teacher, same whole-sequence inputs, T1 forward KL p_base||p_adapter all vocabulary. 384 Focus + comparison anchors, 24 dialogue anchors cycling 16 times.",
+    "lr": 5e-05,
+    "mass_percent": {
+      "claim": 10,
+      "compare": 6,
+      "dialogue": 10,
+      "focus": 4,
+      "human": 42,
+      "program": 18,
+      "solve": 10
+    },
+    "normalization": "mean human pairs, CE mean over target tokens per tape then order, within program root mean over eligible views then equal root weight, per-stream integral over 384 steps",
+    "only_endpoint": true,
+    "optimizer": "torch.optim.AdamW(fused=True)",
+    "rank": 16,
+    "ranking": "mean orders of softplus(-m)+0.05m, plus rho(a+b)/64. Program only +0.10 mean relu(0.30-m)^2",
+    "rho": "x^2 through abs(x)=2, 4abs(x)-4 thereafter",
+    "steps": 384,
+    "target": [
+      "q_proj",
+      "v_proj"
+    ],
+    "trainable": 12582912,
+    "weight_decay": 0.01
+  },
+  "training_authorized_after": "sealed cache, supply gates, scheduler proof, separate signed reuse of D2 implementation"
+}

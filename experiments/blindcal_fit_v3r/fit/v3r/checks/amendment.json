@@ -1,0 +1,25 @@
+{
+  "base": "5f9c51d8203b4bc18f3476466a617b26833b6731cd8aae72f3b4ede00497b4e9",
+  "before": "BLOCKED_NEAR_SUPPLY",
+  "binding": "544d9f3ba9231d712a6a929437ab8f76c3d00d0c3f2e6ecb50e4d924c12dc0db",
+  "fields_unchanged": [
+    "C",
+    "B_obj",
+    "B_open",
+    "Case 2",
+    "D2 reference teacher",
+    "four-panel criteria"
+  ],
+  "near_sha": "07f4f41c7a328362d9d7334ee5b89dfc9b9f7c19b16222e80edda80374b69ffa",
+  "now": "REUSE_EXACT_26",
+  "pre_Q_outputs": 0,
+  "pre_S": "028f46e336f18acce17596f3442c501e66e06a54739c105fdc06e2f358849d63",
+  "pre_fitting_steps": 0,
+  "pre_panel_outputs": 0,
+  "prior_raw_seal": "1cc65efa8540b41fa09864ec66e15bd6ac5e42ca8920e4e4ad8e025c4cbbd60e",
+  "record": [
+    192,
+    192
+  ],
+  "spec": "964f6018f16e70e181d21595b8b97910f6852cba7829bbd30a895e76c6b5e314"
+}

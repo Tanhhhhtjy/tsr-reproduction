@@ -1,0 +1,54 @@
+{
+  "activation_s": [
+    0.00559687614440918,
+    0.0056095123291015625
+  ],
+  "active_observed": "2026-12-29T08:27:46.668+08:00",
+  "all_five_bound": 2.49816094438235,
+  "allocated_s": [
+    0.9599547386169434,
+    0.9621798992156982
+  ],
+  "charge_rule": "Upper bound from observed grant through driver failure stamp after wait on both workers. No normal exit timestamps or release skew available.",
+  "charged_until": "2026-12-29T08:24:19.216+08:00",
+  "cpu_proof": {
+    "fixture.json": "0a477a126d436e70317949343697b8d62d4a6c85441667773c44379262b41215",
+    "initial-failure.json": "db5d21d05765858821e1c1eb08c1c421cf3af8189ef06eb7c50b916d755efa6c",
+    "io-e2e.json": "e935c90c8d610cd2f19dc73b4ca9bdc5494688c03fc1d9d38421eb4c20bdca36"
+  },
+  "downstream_job": [
+    4,
+    "eval",
+    1
+  ],
+  "downstream_master": 2772561,
+  "downstream_pair": 3668451,
+  "endpoint": "133d8d002902da4a820a5d5d04864475702691adff28f3840a8c64445168c862",
+  "files": {
+    "failure-time.json": "7b59df49508231bbcbc7bd1e9255dc9c84855bfcee67804d1714d3bcb4f4308d",
+    "granted.json": "6b81b4b8b848b9acace700965cd49cf6f1727f9713d1b694bcdfa19889624895",
+    "monitor.jsonl": "13deeb7af14ce0c61b9aef6bea50cd7fa804c5f3380a9385c274e987cfa042af",
+    "post.json": "a44238a6ab9e8707460aa331178a411d65096df12da4f0d2dfbbc028849922f5",
+    "post.jsonl": "c6429617699530e599979bb87757a6063533691f60c84aa1d2b22665994b6da1"
+  },
+  "gpu_hours_upper": 0.03169563982221815,
+  "measured": 0,
+  "no_foreign_in_observations": true,
+  "observed_ram_gib": 402.41125106811523,
+  "own_processes_gone": true,
+  "remaining": 739,
+  "segment": 5,
+  "selection_observed": "2026-12-29T08:24:53.332+08:00",
+  "source": "1798503046924543126",
+  "start": "2026-12-29T08:23:22.164+08:00",
+  "status": "TECHNICAL_STOP_BEFORE_FIRST_FORWARD",
+  "uids": [
+    "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0",
+    "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961"
+  ],
+  "wall_upper_s": 57.052151679992676,
+  "worker_pids": [
+    3634719,
+    3634721
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "attempted_arm": "final-384",
+  "before": {
+    "postb": false,
+    "postc": false,
+    "postq": false
+  },
+  "before_inputs": 739,
+  "candidates_accessed": false,
+  "clock": "2026-12-29T08:26:24.591520+08:00",
+  "evidence": {
+    "charged_s_upper_bound": 57.052151679992676,
+    "observation_after_exit": true,
+    "original": {
+      "clock": "2026-12-29T08:24:19.216712+08:00",
+      "error": "RuntimeError('resident exited 3634721 1')",
+      "external_api": 0,
+      "lease": "1798503046924543126",
+      "part": 5,
+      "stage": "postq",
+      "start": 1798503802.1645603,
+      "status": "BLOCKED"
+    },
+    "progress_sha": "4dfea58d1231386ee42c7e2587b2d4b31d03457d95c1e2a46cb446f31714c4d2",
+    "ram_now_gib": 402.41125106811523,
+    "utc": "2026-12-29T00:24:53.312524+00:00",
+    "worker_ids": [
+      3634719,
+      3634721
+    ]
+  },
+  "grant_sha": "6b81b4b8b848b9acace700965cd49cf6f1727f9713d1b694bcdfa19889624895",
+  "input_batches": 29,
+  "labels": false,
+  "lease": "1798503046924543126",
+  "logs": {
+    "1798503046924543126-0.log": "2e1ab0a2fa4b19bc35981ee909313c5aed7f021f6061f881e7eb9a89bb622ed3",
+    "1798503046924543126-1.log": "2551455c02a5901044ea2517313081d8b6bb75f39f6c87e850c6180f9cf6e5aa"
+  },
+  "plan": {
+    "adapter_receipt": "4ddb51db643c2df1e58108541a99014712c2c1ff1a1d10e1c34aa1b7f82d0079",
+    "model": "133d8d002902da4a820a5d5d04864475702691adff28f3840a8c64445168c862",
+    "pin": "d837d6981b5416b27c38ea16a09097901b71beae72a133d2bdea052cb2ea530b"
+  },
+  "requests_generated": 0,
+  "root_cause": "scope3.prep_segment only creates training-side output directories. Worker mkdir lacks missing parent and fails before first call to packed.forward.",
+  "scope_sha": "c9a7aaa109e4ab60bac9e74e97fb0e9180fa4db6c3e0554341a2c56735ccf4a4",
+  "statement": "retained all frozen files and evidence. No change to any scientific code.",
+  "step": 384,
+  "worker_sha": "0d4ecc33d9d9376544dfe44b6b33b4630b469403810b4a3171a3a64bb3463ccf"
+}

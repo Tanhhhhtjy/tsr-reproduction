@@ -1,0 +1,20 @@
+{
+  "B_batches": 112,
+  "code": "11203513a89d37e4c1c3be2fbc806714ad3f04d4e41f4220dd3683fd3aa72a10",
+  "directions": 2552,
+  "gpu": 0,
+  "max_physical_plus_cap": 592,
+  "monitor": 128,
+  "monitor_cases": [
+    true,
+    false
+  ],
+  "negative_denials": 2,
+  "panels": "synthetic",
+  "q": 739,
+  "real_panel_reads": 0,
+  "standalone": "agree",
+  "unique_claims": 343,
+  "valid": true,
+  "with_short": 1276
+}

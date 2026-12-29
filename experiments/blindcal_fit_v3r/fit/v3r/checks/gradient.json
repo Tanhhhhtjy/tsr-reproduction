@@ -1,0 +1,62 @@
+{
+  "blocked_cpu_adam": true,
+  "blocked_unleased_entry": true,
+  "cuda": false,
+  "fit_steps": 0,
+  "full_fp32_moments_and_steps_bytes": 100664064,
+  "gpu_dynamic_witness": "pending full-fit lease, after D2",
+  "hashes": {
+    "check_gradient3.py": "a3441de41dfe2edd82b1b01461fc7dab6db73e9dea50f368fe6cdcc2c9a3d548",
+    "engine3.py": "6a6fcdd2923a4e4e6843978e904c7785f0dfec3dc5c615d67b35cc7bb61a2ac6",
+    "joint.py": "c3e01b18995bd5f0c8fe608bd57fad4da855f9769118aaa30a0b01989c88eaba",
+    "micro.py": "f7013a6ccc0e331f7f695c785b797317576bbf530218d02559daba7eb5b96764"
+  },
+  "n_real_qv": 12582912,
+  "optimizer": "torch.optim.AdamW(fused=True)",
+  "pretrained_model_loaded": false,
+  "sequence_packing": "all tokens prepacked",
+  "static_only": true,
+  "synthetic_gradients_only": true,
+  "threads": [
+    1,
+    1
+  ],
+  "tiny_after_synthetic_perturbation": {
+    "five_stream_ratio": 0.9763091206550598,
+    "lane_objective": 1.9058734817310792,
+    "oracle_kl": [
+      4.52920867986035e-05,
+      1.6175674671890522e-05,
+      4.52920867986035e-05
+    ],
+    "parallel_vs_full_grad_max": 7.450580596923828e-09,
+    "terms": [
+      0.00799532886594534,
+      0.0017296381993219256,
+      0.27337121963500977,
+      0.17228685319423676,
+      0.00012550629617180675,
+      0.0001949675934156403,
+      0.00031376571860164404
+    ]
+  },
+  "tiny_before": {
+    "five_stream_ratio": 0.9776683449745178,
+    "lane_objective": 1.9060693164870386,
+    "oracle_kl": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "parallel_vs_full_grad_max": 1.4901161193847656e-08,
+    "terms": [
+      0.007933679036796093,
+      0.001715632388368249,
+      0.27253830432891846,
+      0.17174290120601654,
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}

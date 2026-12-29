@@ -1,0 +1,15 @@
+{
+  "cpu_fixture_sha": "0121f01ca3d0ecc971f7b375fa8f6e6da006e717c0e1ad9d98b33546275254e7",
+  "fixture_batches": 6,
+  "frozen_source": "0d4ecc33d9d9376544dfe44b6b33b4630b469403810b4a3171a3a64bb3463ccf",
+  "passed": true,
+  "real_generation": 0,
+  "synthetic": true,
+  "temporary_only": true,
+  "test_rows": {
+    "postb": 34,
+    "postc": 34,
+    "postq": 34
+  },
+  "torch_cuda_initialized": false
+}

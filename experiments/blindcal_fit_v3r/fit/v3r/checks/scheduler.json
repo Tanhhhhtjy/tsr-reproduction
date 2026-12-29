@@ -1,0 +1,101 @@
+{
+  "monitor_sha": "91f358ed93ba665b4229482a33a9efb058b9ca79316a3e4168fd9404f4bd5e05",
+  "n_cases": 3,
+  "scope": "shape-only; no natural cache or model used",
+  "status": "passed",
+  "tests": [
+    {
+      "dynamic": 16,
+      "human_slot_proof": {
+        "all_views_once": true,
+        "anchors": 384,
+        "drop_failed_predictions": false,
+        "events": {
+          "claim": 592,
+          "compare": 384,
+          "dialogue": 384,
+          "focus": 384,
+          "human": 1536,
+          "program": 592,
+          "solve": 83
+        },
+        "nonempty_solve_roots": 76,
+        "paired_roots": 288,
+        "shares": {
+          "claim": "1/10",
+          "compare": "3/50",
+          "dialogue": "1/10",
+          "focus": "1/25",
+          "human": "21/50",
+          "program": "9/50",
+          "solve": "1/10"
+        },
+        "steps": 384
+      },
+      "n": 16,
+      "repairs": 93
+    },
+    {
+      "dynamic": 41,
+      "human_slot_proof": {
+        "all_views_once": true,
+        "anchors": 384,
+        "drop_failed_predictions": false,
+        "events": {
+          "claim": 617,
+          "compare": 384,
+          "dialogue": 384,
+          "focus": 384,
+          "human": 1536,
+          "program": 617,
+          "solve": 83
+        },
+        "nonempty_solve_roots": 76,
+        "paired_roots": 288,
+        "shares": {
+          "claim": "1/10",
+          "compare": "3/50",
+          "dialogue": "1/10",
+          "focus": "1/25",
+          "human": "21/50",
+          "program": "9/50",
+          "solve": "1/10"
+        },
+        "steps": 384
+      },
+      "n": 41,
+      "repairs": 93
+    },
+    {
+      "dynamic": 72,
+      "human_slot_proof": {
+        "all_views_once": true,
+        "anchors": 384,
+        "drop_failed_predictions": false,
+        "events": {
+          "claim": 648,
+          "compare": 384,
+          "dialogue": 384,
+          "focus": 384,
+          "human": 1536,
+          "program": 648,
+          "solve": 83
+        },
+        "nonempty_solve_roots": 76,
+        "paired_roots": 288,
+        "shares": {
+          "claim": "1/10",
+          "compare": "3/50",
+          "dialogue": "1/10",
+          "focus": "1/25",
+          "human": "21/50",
+          "program": "9/50",
+          "solve": "1/10"
+        },
+        "steps": 384
+      },
+      "n": 72,
+      "repairs": 93
+    }
+  ]
+}

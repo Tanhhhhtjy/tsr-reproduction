@@ -1,0 +1,22 @@
+{
+  "admission": "c34ff53d95d294695d2740f6c6acc68270b111f2ad8f36c80f05fac4f5312929",
+  "allowed_fits": 1,
+  "audit": "648d980af664c6b8e38b8f051b9ae700202629086106f1f4e9e00d837a735629",
+  "claims": 628,
+  "code": "e08e75001931132cbb25f33306e3423db45016210f7c7dd31aac88957a2797f4",
+  "donors": "8b31f1710c59690eead75b0b1ab4bceb1a05ef851e0d4fa63ad41b274c7992a5",
+  "fresh": "2d753817472ac39427e8e861a200c7409e3edb0e64567b90957fa3585888504b",
+  "only_evaluation_after": 384,
+  "profiles": {
+    "run/audit/blind.json": "6e6faf72b7bfec30bb30549a9d7ce42a0c342367fd3119227711f3125759c323",
+    "run/audit/extract.json": "6f804694a002cb4fc4cf3f91de8f1237c74aa2f2e03e19533ae3eb87a93f804f",
+    "run/audit/pair.json": "2630d97b6fb8ca78870545234ad14340406f07ff5c5154c671ec076395bbb34d"
+  },
+  "seals": {
+    "blind": "069d79242edcebc7e90dd20e634d07cab9a254f7a8c64ab6c4a278c19c15a8f0",
+    "extract": "972b9cf182edc62eb01477edf1482fc6420068367e85ff354ef3a42a8373dade",
+    "pair": "ef7d4d69ebf6278021652b544df80c360269b267060e5f4cf8af5b24e74acc72"
+  },
+  "supply": "7b869184d5d351a42a5a2c7a4c1f698b075ac8503b50bf8e0c16c52644f10a7e",
+  "trainer": "8ddd686daa6e7ce3a1439dccd175bd61bd23b66fe9e47fc58a81dc77d533ddff"
+}

@@ -1,0 +1,164 @@
+{
+  "arm": "only step 384",
+  "cache": "0078556f11f9ec40fdd1aa28d46a168435c4670134aec08c249a338df406b76d",
+  "cap": {
+    "B_obj": 128,
+    "B_open": 224,
+    "C": 64,
+    "Q": 256
+  },
+  "code": {
+    "checks/eval-fixture.json": "903941fea4bec82e87f8d3acfce7b311cc617b9db5e3776787805096dbb2837b",
+    "checks/measure-preload.json": "2b93d0a837e803cbd9ceac4e46d0e2caaf16118156eb04853172be08960c4070",
+    "checks/panels.json": "5e625fe3eb4febadebf5d9436e44fc04b580ab8ab1e8d98922291a9646421a32",
+    "src/check_panels.py": "00c54d5a1a69fd562e8d3e5f0bf4e2def397cf3c35be01611fba5586ef644b65",
+    "src/eval_check.py": "11203513a89d37e4c1c3be2fbc806714ad3f04d4e41f4220dd3683fd3aa72a10",
+    "src/final_access.py": "d650c6313f096fe011acaeac906d679c4f0eef77468ca2aa2180e9159e4f3c1d",
+    "src/independent_panels.py": "d75035fcec31f57812aa2fb2b6533970e74dbbc69c4c19a22cc79625ab3b8dc5",
+    "src/measure_barrier.py": "8834e80ec9af3d2a890d250dced21f80c103d7a9453f7fc53ec13b6e57afe00d",
+    "src/measure_worker.py": "0d4ecc33d9d9376544dfe44b6b33b4630b469403810b4a3171a3a64bb3463ccf",
+    "src/paired_monitor.py": "b704f89a8c9f2bd5f4a873c30f96326efd0f5cba7932ab1c165bd4542e1b675a",
+    "src/panel_archive.py": "f979ae83e3709347cdd15d4e2471eae2c1b588aa8905994d04b1eacaafa65f30",
+    "src/panel_episode.py": "a0d78e7bb83e574afa3f04e851a53392caba8bfb706f5aaad7c95d2c9f4eb9b3",
+    "src/panel_math.py": "0ebcd6ddaabb2ccb55dfb23feb77cfb0096932c0a007f256d0ab8ab8e6720e68",
+    "src/score_post.py": "e790e0a9e744c3229790d8a0e92deb464a95bb80c6dc76bdd5b16f156478c180"
+  },
+  "fit": "e08e75001931132cbb25f33306e3423db45016210f7c7dd31aac88957a2797f4",
+  "gates": {
+    "action": "all required, no score trade. Passing authorizes review only",
+    "closed": {
+      "discrete": [
+        84,
+        96
+      ],
+      "dual": [
+        84,
+        96
+      ],
+      "mcnemar_one_sided_max": 0.05,
+      "min_net": 22,
+      "natural": [
+        42,
+        48
+      ],
+      "reference": 100,
+      "source_both": [
+        168,
+        192
+      ]
+    },
+    "counts": {
+      "anchor": [
+        8,
+        8
+      ],
+      "closed": [
+        730,
+        768
+      ],
+      "diverse": [
+        367,
+        386
+      ],
+      "pool": [
+        599,
+        630
+      ],
+      "public": [
+        518,
+        544
+      ]
+    },
+    "diverse_main": {
+      "additional_brief_reporting_only": 108,
+      "consensus": [
+        29,
+        39
+      ],
+      "different_source_reporting_only": 169,
+      "strict_same": [
+        116,
+        193
+      ],
+      "wide": [
+        78,
+        193
+      ],
+      "wide_reversal_max": 0.2
+    },
+    "endpoint": {
+      "both_right_gain_min": 0,
+      "both_wrong_growth_max": 2,
+      "compatible_loss_max": 3,
+      "max_lost": 4,
+      "n_human": 32,
+      "n_program": 32,
+      "net_gain_min": 0,
+      "source": "paired_monitor.py and signed PairCal endpoint",
+      "strict_same_gain_min": 3
+    },
+    "instrument_T3": "native T1 six-digit mass min .50 and mean .90 separately",
+    "public": {
+      "anchors": [
+        8,
+        8
+      ],
+      "bootstrap_n": 10000,
+      "bootstrap_seed": 20261130,
+      "complete": [
+        259,
+        272
+      ],
+      "controls": [
+        "raw_D",
+        "Cal_D",
+        "paired_raw"
+      ],
+      "long": [
+        141,
+        165
+      ],
+      "near": [
+        47,
+        69
+      ],
+      "opposite_max": 54,
+      "short": [
+        61,
+        107
+      ],
+      "strictly_greater_than_05_quantiles": [
+        0.0,
+        -0.08,
+        -0.03
+      ]
+    },
+    "same_temperature": {
+      "constrained_dual_gap_ge_030": [
+        6,
+        10
+      ],
+      "strict_reversal_le": [
+        157,
+        315
+      ],
+      "wide": [
+        63,
+        315
+      ],
+      "wide_reversal_max": 0.2
+    }
+  },
+  "index": "0b2af8af7d70d5d44f92337f00b0b979db4ebe0d3c5e6785eef1484fde100b7c",
+  "readout": "First ordered natural Score A / Score B pair, six-class conditional expectation, T3. Raw score-token mass at T1. delta=(AB-BA)/2",
+  "schedule": [
+    "seal trained endpoint, release both devices, verify",
+    "675 + 64 candidate-free Q",
+    "seal Q then open safety-pinned candidate registry",
+    "Reference only, C once per distinct candidate text",
+    "both orders for 1276 pairs and 64 monitor pairs",
+    "full CPU logit, slot and signature verification before labels",
+    "join original pinned truth and controls once on CPU, independent arithmetic, no adaptation"
+  ],
+  "stop": "No retraining. All scientific failures retain all measurement rows."
+}

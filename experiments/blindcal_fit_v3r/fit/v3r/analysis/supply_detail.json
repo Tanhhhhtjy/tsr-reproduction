@@ -1,0 +1,130 @@
+{
+  "absolute_character_gap_upper": [
+    50,
+    150,
+    400,
+    900,
+    null
+  ],
+  "bound": "882f72096527995ab21c74dde98db7665dddca10dd326175cde6093e45428dd0",
+  "by_family": {
+    "balance": {
+      "near": 4,
+      "proof_roots": 24,
+      "roots": 24,
+      "solves": 47
+    },
+    "band": {
+      "near": 0,
+      "proof_roots": 24,
+      "roots": 24,
+      "solves": 26
+    },
+    "both": {
+      "near": 0,
+      "proof_roots": 24,
+      "roots": 24,
+      "solves": 34
+    },
+    "column": {
+      "near": 2,
+      "proof_roots": 0,
+      "roots": 24,
+      "solves": 0
+    },
+    "consensus": {
+      "near": 0,
+      "proof_roots": 24,
+      "roots": 24,
+      "solves": 48
+    },
+    "courier": {
+      "near": 6,
+      "proof_roots": 0,
+      "roots": 24,
+      "solves": 0
+    },
+    "crates": {
+      "near": 2,
+      "proof_roots": 19,
+      "roots": 24,
+      "solves": 35
+    },
+    "gallery": {
+      "near": 6,
+      "proof_roots": 2,
+      "roots": 24,
+      "solves": 2
+    },
+    "priority": {
+      "near": 0,
+      "proof_roots": 20,
+      "roots": 24,
+      "solves": 30
+    },
+    "schema": {
+      "near": 0,
+      "proof_roots": 24,
+      "roots": 24,
+      "solves": 48
+    },
+    "studio": {
+      "near": 4,
+      "proof_roots": 0,
+      "roots": 24,
+      "solves": 0
+    },
+    "unless_mutex": {
+      "near": 2,
+      "proof_roots": 5,
+      "roots": 24,
+      "solves": 5
+    }
+  },
+  "hard_share_of_program": "13/432",
+  "hashes": {
+    "trace": "360234d8d2b1abb8df336ed12682d37498997b24516437a7983fdbd50b98617f",
+    "trainer": "8ddd686daa6e7ce3a1439dccd175bd61bd23b66fe9e47fc58a81dc77d533ddff"
+  },
+  "human_slots": 1536,
+  "native_hard_bt_mass": "13/2400",
+  "packed_bt_before_padding": {
+    "human": {
+      "max": 3012,
+      "median": 1042.0,
+      "n": 3072,
+      "tokens": 3384221
+    },
+    "program": {
+      "max": 624,
+      "median": 556.0,
+      "n": 1204,
+      "tokens": 670122
+    }
+  },
+  "paired_sources": 288,
+  "proof_roots": 166,
+  "short_equals_long_by_corpus_and_bin": {
+    "HS2": [
+      44,
+      85,
+      150,
+      156,
+      141
+    ],
+    "HS3": [
+      36,
+      36,
+      56,
+      46,
+      18
+    ]
+  },
+  "sources_by_verified_count": {
+    "0": 122,
+    "1": 57,
+    "2": 109
+  },
+  "standard_bt_mass": "419/2400",
+  "unique_humans": 1535
+}

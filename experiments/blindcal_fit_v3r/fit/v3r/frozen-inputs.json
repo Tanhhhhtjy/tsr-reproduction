@@ -1,0 +1,35 @@
+{
+  "allocation": {
+    "compare": 0.06,
+    "dialogue": 0.1,
+    "extract": 0.08,
+    "focus": 0.04,
+    "human": 0.42,
+    "program": 0.18,
+    "solve": 0.1,
+    "verdict": 0.02
+  },
+  "amendment_sha": "544d9f3ba9231d712a6a929437ab8f76c3d00d0c3f2e6ecb50e4d924c12dc0db",
+  "authorized_before_use": true,
+  "base_hardware": "2 A800, one complete upstream job per lease, host single thread",
+  "before_access": "No Q cache and no formal update at protocol amendment; no access to official panels at time of all three freezes",
+  "count_nearest": 26,
+  "cpu": "d38604de89ef4791a5f35e913c85baa29116a2c27e3d388fae9c72b85f351b63",
+  "freeze_times": [
+    "2026-12-28T15:07:05.317766+00:00",
+    "2026-12-28T15:23:39.984471+00:00",
+    "2026-12-28T15:30:07.864233+00:00"
+  ],
+  "original": "51b0fc08e8b8dcc530c984530cd9724bf90e998aa011a06b80ceee8beef01d8d",
+  "panel_code_locked": true,
+  "previous_no_fit": true,
+  "program_cases": 6864,
+  "readouts": {
+    "cache-protocol": "0078556f11f9ec40fdd1aa28d46a168435c4670134aec08c249a338df406b76d",
+    "measure-plan": "77072c2312633b412d8fa0ed98006b94b4e7a213d665b2dc0e1b228f7d116ecd",
+    "training-plan": "e08e75001931132cbb25f33306e3423db45016210f7c7dd31aac88957a2797f4"
+  },
+  "reuse": "07f4f41c7a328362d9d7334ee5b89dfc9b9f7c19b16222e80edda80374b69ffa",
+  "scientific_core": "de216fcd77fb28067805c9efdffda7954426449dcf323f8877975a46dc008d80",
+  "signed_at": "2026-12-28T15:31:42.784692+00:00"
+}

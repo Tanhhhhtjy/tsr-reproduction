@@ -1,0 +1,20 @@
+{
+  "create_write_claim_fsync_rename_hash_cleanup": 6,
+  "device_calls": 0,
+  "first_inputs_bound": 739,
+  "fix_sha": "902422d55365f115d58f679a4b1586c4fc732970fb7c7473137f13467664a89d",
+  "frozen_bindings": true,
+  "labels": false,
+  "lanes": 2,
+  "ok": true,
+  "protocol": "d837d6981b5416b27c38ea16a09097901b71beae72a133d2bdea052cb2ea530b",
+  "request_count": 0,
+  "source": "db5d21d05765858821e1c1eb08c1c421cf3af8189ef06eb7c50b916d755efa6c",
+  "stages": [
+    "postq",
+    "postc",
+    "postb"
+  ],
+  "training": 384,
+  "worker_unchanged": true
+}

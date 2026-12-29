@@ -1,0 +1,15 @@
+{
+  "cuda": false,
+  "modules": {
+    "engine3.py": "6a6fcdd2923a4e4e6843978e904c7785f0dfec3dc5c615d67b35cc7bb61a2ac6",
+    "update_worker.py": "c5e31810ac9738c9c7fbd99b3ad75099a5dc17700704d135142505b9be617e6a"
+  },
+  "pids": [
+    2294502,
+    2294834
+  ],
+  "pipes": true,
+  "protocol": "0078556f11f9ec40fdd1aa28d46a168435c4670134aec08c249a338df406b76d",
+  "ready": true,
+  "tag": "cpu-1798471130279568374"
+}
