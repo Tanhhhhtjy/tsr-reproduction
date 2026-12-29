@@ -1,0 +1,20 @@
+{
+  "clock": "2026-12-29T18:48:31.626639+08:00",
+  "controller": "wait for leg 5 and verified final-384 only",
+  "files": {
+    "bridge_lease.py": "601e26c9fd52c90edf871e427e284f91b146a1daf11311c1d779107f6652bd1b",
+    "measurement_socket.py": "9247dbcd03451fb4f290e96c31d522955510e2b393f0b8ebf37a67161152f8f8",
+    "socket-tests.json": "16aa289e0f51b12de17e7b175326f49d88ecaa35369ad77ab352669be1ce46ec",
+    "wait-evaluation.sh": "d2984ff1c1f7af49c5f295ceae346367cc263a50555ca98025a908c7c02b8b50"
+  },
+  "integrity": {
+    "approval": "16b5d17eca960129cc71dfd059fd0f95e0d70323be92d6ac93e390a9e09f9f45",
+    "bridge_sha": "67dad2678bd230cf3f4ca6a9a7a4f589420b3e90ea452e1458f22969bf725168",
+    "peer_start": 667818143,
+    "transport": "601e26c9fd52c90edf871e427e284f91b146a1daf11311c1d779107f6652bd1b"
+  },
+  "peer": 1060896,
+  "pid": 1176438,
+  "slot": "52224cfb4d936cb31f5d3d259110594725d8f201eb0e3c918b8490f2d103c3fa",
+  "upstream": 724477
+}

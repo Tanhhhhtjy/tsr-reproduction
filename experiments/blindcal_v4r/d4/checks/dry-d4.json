@@ -1,0 +1,11 @@
+{
+  "cuda": false,
+  "exit_codes": [
+    0,
+    0
+  ],
+  "landlock": true,
+  "mode": "d4",
+  "root": "/mnt/kcl/tjy/projects/tsr/engineering/judge-blindcal-20261228/d4",
+  "tag": "dry-1798527068194595027"
+}

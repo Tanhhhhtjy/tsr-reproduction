@@ -1,0 +1,60 @@
+{
+  "by_count_of_winner_only_views": {
+    "0": {
+      "double_correct": 2,
+      "sources": 3
+    },
+    "1": {
+      "double_correct": 4,
+      "sources": 18
+    },
+    "2": {
+      "double_correct": 167,
+      "sources": 171
+    }
+  },
+  "by_view": {
+    "all_views": {
+      "correct": 365,
+      "flips": 31,
+      "invalid": 0,
+      "ties": 0,
+      "views": 384
+    },
+    "both_match": {
+      "correct": 2,
+      "flips": 1,
+      "invalid": 0,
+      "ties": 0,
+      "views": 2
+    },
+    "loser_only": {
+      "correct": 0,
+      "flips": 0,
+      "invalid": 0,
+      "ties": 0,
+      "views": 14
+    },
+    "neither_matches": {
+      "correct": 7,
+      "flips": 2,
+      "invalid": 0,
+      "ties": 0,
+      "views": 8
+    },
+    "winner_only": {
+      "correct": 356,
+      "flips": 28,
+      "invalid": 0,
+      "ties": 0,
+      "views": 360
+    }
+  },
+  "description": "Exact Q to C equality, with the signed winner as the side label. Does not verify either string independently. No normalization or rescoring.",
+  "digest": "fc185e57a69b8a8219439e03a2d788d826083464f282c6909870c5b8067e2a60",
+  "exactly_one": {
+    "both_follow": 342,
+    "follows_exact_match": 370,
+    "views": 374
+  }
+}

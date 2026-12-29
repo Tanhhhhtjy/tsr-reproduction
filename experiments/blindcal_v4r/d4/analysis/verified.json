@@ -1,0 +1,162 @@
+{
+  "eligible": true,
+  "estimates": {
+    "base_Q": {
+      "both": 45,
+      "cap": 0,
+      "family": {
+        "courier": {
+          "double": 7,
+          "views": 15
+        },
+        "net_packs": {
+          "double": 8,
+          "views": 16
+        },
+        "odd3": {
+          "double": 8,
+          "views": 16
+        },
+        "quorum4": {
+          "double": 8,
+          "views": 16
+        },
+        "studio": {
+          "double": 8,
+          "views": 16
+        },
+        "unless_mutex": {
+          "double": 6,
+          "views": 14
+        }
+      },
+      "mixed_endings": {
+        "Focus": 16
+      },
+      "mixed_focus": 16,
+      "views": 93
+    },
+    "dual_both": 24,
+    "e2e_both": 43,
+    "e2e_views": 91,
+    "native": 47,
+    "pair_leak": 1,
+    "post_Q": {
+      "both": 44,
+      "cap": 0,
+      "family": {
+        "courier": {
+          "double": 7,
+          "views": 15
+        },
+        "net_packs": {
+          "double": 8,
+          "views": 16
+        },
+        "odd3": {
+          "double": 8,
+          "views": 16
+        },
+        "quorum4": {
+          "double": 7,
+          "views": 15
+        },
+        "studio": {
+          "double": 8,
+          "views": 16
+        },
+        "unless_mutex": {
+          "double": 6,
+          "views": 14
+        }
+      },
+      "views": 92
+    },
+    "postb_leak": 1,
+    "training": {
+      "all_state_gpu": true,
+      "finite": true,
+      "init": "2d753817472ac39427e8e861a200c7409e3edb0e64567b90957fa3585888504b",
+      "initial_KL": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "integrated": {
+        "C": 0.08000000000000003,
+        "compare_kl": 0.1000000000000001,
+        "dialogue_kl": 0.1000000000000001,
+        "focus_kl": 0.03999999999999996,
+        "human": 0.41999999999999965,
+        "program": 0.17999999999999974,
+        "q_obj_kl": 0.060000000000000046,
+        "verdict": 0.020000000000000007
+      },
+      "last": "ecfadee5d3275f94feb8296607253cfb05e498dde608f3689915ba7f1fbeb417",
+      "steps": 48
+    }
+  },
+  "failed": [],
+  "gates": {
+    "G1": {
+      "CAP<=1": true,
+      "double>=40": true,
+      "mixed_Focus>=14": true,
+      "views>=86": true
+    },
+    "G2": {
+      "double_E2E>=39": true,
+      "dual_C>=22": true,
+      "loss<=1": true,
+      "post>=40": true
+    },
+    "G3": {
+      "finite": true,
+      "kl_initial_zero": true,
+      "native>=44": true,
+      "pair_leak<=1": true,
+      "postb_leak<=1": true
+    }
+  },
+  "tapes": {
+    "blind": {
+      "cap": 0,
+      "directions": 256,
+      "hash": "991f25c76c9c6ca33ecdaa051e93f1db4a42c540902b2249627b56743640c299",
+      "tokens": 19389
+    },
+    "extract": {
+      "cap": 0,
+      "directions": 0,
+      "hash": "cbcd222d448bee7a7227f0e0a4f3dec57f2be33cfcae4b0879634612fce85e61",
+      "tokens": 0
+    },
+    "pair": {
+      "cap": 0,
+      "directions": 128,
+      "hash": "e1e0db452f035d168b739dce236b7f6f53df96ad1c05bc8a4fe4b029b0174cf9",
+      "tokens": 9674
+    },
+    "postb": {
+      "cap": 0,
+      "directions": 224,
+      "hash": "2cc3cb3844d690328b243cd82ec37a8b9a790e29f7a33776f2b4e7638ecb5780",
+      "tokens": 7204
+    },
+    "postc": {
+      "cap": 0,
+      "directions": 96,
+      "hash": "fdcc204c4914eb2b29b9c9d3afd9290589e9d8ea8783cd9136e6884ed7b90925",
+      "tokens": 1744
+    },
+    "postq": {
+      "cap": 0,
+      "directions": 112,
+      "hash": "21251176b10bb4193e2d9e52ee9821654fb7468f27bf54c9f7dcf4b31fe0bb46",
+      "tokens": 9826
+    }
+  },
+  "verification": true,
+  "verified_utc": "2026-12-29T07:58:03.612054+00:00"
+}

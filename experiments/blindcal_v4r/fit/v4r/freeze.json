@@ -1,0 +1,14 @@
+{
+  "d4": "3306a1fe2869718506a82e9c4ee5cac36344621fe0f7095b6b69a85a60e5c93a",
+  "protocol": "06a080bcc35de1f1d228f32d7b73c2930c0f06b939f3c2c8fce803fd0192fe22",
+  "spec": "e0e735c8921f0274387fa288d1fa671d22f31e0e7f5970cd5bf1ab45d6a2b629",
+  "static": {
+    "d4_runtime_sha": "b39db4a93b6a128fdae2b1a1e6a605704f924820e65be50bf2d26c450e6f6432",
+    "devices": [],
+    "ready": true,
+    "runtime_sha": "8f7c6db1e7a9c8b34aea835d1e02d8b8afea34875bbdf1e8507f14c962979248",
+    "spec": "e0e735c8921f0274387fa288d1fa671d22f31e0e7f5970cd5bf1ab45d6a2b629",
+    "test_sha": "0a97b90cdb83ba6f98a4fe3256ee6d59442a31bd1b96fd27248327f3ddf25a9b"
+  },
+  "utc": "2026-12-29T06:54:32.867656+00:00"
+}

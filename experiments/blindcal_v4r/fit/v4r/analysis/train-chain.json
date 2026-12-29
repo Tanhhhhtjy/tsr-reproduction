@@ -1,0 +1,38 @@
+{
+  "digest": "b4bf4d54da19db70bfeadf3596208eeb792bbdedb52694c77eb817665837b29d",
+  "endpoint": "83473e477ea98117b1b32b4084b195b263415b84d11c20e8bdafd4fc28f740a7",
+  "hardware": "CUDA AdamW fused=True",
+  "initial": "2d753817472ac39427e8e861a200c7409e3edb0e64567b90957fa3585888504b",
+  "legs": {
+    "4": {
+      "hi": 293,
+      "lo": 1,
+      "median_seconds": 6.403957739472389,
+      "n": 293,
+      "peak_allocated": 34501572096,
+      "peak_reserved": 37830524928,
+      "wall_proxy_step_sum": 1808.3582905922085
+    },
+    "5": {
+      "hi": 384,
+      "lo": 294,
+      "median_seconds": 6.480888932943344,
+      "n": 91,
+      "peak_allocated": 34138722816,
+      "peak_reserved": 37364957184,
+      "wall_proxy_step_sum": 555.3552598496899
+    }
+  },
+  "n_receipts": 768,
+  "parameter293": "fbf79b0c3caf09ae596f28cc432365bddfb10e2b66d3671c86c8bbce5398ab04",
+  "permission": "ec8026b806484cf818962b134c7ea6df363241ffe01148eb5ef9672c440c55bb",
+  "resume": {
+    "0": "1478f108f35531540884904a84beeb8c029e12b8a4511164fb2193820ce809ce",
+    "1": "a18ecfafc16715867c25abb342a07f5d128bcd96c65fbeb36b62a498993ff87d"
+  },
+  "single_timeline": true,
+  "snapshot293": "2477fb099209f529145471a95fc319a8fba178370074d9213c11c3805983e00b",
+  "state384": "248780eb4ca6c4866e171ed69c69a418b93e9a9f963a0aaf8750ce0d343bccda",
+  "steps": 384,
+  "trainer": "97444f4d82b02c04c9a6f688ebcfca80c49fbc3dc0bc64b66f3c09a0f995906b"
+}

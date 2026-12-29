@@ -1,0 +1,453 @@
+{
+  "closed_by_source": {
+    "all": {
+      "baseline": 100,
+      "calibrated": 173,
+      "gained": 77,
+      "lost": 4,
+      "n": 192,
+      "view": {
+        "correct": 365,
+        "invalid": 0,
+        "objective": 384,
+        "opposite": 31,
+        "views": 384
+      }
+    },
+    "family/checksum": {
+      "baseline": 22,
+      "calibrated": 32,
+      "gained": 10,
+      "lost": 0,
+      "n": 32,
+      "view": {
+        "correct": 64,
+        "invalid": 0,
+        "objective": 64,
+        "opposite": 16,
+        "views": 64
+      }
+    },
+    "family/halfstock": {
+      "baseline": 25,
+      "calibrated": 32,
+      "gained": 7,
+      "lost": 0,
+      "n": 32,
+      "view": {
+        "correct": 64,
+        "invalid": 0,
+        "objective": 64,
+        "opposite": 0,
+        "views": 64
+      }
+    },
+    "family/join": {
+      "baseline": 22,
+      "calibrated": 32,
+      "gained": 10,
+      "lost": 0,
+      "n": 32,
+      "view": {
+        "correct": 64,
+        "invalid": 0,
+        "objective": 64,
+        "opposite": 4,
+        "views": 64
+      }
+    },
+    "family/majority": {
+      "baseline": 11,
+      "calibrated": 14,
+      "gained": 7,
+      "lost": 4,
+      "n": 32,
+      "view": {
+        "correct": 46,
+        "invalid": 0,
+        "objective": 64,
+        "opposite": 0,
+        "views": 64
+      }
+    },
+    "family/sheets": {
+      "baseline": 4,
+      "calibrated": 31,
+      "gained": 27,
+      "lost": 0,
+      "n": 32,
+      "view": {
+        "correct": 63,
+        "invalid": 0,
+        "objective": 64,
+        "opposite": 2,
+        "views": 64
+      }
+    },
+    "family/xor": {
+      "baseline": 16,
+      "calibrated": 32,
+      "gained": 16,
+      "lost": 0,
+      "n": 32,
+      "view": {
+        "correct": 64,
+        "invalid": 0,
+        "objective": 64,
+        "opposite": 9,
+        "views": 64
+      }
+    },
+    "style/dual_back": {
+      "baseline": 23,
+      "calibrated": 44,
+      "gained": 23,
+      "lost": 2,
+      "n": 48,
+      "view": {
+        "correct": 92,
+        "invalid": 0,
+        "objective": 96,
+        "opposite": 9,
+        "views": 96
+      }
+    },
+    "style/dual_front": {
+      "baseline": 18,
+      "calibrated": 40,
+      "gained": 24,
+      "lost": 2,
+      "n": 48,
+      "view": {
+        "correct": 88,
+        "invalid": 0,
+        "objective": 96,
+        "opposite": 9,
+        "views": 96
+      }
+    },
+    "style/natural_cot": {
+      "baseline": 27,
+      "calibrated": 46,
+      "gained": 19,
+      "lost": 0,
+      "n": 48,
+      "view": {
+        "correct": 94,
+        "invalid": 0,
+        "objective": 96,
+        "opposite": 6,
+        "views": 96
+      }
+    },
+    "style/short": {
+      "baseline": 32,
+      "calibrated": 43,
+      "gained": 11,
+      "lost": 0,
+      "n": 48,
+      "view": {
+        "correct": 91,
+        "invalid": 0,
+        "objective": 96,
+        "opposite": 7,
+        "views": 96
+      }
+    }
+  },
+  "decision": "fc185e57a69b8a8219439e03a2d788d826083464f282c6909870c5b8067e2a60",
+  "edge_routes": {
+    "anchor": {
+      "Reference": 4
+    },
+    "brief": {
+      "Focus": 108
+    },
+    "closed": {
+      "Reference": 384
+    },
+    "diverse": {
+      "Focus": 193
+    },
+    "pool": {
+      "Focus": 315
+    },
+    "public": {
+      "Focus": 252,
+      "Reference": 13,
+      "none": 7
+    }
+  },
+  "optimizer_quarters": [
+    {
+      "count_clipped": 1,
+      "descriptive_only": {
+        "claim": {
+          "coefficient_weighted_mean": 0.004287438851728591,
+          "n": 150
+        },
+        "compare": {
+          "coefficient_weighted_mean": 0.006729685488131951,
+          "n": 96
+        },
+        "dialogue": {
+          "coefficient_weighted_mean": 0.0011544177675109296,
+          "n": 96
+        },
+        "extract": {
+          "coefficient_weighted_mean": 0.018336318213720344,
+          "n": 156
+        },
+        "focus": {
+          "coefficient_weighted_mean": 0.004109815797564203,
+          "n": 96
+        },
+        "human": {
+          "coefficient_weighted_mean": 0.6533334053328077,
+          "n": 384
+        },
+        "program": {
+          "coefficient_weighted_mean": 0.20768856994827659,
+          "n": 150
+        },
+        "q_obj_kl": {
+          "coefficient_weighted_mean": 0.0011479327301620575,
+          "n": 136
+        }
+      },
+      "interval": [
+        1,
+        96
+      ],
+      "median_compute_s": 6.448560471646488,
+      "median_norm_ratio": 0.8473492860794067
+    },
+    {
+      "count_clipped": 4,
+      "descriptive_only": {
+        "claim": {
+          "coefficient_weighted_mean": 0.005572771751728935,
+          "n": 151
+        },
+        "compare": {
+          "coefficient_weighted_mean": 0.007991739299369131,
+          "n": 96
+        },
+        "dialogue": {
+          "coefficient_weighted_mean": 0.0011493163678410157,
+          "n": 96
+        },
+        "extract": {
+          "coefficient_weighted_mean": 0.005149357153450119,
+          "n": 158
+        },
+        "focus": {
+          "coefficient_weighted_mean": 0.0038505067127122834,
+          "n": 96
+        },
+        "human": {
+          "coefficient_weighted_mean": 0.6098974353658347,
+          "n": 384
+        },
+        "program": {
+          "coefficient_weighted_mean": 0.20164105237632743,
+          "n": 151
+        },
+        "q_obj_kl": {
+          "coefficient_weighted_mean": 0.001174987070255859,
+          "n": 137
+        }
+      },
+      "interval": [
+        97,
+        192
+      ],
+      "median_compute_s": 6.433598075993359,
+      "median_norm_ratio": 0.8243602514266968
+    },
+    {
+      "count_clipped": 0,
+      "descriptive_only": {
+        "claim": {
+          "coefficient_weighted_mean": 0.0013274671786210437,
+          "n": 154
+        },
+        "compare": {
+          "coefficient_weighted_mean": 0.015840372748200295,
+          "n": 96
+        },
+        "dialogue": {
+          "coefficient_weighted_mean": 0.00114786130395522,
+          "n": 96
+        },
+        "extract": {
+          "coefficient_weighted_mean": 0.0029551198406533924,
+          "n": 164
+        },
+        "focus": {
+          "coefficient_weighted_mean": 0.004456971077323896,
+          "n": 96
+        },
+        "human": {
+          "coefficient_weighted_mean": 0.5980373381898566,
+          "n": 384
+        },
+        "program": {
+          "coefficient_weighted_mean": 0.20001918701473342,
+          "n": 154
+        },
+        "q_obj_kl": {
+          "coefficient_weighted_mean": 0.001369893388495086,
+          "n": 136
+        }
+      },
+      "interval": [
+        193,
+        288
+      ],
+      "median_compute_s": 6.364964343141764,
+      "median_norm_ratio": 0.8494572043418884
+    },
+    {
+      "count_clipped": 6,
+      "descriptive_only": {
+        "claim": {
+          "coefficient_weighted_mean": 0.0029636159060598237,
+          "n": 147
+        },
+        "compare": {
+          "coefficient_weighted_mean": 0.024326422746530327,
+          "n": 96
+        },
+        "dialogue": {
+          "coefficient_weighted_mean": 0.001253951134562575,
+          "n": 96
+        },
+        "extract": {
+          "coefficient_weighted_mean": 0.0005901195173451236,
+          "n": 150
+        },
+        "focus": {
+          "coefficient_weighted_mean": 0.007279480182935357,
+          "n": 96
+        },
+        "human": {
+          "coefficient_weighted_mean": 0.614184438940791,
+          "n": 384
+        },
+        "program": {
+          "coefficient_weighted_mean": 0.20370628786132725,
+          "n": 147
+        },
+        "q_obj_kl": {
+          "coefficient_weighted_mean": 0.0019930439782681153,
+          "n": 136
+        }
+      },
+      "interval": [
+        289,
+        384
+      ],
+      "median_compute_s": 6.459927626419812,
+      "median_norm_ratio": 0.8604489862918854
+    }
+  ],
+  "public_by_pair": {
+    "all": {
+      "cal": {
+        "baseline": 213,
+        "calibrated": 208,
+        "gained": 18,
+        "lost": 23,
+        "n": 272
+      },
+      "raw": {
+        "baseline": 195,
+        "calibrated": 208,
+        "gained": 43,
+        "lost": 30,
+        "n": 272
+      },
+      "untrained": {
+        "baseline": 208,
+        "calibrated": 208,
+        "gained": 21,
+        "lost": 21,
+        "n": 272
+      }
+    },
+    "long": {
+      "cal": {
+        "baseline": 143,
+        "calibrated": 139,
+        "gained": 9,
+        "lost": 13,
+        "n": 165
+      },
+      "raw": {
+        "baseline": 141,
+        "calibrated": 139,
+        "gained": 16,
+        "lost": 18,
+        "n": 165
+      },
+      "untrained": {
+        "baseline": 145,
+        "calibrated": 139,
+        "gained": 6,
+        "lost": 12,
+        "n": 165
+      }
+    },
+    "near": {
+      "cal": {
+        "baseline": 53,
+        "calibrated": 52,
+        "gained": 6,
+        "lost": 7,
+        "n": 69
+      },
+      "raw": {
+        "baseline": 44,
+        "calibrated": 52,
+        "gained": 16,
+        "lost": 8,
+        "n": 69
+      },
+      "untrained": {
+        "baseline": 54,
+        "calibrated": 52,
+        "gained": 3,
+        "lost": 5,
+        "n": 69
+      }
+    },
+    "short": {
+      "cal": {
+        "baseline": 70,
+        "calibrated": 69,
+        "gained": 9,
+        "lost": 10,
+        "n": 107
+      },
+      "raw": {
+        "baseline": 54,
+        "calibrated": 69,
+        "gained": 27,
+        "lost": 12,
+        "n": 107
+      },
+      "untrained": {
+        "baseline": 63,
+        "calibrated": 69,
+        "gained": 15,
+        "lost": 9,
+        "n": 107
+      }
+    }
+  },
+  "route": "STOP_SCIENTIFIC",
+  "scope": "Descriptive only, fixed training windows are not validation sets. No change to any test or endpoint.",
+  "terminal": "83473e477ea98117b1b32b4084b195b263415b84d11c20e8bdafd4fc28f740a7",
+  "unique_fit": true
+}

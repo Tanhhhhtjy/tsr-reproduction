@@ -1,0 +1,43 @@
+{
+  "counts": {
+    "both": 45,
+    "cap": 0,
+    "family": {
+      "courier": {
+        "double": 7,
+        "views": 15
+      },
+      "net_packs": {
+        "double": 8,
+        "views": 16
+      },
+      "odd3": {
+        "double": 8,
+        "views": 16
+      },
+      "quorum4": {
+        "double": 8,
+        "views": 16
+      },
+      "studio": {
+        "double": 8,
+        "views": 16
+      },
+      "unless_mutex": {
+        "double": 6,
+        "views": 14
+      }
+    },
+    "mixed_endings": {
+      "Focus": 16
+    },
+    "mixed_focus": 16,
+    "views": 93
+  },
+  "gates": {
+    "CAP<=1": true,
+    "double>=40": true,
+    "mixed_Focus>=14": true,
+    "views>=86": true
+  }
+}

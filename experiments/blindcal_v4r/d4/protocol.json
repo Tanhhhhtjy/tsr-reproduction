@@ -1,0 +1,177 @@
+{
+  "D4_data": {
+    "dev_sources": 48,
+    "dev_views": 96,
+    "dialogue": 24,
+    "disposable_steps": 48,
+    "families": [
+      "courier",
+      "studio",
+      "unless_mutex",
+      "quorum4",
+      "odd3",
+      "net_packs"
+    ],
+    "human_reuse": "D3 identical safety-cleared non-fit partition",
+    "micro_human": 48,
+    "micro_sources": 48,
+    "micro_views": 96,
+    "mixed": 16,
+    "permanently_excluded": true,
+    "prior_registry_hash": "839e8cea10779d087fbb46cb00cbfd4d770a9c788ad336ede547b3bbec43065f",
+    "seed": "BlindCheck-Cal/D4/training-only/20261229/v4r",
+    "styles": [
+      "short",
+      "dual_front",
+      "dual_back",
+      "natural_cot"
+    ]
+  },
+  "caps": {
+    "B_obj": 128,
+    "B_open": 224,
+    "C": 64,
+    "Q": 384
+  },
+  "decode": "greedy, EOS or cap; full BF16 vocabulary ledger; paired T=3 expectation; only terminal Reference value forwarded; C candidate-only",
+  "exit": "At first failure STOP_D4, no formal fit. All passed and release verified: FIT_AFTER_CONFIRMED_HANDOFF.",
+  "gates": {
+    "G1": {
+      "max_cap": 1,
+      "min_correct": 86,
+      "min_double": 40,
+      "min_mixed_focus": 14,
+      "mixed_n": 16
+    },
+    "G2": {
+      "max_drop": 1,
+      "min_double": 40,
+      "min_dual_both_claims": 22,
+      "min_end_double": 39
+    },
+    "G3": {
+      "finite": true,
+      "initial_KLs": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_intrusion_post": 1,
+      "max_intrusion_pre": 1,
+      "min_native": 44
+    }
+  },
+  "independent_reader": {
+    "src/audit_io.py": "b0c3fd42620bf44a9beb5d36317834e5602b4d649bff0d6157747ce4456ba31d",
+    "src/audit_sampling.py": "fb8558769b3c408c3d12c5b94b6c9a0a7771cafcf9f1fd68b0f74610f2660e98",
+    "src/fit_common.py": "12a47a7304cde2f5519ca44403d6e8461d2acea9e24f8aa672eff25479bd33a5"
+  },
+  "input_key": "5c0b422bd3f63e9d032a08edc43254992a3e59cf087312cfc8a530f2d19903a6",
+  "inputs": {
+    "PERMANENT_EXCLUSIONS.json": "a61d9f3b25a7f8e0672f30315beb3717b7c815e280c59e5841946a90fa655fad",
+    "checks/assets.json": "bb1c1c1cf7b4a5745ed5a96be3b5e11a3e2deba326d49d2190deb4c248010129",
+    "checks/dry-d4.json": "23ce45ae92b67470b1e9ca61d8cecababc0953d6d106a404a86d8a8920393492",
+    "checks/first.json": "20181567b924cf33f8e87fb881125c2a5539d093bc0b2250077e3f8ba53df194",
+    "checks/people.json": "a1d1475c7dd6e3bf94a8b3cb312ec758b1da8e06d3b5d3ee48ab82e04d24329c",
+    "checks/program.json": "304b624ec8c714f8db3abbdd92543875aa56ee3101729a027cb6293cdc0dbc2e",
+    "inputs/blind/manifest.json": "3b0b3e56ea6fbd69bd8ad5e1f4aaa3ace5bcfb70a258d0e1575169cf411d14b0",
+    "private/dialogue-rows.json": "d1d623fcbcec6993ff29944f565642d094587c7121c29e17d9847ed0c38a10de",
+    "private/discard-human.json": "b628ce0286ce5704dfff8d9f0826268a7af45cb0ef902901313bee75f7df4ee1",
+    "private/discard-program.json": "d689df2a3b92a5915809203b578039ce88b2b961a2bb248807b6b2f6350a9860",
+    "private/general.json": "1bca70126196f16eafc26f14d4f078bd66753c86f0b692c3216dd62f5ab53a7e",
+    "private/witness-human.json": "952e3b471d0017d3cd536c93bb734328e565bed70f9c2c3455086af3e14d3d4d",
+    "private/witness-program.json": "bed2b7d3fef51ea049f2bb7d4b2b9dfa09e8283a6dd5f5da33b5b6cbc5aa2742"
+  },
+  "lease": {
+    "absolute_max": 6,
+    "active_donor": [
+      "wave6_ungated",
+      "wave5_full_meta"
+    ],
+    "boundary": "whole pair tree exited + successful receipt + no foreign + idle both <100MiB + no successor selection, or authorized donor READY/GO",
+    "d4_max": 1,
+    "exclude_wave7": true,
+    "exclude_wave_transition": true,
+    "fit_v4r_max": 5,
+    "handback": "both, MemAvailable >=220GiB and donor re-occupancy required",
+    "observe_seconds": 300,
+    "seconds_max": 2100
+  },
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "objective": {
+    "C": 0.08,
+    "compare_kl": 0.1,
+    "dialogue_kl": 0.1,
+    "focus_kl": 0.04,
+    "huber_delta": 2,
+    "human": 0.42,
+    "margin_weight": 0.1,
+    "program": 0.18,
+    "program_margin": 0.3,
+    "q_ce": false,
+    "q_obj_kl": 0.06,
+    "rho_normalizer": 48,
+    "soft": 0.05,
+    "verdict": 0.02
+  },
+  "optimizer": {
+    "all_inputs_and_state": "CUDA",
+    "clip": 1.0,
+    "lr": 5e-05,
+    "name": "fused AdamW",
+    "offload": false,
+    "weight_decay": 0.01
+  },
+  "origin": "base only, fresh zero increment, r16 alpha32 q/v, seed 20261130",
+  "prompts": {
+    "B_obj": "d4c249b9c97ae9efb988e2a0a5a59d2de13e67a733e445c4fd8dbf4b12bdd4fb",
+    "B_open": "a54b89a16e169c1e682ee33b88e732ba0e5881cef010d9c6e1bf4462f7c8176f",
+    "C": "c5173f8842284caad430883b0ef672b2cb5deeb47e46c7566b03780b72e5330e",
+    "Q": "5bdeef088fe171ab8c64d4e627d8f36256c4f127333dbfc613f7dc90880e76e7"
+  },
+  "protected": [
+    "HH375",
+    "TSR",
+    "new baseline",
+    "external APIs",
+    "remote push",
+    "main"
+  ],
+  "runtime": {
+    "barrier.py": "2dfeeeafa9633812d5d50844fb337d6127951e7dafa1dc1e4a04f3904d635a2d",
+    "base.py": "00b8707241109facd2d177bc71933c2c7a32d8275219d298c1ecdd8523fb93be",
+    "coordinates.py": "2cec960d7e4339382e7d47ee1aec3be8977b2888d70bcbc0f1b8fe01bbf611a1",
+    "frozen_kl.py": "2423d85b9724022b4dd979ca705612a755356088969c01b6bf58dce07eff2de1",
+    "gates.py": "a2656ce4306380283cd1e8930d7aef0d79bbda2bc08cdb51d9f3ee9cbd7052a5",
+    "guard.py": "1fc4d67c929467d9e0885d66a725295e2cab12c265560264fba0a33cf13c4049",
+    "human.py": "e62a7eb256a794bc19e9d7e849ca9ad443554f3f629129a1f195bb498b0ac9ab",
+    "infer.py": "fa0ad320d00ba52d27ec82ddd3e207c98e18d5b71d9168220d84e3d4158fa6b1",
+    "init_cpu.py": "cf457ae704de7e1d5f7cdc0706fb6fd21ab9c5fb318862d6c6c70b082c81d8b0",
+    "isolate.py": "a0f597743a7d2a1868f78c26280142d79b275bb1c252fafdde4bcde666c44566",
+    "jobs.py": "ddb7803a517066c31947f01cc0340a2694606b231a9aabd95ced278fc4247d82",
+    "joint.py": "958060ded89eeed3333db35a69475733542f0a28004670ac448b366b9168c648",
+    "layout.py": "d800b4ed80298b5e6bad7a210b1fcef7fd699cc663754c0de0b8e40840e2512f",
+    "lease.py": "aa9c5dac30ea836bc9bd7b820e51bd5f7e0537b0f5905424026195a73427bb22",
+    "micro.py": "0d2a1f1782d53fae86182d18ff0ebeb702ec10bd2bc60777f10ee6fc3caa32fd",
+    "native.py": "4fc3dcba3e5e3647918e09bf37b4561448025d2ad653e9803167fd1a951a0238",
+    "packed.py": "0a9848087e69058c28c71e0d6df4b60bb185f8b214e2cedb40e2ef09df74c392",
+    "people.py": "2f961624474931d638a90054e5c81caed31ae05ed34458100b01488ac09c6272",
+    "program.py": "c0b6bf4e0c72460f42c584d91b67803902dca24b44a66ac966799f6e4b262284",
+    "prompts.json": "2ff38765c8c41ff4a846158273a692f4befa18f74511f76ca0f88fa99e3cd815",
+    "provision.py": "3a886cb33383fd4e21c92fa2c4dd529c526477cfc9e2c61af924c1f1200f32ce",
+    "resident.py": "34884f8d37d09558297f8284c92d6046f013c1ad422618e5039c966e1e56a368",
+    "safety.py": "042385ff3f87723e72b4f842ec087bf418f041e84d73b508b44ad1070ebf1877",
+    "solver.py": "162528793c57a4fc4ad97f020711e55be3c409cdb7fdb589c6a518c502d1ea54",
+    "templates.py": "214062a0b6d8f306a7ce37c3b49a07e58afea00667fd221efca69c4e5d35e723",
+    "truth.py": "e5aa8a86ccaa06105bd22749a074e9440927728538de603c2a734a8e7bfbf29f",
+    "verify.py": "0be946e8aa2e2cdf6fd511270b85ddc74712bafe964ffb6757d0c9cec9c1919d"
+  },
+  "spec": "e0e735c8921f0274387fa288d1fa671d22f31e0e7f5970cd5bf1ab45d6a2b629",
+  "stage": "D4",
+  "state": "frozen",
+  "uuid": [
+    "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0",
+    "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961"
+  ]
+}

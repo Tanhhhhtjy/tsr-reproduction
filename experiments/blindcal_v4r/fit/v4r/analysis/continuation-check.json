@@ -1,0 +1,13 @@
+{
+  "cpu": true,
+  "d4": "3306a1fe2869718506a82e9c4ee5cac36344621fe0f7095b6b69a85a60e5c93a",
+  "entry_pass": 1,
+  "entry_rejections": 13,
+  "fit": "06a080bcc35de1f1d228f32d7b73c2930c0f06b939f3c2c8fce803fd0192fe22",
+  "fixtures_only": true,
+  "flows": 4,
+  "invalid_legs": 5,
+  "relay": "99bbb34ac22df5dd74609ce4eb1964a018ba5d5184d430867935a98b9cb351d0",
+  "resource_rejections": 4,
+  "test": "0f2580aa14f3b5936a9274b540f527e0f93ba66cfa771c9187fc793142ce3f2e"
+}

@@ -1,0 +1,122 @@
+{
+  "algorithm": "v4-quota-without-replacement",
+  "approved": 1690,
+  "candidates": "717e6b8b59cdb0097167d9d5885ef5b09c4eacb9aa07d759adbf60a5981b40a7",
+  "counts": {
+    "HS2/0/long": {
+      "available": 41,
+      "n": 39,
+      "reserves": 2
+    },
+    "HS2/0/short": {
+      "available": 52,
+      "n": 39,
+      "reserves": 13
+    },
+    "HS2/1/long": {
+      "available": 85,
+      "n": 81,
+      "reserves": 4
+    },
+    "HS2/1/short": {
+      "available": 83,
+      "n": 81,
+      "reserves": 2
+    },
+    "HS2/2/long": {
+      "available": 166,
+      "n": 164,
+      "reserves": 2
+    },
+    "HS2/2/short": {
+      "available": 143,
+      "n": 140,
+      "reserves": 3
+    },
+    "HS2/3/long": {
+      "available": 188,
+      "n": 186,
+      "reserves": 2
+    },
+    "HS2/3/short": {
+      "available": 145,
+      "n": 138,
+      "reserves": 7
+    },
+    "HS2/4/long": {
+      "available": 186,
+      "n": 184,
+      "reserves": 2
+    },
+    "HS2/4/short": {
+      "available": 128,
+      "n": 100,
+      "reserves": 28
+    },
+    "HS3/0/long": {
+      "available": 36,
+      "n": 36,
+      "reserves": 0
+    },
+    "HS3/0/short": {
+      "available": 36,
+      "n": 36,
+      "reserves": 0
+    },
+    "HS3/1/long": {
+      "available": 36,
+      "n": 36,
+      "reserves": 0
+    },
+    "HS3/1/short": {
+      "available": 36,
+      "n": 36,
+      "reserves": 0
+    },
+    "HS3/2/long": {
+      "available": 56,
+      "n": 56,
+      "reserves": 0
+    },
+    "HS3/2/short": {
+      "available": 56,
+      "n": 56,
+      "reserves": 0
+    },
+    "HS3/3/long": {
+      "available": 46,
+      "n": 46,
+      "reserves": 0
+    },
+    "HS3/3/short": {
+      "available": 46,
+      "n": 46,
+      "reserves": 0
+    },
+    "HS3/4/long": {
+      "available": 18,
+      "n": 18,
+      "reserves": 0
+    },
+    "HS3/4/short": {
+      "available": 18,
+      "n": 18,
+      "reserves": 0
+    }
+  },
+  "exclusions": {
+    "d0": "05f4cc9baad3acc6994160201035773b400fd656cc9dbdaa024cc170a21b202b",
+    "d1": "645b307f4f0f562635eb49f3c631d664f12ba7af6a4f1cd44f63f77b9a7e1a73",
+    "d2": "906cef904894b7b69d3d941494e28be8cb1720d118691d41d14fe2e88a957b5b",
+    "d3": "839e8cea10779d087fbb46cb00cbfd4d770a9c788ad336ede547b3bbec43065f",
+    "d4": "a61d9f3b25a7f8e0672f30315beb3717b7c815e280c59e5841946a90fa655fad"
+  },
+  "frame": 1601,
+  "monitor": "8171cf3d12bf1b465af7d8967c58e78378c4f9c7b71e2c0aa1ae58f8ea6a4cb5",
+  "n": 1536,
+  "old_slots_repeated": 0,
+  "overlap": 89,
+  "reserve": 65,
+  "sha256": "e32c97e11fae83d3ce02b8cbeaa3777e5540adedcf8820d6986b7473229a51b8",
+  "whitelist_supplements": 0
+}

@@ -1,0 +1,49 @@
+{
+  "C_and_B_unchanged": true,
+  "Q_only_change": true,
+  "Q_sha": "5bdeef088fe171ab8c64d4e627d8f36256c4f127333dbfc613f7dc90880e76e7",
+  "Q_tokens": 975,
+  "actual_panel_reads": 0,
+  "added": 384,
+  "budget_s": 2100,
+  "gate_controls": 68,
+  "marker_cases": 6,
+  "max_segments": 6,
+  "merged": 1103,
+  "new_program_views": 192,
+  "no_d3_program_generation": true,
+  "old_aggregate": {
+    "D3_REPORT.md": "9106cccaa091d91b6c672b12910a0fba7a734ee6ff71971203588354df0b89dd",
+    "D3_SUMMARY.json": "6793944335a5ae147317a66340929b3ad6571949d692ed089710e73128556513",
+    "FIT_REPORT.md": "7d94d8cb55b61a742a97fe72262ff7d3fd5e6d4184f7f596378fe7dc2dc0ebb7",
+    "FIT_SUMMARY.json": "c7e5c7ae98942d00c35cc86e2cf89bf136ef16f34822c572e9bc592352e1b5bf"
+  },
+  "pins": {
+    "d3": "1aeb8dcae9fef06bae23a23a10117d2817bb2edb29f70a66e54236763d2c1963",
+    "d4": "3306a1fe2869718506a82e9c4ee5cac36344621fe0f7095b6b69a85a60e5c93a",
+    "v4": "b12468db058621a4334045abcf231a9652487d7f24298d7cebd9ce03c866498f",
+    "v4r": "06a080bcc35de1f1d228f32d7b73c2930c0f06b939f3c2c8fce803fd0192fe22"
+  },
+  "prior_normalized": 719,
+  "program_source_overlap": 0,
+  "protocol_changes": [
+    "new D4 seed and isolation",
+    "Q",
+    "extra mixed Focus 14/16 at G1",
+    "300 second read-only return check"
+  ],
+  "reused": {
+    "dialogue-rows": "d1d623fcbcec6993ff29944f565642d094587c7121c29e17d9847ed0c38a10de",
+    "discard-human": "b628ce0286ce5704dfff8d9f0826268a7af45cb0ef902901313bee75f7df4ee1",
+    "general": "1bca70126196f16eafc26f14d4f078bd66753c86f0b692c3216dd62f5ab53a7e",
+    "monitor": "8171cf3d12bf1b465af7d8967c58e78378c4f9c7b71e2c0aa1ae58f8ea6a4cb5",
+    "near-kept": "07f4f41c7a328362d9d7334ee5b89dfc9b9f7c19b16222e80edda80374b69ffa",
+    "near-teachers": "9e644347198923bdc1746245c557edb2003795231daff80dbc3be6fd73308e2e",
+    "people": "e32c97e11fae83d3ce02b8cbeaa3777e5540adedcf8820d6986b7473229a51b8",
+    "program": "b8debaa7f69855343b25a8d419e3f07d354d500ebc76ed09b5e9219ae933ebea",
+    "program-teachers": "0191f4e2ea6d1248765c61da94fe896924b500f63faec34e6fbb7e0688afd0ae",
+    "reserves": "717e6b8b59cdb0097167d9d5885ef5b09c4eacb9aa07d759adbf60a5981b40a7",
+    "reused-extractions": "735b8b0c9acdcedfa27db9c27fd2472e129c53f51506508eae55c0610b00c9f0",
+    "witness-human": "952e3b471d0017d3cd536c93bb734328e565bed70f9c2c3455086af3e14d3d4d"
+  }
+}

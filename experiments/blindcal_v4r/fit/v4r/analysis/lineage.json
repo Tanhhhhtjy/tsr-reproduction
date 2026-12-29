@@ -1,0 +1,14 @@
+{
+  "fit_descriptives.py": {
+    "baseline": "7cf732fddd4e3b2943020f32f9586f7ccdf0c791d2e23a97064ac1ec8ebe01c2",
+    "v4r": "41b33b83e81099393596132e446feb4708649517d12e88c308a3707c377e629f"
+  },
+  "reference_consistency.py": {
+    "baseline": "0ac36e6f9e12bc33c441ade9483d930c69f36f6a88b1bb652a5b159839312bd1",
+    "v4r": "0ac36e6f9e12bc33c441ade9483d930c69f36f6a88b1bb652a5b159839312bd1"
+  },
+  "variant_readback.py": {
+    "baseline": "72f8ffd52bc5c4df814f9c5258c5ba9f501acd20d6cb2b5c5f170caf3584c0cd",
+    "v4r": "17e94f65a7759fcfe722eeee9d81c13c1611a01fb1c406316e12c22b8a97bbca"
+  }
+}

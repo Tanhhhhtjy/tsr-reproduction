@@ -1,0 +1,66 @@
+{
+  "base_cache": "bc5c7f778c05857def0ed16ff0c2b34ff47778e32c3dd52eaa63aa796b7d0040",
+  "eligibility": "literal Reference + EOS + gold",
+  "old": [
+    "studio",
+    "courier",
+    "unless_mutex"
+  ],
+  "old_n": 72,
+  "paired": false,
+  "per_family": {
+    "balance": {
+      "sources": 23,
+      "views": 47
+    },
+    "band": {
+      "sources": 23,
+      "views": 47
+    },
+    "both": {
+      "sources": 24,
+      "views": 48
+    },
+    "column": {
+      "sources": 21,
+      "views": 43
+    },
+    "consensus": {
+      "sources": 24,
+      "views": 48
+    },
+    "courier": {
+      "sources": 3,
+      "views": 13
+    },
+    "crates": {
+      "sources": 16,
+      "views": 35
+    },
+    "gallery": {
+      "sources": 22,
+      "views": 46
+    },
+    "priority": {
+      "sources": 16,
+      "views": 40
+    },
+    "schema": {
+      "sources": 24,
+      "views": 48
+    },
+    "studio": {
+      "sources": 1,
+      "views": 14
+    },
+    "unless_mutex": {
+      "sources": 3,
+      "views": 27
+    }
+  },
+  "program_source": "b8debaa7f69855343b25a8d419e3f07d354d500ebc76ed09b5e9219ae933ebea",
+  "subset": {
+    "sources": 7,
+    "views": 54
+  }
+}

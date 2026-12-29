@@ -1,0 +1,261 @@
+{
+  "all_legs": [
+    {
+      "assigned": "2026-12-29T15:54:37.843+08:00",
+      "end": "2026-12-29T15:53:14.843+08:00",
+      "exit": [
+        0,
+        0
+      ],
+      "free_gib": 398.81911849975586,
+      "gpu_hours": 0.5133982733885447,
+      "grant_sha": "5f2dda930526cf36c512a6863351a6b60a55ef53b9ec3393772ed40c95e9d195",
+      "handback_wait": 83.00077033042908,
+      "handoff_gib": 396.48050689697266,
+      "job": [
+        "train",
+        0
+      ],
+      "launch_latency": 0.11525678634643555,
+      "lease": "1798528216612949648",
+      "method": "boundary",
+      "mode": "d4",
+      "next": [
+        "train",
+        1
+      ],
+      "outcome": "D4_AUDIT",
+      "owner": 582276,
+      "pid": [
+        583009,
+        583010
+      ],
+      "release_request_us": 12,
+      "reservation_latency": [
+        0.974175214767456,
+        0.9929912090301514
+      ],
+      "seconds": 924.1168920993805,
+      "segment": 1,
+      "sha256": "11322846f6ae8a6298cccf54a6013daa1c6d9e86030c6fcb45155ed1dc852f38",
+      "start": "2026-12-29T15:37:50.726+08:00",
+      "wave": "wave5_full_meta"
+    },
+    {
+      "assigned": "2026-12-29T16:55:02.455+08:00",
+      "end": "2026-12-29T16:53:36.931+08:00",
+      "exit": [
+        0,
+        0
+      ],
+      "free_gib": 398.73812103271484,
+      "gpu_hours": 1.1189855927891201,
+      "grant_sha": "48b9fd2a8ceac821ff1f46fc8c46b51d8b6a007c5a8769b6f8fb129da7408b62",
+      "handback_wait": 85.52339816093445,
+      "handoff_gib": 396.0290298461914,
+      "job": [
+        "train",
+        1
+      ],
+      "launch_latency": 0.12952899932861328,
+      "lease": "1798531116715550900",
+      "method": "boundary",
+      "mode": "cache",
+      "next": [
+        "train",
+        2
+      ],
+      "outcome": "SEGMENT_LIMIT",
+      "owner": 582276,
+      "pid": [
+        724536,
+        724537
+      ],
+      "release_request_us": 11,
+      "reservation_latency": [
+        1.0257186889648438,
+        1.0316050052642822
+      ],
+      "seconds": 2014.1740670204163,
+      "segment": 2,
+      "sha256": "e810e779931094e1379b15ca2b133df55571aab96c66f122efb995d884212470",
+      "start": "2026-12-29T16:20:02.757+08:00",
+      "wave": "wave5_full_meta"
+    },
+    {
+      "assigned": "2026-12-29T17:35:05.598+08:00",
+      "end": "2026-12-29T17:31:40.200+08:00",
+      "exit": [
+        0,
+        0
+      ],
+      "free_gib": 398.2100830078125,
+      "gpu_hours": 0.27518572370211286,
+      "grant_sha": "cb3a494345ebc5f1018ee6d8a9b86c66356b8fc62f0c780a9575c9a4ab1f1dbe",
+      "handback_wait": 205.39774823188782,
+      "handoff_gib": 395.1209526062012,
+      "job": [
+        "train",
+        2
+      ],
+      "launch_latency": 0.12489032745361328,
+      "lease": "1798534505560381498",
+      "method": "boundary",
+      "mode": "cache",
+      "next": [
+        "eval",
+        0
+      ],
+      "outcome": "CACHE_FINISHED",
+      "owner": 582276,
+      "pid": [
+        872135,
+        872136
+      ],
+      "release_request_us": 12,
+      "reservation_latency": [
+        1.060558557510376,
+        1.0667073726654053
+      ],
+      "seconds": 495.3343026638031,
+      "segment": 3,
+      "sha256": "af3c79ec0231be01d60c67d647a962a11a77c11e80113cf61e8b69daafa205ed",
+      "start": "2026-12-29T17:23:24.866+08:00",
+      "wave": "wave5_full_meta"
+    },
+    {
+      "assigned": "2026-12-29T18:31:40.453+08:00",
+      "end": "2026-12-29T18:28:40.492+08:00",
+      "exit": [
+        0,
+        0
+      ],
+      "free_gib": 398.34362030029297,
+      "gpu_hours": 1.12924884557724,
+      "grant_sha": "dfe5bb9ea260e72842300671df7f359335f9b869fc9262da0cdf6c8356ce085d",
+      "handback_wait": 179.96101021766663,
+      "handoff_gib": 395.0448188781738,
+      "job": [
+        "eval",
+        0
+      ],
+      "launch_latency": 0.12018251419067383,
+      "lease": "1798537710948217070",
+      "method": "boundary",
+      "mode": "train",
+      "next": [
+        "eval",
+        1
+      ],
+      "outcome": "TRAIN_PAUSED",
+      "owner": 582276,
+      "pid": [
+        1010470,
+        1010471
+      ],
+      "release_request_us": 12,
+      "reservation_latency": [
+        1.0638115406036377,
+        1.061903476715088
+      ],
+      "seconds": 2032.647922039032,
+      "segment": 4,
+      "sha256": "2e3ba92ce6915e1d76344d0eb78b9cb2b60013985e84a7c0aca7efe00f15c63c",
+      "start": "2026-12-29T17:54:47.844+08:00",
+      "wave": "wave5_full_meta"
+    },
+    {
+      "assigned": "2026-12-29T19:03:34.494+08:00",
+      "end": "2026-12-29T19:00:12.302+08:00",
+      "exit": [
+        0,
+        0
+      ],
+      "free_gib": 398.295841217041,
+      "gpu_hours": 0.3545961656835344,
+      "grant_sha": "77723404f576f6cd45001fc5eb60c4c78f3a58312d1155b2787d57b009f5f6ff",
+      "handback_wait": 202.191739320755,
+      "handoff_gib": 393.7673034667969,
+      "job": [
+        "eval",
+        1
+      ],
+      "launch_latency": 0.10389280319213867,
+      "lease": "1798540303278626323",
+      "method": "boundary",
+      "mode": "train",
+      "next": [
+        "eval",
+        2
+      ],
+      "outcome": "TRAINED",
+      "owner": 582276,
+      "pid": [
+        1123767,
+        1123768
+      ],
+      "release_request_us": 13,
+      "reservation_latency": [
+        0.97446608543396,
+        0.9925427436828613
+      ],
+      "seconds": 638.2730982303619,
+      "segment": 5,
+      "sha256": "1e4f8de3c958a8ef1ec38fb997612468b7fe515e7121232ac96a1c1e34995e31",
+      "start": "2026-12-29T18:49:34.029+08:00",
+      "wave": "wave5_full_meta"
+    },
+    {
+      "assigned": "2026-12-29T19:55:53.550+08:00",
+      "end": "2026-12-29T19:54:33.107+08:00",
+      "exit": [
+        0,
+        0
+      ],
+      "free_gib": 397.9076385498047,
+      "gpu_hours": 1.0945445923010508,
+      "grant_sha": "80bf14fa33a9fc66670be9c521e365c63297cd98139658017727f7c28289ff51",
+      "handback_wait": 80.44317531585693,
+      "handoff_gib": 396.8443908691406,
+      "job": null,
+      "launch_latency": 0.10257244110107422,
+      "lease": "1798542244199219998",
+      "method": "socket",
+      "mode": "measure",
+      "next": null,
+      "outcome": "MEASURE_FINISHED",
+      "owner": 310790,
+      "pid": [
+        1216851,
+        1216852
+      ],
+      "release_request_us": 11,
+      "reservation_latency": [
+        1.0546576976776123,
+        1.0600862503051758
+      ],
+      "seconds": 1970.1802661418915,
+      "segment": 6,
+      "sha256": "81cb2818a9c295e618db5d357297b7d308581af985c27f04b1b62cfb6346bec3",
+      "socket": {
+        "approval": "16b5d17eca960129cc71dfd059fd0f95e0d70323be92d6ac93e390a9e09f9f45",
+        "closed": "2026-12-29T19:54:33.131+08:00",
+        "edge": "after_wave5",
+        "go": "2026-12-29T19:21:42.926+08:00",
+        "hold": 1970.2045199871063,
+        "idle": "2026-12-29T19:54:33.131+08:00",
+        "peer": 1060896,
+        "ready": "2026-12-29T19:04:06.226+08:00"
+      },
+      "start": "2026-12-29T19:21:42.926+08:00",
+      "wave": null
+    }
+  ],
+  "gpu_hours": 4.485959193441603,
+  "hours_not_including_D4": 3.9725609200530583,
+  "state": "done",
+  "uuids": [
+    "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0",
+    "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961"
+  ]
+}

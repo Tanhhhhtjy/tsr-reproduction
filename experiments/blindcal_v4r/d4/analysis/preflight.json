@@ -1,0 +1,15 @@
+{
+  "binding": true,
+  "comparison_index_pairs": 48,
+  "d4": "3306a1fe2869718506a82e9c4ee5cac36344621fe0f7095b6b69a85a60e5c93a",
+  "drift_cases": 6,
+  "evaluations_read": 0,
+  "fit": "06a080bcc35de1f1d228f32d7b73c2930c0f06b939f3c2c8fce803fd0192fe22",
+  "hard_source_held": 48,
+  "kind": "pure CPU, only test fixtures, no model outputs",
+  "prior_exclusions": "a61d9f3b25a7f8e0672f30315beb3717b7c815e280c59e5841946a90fa655fad",
+  "q_bound": 256,
+  "quota": 1536,
+  "unused": 65,
+  "verdict_C_coordinate_views": 96
+}

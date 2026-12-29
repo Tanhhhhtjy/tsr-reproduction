@@ -1,0 +1,14 @@
+{
+  "code_sha": "3f75836bc229e45b0b8b939d6eb64595ba99416939884fec5bae7111181d0209",
+  "detail_sha": "44c72db1a5647c20cce0d6fdbfab5c43e104c8544df560c39a01e18ca0928363",
+  "evidence_index": "d148bfbc949a61945b91672ba0cbf4b02bcd1cdad0bf13e8930bed9242f451a5",
+  "first_line": {
+    "correct": 187,
+    "different": 5
+  },
+  "incorrect_views": {
+    "reference_error": 4,
+    "verdict_error": 1
+  },
+  "verdict_positions": 192
+}

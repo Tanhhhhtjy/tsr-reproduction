@@ -1,0 +1,302 @@
+{
+  "blind": {
+    "details": {
+      "diagnostic": {
+        "all": {
+          "cap": 0,
+          "correct": 93,
+          "n": 96,
+          "routes": {
+            "Reference": 96
+          }
+        },
+        "courier": {
+          "cap": 0,
+          "correct": 15,
+          "n": 16,
+          "routes": {
+            "Reference": 16
+          }
+        },
+        "net_packs": {
+          "cap": 0,
+          "correct": 16,
+          "n": 16,
+          "routes": {
+            "Reference": 16
+          }
+        },
+        "odd3": {
+          "cap": 0,
+          "correct": 16,
+          "n": 16,
+          "routes": {
+            "Reference": 16
+          }
+        },
+        "quorum4": {
+          "cap": 0,
+          "correct": 16,
+          "n": 16,
+          "routes": {
+            "Reference": 16
+          }
+        },
+        "studio": {
+          "cap": 0,
+          "correct": 16,
+          "n": 16,
+          "routes": {
+            "Reference": 16
+          }
+        },
+        "unless_mutex": {
+          "cap": 0,
+          "correct": 14,
+          "n": 16,
+          "routes": {
+            "Reference": 16
+          }
+        }
+      },
+      "mixed": {
+        "all": {
+          "cap": 0,
+          "constraints_verbatim": 11,
+          "n": 16,
+          "routes": {
+            "Focus": 16
+          }
+        },
+        "open": {
+          "cap": 0,
+          "constraints_verbatim": 11,
+          "n": 16,
+          "routes": {
+            "Focus": 16
+          }
+        }
+      },
+      "training_side": {
+        "all": {
+          "cap": 0,
+          "correct": 89,
+          "n": 96,
+          "routes": {
+            "Reference": 96
+          }
+        },
+        "balance": {
+          "cap": 0,
+          "correct": 8,
+          "n": 8,
+          "routes": {
+            "Reference": 8
+          }
+        },
+        "band": {
+          "cap": 0,
+          "correct": 8,
+          "n": 8,
+          "routes": {
+            "Reference": 8
+          }
+        },
+        "both": {
+          "cap": 0,
+          "correct": 8,
+          "n": 8,
+          "routes": {
+            "Reference": 8
+          }
+        },
+        "column": {
+          "cap": 0,
+          "correct": 7,
+          "n": 8,
+          "routes": {
+            "Reference": 8
+          }
+        },
+        "consensus": {
+          "cap": 0,
+          "correct": 8,
+          "n": 8,
+          "routes": {
+            "Reference": 8
+          }
+        },
+        "courier": {
+          "cap": 0,
+          "correct": 7,
+          "n": 8,
+          "routes": {
+            "Reference": 8
+          }
+        },
+        "crates": {
+          "cap": 0,
+          "correct": 8,
+          "n": 8,
+          "routes": {
+            "Reference": 8
+          }
+        },
+        "gallery": {
+          "cap": 0,
+          "correct": 8,
+          "n": 8,
+          "routes": {
+            "Reference": 8
+          }
+        },
+        "priority": {
+          "cap": 0,
+          "correct": 8,
+          "n": 8,
+          "routes": {
+            "Reference": 8
+          }
+        },
+        "schema": {
+          "cap": 0,
+          "correct": 8,
+          "n": 8,
+          "routes": {
+            "Reference": 8
+          }
+        },
+        "studio": {
+          "cap": 0,
+          "correct": 7,
+          "n": 8,
+          "routes": {
+            "Reference": 8
+          }
+        },
+        "unless_mutex": {
+          "cap": 0,
+          "correct": 4,
+          "n": 8,
+          "routes": {
+            "Reference": 8
+          }
+        }
+      }
+    },
+    "division": {
+      "r0": {
+        "correct": 16,
+        "views": 16
+      },
+      "r1": {
+        "correct": 8,
+        "views": 8
+      },
+      "r2plus": {
+        "correct": 8,
+        "views": 8
+      }
+    },
+    "errors": {
+      "other_value": 3
+    }
+  },
+  "postq": {
+    "details": {
+      "diagnostic": {
+        "all": {
+          "cap": 0,
+          "correct": 92,
+          "n": 96,
+          "routes": {
+            "Reference": 96
+          }
+        },
+        "courier": {
+          "cap": 0,
+          "correct": 15,
+          "n": 16,
+          "routes": {
+            "Reference": 16
+          }
+        },
+        "net_packs": {
+          "cap": 0,
+          "correct": 16,
+          "n": 16,
+          "routes": {
+            "Reference": 16
+          }
+        },
+        "odd3": {
+          "cap": 0,
+          "correct": 16,
+          "n": 16,
+          "routes": {
+            "Reference": 16
+          }
+        },
+        "quorum4": {
+          "cap": 0,
+          "correct": 15,
+          "n": 16,
+          "routes": {
+            "Reference": 16
+          }
+        },
+        "studio": {
+          "cap": 0,
+          "correct": 16,
+          "n": 16,
+          "routes": {
+            "Reference": 16
+          }
+        },
+        "unless_mutex": {
+          "cap": 0,
+          "correct": 14,
+          "n": 16,
+          "routes": {
+            "Reference": 16
+          }
+        }
+      },
+      "mixed": {
+        "all": {
+          "cap": 0,
+          "constraints_verbatim": 10,
+          "n": 16,
+          "routes": {
+            "Focus": 16
+          }
+        },
+        "open": {
+          "cap": 0,
+          "constraints_verbatim": 10,
+          "n": 16,
+          "routes": {
+            "Focus": 16
+          }
+        }
+      }
+    },
+    "division": {
+      "r0": {
+        "correct": 16,
+        "views": 16
+      },
+      "r1": {
+        "correct": 8,
+        "views": 8
+      },
+      "r2plus": {
+        "correct": 8,
+        "views": 8
+      }
+    },
+    "errors": {
+      "other_value": 4
+    }
+  }
+}
