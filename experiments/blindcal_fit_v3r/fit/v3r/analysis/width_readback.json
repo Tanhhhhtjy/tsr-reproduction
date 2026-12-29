@@ -1,0 +1,116 @@
+{
+  "counts": {
+    "brief": {
+      "invalid": {},
+      "narrow": {
+        "agrees": 3,
+        "consensus": 3,
+        "invalid": 0,
+        "n": 10,
+        "opposite": 8,
+        "prefer_first": 2,
+        "prefer_second": 6,
+        "same": 2,
+        "tied": 0
+      },
+      "total": {
+        "agrees": 34,
+        "consensus": 38,
+        "invalid": 0,
+        "n": 108,
+        "opposite": 11,
+        "prefer_first": 2,
+        "prefer_second": 9,
+        "same": 97,
+        "tied": 0
+      },
+      "wide": {
+        "agrees": 31,
+        "consensus": 35,
+        "invalid": 0,
+        "n": 98,
+        "opposite": 3,
+        "prefer_first": 0,
+        "prefer_second": 3,
+        "same": 95,
+        "tied": 0
+      }
+    },
+    "diverse": {
+      "invalid": {},
+      "narrow": {
+        "agrees": 6,
+        "consensus": 9,
+        "invalid": 0,
+        "n": 47,
+        "opposite": 33,
+        "prefer_first": 23,
+        "prefer_second": 10,
+        "same": 14,
+        "tied": 0
+      },
+      "total": {
+        "agrees": 33,
+        "consensus": 39,
+        "invalid": 0,
+        "n": 193,
+        "opposite": 44,
+        "prefer_first": 27,
+        "prefer_second": 17,
+        "same": 149,
+        "tied": 0
+      },
+      "wide": {
+        "agrees": 27,
+        "consensus": 30,
+        "invalid": 0,
+        "n": 146,
+        "opposite": 11,
+        "prefer_first": 4,
+        "prefer_second": 7,
+        "same": 135,
+        "tied": 0
+      }
+    },
+    "pool": {
+      "invalid": {},
+      "narrow": {
+        "agrees": 13,
+        "consensus": 20,
+        "invalid": 0,
+        "n": 148,
+        "opposite": 91,
+        "prefer_first": 75,
+        "prefer_second": 16,
+        "same": 57,
+        "tied": 0
+      },
+      "total": {
+        "agrees": 30,
+        "consensus": 43,
+        "invalid": 0,
+        "n": 315,
+        "opposite": 106,
+        "prefer_first": 83,
+        "prefer_second": 23,
+        "same": 209,
+        "tied": 0
+      },
+      "wide": {
+        "agrees": 17,
+        "consensus": 23,
+        "invalid": 0,
+        "n": 167,
+        "opposite": 15,
+        "prefer_first": 8,
+        "prefer_second": 7,
+        "same": 152,
+        "tied": 0
+      }
+    }
+  },
+  "decision": "c9819a215e8e5b9024295438917e3c498db4c4100a25aecbb53f9767a6bcdffd",
+  "evidence": "9bcb266e2f883e7b91ed650b83b5c25173bdd093bdad39a4db82f2c477e76390",
+  "fixed_cut": 0.3,
+  "note": "Descriptive only. Missing directions remain in their own bucket. Positive agreement needs two non-tied votes and a strictly matching score direction."
+}

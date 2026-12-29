@@ -1,0 +1,100 @@
+{
+  "activated": [
+    "2026-12-29T09:12:33.039+08:00",
+    "2026-12-29T09:12:33.039+08:00"
+  ],
+  "auth": "f28e08e7c2af5edf45e1085a4ba6fc17737f4466a3ca95cdbead362f3bb0a4a2",
+  "clock_release": "2026-12-29T09:41:26.133+08:00",
+  "clock_socket_close": "2026-12-29T09:41:26.165+08:00",
+  "details": {
+    "postb": {
+      "barrier_s": 7.4856531620025635,
+      "directions": 2680,
+      "elapsed_s": 1316.6541810035706,
+      "finished_writes": "2026-12-29T09:41:13.260+08:00",
+      "lanes": [
+        {
+          "compute_s": 1308.2444319259375,
+          "directions": 1405,
+          "shards": 99
+        },
+        {
+          "compute_s": 1305.288552282378,
+          "directions": 1275,
+          "shards": 93
+        }
+      ],
+      "max_allocated_gib": 33.811795711517334,
+      "max_reserved_gib": 38.87109375,
+      "n_batches": 192,
+      "sealed": "2026-12-29T09:41:20.745+08:00",
+      "start": "2026-12-29T09:19:16.606+08:00",
+      "token_s": 125.64726743502543,
+      "tokens": 165434
+    },
+    "postc": {
+      "barrier_s": 16.882647037506104,
+      "directions": 467,
+      "elapsed_s": 33.13242983818054,
+      "finished_writes": "2026-12-29T09:18:59.683+08:00",
+      "lanes": [
+        {
+          "compute_s": 31.57548983581364,
+          "directions": 243,
+          "shards": 8
+        },
+        {
+          "compute_s": 28.988618194125593,
+          "directions": 224,
+          "shards": 7
+        }
+      ],
+      "max_allocated_gib": 33.75604486465454,
+      "max_reserved_gib": 37.234375,
+      "n_batches": 15,
+      "sealed": "2026-12-29T09:19:16.566+08:00",
+      "start": "2026-12-29T09:18:26.551+08:00",
+      "token_s": 255.91241093429028,
+      "tokens": 8479
+    },
+    "postq": {
+      "barrier_s": 16.08591604232788,
+      "directions": 739,
+      "elapsed_s": 282.3889458179474,
+      "finished_writes": "2026-12-29T09:18:10.431+08:00",
+      "lanes": [
+        {
+          "compute_s": 278.6389019358903,
+          "directions": 385,
+          "shards": 15
+        },
+        {
+          "compute_s": 263.15479878894985,
+          "directions": 354,
+          "shards": 14
+        }
+      ],
+      "max_allocated_gib": 33.75604486465454,
+      "max_reserved_gib": 37.234375,
+      "n_batches": 29,
+      "sealed": "2026-12-29T09:18:26.517+08:00",
+      "start": "2026-12-29T09:13:28.042+08:00",
+      "token_s": 125.32714372897632,
+      "tokens": 35391
+    }
+  },
+  "elapsed_s": 1733.2246825695038,
+  "go": "2026-12-29T09:12:32.940+08:00",
+  "gpu_hours": 0.9629026014275021,
+  "never_updated": true,
+  "readings": 3886,
+  "ready": "2026-12-29T09:12:31.488+08:00",
+  "ready_before_handshake": true,
+  "release": "d538308931d13ef9f7f62922408b6fb007f2f371d1b2d4a47c6e3f8beb92073a",
+  "time_to_protected_s": [
+    0.9316260814666748,
+    0.9301285743713379
+  ],
+  "trace": "a185aa51426b18fe9bdd3025e85efd98444f65cc025ea2bf32e1e7fecad12928",
+  "unused_s": 1566.7753174304962
+}

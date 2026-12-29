@@ -1,0 +1,120 @@
+{
+  "deadline_s": 3300,
+  "estimate": {
+    "assumption": "time.time minus CLOCK_BOOTTIME; estimate depends on wall clock stability. Resolution 1/CLK_TCK.",
+    "boot_seconds": 6647919.949958172,
+    "end": 1798508594.6710458,
+    "estimated_process_start_cst": "2026-12-29T09:41:59.671+08:00",
+    "estimated_process_start_delay_s": 33.50554919242859,
+    "estimated_process_start_epoch": 1798508519.671082,
+    "wall": 1798508594.671034
+  },
+  "first_followup_cst": "2026-12-29T09:42:37.018+08:00",
+  "historic_ledger_is_unchanged": true,
+  "initial_last_snapshot": "2026-12-29T09:41:55.828+08:00",
+  "receipt_sha": "5052381519f493f8e2334bf83b63c136f89db8ae074aa5249211d702d487444c",
+  "returned": true,
+  "status": "DOWNSTREAM_WATCHDOG_CONFIRMED_LATER",
+  "supplement": {
+    "by_seconds": 71.02114629745483,
+    "clktck": 100,
+    "last_empty_s": 29.662986516952515,
+    "lease_digest": "859bc195dbcff809cfa52456fda30f7c2a1a22c5612fb19449f5183ce383ca23",
+    "method": "Two read-only nvidia-smi /proc samples. Time bound is first documented follow-up here, not claimed start of reservation.",
+    "original_30s_observed": false,
+    "primary_observation": "a2b936594231cf24f8585b5c95c45648020a81c203a2e920b014296966e4b2a8",
+    "release_receipt": "d538308931d13ef9f7f62922408b6fb007f2f371d1b2d4a47c6e3f8beb92073a",
+    "samples": [
+      {
+        "by_seconds": 71.02114629745483,
+        "processes": [
+          {
+            "MiB": 25004,
+            "ancestors": [
+              {
+                "pid": 3865245,
+                "ppid": 2138612,
+                "start_tick": 664784495
+              },
+              {
+                "pid": 2138612,
+                "ppid": 1,
+                "start_tick": 614007989
+              }
+            ],
+            "pid": 3865245,
+            "uuid": "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0",
+            "watchdog_lineage": true
+          },
+          {
+            "MiB": 25004,
+            "ancestors": [
+              {
+                "pid": 3865245,
+                "ppid": 2138612,
+                "start_tick": 664784495
+              },
+              {
+                "pid": 2138612,
+                "ppid": 1,
+                "start_tick": 614007989
+              }
+            ],
+            "pid": 3865245,
+            "uuid": "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961",
+            "watchdog_lineage": true
+          }
+        ],
+        "time": 1798508557.0184696,
+        "utc": "2026-12-29T01:42:37.018428+00:00"
+      },
+      {
+        "by_seconds": 72.30789971351624,
+        "processes": [
+          {
+            "MiB": 25004,
+            "ancestors": [
+              {
+                "pid": 3865245,
+                "ppid": 2138612,
+                "start_tick": 664784495
+              },
+              {
+                "pid": 2138612,
+                "ppid": 1,
+                "start_tick": 614007989
+              }
+            ],
+            "pid": 3865245,
+            "uuid": "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0",
+            "watchdog_lineage": true
+          },
+          {
+            "MiB": 25004,
+            "ancestors": [
+              {
+                "pid": 3865245,
+                "ppid": 2138612,
+                "start_tick": 664784495
+              },
+              {
+                "pid": 2138612,
+                "ppid": 1,
+                "start_tick": 614007989
+              }
+            ],
+            "pid": 3865245,
+            "uuid": "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961",
+            "watchdog_lineage": true
+          }
+        ],
+        "time": 1798508558.2878973,
+        "utc": "2026-12-29T01:42:38.287848+00:00"
+      }
+    ],
+    "status": "DOWNSTREAM_WATCHDOG_CONFIRMED_LATER",
+    "watchdog_pid": 2138612
+  },
+  "watchdog_confirmed_in_first_30s": false,
+  "watchdog_confirmed_supplement": true
+}

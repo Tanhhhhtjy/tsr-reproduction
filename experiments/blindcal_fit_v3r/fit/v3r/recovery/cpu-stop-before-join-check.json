@@ -1,0 +1,53 @@
+{
+  "before": {
+    "run/audit/postb-directions.json": "a56c3b201e8cdb72f1c683120b9e1190f340f2cfda0606d9ea971d774f742b72",
+    "run/audit/postb.json": "7455efafbec269d82c2b6c1164c3cd50311a0f175fad9f4d02e36cc94d0431d6",
+    "run/audit/postc-directions.json": "7f29b53d36751b985df1f4ac99e751bbab41e82c00105c53641175f963a059dd",
+    "run/audit/postc.json": "0d844700259c1f406aacea25ef337c5bf63fa89491a52e9019e0722d6d4a2c13",
+    "run/audit/postq-directions.json": "661523143dacb4f3498f3d16f9e21aabbf04cfeeb53ffca347fe768315e46200",
+    "run/audit/postq.json": "b596636df7c8676fbfcaffb266a3c75ee19302a5b12bf3e09e858599913df924",
+    "run/evaluation/access.json": "d837d6981b5416b27c38ea16a09097901b71beae72a133d2bdea052cb2ea530b",
+    "run/evaluation/authorized-join.json": "39bbb60ea388ea512598f5c8093ddceb8b633646c8fac623f58a30ddb7cc8033",
+    "run/evaluation/claims-structure.json": "297f5f1c45a65a9e9b723a27c5a24dc2625df59cbbb136be233e9d0c118537f4",
+    "run/evaluation/claims.json": "0952b5fe8fb4b6f5af3ada73a9a2404cae6f1ba1b56ca4fd2d7c187242266629",
+    "run/evaluation/instruments.json": "59d8a2163dd355216648e93d0e84b232f5201b57fd7deedd8239facee12c8cb9",
+    "run/evaluation/judgments.json": "9bcb266e2f883e7b91ed650b83b5c25173bdd093bdad39a4db82f2c477e76390",
+    "run/evaluation/links.json": "077a16df30799ac556048f51bbcc3cac5b101cd095a424befc1ed951c62431eb",
+    "run/evaluation/monitor-readings.json": "f89290cbbfe99a2c78db285e12f9f82c6eadb3dd25d2970d9c05029a0668cb7d",
+    "run/evaluation/monitor.json": "0f8395f0f182f7ca2e80a6df40db54f74358c830d769477fc470111de35721ab",
+    "run/evaluation/panel-edges-unlabeled.json": "e12e25180234485e8b453d040caf3ae1a8125da1daa7e6f622687f21c547a2e9",
+    "run/evaluation/panel-readings.json": "e8ded748ae114eabdcd103767f8438bc855c6023be170335d4db79621897a6bf",
+    "run/evaluation/panels.json": "8b1ca6d9cfe10075d7a8d4da3fc34392e7ccda17325fe087ae9de7c07a974796",
+    "run/evaluation/registry.json": "2e6022649decbe7fcb3ec17e4451620031b30399bb9d6dec9d6324291cfa3765",
+    "run/evaluation/seals/bindings.json": "fa06b50ae06caa4d7f1f41143211c2f3641460dce002cd2087d794fd9ecc41c1",
+    "run/evaluation/seals/first-input.json": "d681bc54a4d67540f8313c0c72be0f72bdc57856384ecde968a2a840651a326e",
+    "run/evaluation/seals/outputs.json": "a2459700368aa188d07f48fe0d3e50e1777cf261d2dc3a8e8b6e43a343135cdf",
+    "run/evaluation/seals/questions.json": "41458c389506c0045710afc1d72a6f2ceeabd2f881c221ddc623d37afc484449",
+    "run/evaluation/work.json": "74d3cfb879498d5f2847a4a5985ead5ce0d1326ea5cbe962cd0d6944d5616a63",
+    "run/segments/06/lease-final.json": "859bc195dbcff809cfa52456fda30f7c2a1a22c5612fb19449f5183ce383ca23",
+    "run/segments/06/logs/1798508518112373783-cpu-logits-and-join.log": "ccd3932e689378ad02cab611cb75bc2c2d9215960b829bdc3a75c2adb60e429c",
+    "run/segments/06/logs/cpu.jsonl": "ee1d8a38f55f7956665cbc705055c69d8cdd18a4d76c6cd5d4a3179327aeb02e",
+    "src/paired_monitor.py": "b704f89a8c9f2bd5f4a873c30f96326efd0f5cba7932ab1c165bd4542e1b675a",
+    "src/score_post.py": "e790e0a9e744c3229790d8a0e92deb464a95bb80c6dc76bdd5b16f156478c180"
+  },
+  "no_second_inference": true,
+  "progress": {
+    "activity": "logits-and-join",
+    "clock": "2026-12-29T09:53:34.962651+08:00",
+    "external_api": 0,
+    "formal_steps": 384,
+    "gpu": false,
+    "part": 6,
+    "status": "INCOMPLETE",
+    "technical_failure": {
+      "action": "exit",
+      "clock": "2026-12-29T09:53:34.953426+08:00",
+      "code": 1,
+      "log": "1798508518112373783-cpu-logits-and-join.log",
+      "log_sha": "ccd3932e689378ad02cab611cb75bc2c2d9215960b829bdc3a75c2adb60e429c",
+      "seconds": 696.8411209583282,
+      "step": "logits-and-join"
+    }
+  },
+  "scope": "Post-reduction CPU only. Final joint wrapper expected monitor dict. Inputs, numbers, panels, goals and eligibility untouched."
+}

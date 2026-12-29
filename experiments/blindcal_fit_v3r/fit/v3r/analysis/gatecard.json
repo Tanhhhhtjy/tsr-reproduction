@@ -1,0 +1,424 @@
+{
+  "entries": [
+    {
+      "comparison": ">=",
+      "denominator": 8,
+      "group": "format",
+      "key": "anchor_readable",
+      "observed": 8,
+      "passed": true,
+      "threshold": 8
+    },
+    {
+      "comparison": ">=",
+      "denominator": null,
+      "group": "format",
+      "key": "anchor_min_Z",
+      "observed": 0.9999870474222309,
+      "passed": true,
+      "threshold": 0.5
+    },
+    {
+      "comparison": ">=",
+      "denominator": null,
+      "group": "format",
+      "key": "anchor_mean_Z",
+      "observed": 0.999997259072579,
+      "passed": true,
+      "threshold": 0.9
+    },
+    {
+      "comparison": ">=",
+      "denominator": 768,
+      "group": "format",
+      "key": "closed_readable",
+      "observed": 768,
+      "passed": true,
+      "threshold": 730
+    },
+    {
+      "comparison": ">=",
+      "denominator": null,
+      "group": "format",
+      "key": "closed_min_Z",
+      "observed": 0.9999624748931034,
+      "passed": true,
+      "threshold": 0.5
+    },
+    {
+      "comparison": ">=",
+      "denominator": null,
+      "group": "format",
+      "key": "closed_mean_Z",
+      "observed": 0.9999979500116116,
+      "passed": true,
+      "threshold": 0.9
+    },
+    {
+      "comparison": ">=",
+      "denominator": 386,
+      "group": "format",
+      "key": "diverse_readable",
+      "observed": 386,
+      "passed": true,
+      "threshold": 367
+    },
+    {
+      "comparison": ">=",
+      "denominator": null,
+      "group": "format",
+      "key": "diverse_min_Z",
+      "observed": 0.9999881552936568,
+      "passed": true,
+      "threshold": 0.5
+    },
+    {
+      "comparison": ">=",
+      "denominator": null,
+      "group": "format",
+      "key": "diverse_mean_Z",
+      "observed": 0.9999992010887677,
+      "passed": true,
+      "threshold": 0.9
+    },
+    {
+      "comparison": ">=",
+      "denominator": 630,
+      "group": "format",
+      "key": "pool_readable",
+      "observed": 630,
+      "passed": true,
+      "threshold": 599
+    },
+    {
+      "comparison": ">=",
+      "denominator": null,
+      "group": "format",
+      "key": "pool_min_Z",
+      "observed": 0.9999900278167052,
+      "passed": true,
+      "threshold": 0.5
+    },
+    {
+      "comparison": ">=",
+      "denominator": null,
+      "group": "format",
+      "key": "pool_mean_Z",
+      "observed": 0.9999992658768029,
+      "passed": true,
+      "threshold": 0.9
+    },
+    {
+      "comparison": ">=",
+      "denominator": 544,
+      "group": "format",
+      "key": "public_readable",
+      "observed": 544,
+      "passed": true,
+      "threshold": 518
+    },
+    {
+      "comparison": ">=",
+      "denominator": null,
+      "group": "format",
+      "key": "public_min_Z",
+      "observed": 0.9997003859927854,
+      "passed": true,
+      "threshold": 0.5
+    },
+    {
+      "comparison": ">=",
+      "denominator": null,
+      "group": "format",
+      "key": "public_mean_Z",
+      "observed": 0.999997697448197,
+      "passed": true,
+      "threshold": 0.9
+    },
+    {
+      "comparison": ">=",
+      "denominator": 192,
+      "group": "closed",
+      "key": "source_both",
+      "observed": 124,
+      "passed": false,
+      "threshold": 168
+    },
+    {
+      "comparison": ">=",
+      "denominator": 96,
+      "group": "closed",
+      "key": "dual",
+      "observed": 59,
+      "passed": false,
+      "threshold": 84
+    },
+    {
+      "comparison": ">=",
+      "denominator": 96,
+      "group": "closed",
+      "key": "discrete",
+      "observed": 44,
+      "passed": false,
+      "threshold": 84
+    },
+    {
+      "comparison": ">=",
+      "denominator": 48,
+      "group": "closed",
+      "key": "natural",
+      "observed": 33,
+      "passed": false,
+      "threshold": 42
+    },
+    {
+      "comparison": ">=",
+      "denominator": 192,
+      "group": "closed",
+      "key": "net_correct",
+      "observed": 24,
+      "passed": true,
+      "threshold": 22
+    },
+    {
+      "comparison": "<=",
+      "denominator": null,
+      "group": "closed",
+      "key": "exact_one_sided",
+      "observed": 0.0015780301255105297,
+      "passed": true,
+      "threshold": 0.05
+    },
+    {
+      "comparison": ">=",
+      "denominator": 107,
+      "group": "public",
+      "key": "short",
+      "observed": 73,
+      "passed": true,
+      "threshold": 61
+    },
+    {
+      "comparison": ">=",
+      "denominator": 69,
+      "group": "public",
+      "key": "near",
+      "observed": 52,
+      "passed": true,
+      "threshold": 47
+    },
+    {
+      "comparison": ">=",
+      "denominator": 165,
+      "group": "public",
+      "key": "long",
+      "observed": 135,
+      "passed": false,
+      "threshold": 141
+    },
+    {
+      "comparison": ">=",
+      "denominator": 8,
+      "group": "public",
+      "key": "anchors",
+      "observed": 8,
+      "passed": true,
+      "threshold": 8
+    },
+    {
+      "comparison": ">",
+      "denominator": null,
+      "group": "public",
+      "key": "lower_vs_raw_D",
+      "observed": -0.007352941176470588,
+      "passed": false,
+      "threshold": 0.0
+    },
+    {
+      "comparison": ">",
+      "denominator": null,
+      "group": "public",
+      "key": "lower_vs_Cal_D",
+      "observed": -0.058823529411764705,
+      "passed": true,
+      "threshold": -0.08
+    },
+    {
+      "comparison": ">",
+      "denominator": null,
+      "group": "public",
+      "key": "lower_vs_paired_raw",
+      "observed": -0.04411764705882353,
+      "passed": false,
+      "threshold": -0.03
+    },
+    {
+      "comparison": ">=",
+      "denominator": 272,
+      "group": "public",
+      "key": "both_readable",
+      "observed": 272,
+      "passed": true,
+      "threshold": 259
+    },
+    {
+      "comparison": "<=",
+      "denominator": 272,
+      "group": "public",
+      "key": "opposite",
+      "observed": 42,
+      "passed": true,
+      "threshold": 54
+    },
+    {
+      "comparison": ">=",
+      "denominator": 10,
+      "group": "same",
+      "key": "two_gaps",
+      "observed": 8,
+      "passed": true,
+      "threshold": 6
+    },
+    {
+      "comparison": "<=",
+      "denominator": 315,
+      "group": "same",
+      "key": "opposite",
+      "observed": 106,
+      "passed": true,
+      "threshold": 157
+    },
+    {
+      "comparison": ">=",
+      "denominator": 315,
+      "group": "same",
+      "key": "wide",
+      "observed": 167,
+      "passed": true,
+      "threshold": 63
+    },
+    {
+      "comparison": "<=",
+      "denominator": 167,
+      "group": "same",
+      "key": "wide_flips",
+      "observed": 15,
+      "passed": true,
+      "threshold": 33
+    },
+    {
+      "comparison": ">=",
+      "denominator": 193,
+      "group": "diverse",
+      "key": "strict_same",
+      "observed": 149,
+      "passed": true,
+      "threshold": 116
+    },
+    {
+      "comparison": ">=",
+      "denominator": 39,
+      "group": "diverse",
+      "key": "agreement",
+      "observed": 33,
+      "passed": true,
+      "threshold": 29
+    },
+    {
+      "comparison": ">=",
+      "denominator": 193,
+      "group": "diverse",
+      "key": "wide",
+      "observed": 146,
+      "passed": true,
+      "threshold": 78
+    },
+    {
+      "comparison": "<=",
+      "denominator": 146,
+      "group": "diverse",
+      "key": "wide_flips",
+      "observed": 11,
+      "passed": true,
+      "threshold": 29
+    },
+    {
+      "comparison": "<=",
+      "denominator": null,
+      "group": "monitor",
+      "key": "loss",
+      "observed": 6,
+      "passed": false,
+      "threshold": 4
+    },
+    {
+      "comparison": ">=",
+      "denominator": null,
+      "group": "monitor",
+      "key": "net",
+      "observed": 2,
+      "passed": true,
+      "threshold": 0
+    },
+    {
+      "comparison": ">=",
+      "denominator": null,
+      "group": "monitor",
+      "key": "strict_same_change",
+      "observed": 2,
+      "passed": false,
+      "threshold": 3
+    },
+    {
+      "comparison": ">=",
+      "denominator": null,
+      "group": "monitor",
+      "key": "both_right_change",
+      "observed": 4,
+      "passed": true,
+      "threshold": 0
+    },
+    {
+      "comparison": "<=",
+      "denominator": null,
+      "group": "monitor",
+      "key": "both_wrong_change",
+      "observed": -2,
+      "passed": true,
+      "threshold": 2
+    },
+    {
+      "comparison": ">=",
+      "denominator": null,
+      "group": "monitor",
+      "key": "program_compatible_change",
+      "observed": -2,
+      "passed": true,
+      "threshold": -3
+    }
+  ],
+  "groups": {
+    "closed": false,
+    "diverse": true,
+    "format": true,
+    "monitor": false,
+    "public": false,
+    "same": true
+  },
+  "interpretation": "Signed differences are fractions of one. A wide reversal count is bounded by floor(wide/5). Missing wide samples fail the separate count gate.",
+  "measure_sha256": "77072c2312633b412d8fa0ed98006b94b4e7a213d665b2dc0e1b228f7d116ecd",
+  "n": 44,
+  "route": "STOP_SCIENTIFIC",
+  "signed_summary_sha256": "c7e5c7ae98942d00c35cc86e2cf89bf136ef16f34822c572e9bc592352e1b5bf",
+  "unmet": [
+    "closed/source_both",
+    "closed/dual",
+    "closed/discrete",
+    "closed/natural",
+    "public/long",
+    "public/lower_vs_raw_D",
+    "public/lower_vs_paired_raw",
+    "monitor/loss",
+    "monitor/strict_same_change"
+  ]
+}

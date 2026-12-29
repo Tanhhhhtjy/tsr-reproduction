@@ -1,0 +1,6 @@
+{
+  "gpu": false,
+  "original_typeerror_reproduced": true,
+  "real_labels": false,
+  "synthetic_joint_states": 96
+}

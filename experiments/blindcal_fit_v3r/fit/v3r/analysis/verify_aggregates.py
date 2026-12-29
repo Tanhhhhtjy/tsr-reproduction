@@ -45,7 +45,15 @@ def verify():
     assert math.isclose(math.fsum(masses.values()), 1)
     assert all(math.isclose(masses[k if k != "verdict" else "claim"], x) for k, x in cfg["allocation"].items())
     leases = a["resources"]["segments"]
-    assert all(0 < i["wall_s"] <= 2100 and i["available_gib"] >= 220 for i in leases)
+    assert len(leases) in (5, 6)
+    assert all(0 < i["wall_s"] <= 2100 and i["available_gib"] >= 220 for i in leases[:5])
+    if len(leases) == 6:
+        assert a["extension_binding"] == "c6e5414f5bc0ec2f187e4ed11a93d03fd945c01e916ec40d74bd7c75a643e096"
+        assert leases[5]["segment"] == 6 and 0 < leases[5]["wall_s"] <= 3300 and leases[5]["available_gib"] >= 220
+        assert leases[5]["authenticated_handoff"] and leases[5]["returned_before_disconnect"]
+        assert leases[5]["handshake"]["reply"] == "GO" and leases[5]["status"] == "MEASURE_COMPLETE"
+        assert leases[5]["unique_counts"]["postq"] == 739 and leases[5]["unique_counts"]["postb"] == 2680
+        assert a["resources"]["assumed_cap_s"] == [2100]*5+[3300]
     assert all(i["full_handoff_check"] for i in leases[:4])
     assert leases[4]["status"] == "TECHNICAL_STOP_BEFORE_FIRST_FORWARD"
     assert leases[4]["charged_upper"] and leases[4]["downstream_confirmed"]

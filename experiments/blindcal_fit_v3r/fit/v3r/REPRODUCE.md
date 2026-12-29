@@ -26,3 +26,13 @@
 - 只允许在第 384 步权重、双卡退出、上游接回和数值复核均有记录后读取测量集。measure_barrier.py 先封存 675 个唯一题面和 64 个训练监测问题的盲解，之后才允许候选进入独立 C 提取及双序评分。score_post.py 先封存逐方向读数和输入重建证据，再读归档标签。independent_panels.py 将第二套读出同历史计分源码比对。
 - 分段借还以完整双卡作业交界为准。具体进程、两次空闲核验、时间、GPU UUID 与接回祖先链在 run/segments/各段号/devices/ 和 lease-final.json。首段在 ../v3/run/segments/01。下游只查原始审批范围内的进程和成功回执。
 - 禁止为了复核而运行 start_segment.py、activate_fit.py、run_remaining.py、resident.py 或任一训练、生成入口。手动重跑会破坏一次性实验的解释。
+
+## 第六段一次性补测
+
+参见 [单次握手边界](recovery/SOCKET_RECOVERY.md)。复核时禁止启动任何握手、发卡、训练、生成或揭签入口。第五段技术故障原件在 recovery/PARTIAL_SUMMARY.json 和 recovery/segment05-cost.json，独立核查沿用这两份实测回执。第六段仅按另外批准的 3,300 秒核对，不回写前五段上限。55 分钟的授权只适用于第 384 步的四个评测面板和 64 个训练监测样本。
+
+## 逐项核对最终交付表
+
+见[回执索引](analysis/RECEIPTS.md)。`analysis/check_delivery.py` 只需要本次提交的汇总和上一轮同分支的 `experiments/blind_checklist/STAGE2_REPORT.md` 表格。在原工程主机上可加 `--host` 核验原始文件对应关系。它校验已经封存的命令与判定，无法恢复或重新发出任何推理任务。
+
+第六段原账单中的 watchdog_lineage_verified 只记录断开后最初 30 秒的观测。后续补充证据在 [analysis/final_return.json](analysis/final_return.json)，包括两次双卡进程和父进程号。监控中的时间上界、系统时钟换算的进程启动时间和真实的显存到位时刻含义不同。复算时不需要重新查询共享设备。

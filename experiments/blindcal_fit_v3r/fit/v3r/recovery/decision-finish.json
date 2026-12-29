@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-29T09:55:18.528025+08:00",
+  "cross_check": "agree",
+  "decision": "c9819a215e8e5b9024295438917e3c498db4c4100a25aecbb53f9767a6bcdffd",
+  "difference": "mon.final_joint(panel, watch, True) instead of mon.final_joint(panel, watch['route'], True)",
+  "extra_model_calls": 0,
+  "fixture": "20842b1ecdd30630bb7e3b8ab512d9b3d4819fe53c91b749c56add8c4928e00f",
+  "judgments_unchanged": true,
+  "monitor_unchanged": true,
+  "original": "e790e0a9e744c3229790d8a0e92deb464a95bb80c6dc76bdd5b16f156478c180",
+  "original_inputs_verified": 29,
+  "original_label_loader_calls": 0,
+  "panels_unchanged": true,
+  "phase": "after initial label join",
+  "route": "STOP_SCIENTIFIC",
+  "script": "0abe4f0946d0693d366a29fa1a5404387dd0bdcc2975f9268de54fed8ed6fb19",
+  "stop": "b58e2a6678e022591389b1a0ea3e3e88a9c0bef0875b091b74360c52f4baf9d3"
+}

@@ -1,0 +1,454 @@
+{
+  "closed_by_source": {
+    "all": {
+      "baseline": 100,
+      "calibrated": 124,
+      "gained": 43,
+      "lost": 19,
+      "n": 192,
+      "view": {
+        "correct": 313,
+        "invalid": 0,
+        "objective": 378,
+        "opposite": 17,
+        "views": 384
+      }
+    },
+    "family/checksum": {
+      "baseline": 22,
+      "calibrated": 29,
+      "gained": 10,
+      "lost": 3,
+      "n": 32,
+      "view": {
+        "correct": 61,
+        "invalid": 0,
+        "objective": 64,
+        "opposite": 4,
+        "views": 64
+      }
+    },
+    "family/halfstock": {
+      "baseline": 25,
+      "calibrated": 32,
+      "gained": 7,
+      "lost": 0,
+      "n": 32,
+      "view": {
+        "correct": 64,
+        "invalid": 0,
+        "objective": 64,
+        "opposite": 0,
+        "views": 64
+      }
+    },
+    "family/join": {
+      "baseline": 22,
+      "calibrated": 31,
+      "gained": 10,
+      "lost": 1,
+      "n": 32,
+      "view": {
+        "correct": 63,
+        "invalid": 0,
+        "objective": 63,
+        "opposite": 2,
+        "views": 64
+      }
+    },
+    "family/majority": {
+      "baseline": 11,
+      "calibrated": 0,
+      "gained": 0,
+      "lost": 11,
+      "n": 32,
+      "view": {
+        "correct": 32,
+        "invalid": 0,
+        "objective": 64,
+        "opposite": 0,
+        "views": 64
+      }
+    },
+    "family/sheets": {
+      "baseline": 4,
+      "calibrated": 17,
+      "gained": 14,
+      "lost": 1,
+      "n": 32,
+      "view": {
+        "correct": 48,
+        "invalid": 0,
+        "objective": 59,
+        "opposite": 4,
+        "views": 64
+      }
+    },
+    "family/xor": {
+      "baseline": 16,
+      "calibrated": 15,
+      "gained": 2,
+      "lost": 3,
+      "n": 32,
+      "view": {
+        "correct": 45,
+        "invalid": 0,
+        "objective": 64,
+        "opposite": 7,
+        "views": 64
+      }
+    },
+    "style/dual_back": {
+      "baseline": 23,
+      "calibrated": 28,
+      "gained": 13,
+      "lost": 8,
+      "n": 48,
+      "view": {
+        "correct": 76,
+        "invalid": 0,
+        "objective": 96,
+        "opposite": 7,
+        "views": 96
+      }
+    },
+    "style/dual_front": {
+      "baseline": 18,
+      "calibrated": 31,
+      "gained": 17,
+      "lost": 4,
+      "n": 48,
+      "view": {
+        "correct": 79,
+        "invalid": 0,
+        "objective": 93,
+        "opposite": 2,
+        "views": 96
+      }
+    },
+    "style/natural_cot": {
+      "baseline": 27,
+      "calibrated": 33,
+      "gained": 9,
+      "lost": 3,
+      "n": 48,
+      "view": {
+        "correct": 80,
+        "invalid": 0,
+        "objective": 95,
+        "opposite": 4,
+        "views": 96
+      }
+    },
+    "style/short": {
+      "baseline": 32,
+      "calibrated": 32,
+      "gained": 4,
+      "lost": 4,
+      "n": 48,
+      "view": {
+        "correct": 78,
+        "invalid": 0,
+        "objective": 94,
+        "opposite": 4,
+        "views": 96
+      }
+    }
+  },
+  "decision": "c9819a215e8e5b9024295438917e3c498db4c4100a25aecbb53f9767a6bcdffd",
+  "edge_routes": {
+    "anchor": {
+      "Reference": 4
+    },
+    "brief": {
+      "Focus": 108
+    },
+    "closed": {
+      "Reference": 378,
+      "none": 6
+    },
+    "diverse": {
+      "Focus": 193
+    },
+    "pool": {
+      "Focus": 315
+    },
+    "public": {
+      "Focus": 258,
+      "Reference": 4,
+      "none": 10
+    }
+  },
+  "optimizer_quarters": [
+    {
+      "count_clipped": 3,
+      "descriptive_only": {
+        "claim": {
+          "coefficient_weighted_mean": 0.0038830951086797284,
+          "n": 150
+        },
+        "compare": {
+          "coefficient_weighted_mean": 0.008853622669606636,
+          "n": 96
+        },
+        "dialogue": {
+          "coefficient_weighted_mean": 0.0010863152700055802,
+          "n": 96
+        },
+        "extract": {
+          "coefficient_weighted_mean": 0.019213468713683172,
+          "n": 156
+        },
+        "focus": {
+          "coefficient_weighted_mean": 0.003603453048248876,
+          "n": 96
+        },
+        "human": {
+          "coefficient_weighted_mean": 0.6751955873937101,
+          "n": 384
+        },
+        "program": {
+          "coefficient_weighted_mean": 0.2068461331461597,
+          "n": 150
+        },
+        "solve": {
+          "coefficient_weighted_mean": 0.009284595519386044,
+          "n": 66
+        }
+      },
+      "interval": [
+        1,
+        96
+      ],
+      "median_compute_s": 5.694590046536177,
+      "median_norm_ratio": 0.8467725217342377
+    },
+    {
+      "count_clipped": 0,
+      "descriptive_only": {
+        "claim": {
+          "coefficient_weighted_mean": 0.003763938275655905,
+          "n": 151
+        },
+        "compare": {
+          "coefficient_weighted_mean": 0.01039964501489234,
+          "n": 96
+        },
+        "dialogue": {
+          "coefficient_weighted_mean": 0.0010575071045608173,
+          "n": 96
+        },
+        "extract": {
+          "coefficient_weighted_mean": 0.005226587486605736,
+          "n": 158
+        },
+        "focus": {
+          "coefficient_weighted_mean": 0.003780573127800727,
+          "n": 96
+        },
+        "human": {
+          "coefficient_weighted_mean": 0.6201655886845101,
+          "n": 384
+        },
+        "program": {
+          "coefficient_weighted_mean": 0.19986657490962106,
+          "n": 151
+        },
+        "solve": {
+          "coefficient_weighted_mean": 0.007086484231250426,
+          "n": 74
+        }
+      },
+      "interval": [
+        97,
+        192
+      ],
+      "median_compute_s": 5.676635641604662,
+      "median_norm_ratio": 0.8677357137203217
+    },
+    {
+      "count_clipped": 5,
+      "descriptive_only": {
+        "claim": {
+          "coefficient_weighted_mean": 0.0006975372988478057,
+          "n": 154
+        },
+        "compare": {
+          "coefficient_weighted_mean": 0.029418342207034213,
+          "n": 96
+        },
+        "dialogue": {
+          "coefficient_weighted_mean": 0.0011950231294172646,
+          "n": 96
+        },
+        "extract": {
+          "coefficient_weighted_mean": 0.0030767117758034126,
+          "n": 164
+        },
+        "focus": {
+          "coefficient_weighted_mean": 0.006401941322946355,
+          "n": 96
+        },
+        "human": {
+          "coefficient_weighted_mean": 0.6252223248013887,
+          "n": 384
+        },
+        "program": {
+          "coefficient_weighted_mean": 0.2001795726869824,
+          "n": 154
+        },
+        "solve": {
+          "coefficient_weighted_mean": 0.01990030060986145,
+          "n": 72
+        }
+      },
+      "interval": [
+        193,
+        288
+      ],
+      "median_compute_s": 5.5251065636985,
+      "median_norm_ratio": 0.8578241169452667
+    },
+    {
+      "count_clipped": 28,
+      "descriptive_only": {
+        "claim": {
+          "coefficient_weighted_mean": 0.0024187458737037204,
+          "n": 147
+        },
+        "compare": {
+          "coefficient_weighted_mean": 0.05836962609776481,
+          "n": 96
+        },
+        "dialogue": {
+          "coefficient_weighted_mean": 0.0014808634413117502,
+          "n": 96
+        },
+        "extract": {
+          "coefficient_weighted_mean": 0.0003509188854036912,
+          "n": 150
+        },
+        "focus": {
+          "coefficient_weighted_mean": 0.011990119319020958,
+          "n": 96
+        },
+        "human": {
+          "coefficient_weighted_mean": 0.5933507770669404,
+          "n": 384
+        },
+        "program": {
+          "coefficient_weighted_mean": 0.19982575717640882,
+          "n": 147
+        },
+        "solve": {
+          "coefficient_weighted_mean": 0.011632162055320805,
+          "n": 63
+        }
+      },
+      "interval": [
+        289,
+        384
+      ],
+      "median_compute_s": 5.554362772963941,
+      "median_norm_ratio": 0.8696208596229553
+    }
+  ],
+  "public_by_pair": {
+    "all": {
+      "cal": {
+        "baseline": 213,
+        "calibrated": 208,
+        "gained": 21,
+        "lost": 26,
+        "n": 272
+      },
+      "raw": {
+        "baseline": 195,
+        "calibrated": 208,
+        "gained": 49,
+        "lost": 36,
+        "n": 272
+      },
+      "untrained": {
+        "baseline": 208,
+        "calibrated": 208,
+        "gained": 25,
+        "lost": 25,
+        "n": 272
+      }
+    },
+    "long": {
+      "cal": {
+        "baseline": 143,
+        "calibrated": 135,
+        "gained": 9,
+        "lost": 17,
+        "n": 165
+      },
+      "raw": {
+        "baseline": 141,
+        "calibrated": 135,
+        "gained": 20,
+        "lost": 26,
+        "n": 165
+      },
+      "untrained": {
+        "baseline": 145,
+        "calibrated": 135,
+        "gained": 8,
+        "lost": 18,
+        "n": 165
+      }
+    },
+    "near": {
+      "cal": {
+        "baseline": 53,
+        "calibrated": 52,
+        "gained": 6,
+        "lost": 7,
+        "n": 69
+      },
+      "raw": {
+        "baseline": 44,
+        "calibrated": 52,
+        "gained": 15,
+        "lost": 7,
+        "n": 69
+      },
+      "untrained": {
+        "baseline": 54,
+        "calibrated": 52,
+        "gained": 3,
+        "lost": 5,
+        "n": 69
+      }
+    },
+    "short": {
+      "cal": {
+        "baseline": 70,
+        "calibrated": 73,
+        "gained": 12,
+        "lost": 9,
+        "n": 107
+      },
+      "raw": {
+        "baseline": 54,
+        "calibrated": 73,
+        "gained": 29,
+        "lost": 10,
+        "n": 107
+      },
+      "untrained": {
+        "baseline": 63,
+        "calibrated": 73,
+        "gained": 17,
+        "lost": 7,
+        "n": 107
+      }
+    }
+  },
+  "route": "STOP_SCIENTIFIC",
+  "scope": "Descriptive only, fixed training windows are not validation sets. No change to any test or endpoint.",
+  "terminal": "875a477be058f92babc8c5c7a3b4bd646b7c21dd625ca234403486a1e74ec569",
+  "unique_fit": true
+}
