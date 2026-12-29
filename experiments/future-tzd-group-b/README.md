@@ -2,6 +2,8 @@
 
 **相同采样次数下，B42 比原 Mf1 多生成 439 份合格候选，少用 317,962 个输出 token。** 按每 10 万个输出 token 折算，合格候选从 114.9 份增至 164.3 份，产出提高 **43.0%**。后续与 Judge、Past 联调采用 B42。
 
+[前期四组对照](COMPARISON.md)用 256 道开放题和跨任务结果选择 B。下文用另外 768 道新题检验 B，并复测三个训练种子。
+
 ## B 组怎么训练
 
 保留从 M1 到 Mf1 的 123 步临时 DPO。B 在 Mf1 上追加一轮长短答联合微调（`dual`），让模型既能按要求展开回答，也能在只需短答时及时结束。
@@ -47,8 +49,9 @@ M1 首轮覆盖 549 题，其余 219 题用于比较补题能力。每组再答 
 
 ## 复核
 
-在本目录运行 `python3 -B verify_public.py`，仅用标准库复核两张表、按题配对结果与单位输出的候选产出。汇总文件中 `A`、`More`、`B` 分别指原 Mf1、M1 追加采样、B42。
+在本目录运行 `python3 -B verify_public.py`，仅用标准库复核四组对照表、主实验表格、按题配对结果与单位输出的候选产出。汇总文件中 `A`、`More`、`B` 分别指原 Mf1、M1 追加采样、B42。
 
+- [四组对照汇总](results/comparison.json) · [方案选择与跨任务分析](COMPARISON.md)
 - [预设方案](results/protocol.json) · [取题统计](results/sample.json) · [运行记录](results/audit.json)
 - [候选与补题](results/coverage.json) · [长度与重复命中](results/mechanism.json) · [独有补题与漏选](results/cases.json)
 - [七选一交叉盲比](results/duels.json) · [仅有效票](results/format.json) · [换序补判](results/sensitivity.json)

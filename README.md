@@ -8,7 +8,9 @@
 
 在 768 道新开放题上，每题同样采样 7 次，B42 相比原 Mf1 **多生成 439 份合格候选，少用 16.34% 的输出 token**。超长率从 15.68% 降至 4.41%，每 10 万个输出 token 的合格候选从约 115 份增至 164 份。
 
-M1 首轮未覆盖的 219 题中，原 Mf1 补上 48 题，M1 再抽 7 次补上 56 题，B 的三个训练种子分别补上 **59、65、60 题**。后续与 Judge、Past 联调采用 B42。[查看方法、对照结果与复核数据](experiments/future-tzd-group-b/README.md)
+M1 首轮未覆盖的 219 题中，原 Mf1 补上 48 题，M1 再抽 7 次补上 56 题，B 的三个训练种子分别补上 **59、65、60 题**。后续与 Judge、Past 联调采用 B42。
+
+[A、B、C、D 四组对照与方案选择](experiments/future-tzd-group-b/COMPARISON.md) · [B 组三种子主实验与复核数据](experiments/future-tzd-group-b/README.md)
 
 ## Best configuration on the official source
 

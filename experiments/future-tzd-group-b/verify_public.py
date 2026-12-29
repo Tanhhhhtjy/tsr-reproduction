@@ -1,8 +1,9 @@
-"""Check the two published tables and paired tests from aggregate counts."""
+"""Check the four-arm comparison and the independent B study from aggregate counts."""
 import json
 import math
 from hashlib import sha256
 from pathlib import Path
+from statistics import mean
 
 ROOT = Path(__file__).resolve().parent
 RESULTS = ROOT / "results"
@@ -12,9 +13,59 @@ def read(name):
     return json.loads((RESULTS / f"{name}.json").read_text(encoding="utf-8"))
 
 
+def check_comparison():
+    data = read("comparison")
+    assert data["adapters_sha256"]["B"] == read("protocol")["seed42"]
+    n, draws = data["open_questions"], data["draws"]
+    arms, sizes = data["open_arms"], data["sizes"]
+    initial = arms["M1"]["covered"]
+    assert initial + data["miss7"] == n == 256
+    assert data["miss14"] == arms["More"]["hits_on_miss7"][0] == 75
+
+    report = (ROOT / "COMPARISON.md").read_text(encoding="utf-8").replace("**", "")
+    tables = [line for line in report.splitlines() if line.startswith("|")]
+    rows = [[cell.strip() for cell in line.strip("|").split("|")] for line in tables]
+    rows = [row for row in rows if len(row) == 5 and row[1][0].isdigit()]
+    assert len(rows) == 17
+    observed = {}
+    for col, k in enumerate("ABCD", 1):
+        r = arms[k]
+        seven, fourteen = r["hits_on_miss7"], r["hits_on_miss14"]
+        assert len(seven) == len(fourteen) == draws + 1
+        assert sum(seven) == data["miss7"] and sum(fourteen) == data["miss14"]
+        assert all(0 <= y <= x for x, y in zip(seven, fourteen))
+        assert r["usable"] <= r["approved"] <= n * draws
+        assert r["usable"] + r["over"] <= n * draws
+        rescued = sum(seven[1:])
+        assert r["picked_on_miss7"] <= rescued <= r["covered"]
+        assert r["picked_total"] <= initial + rescued
+        task = data["cross_task"][k]
+        assert len(task["student_ifeval"]) == len(sizes["student_seeds"])
+        rotated = task["commonsense_rotated"] / (sizes["commonsense"] * sizes["orders"])
+        expected = [
+            r["approved"], r["usable"], r["over"], r["covered"], rescued,
+            sum(fourteen[1:]), sum(fourteen[2:]), initial + rescued,
+            r["picked_on_miss7"], r["picked_total"],
+            task["ifeval_rescues"], task["ifeval_greedy"], task["arc_rescues"],
+            task["arc_letter"], task["commonsense_original"], f"{rotated:.2%}",
+            mean(task["student_ifeval"]),
+        ]
+        for row, value in zip(rows, expected):
+            assert row[col] == str(value), (k, row[0], row[col], value)
+        observed[k] = expected
+
+    for i in (1, 2, 4, 5, 8):
+        change = abs(observed["B"][i] / observed["A"][i] - 1)
+        assert f"{change:.1%}" in report
+    for points in data["first_answer_D_points_x8"].values():
+        assert f"{points / (8 * n):.2%}" in report
+    print("Four-arm tables verified. M1 misses rescued in A/B/C/D:", *(observed[k][4] for k in "ABCD"))
+
+
 def check():
     if not __debug__:
         raise RuntimeError("Run without -O to enable checks")
+    check_comparison()
     protocol, sample, audit = map(read, ("protocol", "sample", "audit"))
     for name, expected in (("protocol", audit["protocol_sha"]), ("sample", protocol["sample_sha"])):
         assert sha256((RESULTS / f"{name}.json").read_bytes()).hexdigest() == expected

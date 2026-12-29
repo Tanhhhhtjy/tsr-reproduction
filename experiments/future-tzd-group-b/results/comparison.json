@@ -1,0 +1,238 @@
+{
+  "training_seed": 42,
+  "adapters_sha256": {
+    "D": "481a9ef2133c8bd741f66ab009c6eba00b379284e864ba31f23671803251a33a",
+    "C": "b25e44eca693a6dba9be655c729fb2c0810bcc984b65423526e8f91bf9c32b11",
+    "B": "5b89ff4b5081489c2a82f971f08ff68e09656ca39912e31e4717611c3a5df415"
+  },
+  "open_questions": 256,
+  "draws": 7,
+  "miss7": 90,
+  "miss14": 75,
+  "open_arms": {
+    "M1": {
+      "approved": 768,
+      "usable": 701,
+      "over": 170,
+      "covered": 166
+    },
+    "More": {
+      "approved": 754,
+      "usable": 688,
+      "over": 158,
+      "covered": 170,
+      "hits_on_miss7": [
+        75,
+        12,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hits_on_miss14": [
+        75,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "picked_on_miss7": 2,
+      "picked_total": 107
+    },
+    "A": {
+      "approved": 779,
+      "usable": 596,
+      "over": 338,
+      "covered": 153,
+      "hits_on_miss7": [
+        81,
+        6,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "hits_on_miss14": [
+        72,
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "picked_on_miss7": 3,
+      "picked_total": 104
+    },
+    "B": {
+      "approved": 791,
+      "usable": 758,
+      "over": 83,
+      "covered": 164,
+      "hits_on_miss7": [
+        73,
+        13,
+        3,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hits_on_miss14": [
+        65,
+        7,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "picked_on_miss7": 8,
+      "picked_total": 121
+    },
+    "C": {
+      "approved": 794,
+      "usable": 748,
+      "over": 119,
+      "covered": 164,
+      "hits_on_miss7": [
+        77,
+        9,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "hits_on_miss14": [
+        66,
+        6,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "picked_on_miss7": 1,
+      "picked_total": 113
+    },
+    "D": {
+      "approved": 744,
+      "usable": 723,
+      "over": 56,
+      "covered": 166,
+      "hits_on_miss7": [
+        79,
+        9,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hits_on_miss14": [
+        67,
+        7,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "picked_on_miss7": 3,
+      "picked_total": 97
+    }
+  },
+  "first_answer_D_points_x8": {
+    "A": 653,
+    "B": 817,
+    "C": 772
+  },
+  "sizes": {
+    "ifeval": 480,
+    "ifeval_missed": 254,
+    "arc": 512,
+    "arc_missed": 351,
+    "commonsense": 1221,
+    "orders": 5,
+    "student_pairs": 26,
+    "student_seeds": [
+      42,
+      43
+    ]
+  },
+  "cross_task": {
+    "A": {
+      "ifeval_rescues": 23,
+      "ifeval_greedy": 135,
+      "arc_rescues": 10,
+      "arc_letter": 397,
+      "commonsense_original": 767,
+      "commonsense_rotated": 3873,
+      "student_ifeval": [
+        150,
+        152
+      ]
+    },
+    "B": {
+      "ifeval_rescues": 87,
+      "ifeval_greedy": 200,
+      "arc_rescues": 255,
+      "arc_letter": 401,
+      "commonsense_original": 818,
+      "commonsense_rotated": 4020,
+      "student_ifeval": [
+        183,
+        185
+      ]
+    },
+    "C": {
+      "ifeval_rescues": 84,
+      "ifeval_greedy": 209,
+      "arc_rescues": 254,
+      "arc_letter": 398,
+      "commonsense_original": 788,
+      "commonsense_rotated": 3896,
+      "student_ifeval": [
+        176,
+        185
+      ]
+    },
+    "D": {
+      "ifeval_rescues": 109,
+      "ifeval_greedy": 225,
+      "arc_rescues": 251,
+      "arc_letter": 402,
+      "commonsense_original": 784,
+      "commonsense_rotated": 3890,
+      "student_ifeval": [
+        191,
+        187
+      ]
+    }
+  },
+  "input_sha256": {
+    "open_transfer/share/individual.csv": "3bf536a9d23382c726dfd683da6256e9995be9e333024531abb38f34615705fa",
+    "open_transfer/share/native.csv": "f7847a9279bf5a9da409dd849fb55e5f1ec9b67cfeafbc5667466cff648c75b9",
+    "open_transfer/share/pairs.csv": "fd71180074b51bca3f777ca2b7f97a4444dc761bf59dd76e5fa89205243499b2",
+    "open_transfer/share/knowledge.csv": "97645e0cddd20e98ceb8b051e185f6cb9776799f8d03fbc3ab1193d66880a7c5",
+    "group_d/check/seven.csv": "35668aa96a6b90c23c213fab709c54736ed547fd6f0732df7c2e3c2def095d4a",
+    "group_d/check/greedy.csv": "45a19b138fe838b5d4cf434e7d62ee6ae4cf73b1f9a303278e00aa6de1faa7cc",
+    "group_d/check/science.csv": "f524b88b0244ea2b6bacbb110b9ee7283bd6873bdfa6b30054aa0627bc7ed1a5",
+    "group_d/check/student_ifeval.csv": "c61ce81354d212119ab1b1a437473ff0008c463a6300cf01842bd7ab9bb5e202"
+  }
+}
