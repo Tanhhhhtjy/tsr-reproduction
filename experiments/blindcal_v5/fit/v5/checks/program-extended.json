@@ -1,0 +1,54 @@
+{
+  "baseline": "b8debaa7f69855343b25a8d419e3f07d354d500ebc76ed09b5e9219ae933ebea",
+  "extra": {
+    "all_candidate_word_bag_signed_residuals_zero": true,
+    "balanced_accuracy_by_construction": {
+      "bag_of_words_fold_by_source": 0.5,
+      "length_tie_half": 0.5,
+      "position": 0.5,
+      "question_word_overlap_tie_half": 0.5
+    },
+    "cells": {
+      "quorum4/dual_back": 6,
+      "quorum4/dual_front": 6,
+      "quorum4/natural_cot": 6,
+      "quorum4/short": 6
+    },
+    "family_counts": {
+      "quorum4": 24
+    },
+    "folds": 5,
+    "identity_invariants": {
+      "option/first": 12,
+      "option/second": 12,
+      "slot/0": 24,
+      "slot/1": 24,
+      "token_length_tie": 48
+    },
+    "labels": 96,
+    "lex_family": {
+      "quorum4": {
+        "0": 48
+      }
+    },
+    "lexical_counts": {
+      "0": 48
+    },
+    "matched_sources": 24,
+    "mutations_rejected": {
+      "invalid_append": 96,
+      "invented_work": 24
+    },
+    "sources": 24,
+    "unique_normalized_texts": 96,
+    "views": 48
+  },
+  "full": "0815a3bf8e907b846e4537353d72ac40f7f077250a58e8d5e8ef5bcde771703e",
+  "new": "dc9cb4ad5bc3743d78874f331f57d5b95cc38a9e66624dd40a1f60d7e78f3985",
+  "old_reproduced": true,
+  "overlap": 0,
+  "prior": "eff70474f176903be1862be2c30e95a2a7c215453b4d2ee7926b6156ffcb2e2f",
+  "seed": "BlindCheck-Cal/Fit/20261230/v5/quorum4",
+  "sources": 312,
+  "views": 624
+}

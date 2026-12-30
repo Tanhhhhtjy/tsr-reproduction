@@ -1,0 +1,5 @@
+{
+  "action": "new deterministic instances, two readers, no recycled IDs",
+  "before": 576,
+  "unused": 0
+}

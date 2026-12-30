@@ -1,0 +1,150 @@
+{
+  "D5": {
+    "held_truth_and_claims": 96,
+    "post_B": 320,
+    "pre_B": 128,
+    "pre_C_empty": true,
+    "threshold_cases": 13
+  },
+  "Fit": {
+    "checked": [
+      {
+        "all_views_once": true,
+        "anchors": 384,
+        "drop_failed_predictions": false,
+        "events": {
+          "claim": 650,
+          "compare": 384,
+          "dialogue": 384,
+          "focus": 384,
+          "human": 1536,
+          "program": 650,
+          "q_obj_kl": 500
+        },
+        "nonempty_solve_roots": 299,
+        "paired_roots": 312,
+        "shares": {
+          "claim": "1/10",
+          "compare": "1/10",
+          "dialogue": "1/10",
+          "focus": "1/25",
+          "human": "11/25",
+          "program": "4/25",
+          "q_obj_kl": "3/50"
+        },
+        "steps": 384
+      },
+      {
+        "all_views_once": true,
+        "anchors": 384,
+        "drop_failed_predictions": false,
+        "events": {
+          "claim": 650,
+          "compare": 384,
+          "dialogue": 384,
+          "focus": 384,
+          "human": 1536,
+          "program": 650,
+          "q_obj_kl": 624
+        },
+        "nonempty_solve_roots": 312,
+        "paired_roots": 312,
+        "shares": {
+          "claim": "1/10",
+          "compare": "1/10",
+          "dialogue": "1/10",
+          "focus": "1/25",
+          "human": "11/25",
+          "program": "4/25",
+          "q_obj_kl": "3/50"
+        },
+        "steps": 384
+      }
+    ],
+    "reserves": 65
+  },
+  "cpu_only": true,
+  "fixture": {
+    "extract": {
+      "all_rows": true,
+      "batches": 0,
+      "bytes": 0,
+      "requests": 0,
+      "seal": "84481548da0950dbce29baf172fc70392fe0ee4d511ac28739870beab2171f12",
+      "stage": "extract",
+      "tokens": 0
+    },
+    "postb": {
+      "all_rows": true,
+      "batches": 2,
+      "bytes": 14598144,
+      "requests": 4,
+      "seal": "8fdd30754b966669654b308962a9e502211b3838d9dcd011c0c184908d5fdd36",
+      "stage": "postb",
+      "tokens": 48
+    },
+    "postc": {
+      "all_rows": true,
+      "batches": 1,
+      "bytes": 3041280,
+      "requests": 1,
+      "seal": "39923d008898ca8cfcec538142ddddd65519a317aea8df465ec106ab06975481",
+      "stage": "postc",
+      "tokens": 10
+    },
+    "postq": {
+      "all_rows": true,
+      "batches": 1,
+      "bytes": 3041280,
+      "requests": 1,
+      "seal": "2b2b9b049c95f63d66a5be7b2877f826567af43b65c50ef0283fd1f70de6f48c",
+      "stage": "postq",
+      "tokens": 10
+    },
+    "reserve-01-extract": {
+      "all_rows": true,
+      "batches": 0,
+      "bytes": 0,
+      "requests": 0,
+      "seal": "6fde0929e390651a12df6f0cf98372bc7b5a39a053b7f6f2526cc01d207fc958",
+      "stage": "reserve-01-extract",
+      "tokens": 0
+    }
+  },
+  "guard": 11,
+  "numeric": {
+    "physical_order": 16,
+    "rho_tests": 7,
+    "shares": [
+      0.44,
+      0.16,
+      0.06,
+      0.1,
+      0.04,
+      0.1,
+      0.1
+    ]
+  },
+  "parents": [
+    "audit",
+    "seals",
+    "controls",
+    "evaluation/seals",
+    "evaluation",
+    "training/runtime",
+    "training/formal/steps",
+    "training/formal/snapshots",
+    "inputs/blind",
+    "raw/blind",
+    "inputs/extract",
+    "raw/extract",
+    "inputs/pair",
+    "raw/pair",
+    "inputs/postq",
+    "raw/postq",
+    "inputs/postc",
+    "raw/postc",
+    "inputs/postb",
+    "raw/postb"
+  ]
+}

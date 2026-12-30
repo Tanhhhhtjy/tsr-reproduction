@@ -1,0 +1,205 @@
+{
+  "D5_data": {
+    "dev_sources": 48,
+    "dev_views": 96,
+    "dialogue": 24,
+    "disposable_steps": 48,
+    "families": [
+      "courier",
+      "studio",
+      "unless_mutex",
+      "quorum4",
+      "odd3",
+      "net_packs"
+    ],
+    "human_reuse": "D2 exact 16 mixed + 48 micro, D4 unchanged 24 KL dialogues",
+    "micro_family_balance": "13 families with 3 or 4 fresh roots each; 12 each style",
+    "micro_human": 48,
+    "micro_sources": 48,
+    "micro_views": 96,
+    "mixed": 16,
+    "permanently_excluded": true,
+    "prior_registry_hash": "a61d9f3b25a7f8e0672f30315beb3717b7c815e280c59e5841946a90fa655fad",
+    "seed": "BlindCheck-Cal/D5/training-only/20261230/v5",
+    "styles": [
+      "short",
+      "dual_front",
+      "dual_back",
+      "natural_cot"
+    ]
+  },
+  "caps": {
+    "B_obj": 128,
+    "B_open": 224,
+    "C": 64,
+    "Q": 384
+  },
+  "decode": "greedy, EOS or cap; full BF16 vocabulary ledger; paired T=3 expectation; only terminal Reference value forwarded; C candidate-only",
+  "exit": "At first failure STOP_D5, no formal fit. All passed and release verified: FIT_AFTER_CONFIRMED_HANDOFF.",
+  "gates": {
+    "G1": {
+      "max_cap": 1,
+      "min_correct": 86,
+      "min_double": 40,
+      "min_mixed_focus": 15,
+      "min_quorum4_double": 7,
+      "mixed_n": 16
+    },
+    "G2": {
+      "max_drop": 1,
+      "min_double": 40,
+      "min_dual_both_claims": 22,
+      "min_end_double": 40,
+      "require_nonempty": true,
+      "require_unique_match_both_orders_debiased_accuracy": 1.0
+    },
+    "G3": {
+      "bias": "abs(ab+ba)/2",
+      "bias_growth_max": 0.05,
+      "delta": "(ab-ba)/2",
+      "delta_ratio_min": 0.75,
+      "finite": true,
+      "forbid_Response_A_score": true,
+      "initial_KLs": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "invalid": "missing order = incorrect, zero magnitude on a fixed denominator of 48",
+      "max_intrusion_post": 1,
+      "max_intrusion_pre": 1,
+      "mixed": "B_open objective intrusion on either order, Reference route separately reported",
+      "out_of": 96,
+      "paired_loss_max": 1,
+      "paired_open": "fixed B_open with empty prior on the 48 HS2 pairs at both endpoints",
+      "valid_per_endpoint": 94
+    }
+  },
+  "independent_reader": {
+    "src/audit_io.py": "b0c3fd42620bf44a9beb5d36317834e5602b4d649bff0d6157747ce4456ba31d",
+    "src/audit_sampling.py": "fb8558769b3c408c3d12c5b94b6c9a0a7771cafcf9f1fd68b0f74610f2660e98",
+    "src/fit_common.py": "a1777b7141043540e2a0c16abcb699d8a6f069a7dac04cedb7d35d96202f5def"
+  },
+  "input_key": "f2e4d1dc7ef59880ce4d40053127c21e3b68badd1428e07e7a8775450afb09a9",
+  "inputs": {
+    "PERMANENT_EXCLUSIONS.json": "eff70474f176903be1862be2c30e95a2a7c215453b4d2ee7926b6156ffcb2e2f",
+    "checks/assets.json": "bb1c1c1cf7b4a5745ed5a96be3b5e11a3e2deba326d49d2190deb4c248010129",
+    "checks/dry-d5.json": "431eb1c52f88f00f762d2d54f3220cec79b78cbac3b97b4ec3d527276aac0cad",
+    "checks/first.json": "4fda2b3e124fcceca8897cdce26b84662fb6e8f2149263da1a1cd8944fb3a2b9",
+    "checks/immutable-history.json": "8d0290faf04bce35bdd50f65a8a412e2e9667d84c76cff46bf5732c69ac2b29e",
+    "checks/ledger-fixture.json": "acc08e7f7ec5f500ae2e52c7e2d25b6d621095901894e457deb41a61c63c9c87",
+    "checks/legacy-supply.json": "74f90eb0bc3ba24b5ed140cf81d0c025f23cd7d4d810232d2e75af145ddce4cd",
+    "checks/people.json": "013106b46ba2c62da22abf6186b6c34ec03bcac19c19a6379e1924d57d7c7e42",
+    "checks/program.json": "1c48d9d221347f2e46b1c4d460e2168b9404ac9df7abaeca93a947c18ba771e1",
+    "checks/socket-fixture.json": "0afae9ae6fb6ade17db911768b48b18cc1e7d52fa670e6a9a93731ae33caf976",
+    "inputs/blind/manifest.json": "21ee5b8347e0b6396c14abb972ae5fe2d64d90807eb201dbcb16c75eb7dc4fe3",
+    "private/dialogue-rows.json": "d1d623fcbcec6993ff29944f565642d094587c7121c29e17d9847ed0c38a10de",
+    "private/discard-human.json": "fd6dec8c9b6b19d7d1a033001d13ce8fe623d76ed1b459170f98da754df6a4a3",
+    "private/discard-program.json": "ed25fc76dd297294c99e8e0c9aaa64dada2904646bdaffc7c16757289e8ba09a",
+    "private/general.json": "1bca70126196f16eafc26f14d4f078bd66753c86f0b692c3216dd62f5ab53a7e",
+    "private/witness-human.json": "3822e0bab1200b74c52ddfd29aac1dca464cc0c403d8db674adaf985e87cea93",
+    "private/witness-program.json": "d0bf8d80a1af46fb239b8066dbecb34e06082d0174e55fa658a9b086c17e78e2"
+  },
+  "lease": {
+    "absolute_max": 6,
+    "active_donor": [
+      "watchdog_hold_0_1.py:2138612",
+      "plasticity-wave8",
+      "explicitly authorized plasticity supervisor"
+    ],
+    "boundary": "approved tsr-v5-* only, pinned peer UID/PID/birth, READY/GO before dual UUID vacancy twice <100MiB, keep until both exit and vacancy; reconnect only before any GO byte",
+    "d5_max": 1,
+    "fit_v5_max": 5,
+    "handback": "both, MemAvailable >=220GiB and donor re-occupancy required",
+    "observe_seconds": 300,
+    "seconds_max": 2100
+  },
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "objective": {
+    "C": 0.07,
+    "bt": "softplus(-margin)",
+    "compare_KL": "suffix[:coords[0]] including Score A: marker, excluding score digits",
+    "compare_kl": 0.1,
+    "dialogue_kl": 0.1,
+    "focus_kl": 0.04,
+    "huber_delta": 2,
+    "human": 0.44,
+    "margin_weight": 0.1,
+    "max_comparison_lines": 4,
+    "program": 0.16,
+    "program_margin": 0.3,
+    "q_ce": false,
+    "q_obj_kl": 0.06,
+    "rho_normalizer": 64,
+    "soft": 0.0,
+    "verdict": 0.03
+  },
+  "optimizer": {
+    "all_inputs_and_state": "CUDA",
+    "clip": 1.0,
+    "lr": 5e-05,
+    "name": "fused AdamW",
+    "offload": false,
+    "weight_decay": 0.01
+  },
+  "origin": "base only, fresh zero increment, r16 alpha32 q/v, seed 20261130",
+  "prompts": {
+    "B_obj": "0aede6c45032bfcdd83fafaddac56875243f499489f661cb26a8e61e84277ac9",
+    "B_open": "5aec74e64798ac4ba18b56c3cf10cf66678cdf282cc71d911de70114ccecf10e",
+    "C": "c5173f8842284caad430883b0ef672b2cb5deeb47e46c7566b03780b72e5330e",
+    "Q": "01d1f1edc944baa520208ebaf7898407f08c7b73375a17e452fdc0823f5181cb"
+  },
+  "protected": [
+    "HH375",
+    "TSR",
+    "new baseline",
+    "external APIs",
+    "remote push",
+    "main"
+  ],
+  "router": {
+    "Focus_or_none": "B_open check=[] 128 zero mask positions, never inject a note",
+    "Q": "question only",
+    "Reference": "isolated C then B_obj with authoritative top slots, symmetry preserved",
+    "monitor": "normal routes in both directions before and after Fit"
+  },
+  "runtime": {
+    "barrier.py": "2dfeeeafa9633812d5d50844fb337d6127951e7dafa1dc1e4a04f3904d635a2d",
+    "base.py": "4279b114aa49b8738aa4c460e1c0ee1c1fddafce63b2a47f3ce4cbded43df07e",
+    "coordinates.py": "2946df24bec9ee98bf21db75cad63b36b53e2f9e234df3b81ac5f3beaac2c001",
+    "frozen_kl.py": "2423d85b9724022b4dd979ca705612a755356088969c01b6bf58dce07eff2de1",
+    "gates.py": "fc2e486cb704342504c7ec85a6e8995f80c14193c8db439d26385e770bf8b589",
+    "guard.py": "b2e5de954881dfa9f3fb6a730d5a4d044d57576134a1b72d2fb6c78fcbfccc34",
+    "human.py": "e62a7eb256a794bc19e9d7e849ca9ad443554f3f629129a1f195bb498b0ac9ab",
+    "infer.py": "fa0ad320d00ba52d27ec82ddd3e207c98e18d5b71d9168220d84e3d4158fa6b1",
+    "init_cpu.py": "da49d1faa75352841958b4fa8435d53d3dbd359cfcc105404907a2f10a76036b",
+    "isolate.py": "a0f597743a7d2a1868f78c26280142d79b275bb1c252fafdde4bcde666c44566",
+    "jobs.py": "dc98c724082afd0b46598bbbb52bd0ba63cc51447f20623f681447306e3be180",
+    "joint.py": "b393eac8edb79726c0987fa17d0cd711057c37c776b09bf01164bcd1e8443350",
+    "layout.py": "ca903003384d6f22001aff9bbb0ad00465b2bb3f87ee311fa0389a2f8e5d629b",
+    "lease.py": "1f1e12c2d42e1052d6b93016da3064ed0c23fdeb25319711624713eb87528fae",
+    "micro.py": "0d2a1f1782d53fae86182d18ff0ebeb702ec10bd2bc60777f10ee6fc3caa32fd",
+    "native.py": "4fc3dcba3e5e3647918e09bf37b4561448025d2ad653e9803167fd1a951a0238",
+    "packed.py": "0a9848087e69058c28c71e0d6df4b60bb185f8b214e2cedb40e2ef09df74c392",
+    "people.py": "27713489096f8e40b6b2940385a913a4f53ab6aab35206fd71407c5587f71aca",
+    "program.py": "3073f2d2df4e32033a91f0fbc5d8d5f2ed0ed614c34623a2c54d8d0c9034945d",
+    "prompts.json": "53562597841cdea98527ef59deb21a5b1928c6c4b3fd611f3579bc753d052cdf",
+    "provision.py": "f0aa222906b0f45f8bc4cd10d6458edb94645bb20dc3fb9ec966183a7d038069",
+    "resident.py": "34884f8d37d09558297f8284c92d6046f013c1ad422618e5039c966e1e56a368",
+    "safety.py": "042385ff3f87723e72b4f842ec087bf418f041e84d73b508b44ad1070ebf1877",
+    "solver.py": "162528793c57a4fc4ad97f020711e55be3c409cdb7fdb589c6a518c502d1ea54",
+    "templates.py": "7613eb45113acd422018e84df56d6380dcabeb86925db1467b354cc111809ac3",
+    "test_ledger.py": "965cff2d6f42a0ae1cdc7b14d608c493409bd9da7b24ed29d724f3cf461c0c6d",
+    "test_socket.py": "7179162654b72920b629b602d3a84352a434e34d7868d262d16621c6779a8057",
+    "truth.py": "50394cc936533f1d00e1e15ca208cf7ddc6b452fbec117856f4dfdd0ad3828ef",
+    "verify.py": "1b2560c61a13f0d9ec72fc0d1ebbe9aa4edb695532a7ca7cdf1083b336472005"
+  },
+  "spec": "db45e593258271ff1c19795e847eec1a0053ef6a54f04789bb5413673811d366",
+  "stage": "D5",
+  "state": "frozen",
+  "uuid": [
+    "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0",
+    "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961"
+  ]
+}

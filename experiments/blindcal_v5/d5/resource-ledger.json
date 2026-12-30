@@ -1,0 +1,89 @@
+{
+  "available": 400.1487121582031,
+  "both_exited": 1798620522.3032572,
+  "card_hours": 0.25431739423010086,
+  "exits": [
+    0,
+    0
+  ],
+  "full_handoff_check": true,
+  "lease": "1798618709707161206",
+  "mode": "d5",
+  "outcome": "STOP_D5",
+  "pids": [
+    1631500,
+    1631518
+  ],
+  "protocol": "abe43dfecf26c19c5b0ada3975b34d6e3488ffd576ce5e4eddd20a40be7a9084",
+  "reason": null,
+  "return_proof": {
+    "closed": 1798620522.3370173,
+    "confirmed": true,
+    "free_read": 1798620522.325567,
+    "last": {
+      "chains": {
+        "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961": [
+          [
+            1718588,
+            1718585,
+            1718558,
+            1718530,
+            1496511
+          ]
+        ],
+        "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0": [
+          [
+            1718590,
+            1718586,
+            1718555,
+            1718530,
+            1496511
+          ]
+        ]
+      },
+      "detached": true,
+      "donor": true,
+      "gib": 397.97896575927734,
+      "owners": {
+        "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961": [
+          1718585
+        ],
+        "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0": [
+          1718586
+        ]
+      },
+      "snapshot": [
+        {
+          "pids": [
+            1718590
+          ],
+          "used": 4639883264,
+          "uuid": "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0"
+        },
+        {
+          "pids": [
+            1718588
+          ],
+          "used": 4681826304,
+          "uuid": "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961"
+        }
+      ],
+      "time": 1798620608.0009015
+    },
+    "memory_at_handoff": 400.15941619873047,
+    "upstream_at": 1798620606.9782062,
+    "upstream_delay": 84.67494893074036
+  },
+  "return_requests": [
+    1798620521.03659,
+    1798620521.0366015
+  ],
+  "seconds": 457.7713096141815,
+  "segment": 1,
+  "start": 1798620064.5319476,
+  "utc": "2026-12-30T08:48:42.303273+00:00",
+  "uuid": [
+    "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0",
+    "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961"
+  ]
+}

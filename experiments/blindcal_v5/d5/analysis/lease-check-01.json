@@ -1,0 +1,48 @@
+{
+  "acknowledged_by_donor": 1798620606.9782062,
+  "approval_receipt": "d124f9c07ef9cc6849457731881bbadfb3fc49d6730ca02e243364dc04056ac1",
+  "authority": "ad6e536c6bd37d1f3e5f5614e2bc67d42ce659f05dab8a0ec742a86a4fa8d589",
+  "available": 400.15941619873047,
+  "boundary": "train/reset -> train/plain",
+  "bridge": "999e9c43ae6d624262c1c06bd1b4f074ac7be9daa4f3d53dfb78da79b1c35896",
+  "closed": 1798620522.3370173,
+  "connected_at": 1798618719.1174476,
+  "dual_clearance": [
+    1798620522.3263817,
+    1798620522.3267787
+  ],
+  "exit": [
+    0,
+    0
+  ],
+  "go": 1798620064.5319476,
+  "lease": "1798618709707161206",
+  "mode": "d5",
+  "owners": {
+    "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961": [
+      1718585
+    ],
+    "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0": [
+      1718586
+    ]
+  },
+  "protocol": "abe43dfecf26c19c5b0ada3975b34d6e3488ffd576ce5e4eddd20a40be7a9084",
+  "reason": "peer_closed",
+  "releases_proof": "4bd9502262a1b8235f579aad2bef0799249f3ad6ce447722bf756704e94e0d65",
+  "seconds_server": 457.805,
+  "segment": 1,
+  "server_receipts": [
+    "adad274cad69859ad1f811a5b252e36648688543b4663b4d23c1614a2954957e",
+    "17d4044a6a64d3f3b234cb65ff1ca8e120f6b962a7bafeff7165be318b2d3991"
+  ],
+  "signed_ancestors": {
+    "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961": [
+      1496511
+    ],
+    "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0": [
+      1496511
+    ]
+  },
+  "transport": "fbddef58a9a9e8938ea4ae8252d9df0d2e8aa5e6665c8a6f14b6371eeb23ab7e",
+  "worker_exit": 1798620522.3032572
+}

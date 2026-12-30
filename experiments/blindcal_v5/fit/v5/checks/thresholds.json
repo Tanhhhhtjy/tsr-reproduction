@@ -1,0 +1,131 @@
+{
+  "code": "b9fd1d114d13448c0aff291ebf4b2158a81ea3bb51d30cdae70ff2166d5adbb0",
+  "gates": 44,
+  "identical_algorithm": true,
+  "prior": "3811c32866e67b3be8b77eb24d37f65b596246537577ea313d3c30bcc3b8872c",
+  "thresholds": {
+    "action": "all required, no score trade. Passing authorizes review only",
+    "closed": {
+      "discrete": [
+        84,
+        96
+      ],
+      "dual": [
+        84,
+        96
+      ],
+      "mcnemar_one_sided_max": 0.05,
+      "min_net": 22,
+      "natural": [
+        42,
+        48
+      ],
+      "reference": 100,
+      "source_both": [
+        168,
+        192
+      ]
+    },
+    "counts": {
+      "anchor": [
+        8,
+        8
+      ],
+      "closed": [
+        730,
+        768
+      ],
+      "diverse": [
+        367,
+        386
+      ],
+      "pool": [
+        599,
+        630
+      ],
+      "public": [
+        518,
+        544
+      ]
+    },
+    "diverse_main": {
+      "additional_brief_reporting_only": 108,
+      "consensus": [
+        29,
+        39
+      ],
+      "different_source_reporting_only": 169,
+      "strict_same": [
+        116,
+        193
+      ],
+      "wide": [
+        78,
+        193
+      ],
+      "wide_reversal_max": 0.2
+    },
+    "endpoint": {
+      "both_right_gain_min": 0,
+      "both_wrong_growth_max": 2,
+      "compatible_loss_max": 3,
+      "max_lost": 4,
+      "n_human": 32,
+      "n_program": 32,
+      "net_gain_min": 0,
+      "source": "paired_monitor.py and signed PairCal endpoint",
+      "strict_same_gain_min": 3
+    },
+    "instrument_T3": "native T1 six-digit mass min .50 and mean .90 separately",
+    "public": {
+      "anchors": [
+        8,
+        8
+      ],
+      "bootstrap_n": 10000,
+      "bootstrap_seed": 20261130,
+      "complete": [
+        259,
+        272
+      ],
+      "controls": [
+        "raw_D",
+        "Cal_D",
+        "paired_raw"
+      ],
+      "long": [
+        141,
+        165
+      ],
+      "near": [
+        47,
+        69
+      ],
+      "opposite_max": 54,
+      "short": [
+        61,
+        107
+      ],
+      "strictly_greater_than_05_quantiles": [
+        0.0,
+        -0.08,
+        -0.03
+      ]
+    },
+    "same_temperature": {
+      "constrained_dual_gap_ge_030": [
+        6,
+        10
+      ],
+      "strict_reversal_le": [
+        157,
+        315
+      ],
+      "wide": [
+        63,
+        315
+      ],
+      "wide_reversal_max": 0.2
+    }
+  }
+}

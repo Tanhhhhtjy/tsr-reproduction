@@ -1,0 +1,10 @@
+{
+  "complete": 48,
+  "full_bf16": true,
+  "independent_rows": 4,
+  "invalid_no_reweight": true,
+  "partial": 46,
+  "real_inference": 0,
+  "reject_bad_marker": true,
+  "synthetic_only": true
+}

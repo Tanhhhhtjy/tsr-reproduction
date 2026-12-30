@@ -1,0 +1,59 @@
+{
+  "estimate_only": true,
+  "captured": "2026-12-30T16:14:45+08:00",
+  "devices_accessed": false,
+  "prior_v4r_resource": "fdc50d9ece76f33dcf4ce90102d048f4422f25982cb23b3033e6d5591fbd19ad",
+  "prior_v4r_summary": "fe5b0064995fcd59d8d7d263de2927d0d0ecc395051a3ad577d1f5ff4aac9cfe",
+  "v4r_device_seconds_per_segment_pair": {
+    "d4": 924.1168920993805,
+    "cache": 2509.5083696842194,
+    "train": 2670.921020269394,
+    "measure": 1970.1802661418915
+  },
+  "prior_segments": [
+    924.1168920993805,
+    2014.1740670204163,
+    495.3343026638031,
+    2032.647922039032,
+    638.2730982303619,
+    1970.1802661418915
+  ],
+  "v4r_card_hours": 4.485959193441603,
+  "transfers_allowed": 6,
+  "seconds_per_transfer": 2100,
+  "max_card_hours": 7,
+  "elapsed_card_hours": 0,
+  "unknown": "waiting time and actual lengths",
+  "max_requests_Q_C_B": {
+    "D5": [
+      368,
+      256,
+      448
+    ],
+    "training base cache": [
+      2160,
+      3136,
+      3136
+    ],
+    "all 65 reserves upper bound": [
+      65,
+      130,
+      130
+    ],
+    "final": [
+      739,
+      2680,
+      2680
+    ]
+  },
+  "max_raw_tokens": {
+    "D5": 258048,
+    "training base cache": 1732608,
+    "all 65 reserves upper bound": 62400,
+    "final": 1055616
+  },
+  "worst_case_bf16_logits_bytes": 945434198016,
+  "filesystem_available_bytes": 1458548244480,
+  "v4r_fit_logits_only_bytes": 176407925760,
+  "note": "No live progress is inferred from v4r. The upper bound on logits excludes optimizer states, manifests and filesystem overhead. Raw C bound is per distinct candidate, not per direction and candidate. Compare and reserve capped at 224 tokens. No extra lease on budget exhaustion."
+}

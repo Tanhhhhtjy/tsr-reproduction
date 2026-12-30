@@ -1,0 +1,19 @@
+{
+  "ack": "peer pid,uid,birth",
+  "expiry": true,
+  "fixture": true,
+  "foreign_fail_closed": true,
+  "keepalive": true,
+  "owners": [
+    "wave8",
+    "watchdog",
+    "pinned owner"
+  ],
+  "partial_no_retry": true,
+  "physical_gpu_calls": 0,
+  "pre_go_reconnect": 2,
+  "pre_go_telemetry": 0,
+  "rejected_other_project_and_wave": true,
+  "release_before_close": true,
+  "strict_vacancy": true
+}

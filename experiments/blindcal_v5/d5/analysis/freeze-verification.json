@@ -1,0 +1,44 @@
+{
+  "authority": "db45e593258271ff1c19795e847eec1a0053ef6a54f04789bb5413673811d366",
+  "blind_inputs": [
+    256,
+    2160
+  ],
+  "bound_inputs": 41,
+  "bound_runtime": 56,
+  "cpu": true,
+  "cuda_access": false,
+  "d5": "abe43dfecf26c19c5b0ada3975b34d6e3488ffd576ce5e4eddd20a40be7a9084",
+  "extractions": 106,
+  "gates": 44,
+  "history": 421,
+  "io_directories": 20,
+  "main_panels": [
+    192,
+    272,
+    15,
+    24
+  ],
+  "monitor": 64,
+  "near": 26,
+  "old_human_exact": true,
+  "people": 1536,
+  "permanent": [
+    1103,
+    1487
+  ],
+  "real_KL": "deferred to runtime",
+  "reserve": 65,
+  "sources": [
+    48,
+    48,
+    312
+  ],
+  "static_checks": true,
+  "v5": "412a619327a77d78fd17e49ab323979761e5f073270d72f9540e8a8521825c8b",
+  "views": [
+    96,
+    96,
+    624
+  ]
+}

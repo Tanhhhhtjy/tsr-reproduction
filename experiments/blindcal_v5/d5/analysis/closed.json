@@ -1,0 +1,38 @@
+{
+  "api": 0,
+  "checks": {
+    "D5_REPORT.md": "b6be6f67c1dc669318e9e1ea07475e0f51a69dc9d1b2652de1279b57088ca82d",
+    "D5_SUMMARY.json": "6270c40f85ed6e6d547d6e4d0b94afb8bb152638efe3ad0c9a50cd59108ee973",
+    "d5/analysis/freeze-verification.json": "519a32daf9eaabf9eec4df5ec23890b7b5df2d68277dbe82b0e456d58d45110c",
+    "d5/analysis/g1-breakdown.json": "943d6d9bfb020db7c7ef23e70c49cb39125334988695fd385f0ad9bb827cb09a",
+    "d5/analysis/lease-check-01.json": "440fe262e5faca3d44faa827f79cd338fc4c689616797f7bed0101904e464232",
+    "d5/analysis/verified.json": "05d85c0f143b5a2a9214725d9cc094b12fe513660fdbe082494b1d92cc5b9bca",
+    "d5/lease-final.json": "ed7e817296749f4689ced5019083ce7326cd3fc0e7ec8acbe9e688c10f2222d3",
+    "d5/seals/check-blind.json": "bab0d1717a87ea51e26978f17fe1691847a5f36a81b860cdceb48b6bc29f4b8f",
+    "d5/signals/stop.json": "ba31b44f2665b549d0feb29827990e108a8ec6b99977391408b729d21d451e4f",
+    "d5/summary.json": "6270c40f85ed6e6d547d6e4d0b94afb8bb152638efe3ad0c9a50cd59108ee973"
+  },
+  "disposable_steps": 0,
+  "fit_protocol": "412a619327a77d78fd17e49ab323979761e5f073270d72f9540e8a8521825c8b",
+  "fit_started": false,
+  "formal_steps": 0,
+  "gpu_hours": 0.25431739423010086,
+  "heldout_panels_opened": false,
+  "micro_started": false,
+  "old_pins": 421,
+  "protocol": "abe43dfecf26c19c5b0ada3975b34d6e3488ffd576ce5e4eddd20a40be7a9084",
+  "real_fit_leases": 0,
+  "registry_entries": 1487,
+  "route": "STOP_D5",
+  "timing": "GO to both processes exited",
+  "unused_segments": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "used_segments": [
+    1
+  ]
+}

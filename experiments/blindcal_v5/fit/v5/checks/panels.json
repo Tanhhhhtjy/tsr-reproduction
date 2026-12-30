@@ -1,0 +1,44 @@
+{
+  "actual_panel_reads": 0,
+  "by_test": {
+    "closed": 72,
+    "monitor": 96,
+    "pools": 1296,
+    "public": 512,
+    "ranks": 1024,
+    "read": 60
+  },
+  "route_tests": 4,
+  "rule_hash": "74cfbc2a9d8639253154fe1f3fa036a4c45c62e0848224197bba46e3159dba60",
+  "source_hashes": {
+    "judge-paircal-20261212/drift-gate-2/src/dgstats.py": "3feb1c6d894294b138e3592f9ee414fbf25fae48ee2d11b705ee7c8d8fab2b5e",
+    "judge-paircal-20261212/src/panels.py": "8cfd62ccf7aa3f9e68edc0aecf50af61f25f3126158f91e482d2a77b996e4e1f",
+    "judge-paircal-20261212/src/qualitative.py": "0708d3f1f032a43d9c7a7cdba56e9dd41577cba993f1d16592c2cd653da09d79",
+    "judge-pairwise-probe-20261209/src/pairprobe.py": "a2d76fd6b45901789618f2a19a03822dee5214f0ddf87fed4d02a07b5567a989"
+  },
+  "synthetic_aggregate": {
+    "full": {
+      "directions": 2552,
+      "hash": "059ae03762fa6f646c2878bbff037a23b7713f4a6a407f7353b7ed8845d23f9b",
+      "passes_by_panel": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "gaps": {
+      "directions": 2552,
+      "hash": "b3653bb8de3804aebd9a318b9f0e6bdb31137fd9b8ab76443b7ac20d0efc7b53",
+      "passes_by_panel": [
+        false,
+        false,
+        false,
+        true
+      ]
+    }
+  },
+  "synthetic_only": true,
+  "tests": 3060,
+  "verification": "00c54d5a1a69fd562e8d3e5f0bf4e2def397cf3c35be01611fba5586ef644b65"
+}

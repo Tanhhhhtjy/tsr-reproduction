@@ -1,0 +1,234 @@
+{
+  "admission": {
+    "eligible_focus_min": 1152,
+    "min_each_family": 24,
+    "min_native": 1383,
+    "n": 1536,
+    "n_family": 13,
+    "previous_extractions": 106,
+    "program_min": 500,
+    "program_views": 624,
+    "reused_neighbors": 26,
+    "selected_focus": 384
+  },
+  "caps": {
+    "B_obj": 128,
+    "B_open": 224,
+    "C": 64,
+    "Q": 384
+  },
+  "d5": "abe43dfecf26c19c5b0ada3975b34d6e3488ffd576ce5e4eddd20a40be7a9084",
+  "decode": "greedy, EOS or cap; full BF16 vocabulary ledger; paired T=3 expectation; only terminal Reference value forwarded; C candidate-only",
+  "eligibility": "1690 accepted, 89 permanent exclusions, exact quotas from remaining 1601, 65 unused HS2 reserves, exact-match bucket reuse after exhaustion",
+  "inputs": {
+    "checks/contract.json": "42c0f9ca5ffc50b79dbf1101374782d3b5a4692359c76a2866d55e46cfbc0479",
+    "checks/dry-cache.json": "ac2872d2b4fd38c264dd4629cb58004bbb81d34a0fdf0c884d442ce12dc83fce",
+    "checks/dry-layout.json": "f9daaf65c7e6034095de33b75c8fdcaecafa1fa1f0fbb726767d06cedd57e982",
+    "checks/dry-measure.json": "0c53f79b5f404eef9fdc3232d30456dd45a6791cac3ad7e6aa28440e7162dec9",
+    "checks/dry-train.json": "6f9f1c6d2d5e0d4427d94062f645feef6f025a9f17074d38e9ea06dd9652a9c3",
+    "checks/initial-supply.json": "5a7a8e3c5b1f5b5a3e5100719fb7d2d4ab850c7f1b98fbbda83357852c9b9e3e",
+    "checks/initial.json": "f9daaf65c7e6034095de33b75c8fdcaecafa1fa1f0fbb726767d06cedd57e982",
+    "checks/panels.json": "fda493c39f9729f1e3fb3ee8e82c30cd0ce45a315c4abeb1f285b483c2072498",
+    "checks/people.json": "c8a33e778f42b99c452fd26ed1d351152d5bc7427f3fac0c23d84051b56720c9",
+    "checks/program-extended.json": "e6787baeeedb837e02843ee1f900e79a98496a1d84904eab4073b22497ebecee",
+    "checks/reuse.json": "e1d63676df6cbe14e19da24f193b38cbc406f0a8e5f2eeba40961d32020866d2",
+    "checks/thresholds.json": "565518fe5bb5d51607b00c5741a94acc9c73a5325503f2253ecf503d32b43eef",
+    "checks/v5.json": "82e5142b78968040bd023fc7149031c9d4e62224e72074dea045d7b0913db74f",
+    "private/monitor.json": "8171cf3d12bf1b465af7d8967c58e78378c4f9c7b71e2c0aa1ae58f8ea6a4cb5",
+    "private/near-kept.json": "07f4f41c7a328362d9d7334ee5b89dfc9b9f7c19b16222e80edda80374b69ffa",
+    "private/near-teachers.json": "839ac07dc3378ccabd7b48f025723ff469e14db0c09e23636de8989d41bfcd8b",
+    "private/original-576.json": "b8debaa7f69855343b25a8d419e3f07d354d500ebc76ed09b5e9219ae933ebea",
+    "private/people.json": "e32c97e11fae83d3ce02b8cbeaa3777e5540adedcf8820d6986b7473229a51b8",
+    "private/program-teachers.json": "78726d42ab8d3df440e6efd621da321c9bb517c85e3156cf169bad4f879705db",
+    "private/program.json": "0815a3bf8e907b846e4537353d72ac40f7f077250a58e8d5e8ef5bcde771703e",
+    "private/quorum4.json": "dc9cb4ad5bc3743d78874f331f57d5b95cc38a9e66624dd40a1f60d7e78f3985",
+    "private/reserves.json": "717e6b8b59cdb0097167d9d5885ef5b09c4eacb9aa07d759adbf60a5981b40a7",
+    "private/reused-extractions.json": "735b8b0c9acdcedfa27db9c27fd2472e129c53f51506508eae55c0610b00c9f0",
+    "run/inputs/blind/manifest.json": "2b1f4a7bf15322327fc2cbba6f2e1bd769f8b588c7b8afeffed0161bc5435776"
+  },
+  "lease": {
+    "absolute_max": 6,
+    "active_donor": [
+      "watchdog_hold_0_1.py:2138612",
+      "plasticity-wave8",
+      "explicitly authorized plasticity supervisor"
+    ],
+    "boundary": "approved tsr-v5-* only, pinned peer UID/PID/birth, READY/GO before dual UUID vacancy twice <100MiB, keep until both exit and vacancy; reconnect only before any GO byte",
+    "d5_max": 1,
+    "fit_v5_max": 5,
+    "handback": "both, MemAvailable >=220GiB and donor re-occupancy required",
+    "observe_seconds": 300,
+    "seconds_max": 2100
+  },
+  "measurement": {
+    "anchors": 4,
+    "gate_count": 44,
+    "monitor": 64,
+    "original_panels": [
+      192,
+      272,
+      15,
+      24
+    ],
+    "other_checks": [
+      "loss<=4",
+      "gain>=loss",
+      "both_correct_delta>=0",
+      "both_wrong_delta<=2",
+      "program_compatible_delta>=-3"
+    ],
+    "previous_thresholds": "unchanged v3r, PairCal",
+    "same": "before<50: delta>=3; otherwise after>=52 AND delta>=0",
+    "seal": [
+      "739 blind notes",
+      "unique reference branch candidate C",
+      "2680 directions",
+      "BF16 independent replay",
+      "label join"
+    ],
+    "steps": [
+      384
+    ],
+    "table_digest": "565518fe5bb5d51607b00c5741a94acc9c73a5325503f2253ecf503d32b43eef"
+  },
+  "model": "Qwen/Qwen2.5-14B-Instruct",
+  "objective": {
+    "C": 0.07,
+    "bt": "softplus(-margin)",
+    "compare_KL": "suffix[:coords[0]] including Score A: marker, excluding score digits",
+    "compare_kl": 0.1,
+    "dialogue_kl": 0.1,
+    "focus_kl": 0.04,
+    "huber_delta": 2,
+    "human": 0.44,
+    "margin_weight": 0.1,
+    "max_comparison_lines": 4,
+    "program": 0.16,
+    "program_margin": 0.3,
+    "q_ce": false,
+    "q_obj_kl": 0.06,
+    "rho_normalizer": 64,
+    "soft": 0.0,
+    "verdict": 0.03
+  },
+  "optimizer": {
+    "all_inputs_and_state": "CUDA",
+    "clip": 1.0,
+    "lr": 5e-05,
+    "name": "fused AdamW",
+    "offload": false,
+    "weight_decay": 0.01
+  },
+  "origin": "base only, fresh zero increment, r16 alpha32 q/v, seed 20261130",
+  "prompts": {
+    "B_obj": "0aede6c45032bfcdd83fafaddac56875243f499489f661cb26a8e61e84277ac9",
+    "B_open": "5aec74e64798ac4ba18b56c3cf10cf66678cdf282cc71d911de70114ccecf10e",
+    "C": "c5173f8842284caad430883b0ef672b2cb5deeb47e46c7566b03780b72e5330e",
+    "Q": "01d1f1edc944baa520208ebaf7898407f08c7b73375a17e452fdc0823f5181cb"
+  },
+  "protected": [
+    "HH375",
+    "TSR",
+    "new baseline",
+    "external APIs",
+    "remote push",
+    "main"
+  ],
+  "quota": {
+    "HS2": {
+      "long": [
+        39,
+        81,
+        164,
+        186,
+        184
+      ],
+      "short": [
+        39,
+        81,
+        140,
+        138,
+        100
+      ]
+    },
+    "HS3": {
+      "long": [
+        36,
+        36,
+        56,
+        46,
+        18
+      ],
+      "short": [
+        36,
+        36,
+        56,
+        46,
+        18
+      ]
+    }
+  },
+  "release": "No further steps after acceptance or any scientific stop.",
+  "require": "FIT_AFTER_CONFIRMED_HANDOFF",
+  "router": {
+    "Focus_or_none": "B_open check=[] 128 zero mask positions, never inject a note",
+    "Q": "question only",
+    "Reference": "isolated C then B_obj with authoritative top slots, symmetry preserved",
+    "monitor": "normal routes in both directions before and after Fit"
+  },
+  "runtime": {
+    "assemble3.py": "7100366a4b41a5afa7b0ef64b38dfacb5bd243ce2caf4eda3a40591cba76219d",
+    "audit_io.py": "b0c3fd42620bf44a9beb5d36317834e5602b4d649bff0d6157747ce4456ba31d",
+    "audit_sampling.py": "fb8558769b3c408c3d12c5b94b6c9a0a7771cafcf9f1fd68b0f74610f2660e98",
+    "cache3.py": "c22f5756ff53fb5b010541855d634a13508c5f75d530855a8e5a67c8b41b9bac",
+    "check_panels.py": "00c54d5a1a69fd562e8d3e5f0bf4e2def397cf3c35be01611fba5586ef644b65",
+    "check_train.py": "40ba1490cdad7622a0939255e267ef577718e8888608304a37add413d2f1508a",
+    "engine3.py": "23f2ff10b0f895a0676cb6872be17aa85e16ec4d323db184ec20db77b83c4b31",
+    "extend.py": "a7d4e75ce5e8c18561d74c4d2113343b25e6b887259696fab266d067901f2695",
+    "fit_common.py": "a1777b7141043540e2a0c16abcb699d8a6f069a7dac04cedb7d35d96202f5def",
+    "fit_plan.py": "c9fc3b08d3ddb45642014e227ae2f7369e6fb95cea0ef95aea066443ecd97e60",
+    "freeze.py": "c9c94c25114d0a1893f8315788006c74ffa69323d9d983411228c08864c705c9",
+    "independent_panels.py": "b26f800dc591ee694b45946aa5407157425fb3d247c3e82c6bba35529314bc77",
+    "measure_barrier.py": "8834e80ec9af3d2a890d250dced21f80c103d7a9453f7fc53ec13b6e57afe00d",
+    "natural_cache.py": "05603bf58c2261b2c81095e82aab52eca3bafbd3ebe85d7c011f6088453f5775",
+    "operation.py": "f769b714c5996839dd93d6a2063c0a4e51547379ff72e6c6b88a702178a75cb4",
+    "paired_monitor.py": "d7b716e6edcb0acf6437cfe6879723d5e923b5362192b42fa1a68a9d3cb26716",
+    "panel_archive.py": "f979ae83e3709347cdd15d4e2471eae2c1b588aa8905994d04b1eacaafa65f30",
+    "panel_episode.py": "c98e274a76009641f90b10025ba72a7183fcfa2f3b6335c7c22857b7a90e8bbb",
+    "panel_math.py": "74cfbc2a9d8639253154fe1f3fa036a4c45c62e0848224197bba46e3159dba60",
+    "reserve.py": "c6d049e9a37db413dd19e1a6cd70d8a18ffa2f6cd7a548dacea3c263bdb8e101",
+    "reuse.py": "2c5afc6a62e9417feaa26ccec4e6b1731f08c0d6f65b97e119800c94080216ca",
+    "score_post.py": "c4b48fb7b38f9d69e1b0474fe7a5e7ec9b1b78c837b40fdfbd2bdb61af0b7650",
+    "strata.py": "03530e9aa7dcfeafff584224436be962d5fc615dfd541130faa272992d41138d",
+    "supply.py": "62424523d34e5718c0848c6d5fe10c234c8d101870e06589cba288b207ecaada",
+    "test_contract.py": "102ad4086d01ce26a1892110362b797f2dc46db815b4ae7fba47e8b3f2cf4f65",
+    "test_v5.py": "33b46ec4b9d872e15afd02ed7911392f618d860c762ecfa76b950f3a9c2868b1",
+    "worker.py": "6dcddae4bcda8d2e99e13467b29573164037dd8892cd8b4599dc790b996272ce"
+  },
+  "schedule": {
+    "at_most_one_root": true,
+    "empty_program_steps": 72,
+    "formal_fits": 1,
+    "human": [
+      "HS2",
+      "HS2",
+      "HS2",
+      "HS3"
+    ],
+    "joint_twins": true,
+    "normalization": "per participating source then per eligible variant; require exact integral shares",
+    "preserve_monitor": "fixed v4r list, whole-source swap of blocks 63 and 65 to keep all monitor inputs out of the first 64 steps",
+    "program_events": 650,
+    "program_roots": 312,
+    "quorum_seed": "BlindCheck-Cal/Fit/20261230/v5/quorum4",
+    "resumption": "GPU parameters and full Adam state only",
+    "steps": 384
+  },
+  "spec": "db45e593258271ff1c19795e847eec1a0053ef6a54f04789bb5413673811d366",
+  "stage": "v5",
+  "state": "frozen",
+  "uuid": [
+    "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0",
+    "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961"
+  ]
+}

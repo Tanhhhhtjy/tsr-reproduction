@@ -1,0 +1,17 @@
+{
+  "avg": 1286.1600765306123,
+  "batch_sizes": [
+    170
+  ],
+  "blind_only": 2160,
+  "c_tapes": 1248,
+  "hard_sampler": 0,
+  "human": 1536,
+  "layout_directions": 6272,
+  "maximum": 2866,
+  "natural_views": 1568,
+  "reuse": 26,
+  "stage": "CPU",
+  "templates": 624,
+  "verdict_tapes": 1248
+}

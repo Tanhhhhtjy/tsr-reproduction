@@ -1,0 +1,19 @@
+{
+  "batches": 34,
+  "caps": [
+    384
+  ],
+  "manifest": "21ee5b8347e0b6396c14abb972ae5fe2d64d90807eb201dbcb16c75eb7dc4fe3",
+  "max_obj": 778,
+  "max_physical": 1367,
+  "max_with_cap": 1751,
+  "n": 256,
+  "program_C_and_B_checked": 384,
+  "prompt_hashes": {
+    "B_obj": "0aede6c45032bfcdd83fafaddac56875243f499489f661cb26a8e61e84277ac9",
+    "B_open": "5aec74e64798ac4ba18b56c3cf10cf66678cdf282cc71d911de70114ccecf10e",
+    "C": "c5173f8842284caad430883b0ef672b2cb5deeb47e46c7566b03780b72e5330e",
+    "Q": "01d1f1edc944baa520208ebaf7898407f08c7b73375a17e452fdc0823f5181cb"
+  },
+  "zero_overlap": true
+}

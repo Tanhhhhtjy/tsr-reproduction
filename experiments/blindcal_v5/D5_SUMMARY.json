@@ -1,0 +1,122 @@
+{
+  "counts": {
+    "blind": {
+      "cap": 0,
+      "directions": 256,
+      "hash": "9d4565ca606b894cd85619071e6b9bce2cf5e94f81230d35342349a6477fb20f",
+      "tokens": 20249
+    }
+  },
+  "discarded": false,
+  "disposable_steps": 0,
+  "estimates": {
+    "base_Q": {
+      "both": 36,
+      "cap": 0,
+      "family": {
+        "courier": {
+          "double": 4,
+          "views": 12
+        },
+        "net_packs": {
+          "double": 7,
+          "views": 15
+        },
+        "odd3": {
+          "double": 8,
+          "views": 16
+        },
+        "quorum4": {
+          "double": 8,
+          "views": 16
+        },
+        "studio": {
+          "double": 5,
+          "views": 13
+        },
+        "unless_mutex": {
+          "double": 4,
+          "views": 11
+        }
+      },
+      "mixed_endings": {
+        "Focus": 16
+      },
+      "mixed_focus": 16,
+      "views": 83
+    }
+  },
+  "exclusion": "eff70474f176903be1862be2c30e95a2a7c215453b4d2ee7926b6156ffcb2e2f",
+  "external_api": 0,
+  "failed": [
+    "G1.double>=40",
+    "G1.views>=86"
+  ],
+  "fit_protocol": "412a619327a77d78fd17e49ab323979761e5f073270d72f9540e8a8521825c8b",
+  "formal_at_decision": 0,
+  "formal_fits_at_gate": 0,
+  "full_handoff_check": true,
+  "gates": {
+    "G1": {
+      "CAP<=1": true,
+      "double>=40": false,
+      "mixed_Focus>=15": true,
+      "quorum4>=7": true,
+      "views>=86": false
+    },
+    "G2": {},
+    "G3": {}
+  },
+  "panels_at_gate": 0,
+  "protocol": "abe43dfecf26c19c5b0ada3975b34d6e3488ffd576ce5e4eddd20a40be7a9084",
+  "resource": {
+    "both_gone": "2026-12-30T16:48:42.303+08:00",
+    "closed": "2026-12-30T16:48:42.337+08:00",
+    "free": "2026-12-30T16:48:42.325+08:00",
+    "gpu_hours": 0.25431739423010086,
+    "grant_hash": "5011e8de73e3bf3caf54b9378367a8957f844f02cd00b805b90877813736793b",
+    "lease": "1798618709707161206",
+    "memory_at_close": 400.15941619873047,
+    "memory_at_proof": 397.97896575927734,
+    "observer_delay": 84.67494893074036,
+    "own_exit_status": [
+      0,
+      0
+    ],
+    "owners": {
+      "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961": [
+        1718585
+      ],
+      "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0": [
+        1718586
+      ]
+    },
+    "proof_sha": "ed7e817296749f4689ced5019083ce7326cd3fc0e7ec8acbe9e688c10f2222d3",
+    "reclaimed": "2026-12-30T16:50:06.978+08:00",
+    "release_span_us": 11,
+    "reserve_after_go_s": [
+      1.105637550354004,
+      1.1060621738433838
+    ],
+    "seconds": 457.7713096141815,
+    "start": "2026-12-30T16:41:04.531+08:00",
+    "uuid": [
+      "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0",
+      "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961"
+    ]
+  },
+  "route": "STOP_D5",
+  "source": "05d85c0f143b5a2a9214725d9cc094b12fe513660fdbe082494b1d92cc5b9bca",
+  "stop_utc": "2026-12-30T08:48:40.476358+00:00",
+  "trajectory_saved": false,
+  "unmeasured": [
+    "extract",
+    "pair",
+    "postq",
+    "postc",
+    "postb",
+    "48-step disposable update"
+  ],
+  "verified": true,
+  "verified_utc": "2026-12-30T08:51:22.068431+00:00"
+}

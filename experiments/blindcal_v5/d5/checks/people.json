@@ -1,0 +1,26 @@
+{
+  "additional": "distinct general HS2 answer tokens by hash only, neither winner nor response used as CE",
+  "constraints": 22,
+  "dialogue_partition_from": "3306a1fe2869718506a82e9c4ee5cac36344621fe0f7095b6b69a85a60e5c93a",
+  "dialogues": 24,
+  "exclusion": "eff70474f176903be1862be2c30e95a2a7c215453b4d2ee7926b6156ffcb2e2f",
+  "hard": 16,
+  "human_partition_from": "de216fcd77fb28067805c9efdffda7954426449dcf323f8877975a46dc008d80",
+  "micro": 48,
+  "new_program_texts": 384,
+  "new_program_views": 192,
+  "no_prior_overlap": true,
+  "normalized_unique": 1487,
+  "prior_exclusion": "a61d9f3b25a7f8e0672f30315beb3717b7c815e280c59e5841946a90fa655fad",
+  "prior_normalized": 1103,
+  "prior_safety": "65a0b231f9a218d70926c2bd39b51ed245eeaecd8200673f7330f3b190beca98",
+  "program_prior_overlap": 0,
+  "same_human_partition": true,
+  "screen": "fd9243a45a0d75ee834e4d1361c6a2a8be275e6dd761df6d92549ed4c2e78177",
+  "split_counts": {
+    "(0, 0)": 5,
+    "(0, 1)": 19,
+    "(1, 0)": 5,
+    "(1, 1)": 19
+  }
+}
