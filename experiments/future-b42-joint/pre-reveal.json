@@ -1,0 +1,47 @@
+{
+  "bindings": {
+    "claims.json": "ac9a61b1e5106ac2a2a7d853388c0bcc17e3bd012eef054d7e5a274e42dd84c9",
+    "notes.json": "6e17e0e248606f221a8bdc46d981be44a8cc93154b77d239a1c39c125aadadba"
+  },
+  "blind": {
+    "b42-blind.tar.gz": "d78de670d7c3bdc1d2d806fee5b2b166609c7a4f18f96c18dd6d3622a7f6dedb",
+    "pools.jsonl": "50780eb00007e622c5ad7aa36efa5be3b5634d18cef79f2e469d49c065749586",
+    "questions.jsonl": "b54b83437444a3eafb5e20cfa31c398e952b14066897b1d96cf4f8e2bde8013d"
+  },
+  "brackets": {
+    "0": "8b86b3512eaa73f5fc2608fa4694955486ccec8a2cba960ff05802c8554af3eb",
+    "1": "810f17975978397e48fee620e469f0cf12af7ef050daef9cea8e5725f4265578",
+    "2": "f25f776fd88e101bfa50f01c5ed644fe8b950af4435041e9b6341d27436526c1",
+    "3": "d709814029999b4a4c42373570c41c268f266b44fc1e356d7cae916b2096de4d",
+    "4": "65f869b84280c9fa237f2c8ac048b6db3eef5e0dde35808ea5656fb150b1939a"
+  },
+  "clock": "2026-12-31T00:31:06.076+08:00",
+  "freeze": "e06eeb6fd28978b94aa5685f444a5f232ab87a1e8a84fbad6f8e085fe626309d",
+  "labels_present": false,
+  "matchups": {
+    "1": "73705b424d5f77901aace48a9c2937a65a18d97fc8635af7d132167978e5edc1",
+    "2": "7bc6a04e41dc44946792c1ba6a817d96763948cf5c1e072e3a8f717eb6732e62",
+    "3": "5cf8fc7277f6606085799a11498e6763fd227469cde7040dc79e8aa405c4ed09",
+    "4": "a7b51b56856a90bed7bfd166d72140900c66497f8ec3ddcd134b202624afd8cc"
+  },
+  "n": 3072,
+  "name": "selections_v4r_blind.jsonl",
+  "observed_absent": [
+    "b42-labels.tar.gz",
+    "b42-labels",
+    "labels.jsonl",
+    "cases.jsonl"
+  ],
+  "protocol": "94f917217e1417b114767d0548a34913b9cfa65dcbd07d494f6e941effd2ab9e",
+  "sha256": "f776f237b3090e99bd6f1686ad55f2f65fab8cb1aa5559eb23ba0d3d1b5bb8e0",
+  "stages": {
+    "C": "1707bfe156eb67dbf6c3b12aa27cb2853d23e0891183fd8771d79582edb8dc1e",
+    "Q": "4d84505505eb2e93edd057c731af2545565921ea28c9d5ef9df67745264f0bfe",
+    "W1": "b5441ae5116167849baf295b552402cde32496305bee8c6392cc68c13fbdeec2",
+    "W2": "4d15e60245b807f555f742812698b529fdb94192c90e0a796c0abfcaeb30b26f",
+    "W3": "46f2d19b478d32e72809dc2f9e0fb8386372d97a62d482efc05f145702d11896",
+    "W4": "b863d5bdd400d92991216b2e5868272a932f79976c363350811df6cd92d368bc"
+  },
+  "task": "future-b42-joint-20261230",
+  "uids": 768
+}
