@@ -2,6 +2,8 @@
 
 本清单汇总了项目第一阶段（基线复现、零训练读出、跨 `8B` 至 `14B` 共享权重自评判官校准、未来侧与过去侧时间分支受控实验）产出的全部核心模型权重与 LoRA 适配器。
 
+- **Future B42**（Mf1 上的 LoRA，种子 42，87 步，秩 16，alpha 32）见 [v1.2-future-b42-pool](https://github.com/Tanhhhhtjy/tsr-reproduction/releases/tag/v1.2-future-b42-pool) 的 `llama31-8b-future-b42-step87.tar.gz`。权重文件 SHA-256 为 `5b89ff4b5081489c2a82f971f08ff68e09656ca39912e31e4717611c3a5df415`。[下载、加载与复现说明](../experiments/future-tzd-group-b/README.md#b42-权重与复现)
+
 - **已随本仓库直接上传的权重**：考虑到 GitHub 单文件 `< 100 MB` 的传输限制，本目录（`weights_archive/`）已直接收录后续复用价值最高的两套 **`14B` 判官终态 LoRA 权重**（均约 `49 MB`，拉取仓库后可直接加载）。
 - **已上传至本仓库 GitHub Releases 的 `M1` / `Mf1` 全参权重与 `459` 题评测包（一键还原，逐文件 SHA-256 校验）**：
   - `459` 道安全筛选公开题、`6,426` 份 `M1 / Mf1` 生成候选、`M1` 零温自评得分与 `5,884` 张隔离盲审质量票（Release `v1.1-data-459`）：

@@ -47,6 +47,71 @@ M1 首轮覆盖 549 题，其余 219 题用于比较补题能力。每组再答 
 
 在全部 768 题上，原 M1 自评选中合格稿的题数由原 Mf1 的 372 增至 B42 的 400。在 B42 补上的 59 道难题中，原自评选中了 15 道。其余 44 道里，**43 道的合格稿和最终选中的不合格稿同为满分**。联调时固定这批候选，先衡量新 Judge 能从满分平局中多选出多少合格稿，再结合 Past 负例检查可用偏好对和 M2 表现。
 
+## 固定候选池盲选
+
+[v1.2-future-b42-pool](https://github.com/Tanhhhhtjy/tsr-reproduction/releases/tag/v1.2-future-b42-pool) 将匿名候选、盲评标签、训练与采样输入、适配器分别打包。以下命令均在本目录运行。下载脚本使用 Python 3.9+ 和 curl，按本目录的 [SHA256SUMS](SHA256SUMS) 校验压缩包，再校验包内文件。手动下载时可先将原名压缩包放入 `--out` 指定的目录。
+
+### 第一步，给 Judge 提供匿名候选
+
+```bash
+python3 download_b42.py --out ./work
+```
+
+- `work/b42-blind/questions.jsonl` 保留原始 768 题，文件哈希对应 [sample.json](results/sample.json) 的 `hashes.questions`。题号 `uid` 的前缀为来源切片 qa3 或 qa4。
+- `work/b42-blind/pools.jsonl` 每行一组七选一，共 3,072 组、21,504 份回答。每题四组，组别以随机化的 `pool_id` 隐去。组内 `candidates` 按原始槽位 0 至 6 排列。每个槽位保留一份原文，包括重复回答。
+- 给判官的输入仅用 `question` 和 `candidates[].text`。按 `pool_id` 封存每组的入选 `slot`，弃选记为 null。仅用题号或文本连接会混淆同题多组或重复回答。
+
+### 第二步，封存结果后核对标签
+
+```bash
+python3 download_b42.py --out ./work --only labels
+python3 verify_pool.py ./work
+```
+
+`work/b42-labels/labels.jsonl` 由 `pool_id` 找到组，再用 `slot` 对齐 `results`。每行含题号、来源和组别。M1 是首轮锚点，More 是 M1 追加七次，A 是原 Mf1，B 是 B42。
+
+| 字段 | 含义 |
+|---|---|
+| `chars`、`tokens`、`seed` | Unicode 字符数、输出 token 数、采样种子 |
+| `finish`、`stop` | 生成结束原因和自然结束标记 |
+| `self_score`、`selected` | M1 对该回答的自评分和原流程入选标记。首轮 M1 只作锚点，单独入选标记为 null。追加组全为 false 表示该题弃选 |
+| `G`、`Q` | GPT-OSS-120B、Qwen3.6-27B-FP8 的原始单答评分字符串。评分规则见同包 `rubric.txt`。U、X、INVALID 均按未通过处理 |
+| `passed` | 双审均为 3 或 4 分，回答自然结束、去掉首尾空白后非空且原文长度至多 2,500 字符 |
+
+原流程比较 M1 和追加组的最高自评分。同分优先追加组，在优先组的最高分回答中依槽位取第一份非空且长度合规的回答。自然结束和外部双审用于事后评估。四组中每个追加组的实际入选均来自该追加组。
+
+`cases.jsonl` 按 `uid` 给出四个标记。全体 768 题中，M1 未覆盖 219 题（`anchor_miss`），其中 B42 补上 59 题（`b42_rescue`）。原自评选中合格稿（`b42_picked_pass`）的基线为全体 400/768、补题 15/59、满分平局漏选子集 0/43（`missed_tie5`）。按相同题集计算新判官入选稿的 `passed` 命中数，弃选按未命中计。
+
+## B42 权重与复现
+
+```bash
+python3 download_b42.py --out ./work --only adapter replay
+```
+
+适配器目录 `work/llama31-8b-future-b42-step87` 包含原始权重、配置、训练回执和 PEFT 示例。配置中的基座路径已改为相对路径 `./Mf1`。使用 [v1.1-m1-mf1](https://github.com/Tanhhhhtjy/tsr-reproduction/releases/tag/v1.1-m1-mf1) 还原的 Mf1。训练和生成分别使用 [fit_lora.py](fit_lora.py) 与 [gen.py](gen.py)，两份原文件及训练输入的哈希见 [protocol.json](results/protocol.json)。`b42-replay` 中的 `dual.jsonl` 含 696 条训练样本，`anchor.jsonl` 和 `extension.jsonl` 保留原题顺序、系统提示与每个槽位的采样种子。
+
+使用仓库的 [复现环境](../../requirements-reproduction-lock.txt)、PyTorch 2.5.1+cu124 和 flash-attn 2.7.2.post1。以下单卡示例中，将 `TSR_HOME` 指向包含 `models/Mf1` 的目录，`TSR_PHYSICAL_INDEX` 设为已分配的物理卡号。若用仓库下载器还原，可在一个新目录中将 `models` 链接至还原出的 `checkpoints`。生成时脚本将适配器合入内存中的原始 Mf1。
+
+```bash
+export TSR_HOME=/path/to/tsr
+export TSR_PHYSICAL_INDEX=0
+export CUDA_VISIBLE_DEVICES="$(nvidia-smi -i "$TSR_PHYSICAL_INDEX" --query-gpu=uuid --format=csv,noheader)"
+export VLLM_WORKER_MULTIPROC_METHOD=spawn
+export HF_HUB_OFFLINE=1
+
+# 使用归档 B42，按原来的两个分片各生成 2,688 份回答
+for part in 0 1
+do
+  python3 gen.py work/b42-replay extension B Mf1 "$part" 2 \
+    --cap 1024 --batch 1344 --adapter work/llama31-8b-future-b42-step87
+done
+
+# 如需从 Mf1 重新训练，指定一个尚未创建的输出目录
+python3 fit_lora.py work/b42-replay/dual.jsonl work/retrained-B42 Mf1 --seed 42
+```
+
+复现三个对照组时，依次将 `extension B Mf1` 换成 `anchor M1 M1`、`extension More M1`、`extension A Mf1`，并去掉 `--adapter` 参数及其路径。M1 组使用 `$TSR_HOME/models/M1`。联调对比以 Release 的固定候选为准。
+
 ## 复核
 
 在本目录运行 `python3 -B verify_public.py`，仅用标准库复核四组对照表、主实验表格、按题配对结果与单位输出的候选产出。汇总文件中 `A`、`More`、`B` 分别指原 Mf1、M1 追加采样、B42。
