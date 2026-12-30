@@ -1,0 +1,15 @@
+# BlindCheck-Cal 开发归档
+
+| 阶段 | 报告 | 汇总 |
+|---|---|---|
+| D0 | [初始验证](blindcal_d0/D0_REPORT.md) | [JSON](blindcal_d0/summary.json) |
+| D1 | [双修正](blindcal_d1/D1_REPORT.md) | [JSON](blindcal_d1/D1_SUMMARY.json) |
+| D2 | [解耦验证](blindcal_d2/D2_REPORT.md) | [JSON](blindcal_d2/D2_SUMMARY.json) |
+| v3 | [供给检查](blindcal_fit_v3/FIT_REPORT.md) | [JSON](blindcal_fit_v3/FIT_SUMMARY.json) |
+| v3r | [第 384 步](blindcal_fit_v3r/FIT_REPORT.md) | [JSON](blindcal_fit_v3r/FIT_SUMMARY.json) |
+| D3 | [v4 预检](blindcal_v4/D3_REPORT.md) | [JSON](blindcal_v4/D3_SUMMARY.json) |
+| D4 | [v4r 预检](blindcal_v4r/D4_REPORT.md) | [JSON](blindcal_v4r/D4_SUMMARY.json) |
+| v4r | [末步四面板](blindcal_v4r/FIT_V4R_REPORT.md) | [JSON](blindcal_v4r/FIT_V4R_SUMMARY.json) |
+| D5 | [首关停止](blindcal_v5/D5_REPORT.md) | [JSON](blindcal_v5/D5_SUMMARY.json) |
+
+各阶段目录保存当时的复核代码与汇总，部分脚本依赖原集群目录和本地受控回执。仓内可直接查看 [v4r 的 44 项判据](blindcal_v4r/fit/v4r/analysis/gatecard.json)、[复核步骤](blindcal_v4r/fit/v4r/analysis/RECEIPTS.md)与[权重说明](../weights_archive/qwen25-14b-blindcal-v4r-step384/README.md)。不随仓分发原始样本和逐词元张量。D5 在微更新前停止，没有可用的 v5 权重。
