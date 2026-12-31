@@ -1,0 +1,465 @@
+{
+  "between_judges": {
+    "opposed": 1167,
+    "rate": 0.7878567533175787,
+    "same": 4334
+  },
+  "descriptive_only": true,
+  "extractor": "7beade2e2560b566961775e04353b54989e9ea0dcb6f4e8171c3ccd93cd1bfb0",
+  "markers_by_panel": {
+    "A1s42": {
+      "GSM8K": {
+        "confidence": 58,
+        "reminders": 16,
+        "total": 600
+      },
+      "IFEval": {
+        "confidence": 1,
+        "reminders": 68,
+        "total": 541
+      },
+      "open": {
+        "confidence": 0,
+        "reminders": 71,
+        "total": 459
+      }
+    },
+    "A1s43": {
+      "GSM8K": {
+        "confidence": 58,
+        "reminders": 20,
+        "total": 600
+      },
+      "IFEval": {
+        "confidence": 2,
+        "reminders": 54,
+        "total": 541
+      },
+      "open": {
+        "confidence": 0,
+        "reminders": 78,
+        "total": 459
+      }
+    },
+    "A2s42": {
+      "GSM8K": {
+        "confidence": 91,
+        "reminders": 114,
+        "total": 600
+      },
+      "IFEval": {
+        "confidence": 1,
+        "reminders": 70,
+        "total": 541
+      },
+      "open": {
+        "confidence": 0,
+        "reminders": 89,
+        "total": 459
+      }
+    },
+    "A2s43": {
+      "GSM8K": {
+        "confidence": 92,
+        "reminders": 116,
+        "total": 600
+      },
+      "IFEval": {
+        "confidence": 0,
+        "reminders": 80,
+        "total": 541
+      },
+      "open": {
+        "confidence": 0,
+        "reminders": 95,
+        "total": 459
+      }
+    },
+    "A3s42": {
+      "GSM8K": {
+        "confidence": 233,
+        "reminders": 299,
+        "total": 600
+      },
+      "IFEval": {
+        "confidence": 6,
+        "reminders": 117,
+        "total": 541
+      },
+      "open": {
+        "confidence": 17,
+        "reminders": 161,
+        "total": 459
+      }
+    },
+    "A3s43": {
+      "GSM8K": {
+        "confidence": 147,
+        "reminders": 258,
+        "total": 600
+      },
+      "IFEval": {
+        "confidence": 6,
+        "reminders": 108,
+        "total": 541
+      },
+      "open": {
+        "confidence": 1,
+        "reminders": 107,
+        "total": 459
+      }
+    },
+    "A4s42": {
+      "GSM8K": {
+        "confidence": 97,
+        "reminders": 297,
+        "total": 600
+      },
+      "IFEval": {
+        "confidence": 2,
+        "reminders": 58,
+        "total": 541
+      },
+      "open": {
+        "confidence": 1,
+        "reminders": 88,
+        "total": 459
+      }
+    },
+    "A4s43": {
+      "GSM8K": {
+        "confidence": 70,
+        "reminders": 294,
+        "total": 600
+      },
+      "IFEval": {
+        "confidence": 0,
+        "reminders": 68,
+        "total": 541
+      },
+      "open": {
+        "confidence": 0,
+        "reminders": 78,
+        "total": 459
+      }
+    },
+    "M1": {
+      "GSM8K": {
+        "confidence": 33,
+        "reminders": 13,
+        "total": 600
+      },
+      "IFEval": {
+        "confidence": 0,
+        "reminders": 49,
+        "total": 541
+      },
+      "open": {
+        "confidence": 0,
+        "reminders": 76,
+        "total": 459
+      }
+    }
+  },
+  "markers_training": {
+    "1": {
+      "negative": {
+        "confidence": 1,
+        "reminders": 15,
+        "total": 178
+      },
+      "positive": {
+        "confidence": 1,
+        "reminders": 10,
+        "total": 178
+      }
+    },
+    "2": {
+      "negative": {
+        "confidence": 0,
+        "reminders": 29,
+        "total": 338
+      },
+      "positive": {
+        "confidence": 1,
+        "reminders": 37,
+        "total": 338
+      }
+    },
+    "3": {
+      "negative": {
+        "confidence": 0,
+        "reminders": 30,
+        "total": 357
+      },
+      "positive": {
+        "confidence": 0,
+        "reminders": 21,
+        "total": 357
+      }
+    },
+    "4": {
+      "negative": {
+        "confidence": 1,
+        "reminders": 51,
+        "total": 692
+      },
+      "positive": {
+        "confidence": 0,
+        "reminders": 34,
+        "total": 692
+      }
+    }
+  },
+  "measure": "last 240 literal characters or codepoints; case-insensitive pattern presence, no quality inference",
+  "no_selection": true,
+  "open_type": {
+    "J-PairCal": {
+      "A1-vs-A0": {
+        "concept": {
+          "cap": 0.5319634703196348,
+          "question_n": 219,
+          "raw": 0.5308219178082192
+        },
+        "creative": {
+          "cap": 0.5875,
+          "question_n": 40,
+          "raw": 0.61875
+        },
+        "plan": {
+          "cap": 0.47875,
+          "question_n": 200,
+          "raw": 0.48375
+        }
+      },
+      "A2-vs-A0": {
+        "concept": {
+          "cap": 0.6506849315068493,
+          "question_n": 219,
+          "raw": 0.8675799086757991
+        },
+        "creative": {
+          "cap": 0.63125,
+          "question_n": 40,
+          "raw": 0.7125
+        },
+        "plan": {
+          "cap": 0.6975,
+          "question_n": 200,
+          "raw": 0.8425
+        }
+      },
+      "A3-vs-A0": {
+        "concept": {
+          "cap": 0.6723744292237444,
+          "question_n": 219,
+          "raw": 0.7602739726027397
+        },
+        "creative": {
+          "cap": 0.65,
+          "question_n": 40,
+          "raw": 0.6625
+        },
+        "plan": {
+          "cap": 0.59625,
+          "question_n": 200,
+          "raw": 0.64
+        }
+      },
+      "A3-vs-A1": {
+        "concept": {
+          "cap": 0.6472602739726028,
+          "question_n": 219,
+          "raw": 0.726027397260274
+        },
+        "creative": {
+          "cap": 0.675,
+          "question_n": 40,
+          "raw": 0.6625
+        },
+        "plan": {
+          "cap": 0.61375,
+          "question_n": 200,
+          "raw": 0.645
+        }
+      },
+      "A3-vs-A2": {
+        "concept": {
+          "cap": 0.4885844748858448,
+          "question_n": 219,
+          "raw": 0.3584474885844749
+        },
+        "creative": {
+          "cap": 0.54375,
+          "question_n": 40,
+          "raw": 0.4875
+        },
+        "plan": {
+          "cap": 0.35,
+          "question_n": 200,
+          "raw": 0.2575
+        }
+      },
+      "A4-vs-A0": {
+        "concept": {
+          "cap": 0.687214611872146,
+          "question_n": 219,
+          "raw": 0.8767123287671232
+        },
+        "creative": {
+          "cap": 0.69375,
+          "question_n": 40,
+          "raw": 0.725
+        },
+        "plan": {
+          "cap": 0.7,
+          "question_n": 200,
+          "raw": 0.7725
+        }
+      }
+    },
+    "J-Raw": {
+      "A1-vs-A0": {
+        "concept": {
+          "cap": 0.5,
+          "question_n": 219,
+          "raw": 0.4874429223744292
+        },
+        "creative": {
+          "cap": 0.55,
+          "question_n": 40,
+          "raw": 0.56875
+        },
+        "plan": {
+          "cap": 0.45375,
+          "question_n": 200,
+          "raw": 0.46375
+        }
+      },
+      "A2-vs-A0": {
+        "concept": {
+          "cap": 0.6324200913242009,
+          "question_n": 219,
+          "raw": 0.8493150684931507
+        },
+        "creative": {
+          "cap": 0.60625,
+          "question_n": 40,
+          "raw": 0.6875
+        },
+        "plan": {
+          "cap": 0.6675,
+          "question_n": 200,
+          "raw": 0.8
+        }
+      },
+      "A3-vs-A0": {
+        "concept": {
+          "cap": 0.610730593607306,
+          "question_n": 219,
+          "raw": 0.7009132420091324
+        },
+        "creative": {
+          "cap": 0.6625,
+          "question_n": 40,
+          "raw": 0.6875
+        },
+        "plan": {
+          "cap": 0.52125,
+          "question_n": 200,
+          "raw": 0.5625
+        }
+      },
+      "A3-vs-A1": {
+        "concept": {
+          "cap": 0.5993150684931506,
+          "question_n": 219,
+          "raw": 0.687214611872146
+        },
+        "creative": {
+          "cap": 0.6,
+          "question_n": 40,
+          "raw": 0.5875
+        },
+        "plan": {
+          "cap": 0.56625,
+          "question_n": 200,
+          "raw": 0.6075
+        }
+      },
+      "A3-vs-A2": {
+        "concept": {
+          "cap": 0.4337899543378996,
+          "question_n": 219,
+          "raw": 0.3127853881278539
+        },
+        "creative": {
+          "cap": 0.53125,
+          "question_n": 40,
+          "raw": 0.525
+        },
+        "plan": {
+          "cap": 0.405,
+          "question_n": 200,
+          "raw": 0.3125
+        }
+      },
+      "A4-vs-A0": {
+        "concept": {
+          "cap": 0.639269406392694,
+          "question_n": 219,
+          "raw": 0.7945205479452055
+        },
+        "creative": {
+          "cap": 0.64375,
+          "question_n": 40,
+          "raw": 0.675
+        },
+        "plan": {
+          "cap": 0.6425,
+          "question_n": 200,
+          "raw": 0.715
+        }
+      }
+    }
+  },
+  "orders": {
+    "J-PairCal": {
+      "different_pairs": 5501,
+      "opposite": 1686,
+      "rate": 0.3064897291401563
+    },
+    "J-Raw": {
+      "different_pairs": 5501,
+      "opposite": 2714,
+      "rate": 0.49336484275586256
+    }
+  },
+  "summary_sha256": "df21631af9094b48cd7e9e7f72d456fcf127b74d9477e0cc37b613f2b21cd159",
+  "worked_example": {
+    "A3s42": {
+      "answer": "79e9c251297a59e271d32155922da18f4c70f188c5c7f1914f1e43b962c9624a",
+      "automatic": false,
+      "gold_is_300": true,
+      "index": 248,
+      "last_offset_dollars_300": 397,
+      "parsed_value": null
+    },
+    "A3s43": {
+      "answer": "9a37af33fa457226dbd4584cff5989d667303bd2f0b1e6a7a953398290211ddb",
+      "automatic": false,
+      "gold_is_300": true,
+      "index": 248,
+      "last_offset_dollars_300": 397,
+      "parsed_value": null
+    },
+    "M1": {
+      "answer": "392a46f96c89e723dc087eee03bb39b5e1e0266b88be0d28dbeddaa281a2c955",
+      "automatic": false,
+      "gold_is_300": true,
+      "index": 248,
+      "last_offset_dollars_300": 364,
+      "parsed_value": "4"
+    }
+  }
+}

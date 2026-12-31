@@ -1,0 +1,39 @@
+{
+  "all_closed": true,
+  "audit": "8447e9c2cb649102123c9d2f8226eec39512d9322b3294336c5cbe2922c2e8ab",
+  "authorization_sha": "7fe77829de807c3a68d3a5e80dceafec13cc90a318c5a4c9b848e03ce8270244",
+  "binding": "76b53d570dab65f23616d650dcc269aab9b173878d2193ad4bf13417633237aa",
+  "receipt": "9aab636b5b1420f5d5027198fb387a138e5885b883d7533f5cb9277022ce0aab",
+  "sources": [
+    {
+      "grants": 4,
+      "origin": "d86dc02ac71c17cae5dc8f61714a635c925a1b8eda5e52e58b9c8574844aefbe",
+      "release": {
+        "bridge_pid": 1601091,
+        "closed_cst": "2026-12-31T20:23:51.758338+08:00",
+        "grants": 4,
+        "listener_closed": true,
+        "task": "m2-judge-dpo-20261231"
+      },
+      "server_log_sha": "d2db56674c200e92bedaa937030ad3d81248df1a525fa169e203fb96021aa2d9",
+      "sha256": "75abb8b6cff84366530be3c5aeefe6fc8923660c2ba23544e503582bdc9c02c1",
+      "source": "/mnt/kcl/tjy/projects/plasticity/engineering/mfl-runs/post/tsr_m2dpo_20261231/closed.json",
+      "spec": "5c71b1a5e51bb2948b131947fa9af55eb374ca992b3ae913cf6a6ff16257f2ae"
+    },
+    {
+      "grants": 1,
+      "origin": "bd50df15567d5dc6e28394c77b564103eed1d028abce1b0bb0266d3981aebaeb",
+      "release": {
+        "bridge_pid": 1880891,
+        "closed_cst": "2026-12-31T20:26:03.207350+08:00",
+        "grants": 1,
+        "listener_closed": true,
+        "task": "m2-judge-dpo-20261231"
+      },
+      "server_log_sha": "2f5e93832089c92ab6bb65720f5af3ce2168bcb36dcc593de498cbed451e78f6",
+      "sha256": "d5692394ddce7173634e9d0b29b9f8d1d8c4ef8e96014fddba0fb9abf94f4f97",
+      "source": "/mnt/kcl/tjy/projects/plasticity/engineering/mfl-runs/post/tsr_m2dpo_ext_20261231/closed.json",
+      "spec": "df83ffbfeff166c8ad35bb24fd59a5d810d17b9a15b6da368894168a0d99b715"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "agreement": 5400,
+  "models": {
+    "A1s42": {
+      "correct": 180,
+      "coverage": 0.7383333333333333,
+      "exact": 0.3,
+      "n": 600,
+      "sha256": "5dc5874070e4283b517bae9a05e922924e5f70401fd94a5a96c38bd8baf65851",
+      "unknown": 157,
+      "upper_including_unknown": 0.5616666666666666
+    },
+    "A1s43": {
+      "correct": 192,
+      "coverage": 0.7266666666666667,
+      "exact": 0.32,
+      "n": 600,
+      "sha256": "3a92430a8b299b36493d239b64cc913bf7996cb536400cf34dda78aef0380318",
+      "unknown": 164,
+      "upper_including_unknown": 0.5933333333333334
+    },
+    "A2s42": {
+      "correct": 108,
+      "coverage": 0.47333333333333333,
+      "exact": 0.18,
+      "n": 600,
+      "sha256": "cffdc8294f616b9069195f16904a4219028063c4d4ae5092ddf88ecb8fd8303a",
+      "unknown": 316,
+      "upper_including_unknown": 0.7066666666666667
+    },
+    "A2s43": {
+      "correct": 115,
+      "coverage": 0.485,
+      "exact": 0.19166666666666668,
+      "n": 600,
+      "sha256": "46e5773041e77f636cca941b812ed218f7093c65d02b1c84c1438e7228f1b267",
+      "unknown": 309,
+      "upper_including_unknown": 0.7066666666666667
+    },
+    "A3s42": {
+      "correct": 5,
+      "coverage": 0.051666666666666666,
+      "exact": 0.008333333333333333,
+      "n": 600,
+      "sha256": "17f89f909001889466d71cecb091ca3bfe7fe3d2e82ff8bbccab1dc2d44c4730",
+      "unknown": 569,
+      "upper_including_unknown": 0.9566666666666667
+    },
+    "A3s43": {
+      "correct": 33,
+      "coverage": 0.17833333333333334,
+      "exact": 0.055,
+      "n": 600,
+      "sha256": "dabe4db092bff329eacef6db5a423ad268cbb461a9cecd6c824bbcc2e77e9c2e",
+      "unknown": 493,
+      "upper_including_unknown": 0.8766666666666667
+    },
+    "A4s42": {
+      "correct": 28,
+      "coverage": 0.17833333333333334,
+      "exact": 0.04666666666666667,
+      "n": 600,
+      "sha256": "f318b2e948507aeb7b5ce4784a0a96bf5c88952309a662c30656c2a69a674802",
+      "unknown": 493,
+      "upper_including_unknown": 0.8683333333333333
+    },
+    "A4s43": {
+      "correct": 52,
+      "coverage": 0.23166666666666666,
+      "exact": 0.08666666666666667,
+      "n": 600,
+      "sha256": "33f5cc4deb39da806e9709e9e8f075872b8ea5792804be941f4e4210b9a7e163",
+      "unknown": 461,
+      "upper_including_unknown": 0.855
+    },
+    "M1": {
+      "correct": 201,
+      "coverage": 0.7983333333333333,
+      "exact": 0.335,
+      "n": 600,
+      "sha256": "853cc1a447b38dadaa997a952ea8605afdc24ac13752b35c10405e202d192006",
+      "unknown": 121,
+      "upper_including_unknown": 0.5366666666666666
+    }
+  },
+  "pin": "067222727ff96e8d3f0950c2917a98b31f7da70be546ef38a43da00345b3a543",
+  "pred_seal": "2de86e9c899e2854697599a23e408aa9e08e1818f5091caf4f9d6b0645a8c064"
+}

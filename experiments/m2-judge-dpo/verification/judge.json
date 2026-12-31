@@ -1,0 +1,54 @@
+{
+  "judges": {
+    "J-PairCal": {
+      "binding": "a7a9d7bd6712c0d0231804bd256b5491f705e6f35d967350928cb6cf0acb1a06",
+      "cap": 0,
+      "checked": 5508,
+      "fp_boundary": [],
+      "invalid_ids": [],
+      "mean_tokens": 84.4764555575835,
+      "mean_z": 0.9999931333446883,
+      "min_z": 0.9845037772655462,
+      "model_hash": "8157af61b299af0923db348133a460fe37df8c5fa1e223302727d5bbaa16b83a",
+      "n": 10958,
+      "order_counts": {
+        "aligned": 3815,
+        "reversed": 1686,
+        "same": 7
+      },
+      "rate": 1.0,
+      "sha256": "0ef60bfe6bdad898c4eba970941c5003bc6da41dca7f8ed97b46730c64f5335b",
+      "tokens": 925693,
+      "valid": 10958
+    },
+    "J-Raw": {
+      "binding": "f938dec4b257cc7b2827a07a341e6eddb381ed4f88b4d51c90fa502a328b024b",
+      "cap": 0,
+      "checked": 5508,
+      "fp_boundary": [],
+      "invalid_ids": [],
+      "mean_tokens": 79.70888848329987,
+      "mean_z": 0.9999999984732417,
+      "min_z": 0.9999832985731238,
+      "model_hash": "8b2509f871d3854ae6f3eb7b085b9c21e6f874934f6b961da6944b54db7f6b61",
+      "n": 10958,
+      "order_counts": {
+        "aligned": 2787,
+        "reversed": 2714,
+        "same": 7
+      },
+      "rate": 1.0,
+      "sha256": "e3241a702bdc2718bfe7378d0019716ef61196b5238e4f3f2df92af3f6b55c62",
+      "tokens": 873450,
+      "valid": 10958
+    }
+  },
+  "layout": {
+    "all_matched": true,
+    "identical": 7,
+    "logical": 11002,
+    "paired": 5508,
+    "physical": 10958,
+    "reused": 44
+  }
+}

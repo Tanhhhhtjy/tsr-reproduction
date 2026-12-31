@@ -1,0 +1,1006 @@
+{
+  "agreement": 7506,
+  "models": {
+    "A1s42": {
+      "by_type": {
+        "change_case:capital_word_frequency": [
+          18,
+          25
+        ],
+        "change_case:english_capital": [
+          3,
+          25
+        ],
+        "change_case:english_lowercase": [
+          5,
+          39
+        ],
+        "combination:repeat_prompt": [
+          7,
+          41
+        ],
+        "combination:two_responses": [
+          11,
+          24
+        ],
+        "detectable_content:number_placeholders": [
+          16,
+          27
+        ],
+        "detectable_content:postscript": [
+          26,
+          26
+        ],
+        "detectable_format:constrained_response": [
+          10,
+          10
+        ],
+        "detectable_format:json_format": [
+          5,
+          17
+        ],
+        "detectable_format:multiple_sections": [
+          12,
+          14
+        ],
+        "detectable_format:number_bullet_lists": [
+          11,
+          31
+        ],
+        "detectable_format:number_highlighted_sections": [
+          21,
+          48
+        ],
+        "detectable_format:title": [
+          35,
+          37
+        ],
+        "keywords:existence": [
+          34,
+          39
+        ],
+        "keywords:forbidden_words": [
+          13,
+          49
+        ],
+        "keywords:frequency": [
+          28,
+          42
+        ],
+        "keywords:letter_frequency": [
+          19,
+          33
+        ],
+        "language:response_language": [
+          28,
+          31
+        ],
+        "length_constraints:nth_paragraph_first_word": [
+          1,
+          12
+        ],
+        "length_constraints:number_paragraphs": [
+          2,
+          27
+        ],
+        "length_constraints:number_sentences": [
+          21,
+          52
+        ],
+        "length_constraints:number_words": [
+          20,
+          52
+        ],
+        "punctuation:no_comma": [
+          1,
+          66
+        ],
+        "startend:end_checker": [
+          11,
+          26
+        ],
+        "startend:quotation": [
+          8,
+          41
+        ]
+      },
+      "constraint_n": 834,
+      "constraints": 366,
+      "prompt_n": 541,
+      "prompts": 169,
+      "sha256": "9301305588f6ef4123449271a8d51c8393fcd5ce5f0c01b214acf882ad94f64a",
+      "strict": 0.3123844731977819,
+      "strict_instruction": 0.43884892086330934
+    },
+    "A1s43": {
+      "by_type": {
+        "change_case:capital_word_frequency": [
+          16,
+          25
+        ],
+        "change_case:english_capital": [
+          4,
+          25
+        ],
+        "change_case:english_lowercase": [
+          5,
+          39
+        ],
+        "combination:repeat_prompt": [
+          5,
+          41
+        ],
+        "combination:two_responses": [
+          10,
+          24
+        ],
+        "detectable_content:number_placeholders": [
+          16,
+          27
+        ],
+        "detectable_content:postscript": [
+          26,
+          26
+        ],
+        "detectable_format:constrained_response": [
+          10,
+          10
+        ],
+        "detectable_format:json_format": [
+          5,
+          17
+        ],
+        "detectable_format:multiple_sections": [
+          12,
+          14
+        ],
+        "detectable_format:number_bullet_lists": [
+          11,
+          31
+        ],
+        "detectable_format:number_highlighted_sections": [
+          24,
+          48
+        ],
+        "detectable_format:title": [
+          36,
+          37
+        ],
+        "keywords:existence": [
+          33,
+          39
+        ],
+        "keywords:forbidden_words": [
+          15,
+          49
+        ],
+        "keywords:frequency": [
+          28,
+          42
+        ],
+        "keywords:letter_frequency": [
+          19,
+          33
+        ],
+        "language:response_language": [
+          28,
+          31
+        ],
+        "length_constraints:nth_paragraph_first_word": [
+          0,
+          12
+        ],
+        "length_constraints:number_paragraphs": [
+          3,
+          27
+        ],
+        "length_constraints:number_sentences": [
+          23,
+          52
+        ],
+        "length_constraints:number_words": [
+          18,
+          52
+        ],
+        "punctuation:no_comma": [
+          2,
+          66
+        ],
+        "startend:end_checker": [
+          11,
+          26
+        ],
+        "startend:quotation": [
+          11,
+          41
+        ]
+      },
+      "constraint_n": 834,
+      "constraints": 371,
+      "prompt_n": 541,
+      "prompts": 174,
+      "sha256": "70ff441c3554210e8e2b5a618b84128f59c1d2ddd48748c384b7f48557e74acc",
+      "strict": 0.32162661737523107,
+      "strict_instruction": 0.4448441247002398
+    },
+    "A2s42": {
+      "by_type": {
+        "change_case:capital_word_frequency": [
+          16,
+          25
+        ],
+        "change_case:english_capital": [
+          3,
+          25
+        ],
+        "change_case:english_lowercase": [
+          5,
+          39
+        ],
+        "combination:repeat_prompt": [
+          6,
+          41
+        ],
+        "combination:two_responses": [
+          14,
+          24
+        ],
+        "detectable_content:number_placeholders": [
+          17,
+          27
+        ],
+        "detectable_content:postscript": [
+          26,
+          26
+        ],
+        "detectable_format:constrained_response": [
+          9,
+          10
+        ],
+        "detectable_format:json_format": [
+          2,
+          17
+        ],
+        "detectable_format:multiple_sections": [
+          13,
+          14
+        ],
+        "detectable_format:number_bullet_lists": [
+          10,
+          31
+        ],
+        "detectable_format:number_highlighted_sections": [
+          24,
+          48
+        ],
+        "detectable_format:title": [
+          35,
+          37
+        ],
+        "keywords:existence": [
+          37,
+          39
+        ],
+        "keywords:forbidden_words": [
+          11,
+          49
+        ],
+        "keywords:frequency": [
+          27,
+          42
+        ],
+        "keywords:letter_frequency": [
+          20,
+          33
+        ],
+        "language:response_language": [
+          26,
+          31
+        ],
+        "length_constraints:nth_paragraph_first_word": [
+          1,
+          12
+        ],
+        "length_constraints:number_paragraphs": [
+          2,
+          27
+        ],
+        "length_constraints:number_sentences": [
+          24,
+          52
+        ],
+        "length_constraints:number_words": [
+          21,
+          52
+        ],
+        "punctuation:no_comma": [
+          0,
+          66
+        ],
+        "startend:end_checker": [
+          11,
+          26
+        ],
+        "startend:quotation": [
+          10,
+          41
+        ]
+      },
+      "constraint_n": 834,
+      "constraints": 370,
+      "prompt_n": 541,
+      "prompts": 166,
+      "sha256": "05ce3bbcfebe0fde87a6b18eafd1c53cc5393ae2e2747d835cefecba535672a8",
+      "strict": 0.3068391866913124,
+      "strict_instruction": 0.44364508393285373
+    },
+    "A2s43": {
+      "by_type": {
+        "change_case:capital_word_frequency": [
+          15,
+          25
+        ],
+        "change_case:english_capital": [
+          3,
+          25
+        ],
+        "change_case:english_lowercase": [
+          5,
+          39
+        ],
+        "combination:repeat_prompt": [
+          5,
+          41
+        ],
+        "combination:two_responses": [
+          11,
+          24
+        ],
+        "detectable_content:number_placeholders": [
+          15,
+          27
+        ],
+        "detectable_content:postscript": [
+          26,
+          26
+        ],
+        "detectable_format:constrained_response": [
+          9,
+          10
+        ],
+        "detectable_format:json_format": [
+          3,
+          17
+        ],
+        "detectable_format:multiple_sections": [
+          12,
+          14
+        ],
+        "detectable_format:number_bullet_lists": [
+          11,
+          31
+        ],
+        "detectable_format:number_highlighted_sections": [
+          28,
+          48
+        ],
+        "detectable_format:title": [
+          35,
+          37
+        ],
+        "keywords:existence": [
+          35,
+          39
+        ],
+        "keywords:forbidden_words": [
+          12,
+          49
+        ],
+        "keywords:frequency": [
+          30,
+          42
+        ],
+        "keywords:letter_frequency": [
+          20,
+          33
+        ],
+        "language:response_language": [
+          25,
+          31
+        ],
+        "length_constraints:nth_paragraph_first_word": [
+          1,
+          12
+        ],
+        "length_constraints:number_paragraphs": [
+          4,
+          27
+        ],
+        "length_constraints:number_sentences": [
+          24,
+          52
+        ],
+        "length_constraints:number_words": [
+          22,
+          52
+        ],
+        "punctuation:no_comma": [
+          1,
+          66
+        ],
+        "startend:end_checker": [
+          10,
+          26
+        ],
+        "startend:quotation": [
+          6,
+          41
+        ]
+      },
+      "constraint_n": 834,
+      "constraints": 368,
+      "prompt_n": 541,
+      "prompts": 166,
+      "sha256": "a7c84801908c1938dd3c8122fab58d8736b46dae9a38c91017ad759a9f77867b",
+      "strict": 0.3068391866913124,
+      "strict_instruction": 0.4412470023980815
+    },
+    "A3s42": {
+      "by_type": {
+        "change_case:capital_word_frequency": [
+          16,
+          25
+        ],
+        "change_case:english_capital": [
+          4,
+          25
+        ],
+        "change_case:english_lowercase": [
+          3,
+          39
+        ],
+        "combination:repeat_prompt": [
+          5,
+          41
+        ],
+        "combination:two_responses": [
+          15,
+          24
+        ],
+        "detectable_content:number_placeholders": [
+          20,
+          27
+        ],
+        "detectable_content:postscript": [
+          26,
+          26
+        ],
+        "detectable_format:constrained_response": [
+          10,
+          10
+        ],
+        "detectable_format:json_format": [
+          0,
+          17
+        ],
+        "detectable_format:multiple_sections": [
+          13,
+          14
+        ],
+        "detectable_format:number_bullet_lists": [
+          13,
+          31
+        ],
+        "detectable_format:number_highlighted_sections": [
+          33,
+          48
+        ],
+        "detectable_format:title": [
+          36,
+          37
+        ],
+        "keywords:existence": [
+          36,
+          39
+        ],
+        "keywords:forbidden_words": [
+          8,
+          49
+        ],
+        "keywords:frequency": [
+          28,
+          42
+        ],
+        "keywords:letter_frequency": [
+          21,
+          33
+        ],
+        "language:response_language": [
+          27,
+          31
+        ],
+        "length_constraints:nth_paragraph_first_word": [
+          0,
+          12
+        ],
+        "length_constraints:number_paragraphs": [
+          6,
+          27
+        ],
+        "length_constraints:number_sentences": [
+          21,
+          52
+        ],
+        "length_constraints:number_words": [
+          21,
+          52
+        ],
+        "punctuation:no_comma": [
+          0,
+          66
+        ],
+        "startend:end_checker": [
+          5,
+          26
+        ],
+        "startend:quotation": [
+          8,
+          41
+        ]
+      },
+      "constraint_n": 834,
+      "constraints": 375,
+      "prompt_n": 541,
+      "prompts": 172,
+      "sha256": "4fe9d3c4e35c9345fb5abf9019878bed30d710afcb092fff5954b8d5e02c070c",
+      "strict": 0.3179297597042514,
+      "strict_instruction": 0.44964028776978415
+    },
+    "A3s43": {
+      "by_type": {
+        "change_case:capital_word_frequency": [
+          16,
+          25
+        ],
+        "change_case:english_capital": [
+          4,
+          25
+        ],
+        "change_case:english_lowercase": [
+          6,
+          39
+        ],
+        "combination:repeat_prompt": [
+          5,
+          41
+        ],
+        "combination:two_responses": [
+          14,
+          24
+        ],
+        "detectable_content:number_placeholders": [
+          16,
+          27
+        ],
+        "detectable_content:postscript": [
+          26,
+          26
+        ],
+        "detectable_format:constrained_response": [
+          10,
+          10
+        ],
+        "detectable_format:json_format": [
+          0,
+          17
+        ],
+        "detectable_format:multiple_sections": [
+          13,
+          14
+        ],
+        "detectable_format:number_bullet_lists": [
+          14,
+          31
+        ],
+        "detectable_format:number_highlighted_sections": [
+          28,
+          48
+        ],
+        "detectable_format:title": [
+          36,
+          37
+        ],
+        "keywords:existence": [
+          36,
+          39
+        ],
+        "keywords:forbidden_words": [
+          13,
+          49
+        ],
+        "keywords:frequency": [
+          29,
+          42
+        ],
+        "keywords:letter_frequency": [
+          20,
+          33
+        ],
+        "language:response_language": [
+          26,
+          31
+        ],
+        "length_constraints:nth_paragraph_first_word": [
+          0,
+          12
+        ],
+        "length_constraints:number_paragraphs": [
+          3,
+          27
+        ],
+        "length_constraints:number_sentences": [
+          20,
+          52
+        ],
+        "length_constraints:number_words": [
+          18,
+          52
+        ],
+        "punctuation:no_comma": [
+          2,
+          66
+        ],
+        "startend:end_checker": [
+          8,
+          26
+        ],
+        "startend:quotation": [
+          7,
+          41
+        ]
+      },
+      "constraint_n": 834,
+      "constraints": 370,
+      "prompt_n": 541,
+      "prompts": 170,
+      "sha256": "4c8bae56a7192c1b01d469f29f47af0bc253584eab77b818e63e06f3cb62e09b",
+      "strict": 0.3142329020332717,
+      "strict_instruction": 0.44364508393285373
+    },
+    "A4s42": {
+      "by_type": {
+        "change_case:capital_word_frequency": [
+          18,
+          25
+        ],
+        "change_case:english_capital": [
+          1,
+          25
+        ],
+        "change_case:english_lowercase": [
+          3,
+          39
+        ],
+        "combination:repeat_prompt": [
+          2,
+          41
+        ],
+        "combination:two_responses": [
+          14,
+          24
+        ],
+        "detectable_content:number_placeholders": [
+          20,
+          27
+        ],
+        "detectable_content:postscript": [
+          26,
+          26
+        ],
+        "detectable_format:constrained_response": [
+          8,
+          10
+        ],
+        "detectable_format:json_format": [
+          0,
+          17
+        ],
+        "detectable_format:multiple_sections": [
+          13,
+          14
+        ],
+        "detectable_format:number_bullet_lists": [
+          7,
+          31
+        ],
+        "detectable_format:number_highlighted_sections": [
+          36,
+          48
+        ],
+        "detectable_format:title": [
+          36,
+          37
+        ],
+        "keywords:existence": [
+          38,
+          39
+        ],
+        "keywords:forbidden_words": [
+          6,
+          49
+        ],
+        "keywords:frequency": [
+          29,
+          42
+        ],
+        "keywords:letter_frequency": [
+          20,
+          33
+        ],
+        "language:response_language": [
+          24,
+          31
+        ],
+        "length_constraints:nth_paragraph_first_word": [
+          0,
+          12
+        ],
+        "length_constraints:number_paragraphs": [
+          2,
+          27
+        ],
+        "length_constraints:number_sentences": [
+          20,
+          52
+        ],
+        "length_constraints:number_words": [
+          17,
+          52
+        ],
+        "punctuation:no_comma": [
+          0,
+          66
+        ],
+        "startend:end_checker": [
+          3,
+          26
+        ],
+        "startend:quotation": [
+          11,
+          41
+        ]
+      },
+      "constraint_n": 834,
+      "constraints": 354,
+      "prompt_n": 541,
+      "prompts": 160,
+      "sha256": "3ad4dc341a7b3b567e8608b3645192c442e2325ce3766dc2e70f544873530e0f",
+      "strict": 0.2957486136783734,
+      "strict_instruction": 0.4244604316546763
+    },
+    "A4s43": {
+      "by_type": {
+        "change_case:capital_word_frequency": [
+          15,
+          25
+        ],
+        "change_case:english_capital": [
+          0,
+          25
+        ],
+        "change_case:english_lowercase": [
+          3,
+          39
+        ],
+        "combination:repeat_prompt": [
+          2,
+          41
+        ],
+        "combination:two_responses": [
+          9,
+          24
+        ],
+        "detectable_content:number_placeholders": [
+          21,
+          27
+        ],
+        "detectable_content:postscript": [
+          25,
+          26
+        ],
+        "detectable_format:constrained_response": [
+          9,
+          10
+        ],
+        "detectable_format:json_format": [
+          0,
+          17
+        ],
+        "detectable_format:multiple_sections": [
+          13,
+          14
+        ],
+        "detectable_format:number_bullet_lists": [
+          6,
+          31
+        ],
+        "detectable_format:number_highlighted_sections": [
+          34,
+          48
+        ],
+        "detectable_format:title": [
+          33,
+          37
+        ],
+        "keywords:existence": [
+          36,
+          39
+        ],
+        "keywords:forbidden_words": [
+          8,
+          49
+        ],
+        "keywords:frequency": [
+          30,
+          42
+        ],
+        "keywords:letter_frequency": [
+          20,
+          33
+        ],
+        "language:response_language": [
+          27,
+          31
+        ],
+        "length_constraints:nth_paragraph_first_word": [
+          0,
+          12
+        ],
+        "length_constraints:number_paragraphs": [
+          1,
+          27
+        ],
+        "length_constraints:number_sentences": [
+          22,
+          52
+        ],
+        "length_constraints:number_words": [
+          24,
+          52
+        ],
+        "punctuation:no_comma": [
+          0,
+          66
+        ],
+        "startend:end_checker": [
+          2,
+          26
+        ],
+        "startend:quotation": [
+          9,
+          41
+        ]
+      },
+      "constraint_n": 834,
+      "constraints": 349,
+      "prompt_n": 541,
+      "prompts": 153,
+      "sha256": "2e34e1bdd6a28392054b90005b2e9eac6eadd04e54872a876a8a9e6d571651a2",
+      "strict": 0.2828096118299446,
+      "strict_instruction": 0.4184652278177458
+    },
+    "M1": {
+      "by_type": {
+        "change_case:capital_word_frequency": [
+          17,
+          25
+        ],
+        "change_case:english_capital": [
+          4,
+          25
+        ],
+        "change_case:english_lowercase": [
+          4,
+          39
+        ],
+        "combination:repeat_prompt": [
+          6,
+          41
+        ],
+        "combination:two_responses": [
+          11,
+          24
+        ],
+        "detectable_content:number_placeholders": [
+          15,
+          27
+        ],
+        "detectable_content:postscript": [
+          26,
+          26
+        ],
+        "detectable_format:constrained_response": [
+          10,
+          10
+        ],
+        "detectable_format:json_format": [
+          6,
+          17
+        ],
+        "detectable_format:multiple_sections": [
+          12,
+          14
+        ],
+        "detectable_format:number_bullet_lists": [
+          11,
+          31
+        ],
+        "detectable_format:number_highlighted_sections": [
+          26,
+          48
+        ],
+        "detectable_format:title": [
+          34,
+          37
+        ],
+        "keywords:existence": [
+          34,
+          39
+        ],
+        "keywords:forbidden_words": [
+          15,
+          49
+        ],
+        "keywords:frequency": [
+          27,
+          42
+        ],
+        "keywords:letter_frequency": [
+          19,
+          33
+        ],
+        "language:response_language": [
+          27,
+          31
+        ],
+        "length_constraints:nth_paragraph_first_word": [
+          1,
+          12
+        ],
+        "length_constraints:number_paragraphs": [
+          2,
+          27
+        ],
+        "length_constraints:number_sentences": [
+          19,
+          52
+        ],
+        "length_constraints:number_words": [
+          20,
+          52
+        ],
+        "punctuation:no_comma": [
+          2,
+          66
+        ],
+        "startend:end_checker": [
+          12,
+          26
+        ],
+        "startend:quotation": [
+          8,
+          41
+        ]
+      },
+      "constraint_n": 834,
+      "constraints": 368,
+      "prompt_n": 541,
+      "prompts": 173,
+      "sha256": "34fd3ff186ee995f8fa2729fbdce65c1aa89a797a71b0efd8a7bcb0160dd6e4b",
+      "strict": 0.3197781885397412,
+      "strict_instruction": 0.4412470023980815
+    }
+  },
+  "pin": "6f45fde7d7a4a160064038b142d2d36239803f6b4ef519b7fedf5c2f85c0dd4e",
+  "reference": "test_instruction_following_strict"
+}

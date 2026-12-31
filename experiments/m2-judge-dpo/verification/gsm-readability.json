@@ -1,0 +1,328 @@
+{
+  "abstention": "first rejecting branch on original function return, not all applicable branches",
+  "caution": "Post hoc description of frozen extractor behavior only. A numeric mention is neither an answer nor a correctness decision.",
+  "findings": {
+    "A1s42": {
+      "confidence": 58,
+      "first_reasons": {
+        "illegal_ending": 3,
+        "missing_conclusion_cue": 69,
+        "parsed": 443,
+        "suffix_longer_than_95": 17,
+        "tail_punctuation_or_operator": 25,
+        "time_ratio_or_fraction": 1,
+        "uncertainty_or_connector": 42
+      },
+      "from_M1": {
+        "U_U": 79,
+        "U_W": 28,
+        "U_Y": 14,
+        "W_U": 48,
+        "W_W": 205,
+        "W_Y": 25,
+        "Y_U": 30,
+        "Y_W": 30,
+        "Y_Y": 141
+      },
+      "mention": 385,
+      "mismatch_contains_gold": 107,
+      "n": 600,
+      "outcomes": {
+        "U": 157,
+        "W": 263,
+        "Y": 180
+      },
+      "source": "5f3c089c8844af85e341df89ad03885cbf67c4c85a90e8c47c6ebe5592448d99",
+      "tail_gt95": 30,
+      "tail_marker": 16,
+      "unparsed_contains_gold": 98,
+      "unparsed_contains_gold_not_in_question": 89
+    },
+    "A1s43": {
+      "confidence": 58,
+      "first_reasons": {
+        "illegal_ending": 2,
+        "missing_conclusion_cue": 70,
+        "parsed": 436,
+        "suffix_longer_than_95": 21,
+        "tail_punctuation_or_operator": 21,
+        "time_ratio_or_fraction": 1,
+        "uncertainty_or_connector": 49
+      },
+      "from_M1": {
+        "U_U": 77,
+        "U_W": 28,
+        "U_Y": 16,
+        "W_U": 52,
+        "W_W": 194,
+        "W_Y": 32,
+        "Y_U": 35,
+        "Y_W": 22,
+        "Y_Y": 144
+      },
+      "mention": 388,
+      "mismatch_contains_gold": 94,
+      "n": 600,
+      "outcomes": {
+        "U": 164,
+        "W": 244,
+        "Y": 192
+      },
+      "source": "cd1f12475ac4edbbdc399c3692689605413f0cd1deba35007ed41a0131c4aa44",
+      "tail_gt95": 35,
+      "tail_marker": 20,
+      "unparsed_contains_gold": 102,
+      "unparsed_contains_gold_not_in_question": 95
+    },
+    "A2s42": {
+      "confidence": 91,
+      "first_reasons": {
+        "illegal_ending": 1,
+        "missing_conclusion_cue": 102,
+        "no_number_in_last480": 2,
+        "parsed": 284,
+        "suffix_longer_than_95": 101,
+        "tail_punctuation_or_operator": 17,
+        "time_ratio_or_fraction": 3,
+        "uncertainty_or_connector": 90
+      },
+      "from_M1": {
+        "U_U": 91,
+        "U_W": 23,
+        "U_Y": 7,
+        "W_U": 122,
+        "W_W": 128,
+        "W_Y": 28,
+        "Y_U": 103,
+        "Y_W": 25,
+        "Y_Y": 73
+      },
+      "mention": 394,
+      "mismatch_contains_gold": 75,
+      "n": 600,
+      "outcomes": {
+        "U": 316,
+        "W": 176,
+        "Y": 108
+      },
+      "source": "6ba67055cd755512fb9a3ba8880366843f158c0b84e676d5cd666b4a278d798b",
+      "tail_gt95": 164,
+      "tail_marker": 114,
+      "unparsed_contains_gold": 211,
+      "unparsed_contains_gold_not_in_question": 190
+    },
+    "A2s43": {
+      "confidence": 92,
+      "first_reasons": {
+        "missing_conclusion_cue": 112,
+        "no_number_in_last480": 1,
+        "parsed": 291,
+        "suffix_longer_than_95": 86,
+        "tail_punctuation_or_operator": 18,
+        "time_ratio_or_fraction": 3,
+        "uncertainty_or_connector": 89
+      },
+      "from_M1": {
+        "U_U": 86,
+        "U_W": 24,
+        "U_Y": 11,
+        "W_U": 122,
+        "W_W": 134,
+        "W_Y": 22,
+        "Y_U": 101,
+        "Y_W": 18,
+        "Y_Y": 82
+      },
+      "mention": 393,
+      "mismatch_contains_gold": 67,
+      "n": 600,
+      "outcomes": {
+        "U": 309,
+        "W": 176,
+        "Y": 115
+      },
+      "source": "24e946696240ee9f28b0746c27ad06346d9986f98d125aa6a1c0fd7d50f84817",
+      "tail_gt95": 148,
+      "tail_marker": 116,
+      "unparsed_contains_gold": 211,
+      "unparsed_contains_gold_not_in_question": 189
+    },
+    "A3s42": {
+      "confidence": 233,
+      "first_reasons": {
+        "illegal_ending": 1,
+        "missing_conclusion_cue": 181,
+        "no_number_in_last480": 27,
+        "parsed": 31,
+        "suffix_longer_than_95": 211,
+        "tail_punctuation_or_operator": 29,
+        "time_ratio_or_fraction": 1,
+        "uncertainty_or_connector": 119
+      },
+      "from_M1": {
+        "U_U": 118,
+        "U_W": 3,
+        "W_U": 259,
+        "W_W": 16,
+        "W_Y": 3,
+        "Y_U": 192,
+        "Y_W": 7,
+        "Y_Y": 2
+      },
+      "mention": 393,
+      "mismatch_contains_gold": 14,
+      "n": 600,
+      "outcomes": {
+        "U": 569,
+        "W": 26,
+        "Y": 5
+      },
+      "source": "a618cd7cd13e8b39286f93175c23180b1088b5c63c20f520de411dccaed3904e",
+      "tail_gt95": 319,
+      "tail_marker": 299,
+      "unparsed_contains_gold": 374,
+      "unparsed_contains_gold_not_in_question": 344
+    },
+    "A3s43": {
+      "confidence": 147,
+      "first_reasons": {
+        "illegal_ending": 2,
+        "missing_conclusion_cue": 159,
+        "parsed": 107,
+        "suffix_longer_than_95": 170,
+        "tail_punctuation_or_operator": 34,
+        "uncertainty_or_connector": 128
+      },
+      "from_M1": {
+        "U_U": 103,
+        "U_W": 10,
+        "U_Y": 8,
+        "W_U": 226,
+        "W_W": 46,
+        "W_Y": 6,
+        "Y_U": 164,
+        "Y_W": 18,
+        "Y_Y": 19
+      },
+      "mention": 383,
+      "mismatch_contains_gold": 32,
+      "n": 600,
+      "outcomes": {
+        "U": 493,
+        "W": 74,
+        "Y": 33
+      },
+      "source": "9d52560b34bf344bdbc85dee3cbf9322b464be49c5da38d58e1bf1612c9ae08d",
+      "tail_gt95": 270,
+      "tail_marker": 258,
+      "unparsed_contains_gold": 318,
+      "unparsed_contains_gold_not_in_question": 291
+    },
+    "A4s42": {
+      "confidence": 97,
+      "first_reasons": {
+        "illegal_ending": 1,
+        "missing_conclusion_cue": 112,
+        "no_number_in_last480": 5,
+        "parsed": 107,
+        "suffix_longer_than_95": 215,
+        "tail_punctuation_or_operator": 25,
+        "uncertainty_or_connector": 135
+      },
+      "from_M1": {
+        "U_U": 105,
+        "U_W": 11,
+        "U_Y": 5,
+        "W_U": 217,
+        "W_W": 50,
+        "W_Y": 11,
+        "Y_U": 171,
+        "Y_W": 18,
+        "Y_Y": 12
+      },
+      "mention": 419,
+      "mismatch_contains_gold": 38,
+      "n": 600,
+      "outcomes": {
+        "U": 493,
+        "W": 79,
+        "Y": 28
+      },
+      "source": "c12c0074e65060261fdc3145e4540901f4e1e28ebfe4f4eacbf14b2b3b5acbef",
+      "tail_gt95": 322,
+      "tail_marker": 297,
+      "unparsed_contains_gold": 353,
+      "unparsed_contains_gold_not_in_question": 325
+    },
+    "A4s43": {
+      "confidence": 70,
+      "first_reasons": {
+        "illegal_ending": 1,
+        "missing_conclusion_cue": 92,
+        "no_number_in_last480": 1,
+        "parsed": 139,
+        "suffix_longer_than_95": 213,
+        "tail_punctuation_or_operator": 19,
+        "time_ratio_or_fraction": 2,
+        "uncertainty_or_connector": 133
+      },
+      "from_M1": {
+        "U_U": 93,
+        "U_W": 19,
+        "U_Y": 9,
+        "W_U": 219,
+        "W_W": 45,
+        "W_Y": 14,
+        "Y_U": 149,
+        "Y_W": 23,
+        "Y_Y": 29
+      },
+      "mention": 407,
+      "mismatch_contains_gold": 51,
+      "n": 600,
+      "outcomes": {
+        "U": 461,
+        "W": 87,
+        "Y": 52
+      },
+      "source": "34b6f40ac63e7a470d4acdcf53010bc82839c80f54753f837bdbf228e98c5dcd",
+      "tail_gt95": 321,
+      "tail_marker": 294,
+      "unparsed_contains_gold": 304,
+      "unparsed_contains_gold_not_in_question": 278
+    },
+    "M1": {
+      "confidence": 33,
+      "first_reasons": {
+        "illegal_ending": 3,
+        "missing_conclusion_cue": 37,
+        "parsed": 479,
+        "suffix_longer_than_95": 16,
+        "tail_punctuation_or_operator": 24,
+        "time_ratio_or_fraction": 1,
+        "uncertainty_or_connector": 40
+      },
+      "mention": 383,
+      "mismatch_contains_gold": 107,
+      "n": 600,
+      "outcomes": {
+        "U": 121,
+        "W": 278,
+        "Y": 201
+      },
+      "source": "fb7e40840e716e7bdb27505057c084ce1582c1b2ea45e3b7ee0f20f8b5ff03e0",
+      "tail_gt95": 18,
+      "tail_marker": 13,
+      "unparsed_contains_gold": 75,
+      "unparsed_contains_gold_not_in_question": 70
+    }
+  },
+  "legend": {
+    "U": "no automatic result",
+    "W": "numeric result mismatches gold",
+    "Y": "automatic matches gold"
+  },
+  "original": "067222727ff96e8d3f0950c2917a98b31f7da70be546ef38a43da00345b3a543",
+  "provenance": "08335a437e2c1bf581e0bc47b45ca5140d0278ce65a9de599f4a1e7788473c3e",
+  "surface": "Trailing heuristic markers measured over the last 240 code points. Numeric mentions are matched without checking referent or unit, on the full response."
+}

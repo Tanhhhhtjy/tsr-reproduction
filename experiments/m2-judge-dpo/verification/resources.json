@@ -1,0 +1,342 @@
+{
+  "allocated_hours": 3.4364689377943676,
+  "card_hours": 3.4360462139712444,
+  "external_api": 0,
+  "incident": "4e38de649b09341fcf9ad9df14a36a9a2ace0b724772be8ffddcc994550c8248",
+  "leases": [
+    {
+      "gpu_card_hours": 0.008615196148554483,
+      "grant": "2026-12-31T18:39:34.295+08:00",
+      "local_hash": "7ae57e447a0a9c4381ffb0b88f9f7aa85fda23570f99ce55d0251bbac30e9378",
+      "local_seconds": 15.659145832061768,
+      "mem_available_min": 407.16308975219727,
+      "owner_at": "2026-12-31T18:39:54.070080+08:00",
+      "remote": {
+        "grant": {
+          "at": "2026-12-31T18:39:34.295+08:00",
+          "boundary": "drained",
+          "budget_s": 2100,
+          "event": "granted",
+          "initial": {
+            "mib": [
+              4,
+              4
+            ],
+            "ram_gib": 405.53
+          },
+          "lease": 1,
+          "mib": [
+            4,
+            4
+          ],
+          "peer": 1666640,
+          "ram_gib": 405.53
+        },
+        "released": {
+          "at": "2026-12-31T18:39:49.955+08:00",
+          "elapsed": 15.659,
+          "event": "returned",
+          "lease": 1,
+          "reason": "peer_closed"
+        },
+        "verified": {
+          "at": "2026-12-31T18:39:50.798+08:00",
+          "event": "return_verified",
+          "lease": 1,
+          "samples": [
+            {
+              "mib": [
+                4,
+                4
+              ],
+              "ram_gib": 407.16
+            },
+            {
+              "mib": [
+                4,
+                4
+              ],
+              "ram_gib": 407.16
+            }
+          ]
+        }
+      },
+      "return_time": "2026-12-31T18:39:49.955+08:00",
+      "segment": 1,
+      "server_seconds": 15.659,
+      "server_verified": "2026-12-31T18:39:50.798+08:00",
+      "status": "INCOMPLETE",
+      "watchdog": 2138612
+    },
+    {
+      "gpu_card_hours": 1.1063726633124882,
+      "grant": "2026-12-31T18:41:55.466+08:00",
+      "local_hash": "2bb6469508958df8ecf0c1b07e85f02202778b38bfaa0560323b4c3d477aa07f",
+      "local_seconds": 1991.6234302520752,
+      "mem_available_min": 406.7248725891113,
+      "owner_at": "2026-12-31T19:15:11.719897+08:00",
+      "remote": {
+        "grant": {
+          "at": "2026-12-31T18:41:55.466+08:00",
+          "boundary": "drained",
+          "budget_s": 2100,
+          "event": "granted",
+          "initial": {
+            "mib": [
+              4,
+              4
+            ],
+            "ram_gib": 406.26
+          },
+          "lease": 2,
+          "mib": [
+            4,
+            4
+          ],
+          "peer": 1674102,
+          "ram_gib": 406.28
+        },
+        "released": {
+          "at": "2026-12-31T19:15:07.090+08:00",
+          "elapsed": 1991.624,
+          "event": "returned",
+          "lease": 2,
+          "reason": "peer_closed"
+        },
+        "verified": {
+          "at": "2026-12-31T19:15:07.991+08:00",
+          "event": "return_verified",
+          "lease": 2,
+          "samples": [
+            {
+              "mib": [
+                4,
+                4
+              ],
+              "ram_gib": 406.71
+            },
+            {
+              "mib": [
+                4,
+                4
+              ],
+              "ram_gib": 406.72
+            }
+          ]
+        }
+      },
+      "return_time": "2026-12-31T19:15:07.090+08:00",
+      "segment": 2,
+      "server_seconds": 1991.624,
+      "server_verified": "2026-12-31T19:15:07.991+08:00",
+      "status": "CONTINUE_NEXT_LEASE",
+      "watchdog": 2138612
+    },
+    {
+      "gpu_card_hours": 1.1349463559521569,
+      "grant": "2026-12-31T19:15:25.427+08:00",
+      "local_hash": "1d81733238d4354f120068856f9cb94bcbf1a9d84605703c5b4a35e7d1e854fb",
+      "local_seconds": 2043.0557281970978,
+      "mem_available_min": 408.10546493530273,
+      "owner_at": "2026-12-31T19:49:33.106997+08:00",
+      "remote": {
+        "grant": {
+          "at": "2026-12-31T19:15:25.427+08:00",
+          "boundary": "drained",
+          "budget_s": 2100,
+          "event": "granted",
+          "initial": {
+            "mib": [
+              4,
+              4
+            ],
+            "ram_gib": 406.19
+          },
+          "lease": 3,
+          "mib": [
+            4,
+            4
+          ],
+          "peer": 1674102,
+          "ram_gib": 406.19
+        },
+        "released": {
+          "at": "2026-12-31T19:49:28.483+08:00",
+          "elapsed": 2043.056,
+          "event": "returned",
+          "lease": 3,
+          "reason": "peer_closed"
+        },
+        "verified": {
+          "at": "2026-12-31T19:49:29.267+08:00",
+          "event": "return_verified",
+          "lease": 3,
+          "samples": [
+            {
+              "mib": [
+                4,
+                4
+              ],
+              "ram_gib": 408.11
+            },
+            {
+              "mib": [
+                4,
+                4
+              ],
+              "ram_gib": 408.11
+            }
+          ]
+        }
+      },
+      "return_time": "2026-12-31T19:49:28.483+08:00",
+      "segment": 3,
+      "server_seconds": 2043.056,
+      "server_verified": "2026-12-31T19:49:29.267+08:00",
+      "status": "CONTINUE_NEXT_LEASE",
+      "watchdog": 2138612
+    },
+    {
+      "gpu_card_hours": 1.1356866645812989,
+      "grant": "2026-12-31T19:49:46.597+08:00",
+      "local_hash": "9d9323f14ea6eef2f586b01e3859059f87ccaed9b35ac904f2e9729cebeb28cc",
+      "local_seconds": 2044.3881120681763,
+      "mem_available_min": 409.2156219482422,
+      "owner_at": "2026-12-31T20:23:57.142459+08:00",
+      "remote": {
+        "grant": {
+          "at": "2026-12-31T19:49:46.597+08:00",
+          "boundary": "drained",
+          "budget_s": 2100,
+          "event": "granted",
+          "initial": {
+            "mib": [
+              4,
+              4
+            ],
+            "ram_gib": 406.29
+          },
+          "lease": 4,
+          "mib": [
+            4,
+            4
+          ],
+          "peer": 1674102,
+          "ram_gib": 406.28
+        },
+        "released": {
+          "at": "2026-12-31T20:23:50.985+08:00",
+          "elapsed": 2044.388,
+          "event": "returned",
+          "lease": 4,
+          "reason": "peer_closed"
+        },
+        "verified": {
+          "at": "2026-12-31T20:23:51.753+08:00",
+          "event": "return_verified",
+          "lease": 4,
+          "samples": [
+            {
+              "mib": [
+                4,
+                4
+              ],
+              "ram_gib": 409.22
+            },
+            {
+              "mib": [
+                4,
+                4
+              ],
+              "ram_gib": 409.22
+            }
+          ]
+        }
+      },
+      "return_time": "2026-12-31T20:23:50.985+08:00",
+      "segment": 4,
+      "server_seconds": 2044.388,
+      "server_verified": "2026-12-31T20:23:51.753+08:00",
+      "status": "CONTINUE_NEXT_LEASE",
+      "watchdog": 2138612
+    },
+    {
+      "gpu_card_hours": 0.050425333976745604,
+      "grant": "2026-12-31T20:24:31.550+08:00",
+      "local_hash": "ca84b3cff43fa75ec1aef1c4b550c2b2ac838f8e2b1a34cf5268d3b5afecf339",
+      "local_seconds": 90.91767168045044,
+      "mem_available_min": 409.2376403808594,
+      "owner_at": "2026-12-31T20:26:06.118778+08:00",
+      "remote": {
+        "grant": {
+          "at": "2026-12-31T20:24:31.550+08:00",
+          "boundary": "after_primary_4",
+          "budget_s": 1200,
+          "event": "granted",
+          "initial": {
+            "mib": [
+              4,
+              4
+            ],
+            "ram_gib": 408.29
+          },
+          "lease": 1,
+          "mib": [
+            4,
+            4
+          ],
+          "peer": 1975572,
+          "prior_seconds": 6094.727,
+          "ram_gib": 408.29
+        },
+        "released": {
+          "at": "2026-12-31T20:26:02.468+08:00",
+          "elapsed": 90.918,
+          "event": "returned",
+          "lease": 1,
+          "reason": "peer_closed"
+        },
+        "verified": {
+          "at": "2026-12-31T20:26:03.203+08:00",
+          "event": "return_verified",
+          "lease": 1,
+          "samples": [
+            {
+              "mib": [
+                4,
+                4
+              ],
+              "ram_gib": 409.24
+            },
+            {
+              "mib": [
+                4,
+                4
+              ],
+              "ram_gib": 409.24
+            }
+          ]
+        }
+      },
+      "return_time": "2026-12-31T20:26:02.468+08:00",
+      "segment": 5,
+      "server_seconds": 90.918,
+      "server_verified": "2026-12-31T20:26:03.203+08:00",
+      "status": "INFERENCE_SEALED",
+      "watchdog": 2138612
+    }
+  ],
+  "peak_allocated_gib": [
+    35.08108854293823,
+    35.084267139434814
+  ],
+  "protocol": "7e87a0b82be128920289fbd507a97d583e872a8384be76634edd6cbe77cf34b1",
+  "reserve_used": true,
+  "total_seconds": 6185.644088029861,
+  "unspent": 0,
+  "uuid": [
+    "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0",
+    "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961"
+  ],
+  "verified": true
+}

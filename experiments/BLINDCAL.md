@@ -13,3 +13,5 @@
 | D5 | [首关停止](blindcal_v5/D5_REPORT.md) | [JSON](blindcal_v5/D5_SUMMARY.json) |
 
 各阶段目录保存当时的复核代码与汇总，部分脚本依赖原集群目录和本地受控回执。仓内可直接查看 [v4r 的 44 项判据](blindcal_v4r/fit/v4r/analysis/gatecard.json)、[复核步骤](blindcal_v4r/fit/v4r/analysis/RECEIPTS.md)与[权重说明](../weights_archive/qwen25-14b-blindcal-v4r-step384/README.md)。不随仓分发原始样本和逐词元张量。D5 在微更新前停止，没有可用的 v5 权重。
+
+下游验证依次见 [SelfSelect v4r 生成保持与选稿](blindcal_v4r/SELFSELECT_V4R_REPORT.md)、[Future B42 固定池联调](future-b42-joint/README.md) 和 [M1 → M2 受控偏好训练](m2-judge-dpo/README.md)。
