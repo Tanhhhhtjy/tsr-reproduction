@@ -1,0 +1,229 @@
+{
+  "agreement": 1668,
+  "models": {
+    "C5s42": {
+      "by_type": {
+        "change_case:capital_word_frequency": [
+          16,
+          25
+        ],
+        "change_case:english_capital": [
+          4,
+          25
+        ],
+        "change_case:english_lowercase": [
+          4,
+          39
+        ],
+        "combination:repeat_prompt": [
+          6,
+          41
+        ],
+        "combination:two_responses": [
+          9,
+          24
+        ],
+        "detectable_content:number_placeholders": [
+          14,
+          27
+        ],
+        "detectable_content:postscript": [
+          26,
+          26
+        ],
+        "detectable_format:constrained_response": [
+          10,
+          10
+        ],
+        "detectable_format:json_format": [
+          4,
+          17
+        ],
+        "detectable_format:multiple_sections": [
+          13,
+          14
+        ],
+        "detectable_format:number_bullet_lists": [
+          10,
+          31
+        ],
+        "detectable_format:number_highlighted_sections": [
+          24,
+          48
+        ],
+        "detectable_format:title": [
+          34,
+          37
+        ],
+        "keywords:existence": [
+          34,
+          39
+        ],
+        "keywords:forbidden_words": [
+          13,
+          49
+        ],
+        "keywords:frequency": [
+          29,
+          42
+        ],
+        "keywords:letter_frequency": [
+          20,
+          33
+        ],
+        "language:response_language": [
+          28,
+          31
+        ],
+        "length_constraints:nth_paragraph_first_word": [
+          1,
+          12
+        ],
+        "length_constraints:number_paragraphs": [
+          3,
+          27
+        ],
+        "length_constraints:number_sentences": [
+          22,
+          52
+        ],
+        "length_constraints:number_words": [
+          18,
+          52
+        ],
+        "punctuation:no_comma": [
+          1,
+          66
+        ],
+        "startend:end_checker": [
+          13,
+          26
+        ],
+        "startend:quotation": [
+          8,
+          41
+        ]
+      },
+      "constraint_n": 834,
+      "constraints": 364,
+      "prompt_n": 541,
+      "prompts": 170,
+      "sha256": "52e5433634bbf94956fa459570172d7f31aa34f7ad76f4ae2c6c24d3682bd77b",
+      "strict": 0.3142329020332717,
+      "strict_instruction": 0.4364508393285372
+    },
+    "C5s43": {
+      "by_type": {
+        "change_case:capital_word_frequency": [
+          17,
+          25
+        ],
+        "change_case:english_capital": [
+          3,
+          25
+        ],
+        "change_case:english_lowercase": [
+          5,
+          39
+        ],
+        "combination:repeat_prompt": [
+          6,
+          41
+        ],
+        "combination:two_responses": [
+          11,
+          24
+        ],
+        "detectable_content:number_placeholders": [
+          16,
+          27
+        ],
+        "detectable_content:postscript": [
+          26,
+          26
+        ],
+        "detectable_format:constrained_response": [
+          10,
+          10
+        ],
+        "detectable_format:json_format": [
+          5,
+          17
+        ],
+        "detectable_format:multiple_sections": [
+          12,
+          14
+        ],
+        "detectable_format:number_bullet_lists": [
+          8,
+          31
+        ],
+        "detectable_format:number_highlighted_sections": [
+          25,
+          48
+        ],
+        "detectable_format:title": [
+          34,
+          37
+        ],
+        "keywords:existence": [
+          32,
+          39
+        ],
+        "keywords:forbidden_words": [
+          16,
+          49
+        ],
+        "keywords:frequency": [
+          27,
+          42
+        ],
+        "keywords:letter_frequency": [
+          19,
+          33
+        ],
+        "language:response_language": [
+          25,
+          31
+        ],
+        "length_constraints:nth_paragraph_first_word": [
+          1,
+          12
+        ],
+        "length_constraints:number_paragraphs": [
+          3,
+          27
+        ],
+        "length_constraints:number_sentences": [
+          23,
+          52
+        ],
+        "length_constraints:number_words": [
+          13,
+          52
+        ],
+        "punctuation:no_comma": [
+          1,
+          66
+        ],
+        "startend:end_checker": [
+          12,
+          26
+        ],
+        "startend:quotation": [
+          11,
+          41
+        ]
+      },
+      "constraint_n": 834,
+      "constraints": 361,
+      "prompt_n": 541,
+      "prompts": 167,
+      "sha256": "3cd8d51fb3001ba8bc4b10dc779c2df2fe67e076604d6410c883bf508b161565",
+      "strict": 0.30868761552680224,
+      "strict_instruction": 0.43285371702637887
+    }
+  },
+  "pin": "6f45fde7d7a4a160064038b142d2d36239803f6b4ef519b7fedf5c2f85c0dd4e",
+  "reference": "test_instruction_following_strict"
+}

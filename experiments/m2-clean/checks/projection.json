@@ -1,0 +1,13 @@
+{
+  "edges": 6171,
+  "landlock": 1,
+  "n": 768,
+  "ordered_by": "questions.jsonl (as A2)",
+  "projection": "a3d6e5bb8ded263102f0a0063031fff87a606c85afd9e276451fa2f0e827cd38",
+  "sources": {
+    "/mnt/kcl/tjy/projects/tsr/engineering/future-b42-joint-20261230/runtime/waves/after-4.json": "65f869b84280c9fa237f2c8ac048b6db3eef5e0dde35808ea5656fb150b1939a",
+    "/mnt/kcl/tjy/projects/tsr/engineering/future-b42-joint-20261230/work/b42-blind/pools.jsonl": "50780eb00007e622c5ad7aa36efa5be3b5634d18cef79f2e469d49c065749586",
+    "/mnt/kcl/tjy/projects/tsr/engineering/future-b42-joint-20261230/work/b42-blind/questions.jsonl": "b54b83437444a3eafb5e20cfa31c398e952b14066897b1d96cf4f8e2bde8013d",
+    "/mnt/kcl/tjy/projects/tsr/engineering/m2-judge-dpo-20261231/inputs/routing.jsonl": "2b08fa91fb322157d31213da14d77f0e2b4e687275f3f00a27fcc67436f613e9"
+  }
+}

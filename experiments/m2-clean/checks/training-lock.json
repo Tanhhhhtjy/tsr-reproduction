@@ -1,0 +1,95 @@
+{
+  "blocked_sentinels": [
+    "m2-judge-dpo-20261231/inputs/slots-2.jsonl",
+    "m2-judge-dpo-20261231/inputs/eval.jsonl",
+    "m2-judge-dpo-20261231/results/gen/M1.jsonl",
+    "m2-judge-dpo-20261231/results/gen/A2s42.jsonl",
+    "m2-judge-dpo-20261231/results/judges/J-Raw.jsonl",
+    "m2-judge-dpo-20261231/protocol.json",
+    "m2-judge-dpo-20261231/inputs/routing.jsonl",
+    "future-b42-joint-20261230/work/b42-blind/pools.jsonl"
+  ],
+  "events": {
+    "1_hi": 497,
+    "2_hi": 245,
+    "3_hi": 100,
+    "4_extra": 161,
+    "all": 6171
+  },
+  "inputs": {
+    "/mnt/kcl/tjy/projects/tsr/engineering/judge-stage1-20261119/rebuild/run/models/M1/tokenizer.json": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+    "/mnt/kcl/tjy/projects/tsr/engineering/judge-stage1-20261119/rebuild/run/models/M1/tokenizer_config.json": "d6b03c97fb8dcbb92196a8a23133ea55575b24bcee7c2bec0899155fcb5fcf4f",
+    "/mnt/kcl/tjy/projects/tsr/engineering/m2-clean-20261231/inputs/m1-visible.jsonl": "a3d6e5bb8ded263102f0a0063031fff87a606c85afd9e276451fa2f0e827cd38",
+    "/mnt/kcl/tjy/projects/tsr/engineering/m2-clean-20261231/inputs/system.json": "4e9dff33db661c919c222e890ea34f109d140ba6870d13c1e3dff091784ead7f"
+  },
+  "landlock_abi": 1,
+  "selection": {
+    "mip_gap": 0.0,
+    "numpy": "2.0.2",
+    "objective": 602311.0591942472,
+    "options": {
+      "mip_rel_gap": 0.0,
+      "random_seed": 20261231,
+      "threads": 1,
+      "time_limit": 90.0
+    },
+    "scipy": "1.15.3",
+    "strata": [
+      [
+        34,
+        34
+      ],
+      [
+        34,
+        34
+      ],
+      [
+        34,
+        34
+      ],
+      [
+        34,
+        34
+      ],
+      [
+        33,
+        33
+      ]
+    ],
+    "witness": "b4d6be7c4c9826b2216862f90809f7d1913ff852e7cbf2d1a31e4d0b6b618263"
+  },
+  "source_order": "question-file",
+  "stats": {
+    "5": {
+      "added": 0,
+      "answers": 190694,
+      "by_qa": {
+        "qa3": 174,
+        "qa4": 164
+      },
+      "champions": 301,
+      "char_sum": -133,
+      "long": 169,
+      "long_tokens": 169,
+      "max_tokens": 598,
+      "n": 338,
+      "over": 0,
+      "removed": 26,
+      "token_sum": -6
+    }
+  },
+  "tokenizers": "0.20.3",
+  "training": {
+    "inputs/arm-5.jsonl": "42475249969458e015ef89fc158cc6f221b3e155ee9299072216a3da6b96925d",
+    "inputs/schedule-5.json": "0743c1bdfd505f78b4981c704a608d03235595c6ccffe48f2df4a7baccedaaf8",
+    "inputs/slots-5.jsonl": "7c3f4c7b78251dc2d4f5c0359582603f0c130ae0e246424e4a3d9d6f5974c512",
+    "inputs/tokens-5.jsonl": "0f27cf3a059fa5610ea23739fe811620c2d2325dfd45cedc6f28e92bee0c64d7"
+  },
+  "unit_weight": true,
+  "visibility": [
+    "/mnt/kcl/tjy/projects/tsr/engineering/judge-stage1-20261119/rebuild/run/models/M1/tokenizer.json",
+    "/mnt/kcl/tjy/projects/tsr/engineering/judge-stage1-20261119/rebuild/run/models/M1/tokenizer_config.json",
+    "/mnt/kcl/tjy/projects/tsr/engineering/m2-clean-20261231/inputs/m1-visible.jsonl",
+    "/mnt/kcl/tjy/projects/tsr/engineering/m2-clean-20261231/inputs/system.json"
+  ]
+}

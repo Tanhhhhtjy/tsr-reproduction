@@ -1,0 +1,152 @@
+{
+  "all_returned": true,
+  "allocation_card_hours": 0.9731868501504263,
+  "card_hours": 0.9731023954020606,
+  "clock": "2027-01-01T00:15:21.919+08:00",
+  "external_api": 0,
+  "hold_seconds": 1751.7363302707672,
+  "leases": [
+    {
+      "card_hours": 0.9731023954020606,
+      "confirmed": true,
+      "error": null,
+      "finished": 1798733716.5105486,
+      "first_owner": {
+        "ancestors": [
+          [
+            [
+              2138612,
+              [
+                2627434,
+                2138612
+              ]
+            ]
+          ],
+          [
+            [
+              2138612,
+              [
+                2627434,
+                2138612
+              ]
+            ]
+          ]
+        ],
+        "owned": true,
+        "ram": 399.25061416625977,
+        "t": 1798733720.8026865,
+        "units": [
+          {
+            "pids": [
+              2627434
+            ],
+            "used": 26227965952,
+            "uuid": "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0"
+          },
+          {
+            "pids": [
+              2627434
+            ],
+            "used": 26227965952,
+            "uuid": "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961"
+          }
+        ]
+      },
+      "go": 1798731964.9262369,
+      "hold_seconds": 1751.7363302707672,
+      "last_owner": {
+        "ancestors": [
+          [
+            [
+              2138612,
+              [
+                2627434,
+                2138612
+              ]
+            ]
+          ],
+          [
+            [
+              2138612,
+              [
+                2627434,
+                2138612
+              ]
+            ]
+          ]
+        ],
+        "owned": true,
+        "ram": 399.2536735534668,
+        "t": 1798733721.8218157,
+        "units": [
+          {
+            "pids": [
+              2627434
+            ],
+            "used": 26227965952,
+            "uuid": "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0"
+          },
+          {
+            "pids": [
+              2627434
+            ],
+            "used": 26227965952,
+            "uuid": "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961"
+          }
+        ]
+      },
+      "rc": [
+        0,
+        0
+      ],
+      "release": 1798733716.6625671,
+      "return_reads": [
+        {
+          "available_gib": 399.5138244628906,
+          "clock": 1798733716.5116997,
+          "status": [
+            {
+              "pids": [],
+              "used": 3538944,
+              "uuid": "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0"
+            },
+            {
+              "pids": [],
+              "used": 3538944,
+              "uuid": "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961"
+            }
+          ]
+        },
+        {
+          "available_gib": 399.5151062011719,
+          "clock": 1798733716.6625252,
+          "status": [
+            {
+              "pids": [],
+              "used": 3538944,
+              "uuid": "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0"
+            },
+            {
+              "pids": [],
+              "used": 3538944,
+              "uuid": "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961"
+            }
+          ]
+        }
+      ],
+      "seconds": 1751.584311723709,
+      "segment": 1,
+      "status": "INFERENCE_SEALED",
+      "uuid": [
+        "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0",
+        "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961"
+      ],
+      "workers": [
+        2548325,
+        2548326
+      ]
+    }
+  ],
+  "limit": 3,
+  "n": 1
+}

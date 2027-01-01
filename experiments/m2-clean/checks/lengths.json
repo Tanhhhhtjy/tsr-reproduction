@@ -1,0 +1,132 @@
+{
+  "evaluation": {
+    "data": {
+      "GSM8K": {
+        "count": 1319,
+        "name": "GSM8K",
+        "path": "/mnt/data/hf_cache/hub/datasets--openai--gsm8k/snapshots/e53f048856ff4f594e959d75785d2c2d37b678ee/main/test-00000-of-00001.parquet",
+        "sha256": "ee7b8da9e381df27b9e3f7758a159ab2bdaa4dbaa910546cbbc47e0cb44e4f59"
+      },
+      "IFEval": {
+        "count": 541,
+        "name": "IFEval",
+        "path": "/mnt/kcl/tjy/projects/tsr/engineering/judge-causal-mask-20261122/sources/ifeval-github.jsonl",
+        "sha256": "67ffeee0fcb87c317c5b08a2de85557b4a7e96ada6178aa645b4954fe4b53d49"
+      }
+    },
+    "fresh_kinds": {
+      "concept": 219,
+      "creative": 40,
+      "plan": 200
+    },
+    "gsm_order": "gen-guard:20261123:GSM8K:<i> sha256 ascending [200:800], exact SelfSelect A",
+    "ifeval_constraints": 834,
+    "overlap": {
+      "alphanumeric": {
+        "cross": {
+          "IFEval__GSM8K": 0,
+          "open__GSM8K": 0,
+          "open__IFEval": 0,
+          "selected338__GSM8K": 0,
+          "selected338__IFEval": 0,
+          "selected338__open": 0,
+          "train768__GSM8K": 0,
+          "train768__IFEval": 0,
+          "train768__open": 0
+        },
+        "within": {
+          "GSM8K": 600,
+          "IFEval": 541,
+          "open": 459,
+          "selected338": 338,
+          "train768": 768
+        }
+      },
+      "exact": {
+        "cross": {
+          "IFEval__GSM8K": 0,
+          "open__GSM8K": 0,
+          "open__IFEval": 0,
+          "selected338__GSM8K": 0,
+          "selected338__IFEval": 0,
+          "selected338__open": 0,
+          "train768__GSM8K": 0,
+          "train768__IFEval": 0,
+          "train768__open": 0
+        },
+        "within": {
+          "GSM8K": 600,
+          "IFEval": 541,
+          "open": 459,
+          "selected338": 338,
+          "train768": 768
+        }
+      },
+      "nfkc_case_space": {
+        "cross": {
+          "IFEval__GSM8K": 0,
+          "open__GSM8K": 0,
+          "open__IFEval": 0,
+          "selected338__GSM8K": 0,
+          "selected338__IFEval": 0,
+          "selected338__open": 0,
+          "train768__GSM8K": 0,
+          "train768__IFEval": 0,
+          "train768__open": 0
+        },
+        "within": {
+          "GSM8K": 600,
+          "IFEval": 541,
+          "open": 459,
+          "selected338": 338,
+          "train768": 768
+        }
+      }
+    },
+    "panels": {
+      "GSM8K": {
+        "cap": 1024,
+        "count": 600,
+        "digest": "f832ee72315610314aedb2433c61596f269edfcf0f6170e4bebf2fafa20bc051",
+        "max_total": 1260,
+        "prompt_max": 236
+      },
+      "IFEval": {
+        "cap": 2048,
+        "count": 541,
+        "digest": "420f72f1dcced898939f185d778c1e79da8e1c867accb13bc8bd47e3dc127cf3",
+        "max_total": 2482,
+        "prompt_max": 434
+      },
+      "open": {
+        "cap": 1024,
+        "count": 459,
+        "digest": "3c49a9d4210886dab7f14197a6bf855d284615ba865909770bf5333f915b7c0a",
+        "max_total": 1474,
+        "prompt_max": 450
+      }
+    },
+    "questions_hash": "1ab6044540567f4208a7688209de85635d9733d106ef03718b334ac6c5870f15"
+  },
+  "system": "827c77e9f0bc8cd0307fdd0d9d1ae4f2a7b8f93628acacdf3494e7cb6cd680b7",
+  "tokenizer": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+  "training": {
+    "5": {
+      "answer_tokens": 190694,
+      "input_sha256": "0f27cf3a059fa5610ea23739fe811620c2d2325dfd45cedc6f28e92bee0c64d7",
+      "max_chosen": 597,
+      "max_length": 598,
+      "max_rejected": 598,
+      "plan": "0743c1bdfd505f78b4981c704a608d03235595c6ccffe48f2df4a7baccedaaf8",
+      "raw_tokens": 256560,
+      "rows": 338,
+      "sequences": 676,
+      "steps": 43,
+      "tail": 2,
+      "terminal_supervised": 676,
+      "trailing_eos_newline_supervised": 0,
+      "truncated": 0,
+      "warmup_steps": 5
+    }
+  }
+}

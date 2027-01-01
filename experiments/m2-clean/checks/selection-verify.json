@@ -1,0 +1,35 @@
+{
+  "bins_short_long": [
+    [
+      34,
+      34
+    ],
+    [
+      34,
+      34
+    ],
+    [
+      34,
+      34
+    ],
+    [
+      34,
+      34
+    ],
+    [
+      33,
+      33
+    ]
+  ],
+  "champions": 301,
+  "from_original_events": 338,
+  "length_max": 598,
+  "locked_slot_files": true,
+  "mean_answer_tokens": -0.01775147928994083,
+  "mean_chars": -0.39349112426035504,
+  "more_answer_tokens": 169,
+  "no_quality_access": true,
+  "removed": 26,
+  "same_schedule_bytes_as_A2": "0743c1bdfd505f78b4981c704a608d03235595c6ccffe48f2df4a7baccedaaf8",
+  "witness": "b4d6be7c4c9826b2216862f90809f7d1913ff852e7cbf2d1a31e4d0b6b618263"
+}

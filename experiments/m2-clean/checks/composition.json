@@ -1,0 +1,35 @@
+{
+  "arms": {
+    "A2": {
+      "both": 92,
+      "clean": 92,
+      "inverted": 17,
+      "longer": 229,
+      "mean_absolute_gap": 154.6360946745562,
+      "mean_chosen": 1605.0887573964496,
+      "mean_gap": 74.8076923076923,
+      "mean_rejected": 1530.2810650887575,
+      "n": 338,
+      "neither": 137
+    },
+    "C5": {
+      "both": 94,
+      "clean": 81,
+      "inverted": 25,
+      "longer": 169,
+      "mean_absolute_gap": 127.61834319526628,
+      "mean_chosen": 1423.8816568047337,
+      "mean_gap": -0.39349112426035504,
+      "mean_rejected": 1424.275147928994,
+      "n": 338,
+      "neither": 138
+    }
+  },
+  "at": "2026-12-31T23:41:46.543+08:00",
+  "descriptive_only": true,
+  "input_label_hash": "681b2e8045c69c1fb33f018e0c8b67b68c181c62d498770fae40bfb9242e6c95",
+  "same_pairs": 129,
+  "same_questions": 235,
+  "training_freeze": "b30e9335d63d98745e6bd7a96b43e6f0d32cb447bdd67cf1467b127c950b8327",
+  "unchanged": true
+}

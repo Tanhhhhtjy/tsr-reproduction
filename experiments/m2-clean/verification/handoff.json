@@ -1,0 +1,107 @@
+{
+  "authorization": {
+    "/mnt/kcl/tjy/projects/plasticity/engineering/mfl-runs/post/tsr_m2clean_20261231/bridge.py": "ab4ef3d8eb2b2a11df360598086b0c8fa403a28eed05358e40557ce62e21ed42",
+    "/mnt/kcl/tjy/projects/plasticity/engineering/mfl-runs/post/tsr_m2clean_20261231/ready.json": "fb2e1d99245ee2af704cd380d7e3c331ce4e2b95178cff3ac28f4e70fa6c8603",
+    "/mnt/kcl/tjy/projects/tsr/writing/superaris/m2-clean-20261231/M2_CLEAN_SOCKET_APPROVAL.md": "0cb0cc30fc0ba941c7a2cf46d1ff6111dca6e3d9f9ddceb2c70455d57c12e212"
+  },
+  "evidence": "22135372df04865bca79eeb1efd1a3a1772b5ec5f73a2a8baa2de8d3e8f2e2aa",
+  "final_return": true,
+  "grants_returns": [
+    {
+      "at": "2026-12-31T23:46:04.926+08:00",
+      "boundary": "drained",
+      "budget_s": 2100,
+      "event": "granted",
+      "initial": {
+        "mib": [
+          4,
+          4
+        ],
+        "ram_gib": 398.89
+      },
+      "lease": 1,
+      "mib": [
+        4,
+        4
+      ],
+      "peer": 2548315,
+      "ram_gib": 398.9
+    },
+    {
+      "at": "2027-01-01T00:15:16.662+08:00",
+      "elapsed": 1751.737,
+      "event": "returned",
+      "lease": 1,
+      "reason": "peer_closed"
+    },
+    {
+      "at": "2027-01-01T00:15:17.471+08:00",
+      "event": "return_verified",
+      "lease": 1,
+      "samples": [
+        {
+          "mib": [
+            4,
+            4
+          ],
+          "ram_gib": 399.54
+        },
+        {
+          "mib": [
+            4,
+            4
+          ],
+          "ram_gib": 399.54
+        }
+      ]
+    },
+    {
+      "at": "2027-01-01T00:15:17.475+08:00",
+      "event": "unlocked",
+      "lease": 1
+    }
+  ],
+  "inference": "ad7636fe1263b44f671df0a03a371ee89e41adb9ccba499d19e55092dfade84b",
+  "leases": 1,
+  "original_receipt_sha256": "2fb6ac0743e99e38527d987b061f6ecd076cf63fa1d29185c01aad2345f54a10",
+  "ready": {
+    "address_sha256": "c0b3c308def6f4aa4cf567c1650746b463cb631e8fde58ae735761fc7d6a68c0",
+    "armed_cst": "2026-12-31T23:40:17.392523+08:00",
+    "armed_during": "drained",
+    "boundaries": [
+      [
+        "drained",
+        "supervisor.lock"
+      ]
+    ],
+    "bridge_birth": 687094244,
+    "bridge_pid": 2533422,
+    "bridge_sha256": "ab4ef3d8eb2b2a11df360598086b0c8fa403a28eed05358e40557ce62e21ed42",
+    "dir2_queue_done_sha256": "d3ed4f6862013e4c5b200088f74dd1c0bfb4f3277826291b8c4ed2ef84a2aa82",
+    "gpu_uuids": [
+      "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0",
+      "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961"
+    ],
+    "hard_stop_cst": "2027-01-01T12:00:00+08:00",
+    "max_leases": 3,
+    "min_host_available_gib": 220,
+    "new_grants_before": "2027-01-01T12:00:00+08:00",
+    "per_lease_limit_s": 2100,
+    "physical": [
+      0,
+      1
+    ],
+    "plan_sha256": "39aa382c46337c46d850e8e2a010f8610acbb0540887869c6c06cb0bbb3eadb6",
+    "protocol": "READY -> GO -> disconnect after releasing both GPUs",
+    "queue_done_sha256": "3d0f23e36ce14e41a6b58a68110395055162b92f6f0c81a29fdbbbcee872005d",
+    "return_checks": 2,
+    "supervisor_lock": "/mnt/kcl/tjy/projects/plasticity/engineering/mfl-runs/post/agentic_mfl_parallel/dedicated_0_1/supervisor.lock",
+    "task": "m2-clean-20261231",
+    "vacant_checks": 2,
+    "watchdog_pid": 2138612,
+    "wave9_master_pid": 2308740
+  },
+  "release_notice": "9b767e3eb403f09c0712521693f2b22e426c30e7b9392d87bebc5094643af8b4",
+  "unspent": 2,
+  "watchdog_pid": 2138612
+}

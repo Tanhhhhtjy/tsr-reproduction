@@ -1,0 +1,26 @@
+{
+  "all_gates": [
+    false,
+    true,
+    false
+  ],
+  "all_ids": true,
+  "all_pass": true,
+  "benchmark_contrasts": 27,
+  "comparisons": 3672,
+  "open_contrasts": 18,
+  "report": "15247bca37a699d3a079739d7601faffd303410a0f7b00d31a0208ec05af9c26",
+  "step_count": 86,
+  "summary": "c8199b81c4d91f8281ce791e28f3274f8cac3f464e4df0e367fb38145610cf26",
+  "tables": "70b3c353bdff09eed2131703434b46151dd9b96d45cc10f38a17de3b715c4fcb",
+  "unique_ordered": 7272,
+  "values": {
+    "J-PairCal": 1114,
+    "J-Raw": 1044,
+    "exact": 368,
+    "ifeval": 337,
+    "over": 86,
+    "parsed": 866
+  },
+  "verdict": "STOP_M2_CLEAN"
+}

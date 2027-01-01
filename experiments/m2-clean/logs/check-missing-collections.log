@@ -1,0 +1,33 @@
+test_dpo (__main__.Check) ... ok
+test_gates (__main__.Check) ... ok
+test_inputs (__main__.Check) ... ok
+test_judge (__main__.Check) ... ok
+test_lengths (__main__.Check) ... ok
+test_masks_real (__main__.Check) ... ok
+test_math (__main__.Check) ... ok
+test_reuse (__main__.Check) ... ok
+test_schedule (__main__.Check) ... ok
+test_separation (__main__.Check) ... ok
+test_stats (__main__.Check) ... ERROR
+test_tail (__main__.Check) ... ok
+
+======================================================================
+ERROR: test_stats (__main__.Check)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/kcl/tjy/projects/tsr/engineering/m2-clean-20261231/src/test_cpu.py", line 135, in test_stats
+    stats=intervals.paired_stats(v);alt.same(stats,intervals.independently_sample(v))
+  File "/mnt/kcl/tjy/projects/tsr/engineering/m2-clean-20261231/src/intervals.py", line 56, in independently_sample
+    initial=change(np.arange(n)[None,:])
+  File "/mnt/kcl/tjy/projects/tsr/engineering/m2-clean-20261231/src/intervals.py", line 38, in change
+    vals=collections.defaultdict(list)
+NameError: name 'collections' is not defined
+
+----------------------------------------------------------------------
+Ran 12 tests in 6.108s
+
+FAILED (errors=1)
+Traceback (most recent call last):
+  File "/mnt/kcl/tjy/projects/tsr/engineering/m2-clean-20261231/src/test_cpu.py", line 150, in <module>
+    assert run.wasSuccessful() and not torch.cuda.is_initialized()
+AssertionError

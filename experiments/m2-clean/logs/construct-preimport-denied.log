@@ -1,0 +1,91 @@
+Traceback (most recent call last):
+  File "/mnt/kcl/tjy/projects/tsr/engineering/m2-clean-20261231/src/construct.py", line 28, in <module>
+  File "/mnt/kcl/tjy/projects/tsr/engineering/m2-clean-20261231/src/rule.py", line 5, in <module>
+    from scipy.optimize import milp,LinearConstraint,Bounds
+  File "/mnt/kcl/tjy/projects/tsr/engineering/judge-stage1-20261119/rebuild/env/lib/python3.10/site-packages/scipy/optimize/__init__.py", line 422, in <module>
+    from ._optimize import *
+  File "/mnt/kcl/tjy/projects/tsr/engineering/judge-stage1-20261119/rebuild/env/lib/python3.10/site-packages/scipy/optimize/_optimize.py", line 34, in <module>
+    from scipy.linalg import cholesky, issymmetric, LinAlgError
+  File "/mnt/kcl/tjy/projects/tsr/engineering/judge-stage1-20261119/rebuild/env/lib/python3.10/site-packages/scipy/linalg/__init__.py", line 205, in <module>
+    from ._basic import *
+  File "/mnt/kcl/tjy/projects/tsr/engineering/judge-stage1-20261119/rebuild/env/lib/python3.10/site-packages/scipy/linalg/_basic.py", line 14, in <module>
+    from ._decomp import _asarray_validated
+  File "/mnt/kcl/tjy/projects/tsr/engineering/judge-stage1-20261119/rebuild/env/lib/python3.10/site-packages/scipy/linalg/_decomp.py", line 24, in <module>
+    from scipy._lib._util import _asarray_validated
+  File "/mnt/kcl/tjy/projects/tsr/engineering/judge-stage1-20261119/rebuild/env/lib/python3.10/site-packages/scipy/_lib/_util.py", line 13, in <module>
+    from scipy._lib._array_api import array_namespace, is_numpy, xp_size
+  File "/mnt/kcl/tjy/projects/tsr/engineering/judge-stage1-20261119/rebuild/env/lib/python3.10/site-packages/scipy/_lib/_array_api.py", line 18, in <module>
+    from scipy._lib.array_api_compat import (
+  File "/mnt/kcl/tjy/projects/tsr/engineering/judge-stage1-20261119/rebuild/env/lib/python3.10/site-packages/scipy/_lib/array_api_compat/numpy/__init__.py", line 1, in <module>
+    from numpy import * # noqa: F403
+  File "<frozen importlib._bootstrap>", line 1073, in _handle_fromlist
+  File "<frozen importlib._bootstrap>", line 1075, in _handle_fromlist
+  File "/mnt/kcl/tjy/projects/tsr/engineering/judge-stage1-20261119/rebuild/env/lib/python3.10/site-packages/numpy/__init__.py", line 358, in __getattr__
+    import numpy.f2py as f2py
+  File "/mnt/kcl/tjy/projects/tsr/engineering/judge-stage1-20261119/rebuild/env/lib/python3.10/site-packages/numpy/f2py/__init__.py", line 19, in <module>
+    from . import f2py2e
+  File "/mnt/kcl/tjy/projects/tsr/engineering/judge-stage1-20261119/rebuild/env/lib/python3.10/site-packages/numpy/f2py/f2py2e.py", line 23, in <module>
+    from . import crackfortran
+  File "/mnt/kcl/tjy/projects/tsr/engineering/judge-stage1-20261119/rebuild/env/lib/python3.10/site-packages/numpy/f2py/crackfortran.py", line 150, in <module>
+    import charset_normalizer
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 879, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1016, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1073, in get_data
+PermissionError: [Errno 13] Permission denied: '/usr/local/lib/python3.10/dist-packages/charset_normalizer/__init__.py'
+Error in sys.excepthook:
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 72, in apport_excepthook
+    from apport.fileutils import likely_packaged, get_recent_crashes
+  File "/usr/lib/python3/dist-packages/apport/__init__.py", line 5, in <module>
+    from apport.report import Report
+  File "/usr/lib/python3/dist-packages/apport/report.py", line 32, in <module>
+    import apport.fileutils
+  File "/usr/lib/python3/dist-packages/apport/fileutils.py", line 28, in <module>
+    from apport.packaging_impl import impl as packaging
+  File "/usr/lib/python3/dist-packages/apport/packaging_impl.py", line 23, in <module>
+    import apt
+  File "/usr/lib/python3/dist-packages/apt/__init__.py", line 36, in <module>
+    apt_pkg.init_system()
+apt_pkg.Error: E:Error reading the CPU table
+
+Original exception was:
+Traceback (most recent call last):
+  File "/mnt/kcl/tjy/projects/tsr/engineering/m2-clean-20261231/src/construct.py", line 28, in <module>
+  File "/mnt/kcl/tjy/projects/tsr/engineering/m2-clean-20261231/src/rule.py", line 5, in <module>
+    from scipy.optimize import milp,LinearConstraint,Bounds
+  File "/mnt/kcl/tjy/projects/tsr/engineering/judge-stage1-20261119/rebuild/env/lib/python3.10/site-packages/scipy/optimize/__init__.py", line 422, in <module>
+    from ._optimize import *
+  File "/mnt/kcl/tjy/projects/tsr/engineering/judge-stage1-20261119/rebuild/env/lib/python3.10/site-packages/scipy/optimize/_optimize.py", line 34, in <module>
+    from scipy.linalg import cholesky, issymmetric, LinAlgError
+  File "/mnt/kcl/tjy/projects/tsr/engineering/judge-stage1-20261119/rebuild/env/lib/python3.10/site-packages/scipy/linalg/__init__.py", line 205, in <module>
+    from ._basic import *
+  File "/mnt/kcl/tjy/projects/tsr/engineering/judge-stage1-20261119/rebuild/env/lib/python3.10/site-packages/scipy/linalg/_basic.py", line 14, in <module>
+    from ._decomp import _asarray_validated
+  File "/mnt/kcl/tjy/projects/tsr/engineering/judge-stage1-20261119/rebuild/env/lib/python3.10/site-packages/scipy/linalg/_decomp.py", line 24, in <module>
+    from scipy._lib._util import _asarray_validated
+  File "/mnt/kcl/tjy/projects/tsr/engineering/judge-stage1-20261119/rebuild/env/lib/python3.10/site-packages/scipy/_lib/_util.py", line 13, in <module>
+    from scipy._lib._array_api import array_namespace, is_numpy, xp_size
+  File "/mnt/kcl/tjy/projects/tsr/engineering/judge-stage1-20261119/rebuild/env/lib/python3.10/site-packages/scipy/_lib/_array_api.py", line 18, in <module>
+    from scipy._lib.array_api_compat import (
+  File "/mnt/kcl/tjy/projects/tsr/engineering/judge-stage1-20261119/rebuild/env/lib/python3.10/site-packages/scipy/_lib/array_api_compat/numpy/__init__.py", line 1, in <module>
+    from numpy import * # noqa: F403
+  File "<frozen importlib._bootstrap>", line 1073, in _handle_fromlist
+  File "<frozen importlib._bootstrap>", line 1075, in _handle_fromlist
+  File "/mnt/kcl/tjy/projects/tsr/engineering/judge-stage1-20261119/rebuild/env/lib/python3.10/site-packages/numpy/__init__.py", line 358, in __getattr__
+    import numpy.f2py as f2py
+  File "/mnt/kcl/tjy/projects/tsr/engineering/judge-stage1-20261119/rebuild/env/lib/python3.10/site-packages/numpy/f2py/__init__.py", line 19, in <module>
+    from . import f2py2e
+  File "/mnt/kcl/tjy/projects/tsr/engineering/judge-stage1-20261119/rebuild/env/lib/python3.10/site-packages/numpy/f2py/f2py2e.py", line 23, in <module>
+    from . import crackfortran
+  File "/mnt/kcl/tjy/projects/tsr/engineering/judge-stage1-20261119/rebuild/env/lib/python3.10/site-packages/numpy/f2py/crackfortran.py", line 150, in <module>
+    import charset_normalizer
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 879, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1016, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1073, in get_data
+PermissionError: [Errno 13] Permission denied: '/usr/local/lib/python3.10/dist-packages/charset_normalizer/__init__.py'

@@ -1,0 +1,225 @@
+{
+  "J-PairCal": {
+    "A2-vs-M1": {
+      "both": {
+        "cap_-1": 124,
+        "cap_1": 581,
+        "change_twice": 0,
+        "invalid": 0,
+        "n": 705,
+        "raw_-1": 124,
+        "raw_1": 581
+      },
+      "neither": {
+        "cap_0": 53,
+        "change_twice": -37,
+        "invalid": 0,
+        "n": 53,
+        "raw_-1": 8,
+        "raw_1": 45
+      },
+      "only_left": {
+        "cap_1": 7,
+        "change_twice": 10,
+        "invalid": 0,
+        "n": 7,
+        "raw_-1": 5,
+        "raw_1": 2
+      },
+      "only_right": {
+        "cap_-1": 153,
+        "change_twice": -292,
+        "invalid": 0,
+        "n": 153,
+        "raw_-1": 7,
+        "raw_1": 146
+      }
+    },
+    "C5-vs-A2": {
+      "both": {
+        "cap_-1": 523,
+        "cap_0": 1,
+        "cap_1": 172,
+        "change_twice": 0,
+        "invalid": 0,
+        "n": 696,
+        "raw_-1": 523,
+        "raw_0": 1,
+        "raw_1": 172
+      },
+      "neither": {
+        "cap_0": 70,
+        "change_twice": 42,
+        "invalid": 0,
+        "n": 70,
+        "raw_-1": 56,
+        "raw_1": 14
+      },
+      "only_left": {
+        "cap_1": 136,
+        "change_twice": 262,
+        "invalid": 0,
+        "n": 136,
+        "raw_-1": 131,
+        "raw_1": 5
+      },
+      "only_right": {
+        "cap_-1": 16,
+        "change_twice": -18,
+        "invalid": 0,
+        "n": 16,
+        "raw_-1": 7,
+        "raw_1": 9
+      }
+    },
+    "C5-vs-M1": {
+      "both": {
+        "cap_-1": 296,
+        "cap_0": 7,
+        "cap_1": 518,
+        "change_twice": 0,
+        "invalid": 0,
+        "n": 821,
+        "raw_-1": 296,
+        "raw_0": 7,
+        "raw_1": 518
+      },
+      "neither": {
+        "cap_0": 49,
+        "change_twice": -2,
+        "invalid": 0,
+        "n": 49,
+        "raw_-1": 23,
+        "raw_0": 1,
+        "raw_1": 25
+      },
+      "only_left": {
+        "cap_1": 11,
+        "change_twice": 22,
+        "invalid": 0,
+        "n": 11,
+        "raw_-1": 11
+      },
+      "only_right": {
+        "cap_-1": 37,
+        "change_twice": -62,
+        "invalid": 0,
+        "n": 37,
+        "raw_-1": 6,
+        "raw_1": 31
+      }
+    }
+  },
+  "J-Raw": {
+    "A2-vs-M1": {
+      "both": {
+        "cap_-1": 146,
+        "cap_1": 559,
+        "change_twice": 0,
+        "invalid": 0,
+        "n": 705,
+        "raw_-1": 146,
+        "raw_1": 559
+      },
+      "neither": {
+        "cap_0": 53,
+        "change_twice": -43,
+        "invalid": 0,
+        "n": 53,
+        "raw_-1": 5,
+        "raw_1": 48
+      },
+      "only_left": {
+        "cap_1": 7,
+        "change_twice": 10,
+        "invalid": 0,
+        "n": 7,
+        "raw_-1": 5,
+        "raw_1": 2
+      },
+      "only_right": {
+        "cap_-1": 153,
+        "change_twice": -276,
+        "invalid": 0,
+        "n": 153,
+        "raw_-1": 15,
+        "raw_1": 138
+      }
+    },
+    "C5-vs-A2": {
+      "both": {
+        "cap_-1": 506,
+        "cap_0": 1,
+        "cap_1": 189,
+        "change_twice": 0,
+        "invalid": 0,
+        "n": 696,
+        "raw_-1": 506,
+        "raw_0": 1,
+        "raw_1": 189
+      },
+      "neither": {
+        "cap_0": 70,
+        "change_twice": 28,
+        "invalid": 0,
+        "n": 70,
+        "raw_-1": 49,
+        "raw_1": 21
+      },
+      "only_left": {
+        "cap_1": 136,
+        "change_twice": 248,
+        "invalid": 0,
+        "n": 136,
+        "raw_-1": 124,
+        "raw_1": 12
+      },
+      "only_right": {
+        "cap_-1": 16,
+        "change_twice": -18,
+        "invalid": 0,
+        "n": 16,
+        "raw_-1": 7,
+        "raw_1": 9
+      }
+    },
+    "C5-vs-M1": {
+      "both": {
+        "cap_-1": 331,
+        "cap_0": 7,
+        "cap_1": 483,
+        "change_twice": 0,
+        "invalid": 0,
+        "n": 821,
+        "raw_-1": 331,
+        "raw_0": 7,
+        "raw_1": 483
+      },
+      "neither": {
+        "cap_0": 49,
+        "change_twice": -6,
+        "invalid": 0,
+        "n": 49,
+        "raw_-1": 21,
+        "raw_0": 1,
+        "raw_1": 27
+      },
+      "only_left": {
+        "cap_1": 11,
+        "change_twice": 20,
+        "invalid": 0,
+        "n": 11,
+        "raw_-1": 10,
+        "raw_1": 1
+      },
+      "only_right": {
+        "cap_-1": 37,
+        "change_twice": -60,
+        "invalid": 0,
+        "n": 37,
+        "raw_-1": 7,
+        "raw_1": 30
+      }
+    }
+  }
+}

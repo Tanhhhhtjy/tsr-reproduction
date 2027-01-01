@@ -1,0 +1,159 @@
+{
+  "abstention": "first rejecting branch on original function return, not all applicable branches",
+  "caution": "Post hoc description of frozen extractor behavior only. A numeric mention is neither an answer nor a correctness decision.",
+  "findings": {
+    "A2s42": {
+      "confidence": 91,
+      "first_reasons": {
+        "illegal_ending": 1,
+        "missing_conclusion_cue": 102,
+        "no_number_in_last480": 2,
+        "parsed": 284,
+        "suffix_longer_than_95": 101,
+        "tail_punctuation_or_operator": 17,
+        "time_ratio_or_fraction": 3,
+        "uncertainty_or_connector": 90
+      },
+      "mention": 394,
+      "mismatch_contains_gold": 75,
+      "n": 600,
+      "outcomes": {
+        "U": 316,
+        "W": 176,
+        "Y": 108
+      },
+      "tail_gt95": 164,
+      "tail_marker": 114,
+      "unparsed_contains_gold": 211,
+      "unparsed_contains_gold_not_in_question": 190
+    },
+    "A2s43": {
+      "confidence": 92,
+      "first_reasons": {
+        "missing_conclusion_cue": 112,
+        "no_number_in_last480": 1,
+        "parsed": 291,
+        "suffix_longer_than_95": 86,
+        "tail_punctuation_or_operator": 18,
+        "time_ratio_or_fraction": 3,
+        "uncertainty_or_connector": 89
+      },
+      "mention": 393,
+      "mismatch_contains_gold": 67,
+      "n": 600,
+      "outcomes": {
+        "U": 309,
+        "W": 176,
+        "Y": 115
+      },
+      "tail_gt95": 148,
+      "tail_marker": 116,
+      "unparsed_contains_gold": 211,
+      "unparsed_contains_gold_not_in_question": 189
+    },
+    "C5s42": {
+      "confidence": 49,
+      "first_reasons": {
+        "illegal_ending": 3,
+        "missing_conclusion_cue": 67,
+        "parsed": 428,
+        "suffix_longer_than_95": 34,
+        "tail_punctuation_or_operator": 22,
+        "time_ratio_or_fraction": 4,
+        "uncertainty_or_connector": 42
+      },
+      "from_M1": {
+        "U_U": 74,
+        "U_W": 32,
+        "U_Y": 15,
+        "W_U": 57,
+        "W_W": 194,
+        "W_Y": 27,
+        "Y_U": 41,
+        "Y_W": 18,
+        "Y_Y": 142
+      },
+      "mention": 396,
+      "mismatch_contains_gold": 97,
+      "n": 600,
+      "outcomes": {
+        "U": 172,
+        "W": 244,
+        "Y": 184
+      },
+      "source": "d3d90913272b802f4b5c2f14eafe2f3573ef88a8310645801fba3396b124d4d4",
+      "tail_gt95": 46,
+      "tail_marker": 33,
+      "unparsed_contains_gold": 115,
+      "unparsed_contains_gold_not_in_question": 103
+    },
+    "C5s43": {
+      "confidence": 50,
+      "first_reasons": {
+        "illegal_ending": 1,
+        "missing_conclusion_cue": 67,
+        "parsed": 438,
+        "suffix_longer_than_95": 22,
+        "tail_punctuation_or_operator": 23,
+        "time_ratio_or_fraction": 2,
+        "uncertainty_or_connector": 47
+      },
+      "from_M1": {
+        "U_U": 83,
+        "U_W": 26,
+        "U_Y": 12,
+        "W_U": 44,
+        "W_W": 208,
+        "W_Y": 26,
+        "Y_U": 35,
+        "Y_W": 20,
+        "Y_Y": 146
+      },
+      "mention": 392,
+      "mismatch_contains_gold": 102,
+      "n": 600,
+      "outcomes": {
+        "U": 162,
+        "W": 254,
+        "Y": 184
+      },
+      "source": "d056b00cecccb7d92a1031d7aa51b48028391119719b4f31b75280fa96e31ceb",
+      "tail_gt95": 34,
+      "tail_marker": 22,
+      "unparsed_contains_gold": 106,
+      "unparsed_contains_gold_not_in_question": 94
+    },
+    "M1": {
+      "confidence": 33,
+      "first_reasons": {
+        "illegal_ending": 3,
+        "missing_conclusion_cue": 37,
+        "parsed": 479,
+        "suffix_longer_than_95": 16,
+        "tail_punctuation_or_operator": 24,
+        "time_ratio_or_fraction": 1,
+        "uncertainty_or_connector": 40
+      },
+      "mention": 383,
+      "mismatch_contains_gold": 107,
+      "n": 600,
+      "outcomes": {
+        "U": 121,
+        "W": 278,
+        "Y": 201
+      },
+      "tail_gt95": 18,
+      "tail_marker": 13,
+      "unparsed_contains_gold": 75,
+      "unparsed_contains_gold_not_in_question": 70
+    }
+  },
+  "legend": {
+    "U": "no automatic result",
+    "W": "numeric result mismatches gold",
+    "Y": "automatic matches gold"
+  },
+  "original": "067222727ff96e8d3f0950c2917a98b31f7da70be546ef38a43da00345b3a543",
+  "provenance": "d50cd5a86c878fc19968a4b86f06672ebf15c2083a7606e00c992635aa6e4368",
+  "surface": "Trailing heuristic markers measured over the last 240 code points. Numeric mentions are matched without checking referent or unit, on the full response."
+}

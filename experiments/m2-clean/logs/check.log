@@ -1,0 +1,18 @@
+test_dpo (__main__.Check) ... ok
+test_gates (__main__.Check) ... ok
+test_inputs (__main__.Check) ... ok
+test_judge (__main__.Check) ... ok
+test_lengths (__main__.Check) ... ok
+test_masks_real (__main__.Check) ... ok
+test_math (__main__.Check) ... ok
+test_reuse (__main__.Check) ... ok
+test_schedule (__main__.Check) ... ok
+test_separation (__main__.Check) ... ok
+test_stats (__main__.Check) ... ok
+test_tail (__main__.Check) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 8.438s
+
+OK
+IFEval OK 834 constraints; software 6f45fde7d7a4a160064038b142d2d36239803f6b4ef519b7fedf5c2f85c0dd4e

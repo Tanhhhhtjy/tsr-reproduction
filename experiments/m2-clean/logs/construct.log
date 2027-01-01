@@ -1,0 +1,2 @@
+Optimization terminated successfully. (HiGHS Status 7: Optimal) -602311.0591942472 0.0
+locked b4d6be7c4c9826b2216862f90809f7d1913ff852e7cbf2d1a31e4d0b6b618263 {'n': 338, 'by_qa': {'qa4': 164, 'qa3': 174}, 'long': 169, 'long_tokens': 169, 'char_sum': -133, 'token_sum': -6, 'max_tokens': 598, 'champions': 301, 'removed': 26, 'answers': 190694, 'added': 0, 'over': 0}

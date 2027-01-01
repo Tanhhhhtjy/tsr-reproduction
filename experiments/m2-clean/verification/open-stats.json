@@ -1,0 +1,3844 @@
+{
+  "bootstrap_seed": 20261231,
+  "draws": 10000,
+  "judge_agreement": {
+    "A2-vs-M1": {
+      "agree": 763,
+      "opposed": 155
+    },
+    "C5-vs-A2": {
+      "agree": 756,
+      "identical": 1,
+      "opposed": 161
+    },
+    "C5-vs-M1": {
+      "agree": 695,
+      "identical": 8,
+      "opposed": 215
+    }
+  },
+  "judges": {
+    "J-PairCal": {
+      "A2-vs-M1": {
+        "42": {
+          "by_type": {
+            "concept": {
+              "agreement": {
+                "aligned": 169,
+                "reversed": 50
+              },
+              "cap": {
+                "losses": 68,
+                "net": 0.2785388127853881,
+                "ties": 22,
+                "win": 0.639269406392694,
+                "wins": 129
+              },
+              "cap_map": {
+                "+1/+0": 18,
+                "+1/+1": 129,
+                "+1/-1": 41,
+                "-1/+0": 4,
+                "-1/-1": 27
+              },
+              "cap_status": {
+                "both_illegal": 22,
+                "both_legal": 153,
+                "left_legal_only": 1,
+                "right_legal_only": 43
+              },
+              "equal_length_intercept": 0.30623888916050374,
+              "identical": 0,
+              "invalid": 0,
+              "mean_char_delta": 374.09589041095893,
+              "mean_margin": 0.778499924738382,
+              "n": 219,
+              "per_char_slope": 0.001682521886998105,
+              "raw": {
+                "losses": 31,
+                "net": 0.7168949771689498,
+                "ties": 0,
+                "win": 0.8584474885844748,
+                "wins": 188
+              },
+              "residual": 0.1490754012858992
+            },
+            "creative": {
+              "agreement": {
+                "aligned": 18,
+                "reversed": 22
+              },
+              "cap": {
+                "losses": 13,
+                "net": 0.325,
+                "ties": 1,
+                "win": 0.6625,
+                "wins": 26
+              },
+              "cap_map": {
+                "+1/+1": 26,
+                "+1/-1": 1,
+                "-1/+0": 1,
+                "-1/-1": 12
+              },
+              "cap_status": {
+                "both_illegal": 1,
+                "both_legal": 37,
+                "left_legal_only": 1,
+                "right_legal_only": 1
+              },
+              "equal_length_intercept": 0.3922655759129432,
+              "identical": 0,
+              "invalid": 0,
+              "mean_char_delta": 116.1,
+              "mean_margin": 0.3168952325959011,
+              "n": 40,
+              "per_char_slope": -0.0005439078597576855,
+              "raw": {
+                "losses": 13,
+                "net": 0.35,
+                "ties": 0,
+                "win": 0.675,
+                "wins": 27
+              },
+              "residual": 0.38004293511376835
+            },
+            "plan": {
+              "agreement": {
+                "aligned": 159,
+                "reversed": 41
+              },
+              "cap": {
+                "losses": 57,
+                "net": 0.41,
+                "ties": 4,
+                "win": 0.705,
+                "wins": 139
+              },
+              "cap_map": {
+                "+1/+0": 4,
+                "+1/+1": 138,
+                "+1/-1": 28,
+                "-1/+1": 1,
+                "-1/-1": 29
+              },
+              "cap_status": {
+                "both_illegal": 4,
+                "both_legal": 166,
+                "left_legal_only": 1,
+                "right_legal_only": 29
+              },
+              "equal_length_intercept": 0.18819780859907193,
+              "identical": 0,
+              "invalid": 0,
+              "mean_char_delta": 331.44,
+              "mean_margin": 0.6278609353827277,
+              "n": 200,
+              "per_char_slope": 0.0016571780631065996,
+              "raw": {
+                "losses": 30,
+                "net": 0.7,
+                "ties": 0,
+                "win": 0.85,
+                "wins": 170
+              },
+              "residual": 0.07860583814667638
+            }
+          },
+          "counts": {
+            "agreement": {
+              "aligned": 346,
+              "reversed": 113
+            },
+            "cap": {
+              "losses": 138,
+              "net": 0.33986928104575165,
+              "ties": 27,
+              "win": 0.6699346405228758,
+              "wins": 294
+            },
+            "cap_map": {
+              "+1/+0": 22,
+              "+1/+1": 293,
+              "+1/-1": 70,
+              "-1/+0": 5,
+              "-1/+1": 1,
+              "-1/-1": 68
+            },
+            "cap_status": {
+              "both_illegal": 27,
+              "both_legal": 356,
+              "left_legal_only": 3,
+              "right_legal_only": 73
+            },
+            "equal_length_intercept": 0.4077973187762953,
+            "identical": 0,
+            "invalid": 0,
+            "mean_char_delta": 333.0261437908497,
+            "mean_margin": 0.6726350324577064,
+            "n": 459,
+            "per_char_slope": 0.001338462375999683,
+            "raw": {
+              "losses": 74,
+              "net": 0.6775599128540305,
+              "ties": 0,
+              "win": 0.8387799564270153,
+              "wins": 385
+            },
+            "residual": 0.22689206876939377
+          },
+          "scores": {
+            "cap_net": {
+              "ci95": [
+                0.2570806100217865,
+                0.420479302832244
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.2701525054466231,
+              "point": 0.33986928104575165
+            },
+            "cap_win": {
+              "ci95": [
+                0.6285403050108933,
+                0.710239651416122
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.6699346405228759,
+                0.6699346405228759
+              ],
+              "lower95": 0.6350762527233116,
+              "point": 0.6699346405228759
+            },
+            "equal_length_intercept": {
+              "ci95": [
+                0.2091498755412041,
+                0.6169083321055643
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.22701864372834174,
+              "point": 0.40779731877629516
+            },
+            "mean_char_delta": {
+              "ci95": [
+                298.12260348583874,
+                366.33774509803925
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 304.13235294117646,
+              "point": 333.0261437908497
+            },
+            "mean_margin": {
+              "ci95": [
+                0.6059105312109689,
+                0.7378446093552122
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.6161102935682536,
+              "point": 0.6726350324577064
+            },
+            "raw_net": {
+              "ci95": [
+                0.6078431372549019,
+                0.7429193899782135
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.6209150326797386,
+              "point": 0.6775599128540305
+            },
+            "raw_win": {
+              "ci95": [
+                0.803921568627451,
+                0.8714596949891067
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.8387799564270153,
+                0.8387799564270153
+              ],
+              "lower95": 0.8104575163398693,
+              "point": 0.8387799564270153
+            },
+            "residual": {
+              "ci95": [
+                0.10227423946843285,
+                0.3978612230296857
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.11199099907325678,
+              "point": 0.22689206876939377
+            }
+          }
+        },
+        "43": {
+          "by_type": {
+            "concept": {
+              "agreement": {
+                "aligned": 165,
+                "reversed": 54
+              },
+              "cap": {
+                "losses": 64,
+                "net": 0.3242009132420091,
+                "ties": 20,
+                "win": 0.6621004566210046,
+                "wins": 135
+              },
+              "cap_map": {
+                "+1/+0": 17,
+                "+1/+1": 132,
+                "+1/-1": 43,
+                "-1/+0": 3,
+                "-1/+1": 3,
+                "-1/-1": 21
+              },
+              "cap_status": {
+                "both_illegal": 20,
+                "both_legal": 150,
+                "left_legal_only": 3,
+                "right_legal_only": 46
+              },
+              "equal_length_intercept": 0.37751881738694815,
+              "identical": 0,
+              "invalid": 0,
+              "mean_char_delta": 407.9086757990868,
+              "mean_margin": 0.7957964634410136,
+              "n": 219,
+              "per_char_slope": 0.0015305128010800891,
+              "raw": {
+                "losses": 27,
+                "net": 0.7534246575342466,
+                "ties": 0,
+                "win": 0.8767123287671232,
+                "wins": 192
+              },
+              "residual": 0.17148701345888326
+            },
+            "creative": {
+              "agreement": {
+                "aligned": 24,
+                "reversed": 16
+              },
+              "cap": {
+                "losses": 15,
+                "net": 0.2,
+                "ties": 2,
+                "win": 0.6,
+                "wins": 23
+              },
+              "cap_map": {
+                "+1/+0": 2,
+                "+1/+1": 23,
+                "+1/-1": 5,
+                "-1/-1": 10
+              },
+              "cap_status": {
+                "both_illegal": 2,
+                "both_legal": 33,
+                "right_legal_only": 5
+              },
+              "equal_length_intercept": 0.3636909721134737,
+              "identical": 0,
+              "invalid": 0,
+              "mean_char_delta": 251.975,
+              "mean_margin": 0.3438566679993008,
+              "n": 40,
+              "per_char_slope": 0.00030738209246295513,
+              "raw": {
+                "losses": 10,
+                "net": 0.5,
+                "ties": 0,
+                "win": 0.75,
+                "wins": 30
+              },
+              "residual": 0.26640406525094773
+            },
+            "plan": {
+              "agreement": {
+                "aligned": 148,
+                "reversed": 52
+              },
+              "cap": {
+                "losses": 60,
+                "net": 0.38,
+                "ties": 4,
+                "win": 0.69,
+                "wins": 136
+              },
+              "cap_map": {
+                "+1/+0": 4,
+                "+1/+1": 135,
+                "+1/-1": 28,
+                "-1/+1": 1,
+                "-1/-1": 32
+              },
+              "cap_status": {
+                "both_illegal": 4,
+                "both_legal": 166,
+                "left_legal_only": 1,
+                "right_legal_only": 29
+              },
+              "equal_length_intercept": 0.10043114042764406,
+              "identical": 0,
+              "invalid": 0,
+              "mean_char_delta": 338.805,
+              "mean_margin": 0.5636313657142642,
+              "n": 200,
+              "per_char_slope": 0.0015443651895493766,
+              "raw": {
+                "losses": 33,
+                "net": 0.67,
+                "ties": 0,
+                "win": 0.835,
+                "wins": 167
+              },
+              "residual": 0.040392717668987735
+            }
+          },
+          "counts": {
+            "agreement": {
+              "aligned": 337,
+              "reversed": 122
+            },
+            "cap": {
+              "losses": 139,
+              "net": 0.33769063180827885,
+              "ties": 26,
+              "win": 0.6688453159041394,
+              "wins": 294
+            },
+            "cap_map": {
+              "+1/+0": 23,
+              "+1/+1": 290,
+              "+1/-1": 76,
+              "-1/+0": 3,
+              "-1/+1": 4,
+              "-1/-1": 63
+            },
+            "cap_status": {
+              "both_illegal": 26,
+              "both_legal": 349,
+              "left_legal_only": 4,
+              "right_legal_only": 80
+            },
+            "equal_length_intercept": 0.28360917556679727,
+            "identical": 0,
+            "invalid": 0,
+            "mean_char_delta": 364.2091503267974,
+            "mean_margin": 0.6552504691860715,
+            "n": 459,
+            "per_char_slope": 0.0014338800060699041,
+            "raw": {
+              "losses": 70,
+              "net": 0.6949891067538126,
+              "ties": 0,
+              "win": 0.8474945533769063,
+              "wins": 389
+            },
+            "residual": 0.13301825050476873
+          },
+          "scores": {
+            "cap_net": {
+              "ci95": [
+                0.25272331154684097,
+                0.41830065359477125
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.2679738562091503,
+              "point": 0.33769063180827885
+            },
+            "cap_win": {
+              "ci95": [
+                0.6263616557734205,
+                0.7091503267973857
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.6688453159041394,
+                0.6688453159041394
+              ],
+              "lower95": 0.6339869281045751,
+              "point": 0.6688453159041394
+            },
+            "equal_length_intercept": {
+              "ci95": [
+                0.18438932529933352,
+                0.3836975655717051
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.19904471805467053,
+              "point": 0.28360917556679727
+            },
+            "mean_char_delta": {
+              "ci95": [
+                333.0200435729847,
+                395.65849673202615
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 337.94858387799565,
+              "point": 364.2091503267974
+            },
+            "mean_margin": {
+              "ci95": [
+                0.5873375591897524,
+                0.722798900479374
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.598075287264724,
+              "point": 0.6552504691860715
+            },
+            "raw_net": {
+              "ci95": [
+                0.6296296296296297,
+                0.7603485838779956
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.6383442265795207,
+              "point": 0.6949891067538126
+            },
+            "raw_win": {
+              "ci95": [
+                0.8148148148148149,
+                0.8801742919389979
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.8474945533769063,
+                0.8474945533769063
+              ],
+              "lower95": 0.8191721132897604,
+              "point": 0.8474945533769063
+            },
+            "residual": {
+              "ci95": [
+                0.08357569425288426,
+                0.18702298161836514
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.0906537882501957,
+              "point": 0.1330182505047689
+            }
+          }
+        },
+        "mean": {
+          "counts": {
+            "agreement": {
+              "aligned": 683,
+              "reversed": 235
+            },
+            "cap": {
+              "losses": 277,
+              "net": 0.33877995642701525,
+              "ties": 53,
+              "win": 0.6693899782135077,
+              "wins": 588
+            },
+            "cap_map": {
+              "+1/+0": 45,
+              "+1/+1": 583,
+              "+1/-1": 146,
+              "-1/+0": 8,
+              "-1/+1": 5,
+              "-1/-1": 131
+            },
+            "cap_status": {
+              "both_illegal": 53,
+              "both_legal": 705,
+              "left_legal_only": 7,
+              "right_legal_only": 153
+            },
+            "equal_length_intercept": 0.3517780527251259,
+            "identical": 0,
+            "invalid": 0,
+            "mean_char_delta": 348.61764705882354,
+            "mean_margin": 0.6639427508218889,
+            "n": 918,
+            "per_char_slope": 0.0013861532480521238,
+            "raw": {
+              "losses": 144,
+              "net": 0.6862745098039216,
+              "ties": 0,
+              "win": 0.8431372549019608,
+              "wins": 774
+            },
+            "residual": 0.1807052670230118
+          },
+          "scores": {
+            "cap_net": {
+              "ci95": [
+                0.26794662309368195,
+                0.4084967320261438
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.27886710239651413,
+              "point": 0.33877995642701525
+            },
+            "cap_win": {
+              "ci95": [
+                0.6339733115468409,
+                0.704248366013072
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.6693899782135077,
+                0.6693899782135077
+              ],
+              "lower95": 0.6394335511982572,
+              "point": 0.6693899782135077
+            },
+            "equal_length_intercept": {
+              "ci95": [
+                0.2072462150311209,
+                0.48802830886636167
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.22385332626689428,
+              "point": 0.3457032471715462
+            },
+            "mean_char_delta": {
+              "ci95": [
+                318.43003812636164,
+                378.26849128540306
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 323.4559368191721,
+              "point": 348.61764705882354
+            },
+            "mean_margin": {
+              "ci95": [
+                0.5999428825361779,
+                0.7255265922010693
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.6110988543871128,
+              "point": 0.6639427508218889
+            },
+            "raw_net": {
+              "ci95": [
+                0.6318082788671024,
+                0.7407407407407407
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.6383442265795207,
+              "point": 0.6862745098039216
+            },
+            "raw_win": {
+              "ci95": [
+                0.8159041394335511,
+                0.8703703703703703
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.8431372549019608,
+                0.8431372549019608
+              ],
+              "lower95": 0.8191721132897604,
+              "point": 0.8431372549019608
+            },
+            "residual": {
+              "ci95": [
+                0.09749044500334669,
+                0.28788087507375526
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.10599533785906307,
+              "point": 0.17995515963708134
+            }
+          }
+        }
+      },
+      "C5-vs-A2": {
+        "42": {
+          "by_type": {
+            "concept": {
+              "agreement": {
+                "aligned": 145,
+                "reversed": 74
+              },
+              "cap": {
+                "losses": 115,
+                "net": -0.182648401826484,
+                "ties": 29,
+                "win": 0.408675799086758,
+                "wins": 75
+              },
+              "cap_map": {
+                "+1/+0": 7,
+                "+1/+1": 39,
+                "+1/-1": 3,
+                "-1/+0": 22,
+                "-1/+1": 36,
+                "-1/-1": 112
+              },
+              "cap_status": {
+                "both_illegal": 29,
+                "both_legal": 150,
+                "left_legal_only": 36,
+                "right_legal_only": 4
+              },
+              "equal_length_intercept": -0.18940135249921963,
+              "identical": 0,
+              "invalid": 0,
+              "mean_char_delta": -255.27397260273972,
+              "mean_margin": -0.5332396671608721,
+              "n": 219,
+              "per_char_slope": 0.0015804804066277673,
+              "raw": {
+                "losses": 170,
+                "net": -0.5525114155251142,
+                "ties": 0,
+                "win": 0.2237442922374429,
+                "wins": 49
+              },
+              "residual": -0.12978415514020852
+            },
+            "creative": {
+              "agreement": {
+                "aligned": 19,
+                "reversed": 20,
+                "same": 1
+              },
+              "cap": {
+                "losses": 24,
+                "net": -0.25,
+                "ties": 2,
+                "win": 0.375,
+                "wins": 14
+              },
+              "cap_map": {
+                "+0/+0": 1,
+                "+1/+0": 1,
+                "+1/+1": 13,
+                "+1/-1": 1,
+                "-1/+1": 1,
+                "-1/-1": 23
+              },
+              "cap_status": {
+                "both_illegal": 1,
+                "both_legal": 36,
+                "left_legal_only": 1,
+                "right_legal_only": 2
+              },
+              "equal_length_intercept": -0.2875151114732581,
+              "identical": 1,
+              "invalid": 0,
+              "mean_char_delta": -140.35,
+              "mean_margin": -0.19589412082636062,
+              "n": 40,
+              "per_char_slope": -0.0005520560198454048,
+              "raw": {
+                "losses": 24,
+                "net": -0.225,
+                "ties": 1,
+                "win": 0.3875,
+                "wins": 15
+              },
+              "residual": -0.2733751832116632
+            },
+            "plan": {
+              "agreement": {
+                "aligned": 154,
+                "reversed": 46
+              },
+              "cap": {
+                "losses": 134,
+                "net": -0.375,
+                "ties": 7,
+                "win": 0.3125,
+                "wins": 59
+              },
+              "cap_map": {
+                "+1/+0": 1,
+                "+1/+1": 36,
+                "+1/-1": 3,
+                "-1/+0": 6,
+                "-1/+1": 23,
+                "-1/-1": 131
+              },
+              "cap_status": {
+                "both_illegal": 7,
+                "both_legal": 163,
+                "left_legal_only": 26,
+                "right_legal_only": 4
+              },
+              "equal_length_intercept": -0.14061665787715488,
+              "identical": 0,
+              "invalid": 0,
+              "mean_char_delta": -269.135,
+              "mean_margin": -0.4964116434836622,
+              "n": 200,
+              "per_char_slope": 0.0015681596761456737,
+              "raw": {
+                "losses": 160,
+                "net": -0.6,
+                "ties": 0,
+                "win": 0.2,
+                "wins": 40
+              },
+              "residual": -0.07436498904419632
+            }
+          },
+          "counts": {
+            "agreement": {
+              "aligned": 318,
+              "reversed": 140,
+              "same": 1
+            },
+            "cap": {
+              "losses": 273,
+              "net": -0.27233115468409586,
+              "ties": 38,
+              "win": 0.3638344226579521,
+              "wins": 148
+            },
+            "cap_map": {
+              "+0/+0": 1,
+              "+1/+0": 9,
+              "+1/+1": 88,
+              "+1/-1": 7,
+              "-1/+0": 28,
+              "-1/+1": 60,
+              "-1/-1": 266
+            },
+            "cap_status": {
+              "both_illegal": 37,
+              "both_legal": 349,
+              "left_legal_only": 63,
+              "right_legal_only": 10
+            },
+            "equal_length_intercept": -0.26976719915131686,
+            "identical": 1,
+            "invalid": 0,
+            "mean_char_delta": -251.29847494553377,
+            "mean_margin": -0.48779429332901497,
+            "n": 459,
+            "per_char_slope": 0.0012054308846994168,
+            "raw": {
+              "losses": 354,
+              "net": -0.5446623093681917,
+              "ties": 1,
+              "win": 0.22766884531590414,
+              "wins": 104
+            },
+            "residual": -0.184871350351806
+          },
+          "scores": {
+            "cap_net": {
+              "ci95": [
+                -0.355119825708061,
+                -0.18518518518518517
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -0.3442265795206972,
+              "point": -0.27233115468409586
+            },
+            "cap_win": {
+              "ci95": [
+                0.3224400871459695,
+                0.40740740740740744
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.3638344226579521,
+                0.3638344226579521
+              ],
+              "lower95": 0.32788671023965144,
+              "point": 0.3638344226579521
+            },
+            "equal_length_intercept": {
+              "ci95": [
+                -0.4407942783670941,
+                -0.11511853885678906
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -0.41411431742958893,
+              "point": -0.26976719915131697
+            },
+            "mean_char_delta": {
+              "ci95": [
+                -284.35953159041395,
+                -216.93442265795207
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -279.1308278867103,
+              "point": -251.29847494553377
+            },
+            "mean_margin": {
+              "ci95": [
+                -0.5516396382328873,
+                -0.42200434426491856
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -0.5419148267991976,
+              "point": -0.48779429332901497
+            },
+            "raw_net": {
+              "ci95": [
+                -0.6209150326797386,
+                -0.4662309368191721
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -0.6078431372549019,
+              "point": -0.5446623093681917
+            },
+            "raw_win": {
+              "ci95": [
+                0.1895424836601307,
+                0.2668845315904139
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.22766884531590414,
+                0.22766884531590414
+              ],
+              "lower95": 0.19607843137254904,
+              "point": 0.22766884531590414
+            },
+            "residual": {
+              "ci95": [
+                -0.3337801995080924,
+                -0.07225357077273058
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -0.3119612457675685,
+              "point": -0.1848713503518059
+            }
+          }
+        },
+        "43": {
+          "by_type": {
+            "concept": {
+              "agreement": {
+                "aligned": 156,
+                "reversed": 63
+              },
+              "cap": {
+                "losses": 126,
+                "net": -0.2557077625570776,
+                "ties": 23,
+                "win": 0.3721461187214612,
+                "wins": 70
+              },
+              "cap_map": {
+                "+1/+0": 3,
+                "+1/+1": 28,
+                "+1/-1": 2,
+                "-1/+0": 20,
+                "-1/+1": 42,
+                "-1/-1": 124
+              },
+              "cap_status": {
+                "both_illegal": 23,
+                "both_legal": 147,
+                "left_legal_only": 43,
+                "right_legal_only": 6
+              },
+              "equal_length_intercept": -0.303051322642354,
+              "identical": 0,
+              "invalid": 0,
+              "mean_char_delta": -347.7762557077626,
+              "mean_margin": -0.6288789975993644,
+              "n": 219,
+              "per_char_slope": 0.0013701737585552095,
+              "raw": {
+                "losses": 186,
+                "net": -0.6986301369863014,
+                "ties": 0,
+                "win": 0.1506849315068493,
+                "wins": 33
+              },
+              "residual": -0.1523650981800018
+            },
+            "creative": {
+              "agreement": {
+                "aligned": 25,
+                "reversed": 15
+              },
+              "cap": {
+                "losses": 17,
+                "net": 0.075,
+                "ties": 3,
+                "win": 0.5375,
+                "wins": 20
+              },
+              "cap_map": {
+                "+1/+1": 16,
+                "-1/+0": 3,
+                "-1/+1": 4,
+                "-1/-1": 17
+              },
+              "cap_status": {
+                "both_illegal": 3,
+                "both_legal": 33,
+                "left_legal_only": 4
+              },
+              "equal_length_intercept": -0.22550421653201377,
+              "identical": 0,
+              "invalid": 0,
+              "mean_char_delta": -229.0,
+              "mean_margin": -0.1989885599278112,
+              "n": 40,
+              "per_char_slope": 0.00017476117229512695,
+              "raw": {
+                "losses": 24,
+                "net": -0.2,
+                "ties": 0,
+                "win": 0.4,
+                "wins": 16
+              },
+              "residual": -0.15896825147222712
+            },
+            "plan": {
+              "agreement": {
+                "aligned": 141,
+                "reversed": 59
+              },
+              "cap": {
+                "losses": 123,
+                "net": -0.265,
+                "ties": 7,
+                "win": 0.3675,
+                "wins": 70
+              },
+              "cap_map": {
+                "+1/+0": 2,
+                "+1/+1": 45,
+                "-1/+0": 5,
+                "-1/+1": 25,
+                "-1/-1": 123
+              },
+              "cap_status": {
+                "both_illegal": 7,
+                "both_legal": 167,
+                "left_legal_only": 26
+              },
+              "equal_length_intercept": -0.11062575222311327,
+              "identical": 0,
+              "invalid": 0,
+              "mean_char_delta": -279.585,
+              "mean_margin": -0.44622390261378486,
+              "n": 200,
+              "per_char_slope": 0.0013981390738720084,
+              "raw": {
+                "losses": 153,
+                "net": -0.53,
+                "ties": 0,
+                "win": 0.235,
+                "wins": 47
+              },
+              "residual": -0.05532518964527936
+            }
+          },
+          "counts": {
+            "agreement": {
+              "aligned": 322,
+              "reversed": 137
+            },
+            "cap": {
+              "losses": 266,
+              "net": -0.23093681917211328,
+              "ties": 33,
+              "win": 0.38453159041394336,
+              "wins": 160
+            },
+            "cap_map": {
+              "+1/+0": 5,
+              "+1/+1": 89,
+              "+1/-1": 2,
+              "-1/+0": 28,
+              "-1/+1": 71,
+              "-1/-1": 264
+            },
+            "cap_status": {
+              "both_illegal": 33,
+              "both_legal": 347,
+              "left_legal_only": 73,
+              "right_legal_only": 6
+            },
+            "equal_length_intercept": -0.22023960747613275,
+            "identical": 0,
+            "invalid": 0,
+            "mean_char_delta": -307.7124183006536,
+            "mean_margin": -0.5118275019479961,
+            "n": 459,
+            "per_char_slope": 0.001286991222224376,
+            "raw": {
+              "losses": 363,
+              "net": -0.5816993464052288,
+              "ties": 0,
+              "win": 0.20915032679738563,
+              "wins": 96
+            },
+            "residual": -0.11580432062561953
+          },
+          "scores": {
+            "cap_net": {
+              "ci95": [
+                -0.3137254901960784,
+                -0.1437908496732026
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -0.3028322440087146,
+              "point": -0.23093681917211328
+            },
+            "cap_win": {
+              "ci95": [
+                0.3431372549019608,
+                0.4281045751633987
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.38453159041394336,
+                0.38453159041394336
+              ],
+              "lower95": 0.3485838779956427,
+              "point": 0.38453159041394336
+            },
+            "equal_length_intercept": {
+              "ci95": [
+                -0.31842147151246686,
+                -0.12623405407407934
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -0.3009618785071371,
+              "point": -0.22023960747613258
+            },
+            "mean_char_delta": {
+              "ci95": [
+                -338.0149782135076,
+                -277.891394335512
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -332.8175381263617,
+              "point": -307.7124183006536
+            },
+            "mean_margin": {
+              "ci95": [
+                -0.5719305289622534,
+                -0.44986193380316314
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -0.562379805400279,
+              "point": -0.5118275019479961
+            },
+            "raw_net": {
+              "ci95": [
+                -0.6514161220043573,
+                -0.5032679738562091
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -0.6427015250544662,
+              "point": -0.5816993464052288
+            },
+            "raw_win": {
+              "ci95": [
+                0.17429193899782136,
+                0.24836601307189543
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.2091503267973856,
+                0.2091503267973856
+              ],
+              "lower95": 0.1786492374727669,
+              "point": 0.2091503267973856
+            },
+            "residual": {
+              "ci95": [
+                -0.17564545952574284,
+                -0.06403393957843206
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -0.1644146277321788,
+              "point": -0.1158043206256194
+            }
+          }
+        },
+        "mean": {
+          "counts": {
+            "agreement": {
+              "aligned": 640,
+              "reversed": 277,
+              "same": 1
+            },
+            "cap": {
+              "losses": 539,
+              "net": -0.25163398692810457,
+              "ties": 71,
+              "win": 0.3741830065359477,
+              "wins": 308
+            },
+            "cap_map": {
+              "+0/+0": 1,
+              "+1/+0": 14,
+              "+1/+1": 177,
+              "+1/-1": 9,
+              "-1/+0": 56,
+              "-1/+1": 131,
+              "-1/-1": 530
+            },
+            "cap_status": {
+              "both_illegal": 70,
+              "both_legal": 696,
+              "left_legal_only": 136,
+              "right_legal_only": 16
+            },
+            "equal_length_intercept": -0.24849867544038945,
+            "identical": 1,
+            "invalid": 0,
+            "mean_char_delta": -279.5054466230937,
+            "mean_margin": -0.49981089763850556,
+            "n": 918,
+            "per_char_slope": 0.0012461103842933351,
+            "raw": {
+              "losses": 717,
+              "net": -0.5631808278867102,
+              "ties": 1,
+              "win": 0.21840958605664487,
+              "wins": 200
+            },
+            "residual": -0.151516258134922
+          },
+          "scores": {
+            "cap_net": {
+              "ci95": [
+                -0.3202614379084967,
+                -0.18191721132897604
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -0.30936819172113295,
+              "point": -0.25163398692810457
+            },
+            "cap_win": {
+              "ci95": [
+                0.33986928104575165,
+                0.409041394335512
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.3741830065359477,
+                0.3741830065359477
+              ],
+              "lower95": 0.3453159041394335,
+              "point": 0.3741830065359477
+            },
+            "equal_length_intercept": {
+              "ci95": [
+                -0.3557787481562515,
+                -0.1366220789855342
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -0.33933480270724614,
+              "point": -0.24500340331372478
+            },
+            "mean_char_delta": {
+              "ci95": [
+                -305.29452614379085,
+                -253.966802832244
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -300.69074074074075,
+              "point": -279.5054466230937
+            },
+            "mean_margin": {
+              "ci95": [
+                -0.5499652767443491,
+                -0.4481924134506532
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -0.5415933371872741,
+              "point": -0.4998108976385055
+            },
+            "raw_net": {
+              "ci95": [
+                -0.6187363834422658,
+                -0.5054466230936819
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -0.6100217864923747,
+              "point": -0.5631808278867103
+            },
+            "raw_win": {
+              "ci95": [
+                0.1906318082788671,
+                0.24727668845315906
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.21840958605664487,
+                0.21840958605664487
+              ],
+              "lower95": 0.19498910675381265,
+              "point": 0.21840958605664487
+            },
+            "residual": {
+              "ci95": [
+                -0.242600649304627,
+                -0.0768168830016502
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -0.22616638628343025,
+              "point": -0.15033783548871266
+            }
+          }
+        }
+      },
+      "C5-vs-M1": {
+        "42": {
+          "by_type": {
+            "concept": {
+              "agreement": {
+                "aligned": 128,
+                "reversed": 88,
+                "same": 3
+              },
+              "cap": {
+                "losses": 80,
+                "net": 0.1689497716894977,
+                "ties": 22,
+                "win": 0.5844748858447488,
+                "wins": 117
+              },
+              "cap_map": {
+                "+0/+0": 3,
+                "+1/+0": 13,
+                "+1/+1": 113,
+                "+1/-1": 12,
+                "-1/+0": 6,
+                "-1/+1": 4,
+                "-1/-1": 68
+              },
+              "cap_status": {
+                "both_illegal": 19,
+                "both_legal": 182,
+                "left_legal_only": 4,
+                "right_legal_only": 14
+              },
+              "equal_length_intercept": 0.15285299361085206,
+              "identical": 3,
+              "invalid": 0,
+              "mean_char_delta": 118.82191780821918,
+              "mean_margin": 0.3019793686936324,
+              "n": 219,
+              "per_char_slope": 0.0014617670166780972,
+              "raw": {
+                "losses": 78,
+                "net": 0.273972602739726,
+                "ties": 3,
+                "win": 0.636986301369863,
+                "wins": 138
+              },
+              "residual": 0.12828940838314185
+            },
+            "creative": {
+              "agreement": {
+                "aligned": 21,
+                "reversed": 17,
+                "same": 2
+              },
+              "cap": {
+                "losses": 17,
+                "net": 0.075,
+                "ties": 3,
+                "win": 0.5375,
+                "wins": 20
+              },
+              "cap_map": {
+                "+0/+0": 2,
+                "+1/+1": 20,
+                "+1/-1": 1,
+                "-1/+0": 1,
+                "-1/-1": 16
+              },
+              "cap_status": {
+                "both_illegal": 2,
+                "both_legal": 37,
+                "right_legal_only": 1
+              },
+              "equal_length_intercept": 0.10790946491659717,
+              "identical": 2,
+              "invalid": 0,
+              "mean_char_delta": -24.25,
+              "mean_margin": 0.0900818433447789,
+              "n": 40,
+              "per_char_slope": 0.0006910411605071078,
+              "raw": {
+                "losses": 17,
+                "net": 0.1,
+                "ties": 2,
+                "win": 0.55,
+                "wins": 21
+              },
+              "residual": 0.10683959148707627
+            },
+            "plan": {
+              "agreement": {
+                "aligned": 126,
+                "reversed": 72,
+                "same": 2
+              },
+              "cap": {
+                "losses": 72,
+                "net": 0.245,
+                "ties": 7,
+                "win": 0.6225,
+                "wins": 121
+              },
+              "cap_map": {
+                "+0/+0": 2,
+                "+1/+0": 3,
+                "+1/+1": 121,
+                "+1/-1": 6,
+                "-1/+0": 2,
+                "-1/-1": 66
+              },
+              "cap_status": {
+                "both_illegal": 5,
+                "both_legal": 189,
+                "right_legal_only": 6
+              },
+              "equal_length_intercept": 0.027954162415309,
+              "identical": 2,
+              "invalid": 0,
+              "mean_char_delta": 62.305,
+              "mean_margin": 0.14483405141063332,
+              "n": 200,
+              "per_char_slope": 0.001910579783553608,
+              "raw": {
+                "losses": 68,
+                "net": 0.31,
+                "ties": 2,
+                "win": 0.655,
+                "wins": 130
+              },
+              "residual": 0.02579537799632578
+            }
+          },
+          "counts": {
+            "agreement": {
+              "aligned": 275,
+              "reversed": 177,
+              "same": 7
+            },
+            "cap": {
+              "losses": 169,
+              "net": 0.19389978213507625,
+              "ties": 32,
+              "win": 0.5969498910675382,
+              "wins": 258
+            },
+            "cap_map": {
+              "+0/+0": 7,
+              "+1/+0": 16,
+              "+1/+1": 254,
+              "+1/-1": 19,
+              "-1/+0": 9,
+              "-1/+1": 4,
+              "-1/-1": 150
+            },
+            "cap_status": {
+              "both_illegal": 26,
+              "both_legal": 408,
+              "left_legal_only": 4,
+              "right_legal_only": 21
+            },
+            "equal_length_intercept": 0.09815035190992247,
+            "identical": 7,
+            "invalid": 0,
+            "mean_char_delta": 81.7276688453159,
+            "mean_margin": 0.2150404482784822,
+            "n": 459,
+            "per_char_slope": 0.0015465103245520659,
+            "raw": {
+              "losses": 163,
+              "net": 0.27450980392156865,
+              "ties": 7,
+              "win": 0.6372549019607843,
+              "wins": 289
+            },
+            "residual": 0.08864776460762894
+          },
+          "scores": {
+            "cap_net": {
+              "ci95": [
+                0.10675381263616558,
+                0.2788671023965142
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.12200435729847495,
+              "point": 0.19389978213507625
+            },
+            "cap_win": {
+              "ci95": [
+                0.5533769063180828,
+                0.6394335511982571
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.5969498910675382,
+                0.5969498910675382
+              ],
+              "lower95": 0.5610021786492375,
+              "point": 0.5969498910675382
+            },
+            "equal_length_intercept": {
+              "ci95": [
+                0.044073919814628486,
+                0.15055784270226538
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.051821078165652394,
+              "point": 0.09815035190992254
+            },
+            "mean_char_delta": {
+              "ci95": [
+                58.60936819172113,
+                103.89117647058823
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 62.507407407407406,
+              "point": 81.7276688453159
+            },
+            "mean_margin": {
+              "ci95": [
+                0.15452303669606324,
+                0.2721087195350958
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.16521582443244873,
+              "point": 0.2150404482784822
+            },
+            "raw_net": {
+              "ci95": [
+                0.18736383442265794,
+                0.35947712418300654
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.20043572984749455,
+              "point": 0.27450980392156865
+            },
+            "raw_win": {
+              "ci95": [
+                0.593681917211329,
+                0.6797385620915033
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.6372549019607843,
+                0.6372549019607843
+              ],
+              "lower95": 0.6002178649237473,
+              "point": 0.6372549019607843
+            },
+            "residual": {
+              "ci95": [
+                0.03926969549255136,
+                0.13679423588214712
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.04679283700992164,
+              "point": 0.08864776460762896
+            }
+          }
+        },
+        "43": {
+          "by_type": {
+            "concept": {
+              "agreement": {
+                "aligned": 131,
+                "reversed": 88
+              },
+              "cap": {
+                "losses": 75,
+                "net": 0.2374429223744292,
+                "ties": 17,
+                "win": 0.6187214611872146,
+                "wins": 127
+              },
+              "cap_map": {
+                "+1/+0": 6,
+                "+1/+1": 121,
+                "+1/-1": 8,
+                "-1/+0": 11,
+                "-1/+1": 6,
+                "-1/-1": 67
+              },
+              "cap_status": {
+                "both_illegal": 17,
+                "both_legal": 184,
+                "left_legal_only": 6,
+                "right_legal_only": 12
+              },
+              "equal_length_intercept": 0.16074463504297454,
+              "identical": 0,
+              "invalid": 0,
+              "mean_char_delta": 60.1324200913242,
+              "mean_margin": 0.2421037790260439,
+              "n": 219,
+              "per_char_slope": 0.0014850620974927852,
+              "raw": {
+                "losses": 84,
+                "net": 0.2328767123287671,
+                "ties": 0,
+                "win": 0.6164383561643836,
+                "wins": 135
+              },
+              "residual": 0.1528034011179047
+            },
+            "creative": {
+              "agreement": {
+                "aligned": 18,
+                "reversed": 22
+              },
+              "cap": {
+                "losses": 13,
+                "net": 0.3,
+                "ties": 2,
+                "win": 0.65,
+                "wins": 25
+              },
+              "cap_map": {
+                "+1/+0": 2,
+                "+1/+1": 25,
+                "+1/-1": 1,
+                "-1/-1": 12
+              },
+              "cap_status": {
+                "both_illegal": 2,
+                "both_legal": 37,
+                "right_legal_only": 1
+              },
+              "equal_length_intercept": 0.2399977837639349,
+              "identical": 0,
+              "invalid": 0,
+              "mean_char_delta": 22.975,
+              "mean_margin": 0.24265102185090623,
+              "n": 40,
+              "per_char_slope": 0.00019592268028121204,
+              "raw": {
+                "losses": 12,
+                "net": 0.4,
+                "ties": 0,
+                "win": 0.7,
+                "wins": 28
+              },
+              "residual": 0.23814969827144536
+            },
+            "plan": {
+              "agreement": {
+                "aligned": 119,
+                "reversed": 80,
+                "same": 1
+              },
+              "cap": {
+                "losses": 76,
+                "net": 0.215,
+                "ties": 5,
+                "win": 0.6075,
+                "wins": 119
+              },
+              "cap_map": {
+                "+0/+0": 1,
+                "+1/+0": 1,
+                "+1/+1": 118,
+                "+1/-1": 3,
+                "-1/+0": 3,
+                "-1/+1": 1,
+                "-1/-1": 73
+              },
+              "cap_status": {
+                "both_illegal": 4,
+                "both_legal": 192,
+                "left_legal_only": 1,
+                "right_legal_only": 3
+              },
+              "equal_length_intercept": 0.103293889334019,
+              "identical": 1,
+              "invalid": 0,
+              "mean_char_delta": 59.22,
+              "mean_margin": 0.17178877231371847,
+              "n": 200,
+              "per_char_slope": 0.0012535537050154609,
+              "raw": {
+                "losses": 77,
+                "net": 0.225,
+                "ties": 1,
+                "win": 0.6125,
+                "wins": 122
+              },
+              "residual": 0.09755332190270284
+            }
+          },
+          "counts": {
+            "agreement": {
+              "aligned": 268,
+              "reversed": 190,
+              "same": 1
+            },
+            "cap": {
+              "losses": 164,
+              "net": 0.23311546840958605,
+              "ties": 24,
+              "win": 0.616557734204793,
+              "wins": 271
+            },
+            "cap_map": {
+              "+0/+0": 1,
+              "+1/+0": 9,
+              "+1/+1": 264,
+              "+1/-1": 12,
+              "-1/+0": 14,
+              "-1/+1": 7,
+              "-1/-1": 152
+            },
+            "cap_status": {
+              "both_illegal": 23,
+              "both_legal": 413,
+              "left_legal_only": 7,
+              "right_legal_only": 16
+            },
+            "equal_length_intercept": 0.14604812188120309,
+            "identical": 1,
+            "invalid": 0,
+            "mean_char_delta": 56.49673202614379,
+            "mean_margin": 0.2115131218812278,
+            "n": 459,
+            "per_char_slope": 0.001279386178123447,
+            "raw": {
+              "losses": 173,
+              "net": 0.2440087145969499,
+              "ties": 1,
+              "win": 0.6220043572984749,
+              "wins": 285
+            },
+            "residual": 0.13923198381783514
+          },
+          "scores": {
+            "cap_net": {
+              "ci95": [
+                0.14814814814814814,
+                0.3224400871459695
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.16122004357298475,
+              "point": 0.23311546840958605
+            },
+            "cap_win": {
+              "ci95": [
+                0.5740740740740741,
+                0.6612200435729847
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.616557734204793,
+                0.616557734204793
+              ],
+              "lower95": 0.5806100217864923,
+              "point": 0.616557734204793
+            },
+            "equal_length_intercept": {
+              "ci95": [
+                0.09300262296963285,
+                0.20019676645184034
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.10120957526531524,
+              "point": 0.14604812188120306
+            },
+            "mean_char_delta": {
+              "ci95": [
+                32.77325708061002,
+                79.5951525054466
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 36.67516339869281,
+              "point": 56.49673202614379
+            },
+            "mean_margin": {
+              "ci95": [
+                0.15264037511745418,
+                0.26891861928298433
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.16308613903371574,
+              "point": 0.2115131218812278
+            },
+            "raw_net": {
+              "ci95": [
+                0.15680827886710244,
+                0.3355119825708061
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.16993464052287582,
+              "point": 0.2440087145969499
+            },
+            "raw_win": {
+              "ci95": [
+                0.5784041394335512,
+                0.6677559912854031
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.6220043572984749,
+                0.6220043572984749
+              ],
+              "lower95": 0.5849673202614379,
+              "point": 0.6220043572984749
+            },
+            "residual": {
+              "ci95": [
+                0.0882765703921091,
+                0.1907037659269336
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.09622701135923258,
+              "point": 0.13923198381783514
+            }
+          }
+        },
+        "mean": {
+          "counts": {
+            "agreement": {
+              "aligned": 543,
+              "reversed": 367,
+              "same": 8
+            },
+            "cap": {
+              "losses": 333,
+              "net": 0.21350762527233116,
+              "ties": 56,
+              "win": 0.6067538126361656,
+              "wins": 529
+            },
+            "cap_map": {
+              "+0/+0": 8,
+              "+1/+0": 25,
+              "+1/+1": 518,
+              "+1/-1": 31,
+              "-1/+0": 23,
+              "-1/+1": 11,
+              "-1/-1": 302
+            },
+            "cap_status": {
+              "both_illegal": 49,
+              "both_legal": 821,
+              "left_legal_only": 11,
+              "right_legal_only": 37
+            },
+            "equal_length_intercept": 0.12422253510147586,
+            "identical": 8,
+            "invalid": 0,
+            "mean_char_delta": 69.11220043572985,
+            "mean_margin": 0.21327678507985498,
+            "n": 918,
+            "per_char_slope": 0.0014135301039697064,
+            "raw": {
+              "losses": 336,
+              "net": 0.25925925925925924,
+              "ties": 8,
+              "win": 0.6296296296296297,
+              "wins": 574
+            },
+            "residual": 0.11558460921236259
+          },
+          "scores": {
+            "cap_net": {
+              "ci95": [
+                0.14161220043572986,
+                0.28540305010893247
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.15250544662309368,
+              "point": 0.21350762527233114
+            },
+            "cap_win": {
+              "ci95": [
+                0.5708061002178649,
+                0.6427015250544663
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.6067538126361656,
+                0.6067538126361656
+              ],
+              "lower95": 0.5762527233115469,
+              "point": 0.6067538126361656
+            },
+            "equal_length_intercept": {
+              "ci95": [
+                0.07484610313874948,
+                0.16879257126787986
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.0821756774844297,
+              "point": 0.12209923689556279
+            },
+            "mean_char_delta": {
+              "ci95": [
+                48.781726579520694,
+                88.83790849673201
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 51.9880174291939,
+              "point": 69.11220043572985
+            },
+            "mean_margin": {
+              "ci95": [
+                0.16079746620754243,
+                0.2645651038198655
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.16901297962560125,
+              "point": 0.213276785079855
+            },
+            "raw_net": {
+              "ci95": [
+                0.1840958605664488,
+                0.3322440087145969
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.1971677559912854,
+              "point": 0.2592592592592593
+            },
+            "raw_win": {
+              "ci95": [
+                0.5920479302832244,
+                0.6661220043572984
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.6296296296296295,
+                0.6296296296296295
+              ],
+              "lower95": 0.5985838779956427,
+              "point": 0.6296296296296295
+            },
+            "residual": {
+              "ci95": [
+                0.0694821431782472,
+                0.1577977629491632
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.07648507248129652,
+              "point": 0.11393987421273205
+            }
+          }
+        }
+      }
+    },
+    "J-Raw": {
+      "A2-vs-M1": {
+        "42": {
+          "by_type": {
+            "concept": {
+              "agreement": {
+                "aligned": 121,
+                "reversed": 98
+              },
+              "cap": {
+                "losses": 67,
+                "net": 0.2876712328767123,
+                "ties": 22,
+                "win": 0.6438356164383562,
+                "wins": 130
+              },
+              "cap_map": {
+                "+1/+0": 20,
+                "+1/+1": 130,
+                "+1/-1": 39,
+                "-1/+0": 2,
+                "-1/-1": 28
+              },
+              "cap_status": {
+                "both_illegal": 22,
+                "both_legal": 153,
+                "left_legal_only": 1,
+                "right_legal_only": 43
+              },
+              "equal_length_intercept": 0.30615946455315723,
+              "identical": 0,
+              "invalid": 0,
+              "mean_char_delta": 374.09589041095893,
+              "mean_margin": 0.529162941007134,
+              "n": 219,
+              "per_char_slope": 0.0010161196979849435,
+              "raw": {
+                "losses": 30,
+                "net": 0.726027397260274,
+                "ties": 0,
+                "win": 0.863013698630137,
+                "wins": 189
+              },
+              "residual": 0.149036737825342
+            },
+            "creative": {
+              "agreement": {
+                "aligned": 18,
+                "reversed": 22
+              },
+              "cap": {
+                "losses": 10,
+                "net": 0.475,
+                "ties": 1,
+                "win": 0.7375,
+                "wins": 29
+              },
+              "cap_map": {
+                "+1/+1": 29,
+                "+1/-1": 1,
+                "-1/+0": 1,
+                "-1/-1": 9
+              },
+              "cap_status": {
+                "both_illegal": 1,
+                "both_legal": 37,
+                "left_legal_only": 1,
+                "right_legal_only": 1
+              },
+              "equal_length_intercept": 0.368775274582935,
+              "identical": 0,
+              "invalid": 0,
+              "mean_char_delta": 116.1,
+              "mean_margin": 0.33454706593769634,
+              "n": 40,
+              "per_char_slope": -0.00019584413784647575,
+              "raw": {
+                "losses": 10,
+                "net": 0.5,
+                "ties": 0,
+                "win": 0.75,
+                "wins": 30
+              },
+              "residual": 0.35728457034167216
+            },
+            "plan": {
+              "agreement": {
+                "aligned": 132,
+                "reversed": 68
+              },
+              "cap": {
+                "losses": 59,
+                "net": 0.39,
+                "ties": 4,
+                "win": 0.695,
+                "wins": 137
+              },
+              "cap_map": {
+                "+1/+0": 4,
+                "+1/+1": 136,
+                "+1/-1": 24,
+                "-1/+1": 1,
+                "-1/-1": 35
+              },
+              "cap_status": {
+                "both_illegal": 4,
+                "both_legal": 166,
+                "left_legal_only": 1,
+                "right_legal_only": 29
+              },
+              "equal_length_intercept": 0.1675859354313909,
+              "identical": 0,
+              "invalid": 0,
+              "mean_char_delta": 331.44,
+              "mean_margin": 0.5356864334323725,
+              "n": 200,
+              "per_char_slope": 0.001405049765530179,
+              "raw": {
+                "losses": 36,
+                "net": 0.64,
+                "ties": 0,
+                "win": 0.82,
+                "wins": 164
+              },
+              "residual": 0.06999673914505011
+            }
+          },
+          "counts": {
+            "agreement": {
+              "aligned": 271,
+              "reversed": 188
+            },
+            "cap": {
+              "losses": 136,
+              "net": 0.3485838779956427,
+              "ties": 27,
+              "win": 0.6742919389978214,
+              "wins": 296
+            },
+            "cap_map": {
+              "+1/+0": 24,
+              "+1/+1": 295,
+              "+1/-1": 64,
+              "-1/+0": 3,
+              "-1/+1": 1,
+              "-1/-1": 72
+            },
+            "cap_status": {
+              "both_illegal": 27,
+              "both_legal": 356,
+              "left_legal_only": 3,
+              "right_legal_only": 73
+            },
+            "equal_length_intercept": 0.3503463060382373,
+            "identical": 0,
+            "invalid": 0,
+            "mean_char_delta": 333.0261437908497,
+            "mean_margin": 0.5150454322539101,
+            "n": 459,
+            "per_char_slope": 0.0009612404822272821,
+            "raw": {
+              "losses": 76,
+              "net": 0.6688453159041394,
+              "ties": 0,
+              "win": 0.8344226579520697,
+              "wins": 383
+            },
+            "residual": 0.19492722120210157
+          },
+          "scores": {
+            "cap_net": {
+              "ci95": [
+                0.2636165577342048,
+                0.42919389978213507
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.2766884531590414,
+              "point": 0.3485838779956427
+            },
+            "cap_win": {
+              "ci95": [
+                0.6318082788671024,
+                0.7145969498910676
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.6742919389978214,
+                0.6742919389978214
+              ],
+              "lower95": 0.6383442265795207,
+              "point": 0.6742919389978214
+            },
+            "equal_length_intercept": {
+              "ci95": [
+                0.18623450650175444,
+                0.517043220925022
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.20159002573454468,
+              "point": 0.35034630603823724
+            },
+            "mean_char_delta": {
+              "ci95": [
+                298.12260348583874,
+                366.33774509803925
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 304.13235294117646,
+              "point": 333.0261437908497
+            },
+            "mean_margin": {
+              "ci95": [
+                0.45531770046572073,
+                0.5722207874705929
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.46515566267138314,
+              "point": 0.5150454322539101
+            },
+            "raw_net": {
+              "ci95": [
+                0.599128540305011,
+                0.7342047930283224
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.6122004357298475,
+              "point": 0.6688453159041394
+            },
+            "raw_win": {
+              "ci95": [
+                0.7995642701525054,
+                0.8671023965141612
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.8344226579520697,
+                0.8344226579520697
+              ],
+              "lower95": 0.8061002178649237,
+              "point": 0.8344226579520697
+            },
+            "residual": {
+              "ci95": [
+                0.09276694588501057,
+                0.33195355434737817
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.1010182736494131,
+              "point": 0.19492722120210154
+            }
+          }
+        },
+        "43": {
+          "by_type": {
+            "concept": {
+              "agreement": {
+                "aligned": 130,
+                "reversed": 89
+              },
+              "cap": {
+                "losses": 73,
+                "net": 0.2420091324200913,
+                "ties": 20,
+                "win": 0.6210045662100456,
+                "wins": 126
+              },
+              "cap_map": {
+                "+1/+0": 19,
+                "+1/+1": 123,
+                "+1/-1": 41,
+                "-1/+0": 1,
+                "-1/+1": 3,
+                "-1/-1": 32
+              },
+              "cap_status": {
+                "both_illegal": 20,
+                "both_legal": 150,
+                "left_legal_only": 3,
+                "right_legal_only": 46
+              },
+              "equal_length_intercept": 0.3660228064001111,
+              "identical": 0,
+              "invalid": 0,
+              "mean_char_delta": 407.9086757990868,
+              "mean_margin": 0.5579408880389992,
+              "n": 219,
+              "per_char_slope": 0.0009602049015330866,
+              "raw": {
+                "losses": 36,
+                "net": 0.6712328767123288,
+                "ties": 0,
+                "win": 0.8356164383561644,
+                "wins": 183
+              },
+              "residual": 0.16626497815884533
+            },
+            "creative": {
+              "agreement": {
+                "aligned": 17,
+                "reversed": 23
+              },
+              "cap": {
+                "losses": 20,
+                "net": -0.05,
+                "ties": 2,
+                "win": 0.475,
+                "wins": 18
+              },
+              "cap_map": {
+                "+1/+0": 2,
+                "+1/+1": 18,
+                "+1/-1": 5,
+                "-1/-1": 15
+              },
+              "cap_status": {
+                "both_illegal": 2,
+                "both_legal": 33,
+                "right_legal_only": 5
+              },
+              "equal_length_intercept": 0.2320502168874787,
+              "identical": 0,
+              "invalid": 0,
+              "mean_char_delta": 251.975,
+              "mean_margin": 0.2696025983877857,
+              "n": 40,
+              "per_char_slope": 0.0003953786737658497,
+              "raw": {
+                "losses": 15,
+                "net": 0.25,
+                "ties": 0,
+                "win": 0.625,
+                "wins": 25
+              },
+              "residual": 0.16997705706563573
+            },
+            "plan": {
+              "agreement": {
+                "aligned": 121,
+                "reversed": 79
+              },
+              "cap": {
+                "losses": 70,
+                "net": 0.28,
+                "ties": 4,
+                "win": 0.64,
+                "wins": 126
+              },
+              "cap_map": {
+                "+1/+0": 3,
+                "+1/+1": 125,
+                "+1/-1": 28,
+                "-1/+0": 1,
+                "-1/+1": 1,
+                "-1/-1": 42
+              },
+              "cap_status": {
+                "both_illegal": 4,
+                "both_legal": 166,
+                "left_legal_only": 1,
+                "right_legal_only": 29
+              },
+              "equal_length_intercept": 0.08711702604278343,
+              "identical": 0,
+              "invalid": 0,
+              "mean_char_delta": 338.805,
+              "mean_margin": 0.4691291674228911,
+              "n": 200,
+              "per_char_slope": 0.0012812422941890801,
+              "raw": {
+                "losses": 44,
+                "net": 0.56,
+                "ties": 0,
+                "win": 0.78,
+                "wins": 156
+              },
+              "residual": 0.03503787194015989
+            }
+          },
+          "counts": {
+            "agreement": {
+              "aligned": 268,
+              "reversed": 191
+            },
+            "cap": {
+              "losses": 163,
+              "net": 0.23311546840958605,
+              "ties": 26,
+              "win": 0.616557734204793,
+              "wins": 270
+            },
+            "cap_map": {
+              "+1/+0": 24,
+              "+1/+1": 266,
+              "+1/-1": 74,
+              "-1/+0": 2,
+              "-1/+1": 4,
+              "-1/-1": 89
+            },
+            "cap_status": {
+              "both_illegal": 26,
+              "both_legal": 349,
+              "left_legal_only": 4,
+              "right_legal_only": 80
+            },
+            "equal_length_intercept": 0.2606991829678761,
+            "identical": 0,
+            "invalid": 0,
+            "mean_char_delta": 364.2091503267974,
+            "mean_margin": 0.49411545076390084,
+            "n": 459,
+            "per_char_slope": 0.0010209585194527143,
+            "raw": {
+              "losses": 95,
+              "net": 0.5860566448801743,
+              "ties": 0,
+              "win": 0.7930283224400871,
+              "wins": 364
+            },
+            "residual": 0.12227301587512271
+          },
+          "scores": {
+            "cap_net": {
+              "ci95": [
+                0.14596949891067537,
+                0.31808278867102396
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.15904139433551198,
+              "point": 0.23311546840958605
+            },
+            "cap_win": {
+              "ci95": [
+                0.5729847494553377,
+                0.659041394335512
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.616557734204793,
+                0.616557734204793
+              ],
+              "lower95": 0.579520697167756,
+              "point": 0.616557734204793
+            },
+            "equal_length_intercept": {
+              "ci95": [
+                0.17514675711738198,
+                0.34582192657883504
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.1898933768456492,
+              "point": 0.26069918296787614
+            },
+            "mean_char_delta": {
+              "ci95": [
+                333.0200435729847,
+                395.65849673202615
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 337.94858387799565,
+              "point": 364.2091503267974
+            },
+            "mean_margin": {
+              "ci95": [
+                0.4373057282933451,
+                0.5501415771501297
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.4462595578149232,
+              "point": 0.49411545076390084
+            },
+            "raw_net": {
+              "ci95": [
+                0.5119825708061002,
+                0.6557734204793029
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.5250544662309368,
+              "point": 0.5860566448801743
+            },
+            "raw_win": {
+              "ci95": [
+                0.7559912854030502,
+                0.8278867102396514
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.7930283224400871,
+                0.7930283224400871
+              ],
+              "lower95": 0.7625272331154684,
+              "point": 0.7930283224400871
+            },
+            "residual": {
+              "ci95": [
+                0.08048046622638215,
+                0.16492509803840538
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.08686896170996097,
+              "point": 0.12227301587512279
+            }
+          }
+        },
+        "mean": {
+          "counts": {
+            "agreement": {
+              "aligned": 539,
+              "reversed": 379
+            },
+            "cap": {
+              "losses": 299,
+              "net": 0.2908496732026144,
+              "ties": 53,
+              "win": 0.6454248366013072,
+              "wins": 566
+            },
+            "cap_map": {
+              "+1/+0": 48,
+              "+1/+1": 561,
+              "+1/-1": 138,
+              "-1/+0": 5,
+              "-1/+1": 5,
+              "-1/-1": 161
+            },
+            "cap_status": {
+              "both_illegal": 53,
+              "both_legal": 705,
+              "left_legal_only": 7,
+              "right_legal_only": 153
+            },
+            "equal_length_intercept": 0.30965996825803066,
+            "identical": 0,
+            "invalid": 0,
+            "mean_char_delta": 348.61764705882354,
+            "mean_margin": 0.5045804415089055,
+            "n": 918,
+            "per_char_slope": 0.000991088271052524,
+            "raw": {
+              "losses": 171,
+              "net": 0.6274509803921569,
+              "ties": 0,
+              "win": 0.8137254901960784,
+              "wins": 747
+            },
+            "residual": 0.15906958042697705
+          },
+          "scores": {
+            "cap_net": {
+              "ci95": [
+                0.21677559912854033,
+                0.36056644880174293
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.2298474945533769,
+              "point": 0.2908496732026144
+            },
+            "cap_win": {
+              "ci95": [
+                0.6083877995642701,
+                0.6802832244008714
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.6454248366013071,
+                0.6454248366013071
+              ],
+              "lower95": 0.6149237472766884,
+              "point": 0.6454248366013071
+            },
+            "equal_length_intercept": {
+              "ci95": [
+                0.19540562229869576,
+                0.414560657327025
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.20902630356360033,
+              "point": 0.3055227445030567
+            },
+            "mean_char_delta": {
+              "ci95": [
+                318.43003812636164,
+                378.26849128540306
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 323.4559368191721,
+              "point": 348.61764705882354
+            },
+            "mean_margin": {
+              "ci95": [
+                0.4554733067753709,
+                0.5520963342261839
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.46240147262023407,
+              "point": 0.5045804415089055
+            },
+            "raw_net": {
+              "ci95": [
+                0.5686274509803921,
+                0.681917211328976
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.579520697167756,
+              "point": 0.6274509803921569
+            },
+            "raw_win": {
+              "ci95": [
+                0.7843137254901961,
+                0.840958605664488
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.8137254901960784,
+                0.8137254901960784
+              ],
+              "lower95": 0.789760348583878,
+              "point": 0.8137254901960784
+            },
+            "residual": {
+              "ci95": [
+                0.0935421628099572,
+                0.2417044823426626
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.10010106720902831,
+              "point": 0.15860011853861217
+            }
+          }
+        }
+      },
+      "C5-vs-A2": {
+        "42": {
+          "by_type": {
+            "concept": {
+              "agreement": {
+                "aligned": 101,
+                "reversed": 118
+              },
+              "cap": {
+                "losses": 111,
+                "net": -0.1461187214611872,
+                "ties": 29,
+                "win": 0.4269406392694064,
+                "wins": 79
+              },
+              "cap_map": {
+                "+1/+0": 11,
+                "+1/+1": 45,
+                "+1/-1": 2,
+                "-1/+0": 18,
+                "-1/+1": 34,
+                "-1/-1": 109
+              },
+              "cap_status": {
+                "both_illegal": 29,
+                "both_legal": 150,
+                "left_legal_only": 36,
+                "right_legal_only": 4
+              },
+              "equal_length_intercept": -0.09430948602944975,
+              "identical": 0,
+              "invalid": 0,
+              "mean_char_delta": -255.27397260273972,
+              "mean_margin": -0.3075014031154836,
+              "n": 219,
+              "per_char_slope": 0.0009514380950000935,
+              "raw": {
+                "losses": 161,
+                "net": -0.4703196347031963,
+                "ties": 0,
+                "win": 0.2648401826484018,
+                "wins": 58
+              },
+              "residual": -0.06462402091922688
+            },
+            "creative": {
+              "agreement": {
+                "aligned": 13,
+                "reversed": 26,
+                "same": 1
+              },
+              "cap": {
+                "losses": 27,
+                "net": -0.4,
+                "ties": 2,
+                "win": 0.3,
+                "wins": 11
+              },
+              "cap_map": {
+                "+0/+0": 1,
+                "+1/+0": 1,
+                "+1/+1": 10,
+                "+1/-1": 1,
+                "-1/+1": 1,
+                "-1/-1": 26
+              },
+              "cap_status": {
+                "both_illegal": 1,
+                "both_legal": 36,
+                "left_legal_only": 1,
+                "right_legal_only": 2
+              },
+              "equal_length_intercept": -0.34883976671466327,
+              "identical": 1,
+              "invalid": 0,
+              "mean_char_delta": -140.35,
+              "mean_margin": -0.2780589557768563,
+              "n": 40,
+              "per_char_slope": -0.00038208015659774196,
+              "raw": {
+                "losses": 27,
+                "net": -0.375,
+                "ties": 1,
+                "win": 0.3125,
+                "wins": 12
+              },
+              "residual": -0.33168390575534934
+            },
+            "plan": {
+              "agreement": {
+                "aligned": 126,
+                "reversed": 74
+              },
+              "cap": {
+                "losses": 123,
+                "net": -0.265,
+                "ties": 7,
+                "win": 0.3675,
+                "wins": 70
+              },
+              "cap_map": {
+                "+1/+0": 1,
+                "+1/+1": 49,
+                "+1/-1": 3,
+                "-1/+0": 6,
+                "-1/+1": 21,
+                "-1/-1": 120
+              },
+              "cap_status": {
+                "both_illegal": 7,
+                "both_legal": 163,
+                "left_legal_only": 26,
+                "right_legal_only": 4
+              },
+              "equal_length_intercept": -0.13303819342623058,
+              "identical": 0,
+              "invalid": 0,
+              "mean_char_delta": -269.135,
+              "mean_margin": -0.4126873677239733,
+              "n": 200,
+              "per_char_slope": 0.0012719647856013153,
+              "raw": {
+                "losses": 147,
+                "net": -0.47,
+                "ties": 0,
+                "win": 0.265,
+                "wins": 53
+              },
+              "residual": -0.07035712515116334
+            }
+          },
+          "counts": {
+            "agreement": {
+              "aligned": 240,
+              "reversed": 218,
+              "same": 1
+            },
+            "cap": {
+              "losses": 261,
+              "net": -0.22004357298474944,
+              "ties": 38,
+              "win": 0.3899782135076253,
+              "wins": 160
+            },
+            "cap_map": {
+              "+0/+0": 1,
+              "+1/+0": 13,
+              "+1/+1": 104,
+              "+1/-1": 6,
+              "-1/+0": 24,
+              "-1/+1": 56,
+              "-1/-1": 255
+            },
+            "cap_status": {
+              "both_illegal": 37,
+              "both_legal": 349,
+              "left_legal_only": 63,
+              "right_legal_only": 10
+            },
+            "equal_length_intercept": -0.20877642172598257,
+            "identical": 1,
+            "invalid": 0,
+            "mean_char_delta": -251.29847494553377,
+            "mean_margin": -0.35076827681516304,
+            "n": 459,
+            "per_char_slope": 0.0008264828552226607,
+            "raw": {
+              "losses": 335,
+              "net": -0.46187363834422657,
+              "ties": 1,
+              "win": 0.2690631808278867,
+              "wins": 123
+            },
+            "residual": -0.143074395729078
+          },
+          "scores": {
+            "cap_net": {
+              "ci95": [
+                -0.30501089324618735,
+                -0.1328976034858388
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -0.29193899782135074,
+              "point": -0.22004357298474944
+            },
+            "cap_win": {
+              "ci95": [
+                0.3474945533769063,
+                0.4335511982570806
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.3899782135076253,
+                0.3899782135076253
+              ],
+              "lower95": 0.35403050108932466,
+              "point": 0.3899782135076253
+            },
+            "equal_length_intercept": {
+              "ci95": [
+                -0.34973562912245104,
+                -0.07344963821994815
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -0.327358960194433,
+              "point": -0.20877642172598257
+            },
+            "mean_char_delta": {
+              "ci95": [
+                -284.35953159041395,
+                -216.93442265795207
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -279.1308278867103,
+              "point": -251.29847494553377
+            },
+            "mean_margin": {
+              "ci95": [
+                -0.40978494852047603,
+                -0.2894704293832242
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -0.4002786671092812,
+              "point": -0.35076827681516304
+            },
+            "raw_net": {
+              "ci95": [
+                -0.5424836601307189,
+                -0.3812636165577342
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -0.5294117647058824,
+              "point": -0.46187363834422657
+            },
+            "raw_win": {
+              "ci95": [
+                0.22875816993464054,
+                0.3093681917211329
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.2690631808278867,
+                0.2690631808278867
+              ],
+              "lower95": 0.23529411764705882,
+              "point": 0.2690631808278867
+            },
+            "residual": {
+              "ci95": [
+                -0.26504030457833405,
+                -0.04686743105318637
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -0.24537044730899754,
+              "point": -0.143074395729078
+            }
+          }
+        },
+        "43": {
+          "by_type": {
+            "concept": {
+              "agreement": {
+                "aligned": 114,
+                "reversed": 105
+              },
+              "cap": {
+                "losses": 121,
+                "net": -0.2100456621004566,
+                "ties": 23,
+                "win": 0.3949771689497717,
+                "wins": 75
+              },
+              "cap_map": {
+                "+1/+0": 5,
+                "+1/+1": 34,
+                "+1/-1": 3,
+                "-1/+0": 18,
+                "-1/+1": 41,
+                "-1/-1": 118
+              },
+              "cap_status": {
+                "both_illegal": 23,
+                "both_legal": 147,
+                "left_legal_only": 43,
+                "right_legal_only": 6
+              },
+              "equal_length_intercept": -0.3120357075816672,
+              "identical": 0,
+              "invalid": 0,
+              "mean_char_delta": -347.7762557077626,
+              "mean_margin": -0.47840924208877833,
+              "n": 219,
+              "per_char_slope": 0.0009245227639024141,
+              "raw": {
+                "losses": 177,
+                "net": -0.6164383561643836,
+                "ties": 0,
+                "win": 0.1917808219178082,
+                "wins": 42
+              },
+              "residual": -0.15688217694220494
+            },
+            "creative": {
+              "agreement": {
+                "aligned": 8,
+                "reversed": 32
+              },
+              "cap": {
+                "losses": 17,
+                "net": 0.075,
+                "ties": 3,
+                "win": 0.5375,
+                "wins": 20
+              },
+              "cap_map": {
+                "+1/+0": 1,
+                "+1/+1": 17,
+                "-1/+0": 2,
+                "-1/+1": 3,
+                "-1/-1": 17
+              },
+              "cap_status": {
+                "both_illegal": 3,
+                "both_legal": 33,
+                "left_legal_only": 4
+              },
+              "equal_length_intercept": 0.04238910486625683,
+              "identical": 0,
+              "invalid": 0,
+              "mean_char_delta": -229.0,
+              "mean_margin": -0.03376012830035409,
+              "n": 40,
+              "per_char_slope": 0.00027791331858927033,
+              "raw": {
+                "losses": 22,
+                "net": -0.1,
+                "ties": 0,
+                "win": 0.45,
+                "wins": 18
+              },
+              "residual": 0.02988202165658882
+            },
+            "plan": {
+              "agreement": {
+                "aligned": 123,
+                "reversed": 77
+              },
+              "cap": {
+                "losses": 123,
+                "net": -0.265,
+                "ties": 7,
+                "win": 0.3675,
+                "wins": 70
+              },
+              "cap_map": {
+                "+1/+0": 2,
+                "+1/+1": 46,
+                "-1/+0": 5,
+                "-1/+1": 24,
+                "-1/-1": 123
+              },
+              "cap_status": {
+                "both_illegal": 7,
+                "both_legal": 167,
+                "left_legal_only": 26
+              },
+              "equal_length_intercept": -0.15086010193605204,
+              "identical": 0,
+              "invalid": 0,
+              "mean_char_delta": -279.585,
+              "mean_margin": -0.4289728754474262,
+              "n": 200,
+              "per_char_slope": 0.0012644670942281325,
+              "raw": {
+                "losses": 152,
+                "net": -0.52,
+                "ties": 0,
+                "win": 0.24,
+                "wins": 48
+              },
+              "residual": -0.07544684290765369
+            }
+          },
+          "counts": {
+            "agreement": {
+              "aligned": 245,
+              "reversed": 214
+            },
+            "cap": {
+              "losses": 261,
+              "net": -0.20915032679738563,
+              "ties": 33,
+              "win": 0.3954248366013072,
+              "wins": 165
+            },
+            "cap_map": {
+              "+1/+0": 8,
+              "+1/+1": 97,
+              "+1/-1": 3,
+              "-1/+0": 25,
+              "-1/+1": 68,
+              "-1/-1": 258
+            },
+            "cap_status": {
+              "both_illegal": 33,
+              "both_legal": 347,
+              "left_legal_only": 73,
+              "right_legal_only": 6
+            },
+            "equal_length_intercept": -0.21561392795253226,
+            "identical": 0,
+            "invalid": 0,
+            "mean_char_delta": -307.7124183006536,
+            "mean_margin": -0.4181189634835334,
+            "n": 459,
+            "per_char_slope": 0.0009903626115467423,
+            "raw": {
+              "losses": 351,
+              "net": -0.5294117647058824,
+              "ties": 0,
+              "win": 0.23529411764705882,
+              "wins": 108
+            },
+            "residual": -0.1133720892899345
+          },
+          "scores": {
+            "cap_net": {
+              "ci95": [
+                -0.29411764705882354,
+                -0.12418300653594772
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -0.28104575163398693,
+              "point": -0.20915032679738563
+            },
+            "cap_win": {
+              "ci95": [
+                0.3529411764705882,
+                0.43790849673202614
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.3954248366013072,
+                0.3954248366013072
+              ],
+              "lower95": 0.35947712418300654,
+              "point": 0.3954248366013072
+            },
+            "equal_length_intercept": {
+              "ci95": [
+                -0.31179105704002297,
+                -0.12673663990686054
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -0.29344758087574385,
+              "point": -0.21561392795253212
+            },
+            "mean_char_delta": {
+              "ci95": [
+                -338.0149782135076,
+                -277.891394335512
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -332.8175381263617,
+              "point": -307.7124183006536
+            },
+            "mean_margin": {
+              "ci95": [
+                -0.4727113900710714,
+                -0.3623365534969278
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -0.46323012353433873,
+              "point": -0.4181189634835334
+            },
+            "raw_net": {
+              "ci95": [
+                -0.6034858387799564,
+                -0.45098039215686275
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -0.5904139433551199,
+              "point": -0.5294117647058824
+            },
+            "raw_win": {
+              "ci95": [
+                0.19825708061002179,
+                0.27450980392156865
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.23529411764705882,
+                0.23529411764705882
+              ],
+              "lower95": 0.20479302832244006,
+              "point": 0.23529411764705882
+            },
+            "residual": {
+              "ci95": [
+                -0.1698885131435402,
+                -0.06387986923700573
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -0.159272330302637,
+              "point": -0.11337208928993447
+            }
+          }
+        },
+        "mean": {
+          "counts": {
+            "agreement": {
+              "aligned": 485,
+              "reversed": 432,
+              "same": 1
+            },
+            "cap": {
+              "losses": 522,
+              "net": -0.21459694989106753,
+              "ties": 71,
+              "win": 0.3927015250544662,
+              "wins": 325
+            },
+            "cap_map": {
+              "+0/+0": 1,
+              "+1/+0": 21,
+              "+1/+1": 201,
+              "+1/-1": 9,
+              "-1/+0": 49,
+              "-1/+1": 124,
+              "-1/-1": 513
+            },
+            "cap_status": {
+              "both_illegal": 70,
+              "both_legal": 696,
+              "left_legal_only": 136,
+              "right_legal_only": 16
+            },
+            "equal_length_intercept": -0.21417968397120613,
+            "identical": 1,
+            "invalid": 0,
+            "mean_char_delta": -279.5054466230937,
+            "mean_margin": -0.38444362014934824,
+            "n": 918,
+            "per_char_slope": 0.000908220458120598,
+            "raw": {
+              "losses": 686,
+              "net": -0.49564270152505446,
+              "ties": 1,
+              "win": 0.25217864923747274,
+              "wins": 231
+            },
+            "residual": -0.13059105537011972
+          },
+          "scores": {
+            "cap_net": {
+              "ci95": [
+                -0.28213507625272327,
+                -0.14596949891067537
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -0.2712418300653595,
+              "point": -0.21459694989106753
+            },
+            "cap_win": {
+              "ci95": [
+                0.35893246187363836,
+                0.4270152505446623
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.3927015250544662,
+                0.3927015250544662
+              ],
+              "lower95": 0.36437908496732024,
+              "point": 0.3927015250544662
+            },
+            "equal_length_intercept": {
+              "ci95": [
+                -0.29967718433600415,
+                -0.11998131498921091
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -0.28486600189088324,
+              "point": -0.21219517483925734
+            },
+            "mean_char_delta": {
+              "ci95": [
+                -305.29452614379085,
+                -253.966802832244
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -300.69074074074075,
+              "point": -279.5054466230937
+            },
+            "mean_margin": {
+              "ci95": [
+                -0.4289875804086919,
+                -0.3373182382949777
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -0.4215540644316932,
+              "point": -0.3844436201493482
+            },
+            "raw_net": {
+              "ci95": [
+                -0.5555555555555556,
+                -0.4335511982570806
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -0.5457516339869282,
+              "point": -0.49564270152505446
+            },
+            "raw_win": {
+              "ci95": [
+                0.22222222222222224,
+                0.2832244008714597
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.2521786492374728,
+                0.2521786492374728
+              ],
+              "lower95": 0.22712418300653595,
+              "point": 0.2521786492374728
+            },
+            "residual": {
+              "ci95": [
+                -0.19965966171202973,
+                -0.06616172721632683
+              ],
+              "identifiable_draws": 10000,
+              "lower95": -0.18687186738778316,
+              "point": -0.12822324250950623
+            }
+          }
+        }
+      },
+      "C5-vs-M1": {
+        "42": {
+          "by_type": {
+            "concept": {
+              "agreement": {
+                "aligned": 100,
+                "reversed": 116,
+                "same": 3
+              },
+              "cap": {
+                "losses": 77,
+                "net": 0.1963470319634703,
+                "ties": 22,
+                "win": 0.5981735159817352,
+                "wins": 120
+              },
+              "cap_map": {
+                "+0/+0": 3,
+                "+1/+0": 15,
+                "+1/+1": 117,
+                "+1/-1": 11,
+                "-1/+0": 4,
+                "-1/+1": 3,
+                "-1/-1": 66
+              },
+              "cap_status": {
+                "both_illegal": 19,
+                "both_legal": 182,
+                "left_legal_only": 4,
+                "right_legal_only": 14
+              },
+              "equal_length_intercept": 0.14137457093718003,
+              "identical": 3,
+              "invalid": 0,
+              "mean_char_delta": 118.82191780821918,
+              "mean_margin": 0.25502389404330095,
+              "n": 219,
+              "per_char_slope": 0.0011476697239761102,
+              "raw": {
+                "losses": 73,
+                "net": 0.319634703196347,
+                "ties": 3,
+                "win": 0.6598173515981736,
+                "wins": 143
+              },
+              "residual": 0.11865557643002995
+            },
+            "creative": {
+              "agreement": {
+                "aligned": 18,
+                "reversed": 20,
+                "same": 2
+              },
+              "cap": {
+                "losses": 21,
+                "net": -0.125,
+                "ties": 3,
+                "win": 0.4375,
+                "wins": 16
+              },
+              "cap_map": {
+                "+0/+0": 2,
+                "+1/+1": 16,
+                "+1/-1": 1,
+                "-1/+0": 1,
+                "-1/-1": 20
+              },
+              "cap_status": {
+                "both_illegal": 2,
+                "both_legal": 37,
+                "right_legal_only": 1
+              },
+              "equal_length_intercept": 0.07165887750358244,
+              "identical": 2,
+              "invalid": 0,
+              "mean_char_delta": -24.25,
+              "mean_margin": 0.04877970279803971,
+              "n": 40,
+              "per_char_slope": 0.0009141735842436683,
+              "raw": {
+                "losses": 21,
+                "net": -0.1,
+                "ties": 2,
+                "win": 0.45,
+                "wins": 17
+              },
+              "residual": 0.07094841221594865
+            },
+            "plan": {
+              "agreement": {
+                "aligned": 117,
+                "reversed": 81,
+                "same": 2
+              },
+              "cap": {
+                "losses": 85,
+                "net": 0.115,
+                "ties": 7,
+                "win": 0.5575,
+                "wins": 108
+              },
+              "cap_map": {
+                "+0/+0": 2,
+                "+1/+0": 3,
+                "+1/+1": 108,
+                "+1/-1": 6,
+                "-1/+0": 2,
+                "-1/-1": 79
+              },
+              "cap_status": {
+                "both_illegal": 5,
+                "both_legal": 189,
+                "right_legal_only": 6
+              },
+              "equal_length_intercept": 0.024391955388781167,
+              "identical": 2,
+              "invalid": 0,
+              "mean_char_delta": 62.305,
+              "mean_margin": 0.15354858078478162,
+              "n": 200,
+              "per_char_slope": 0.002103207050640801,
+              "raw": {
+                "losses": 81,
+                "net": 0.18,
+                "ties": 2,
+                "win": 0.59,
+                "wins": 117
+              },
+              "residual": 0.022508265494606515
+            }
+          },
+          "counts": {
+            "agreement": {
+              "aligned": 235,
+              "reversed": 217,
+              "same": 7
+            },
+            "cap": {
+              "losses": 183,
+              "net": 0.1328976034858388,
+              "ties": 32,
+              "win": 0.5664488017429193,
+              "wins": 244
+            },
+            "cap_map": {
+              "+0/+0": 7,
+              "+1/+0": 18,
+              "+1/+1": 241,
+              "+1/-1": 18,
+              "-1/+0": 7,
+              "-1/+1": 3,
+              "-1/-1": 165
+            },
+            "cap_status": {
+              "both_illegal": 26,
+              "both_legal": 408,
+              "left_legal_only": 4,
+              "right_legal_only": 21
+            },
+            "equal_length_intercept": 0.08378709149498517,
+            "identical": 7,
+            "invalid": 0,
+            "mean_char_delta": 81.7276688453159,
+            "mean_margin": 0.19283472127311724,
+            "n": 459,
+            "per_char_slope": 0.0014335367216587941,
+            "raw": {
+              "losses": 175,
+              "net": 0.2222222222222222,
+              "ties": 7,
+              "win": 0.6111111111111112,
+              "wins": 277
+            },
+            "residual": 0.07567510680778755
+          },
+          "scores": {
+            "cap_net": {
+              "ci95": [
+                0.0457516339869281,
+                0.22004357298474944
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.058823529411764705,
+              "point": 0.1328976034858388
+            },
+            "cap_win": {
+              "ci95": [
+                0.5228758169934641,
+                0.6100217864923747
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.5664488017429194,
+                0.5664488017429194
+              ],
+              "lower95": 0.5294117647058824,
+              "point": 0.5664488017429194
+            },
+            "equal_length_intercept": {
+              "ci95": [
+                0.022477164933420144,
+                0.14434939950324718
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.032353819924842556,
+              "point": 0.0837870914949852
+            },
+            "mean_char_delta": {
+              "ci95": [
+                58.60936819172113,
+                103.89117647058823
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 62.507407407407406,
+              "point": 81.7276688453159
+            },
+            "mean_margin": {
+              "ci95": [
+                0.12881808972316056,
+                0.2564059753301748
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.13864818474671534,
+              "point": 0.19283472127311724
+            },
+            "raw_net": {
+              "ci95": [
+                0.1328976034858388,
+                0.3115468409586057
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.14814814814814814,
+              "point": 0.2222222222222222
+            },
+            "raw_win": {
+              "ci95": [
+                0.5664488017429194,
+                0.6557734204793029
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.6111111111111112,
+                0.6111111111111112
+              ],
+              "lower95": 0.5740740740740741,
+              "point": 0.6111111111111112
+            },
+            "residual": {
+              "ci95": [
+                0.020133554033659042,
+                0.13031640698631392
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.029135429833559125,
+              "point": 0.07567510680778751
+            }
+          }
+        },
+        "43": {
+          "by_type": {
+            "concept": {
+              "agreement": {
+                "aligned": 105,
+                "reversed": 114
+              },
+              "cap": {
+                "losses": 87,
+                "net": 0.1278538812785388,
+                "ties": 17,
+                "win": 0.5639269406392694,
+                "wins": 115
+              },
+              "cap_map": {
+                "+1/+0": 7,
+                "+1/+1": 109,
+                "+1/-1": 8,
+                "-1/+0": 10,
+                "-1/+1": 6,
+                "-1/-1": 79
+              },
+              "cap_status": {
+                "both_illegal": 17,
+                "both_legal": 184,
+                "left_legal_only": 6,
+                "right_legal_only": 12
+              },
+              "equal_length_intercept": 0.08910778882119243,
+              "identical": 0,
+              "invalid": 0,
+              "mean_char_delta": 60.1324200913242,
+              "mean_margin": 0.14954080744950224,
+              "n": 219,
+              "per_char_slope": 0.0010782069335050694,
+              "raw": {
+                "losses": 95,
+                "net": 0.1324200913242009,
+                "ties": 0,
+                "win": 0.5662100456621004,
+                "wins": 124
+              },
+              "residual": 0.08470561517859693
+            },
+            "creative": {
+              "agreement": {
+                "aligned": 17,
+                "reversed": 23
+              },
+              "cap": {
+                "losses": 14,
+                "net": 0.25,
+                "ties": 2,
+                "win": 0.625,
+                "wins": 24
+              },
+              "cap_map": {
+                "+1/+0": 1,
+                "+1/+1": 24,
+                "+1/-1": 1,
+                "-1/+0": 1,
+                "-1/-1": 13
+              },
+              "cap_status": {
+                "both_illegal": 2,
+                "both_legal": 37,
+                "right_legal_only": 1
+              },
+              "equal_length_intercept": 0.26241393150722137,
+              "identical": 0,
+              "invalid": 0,
+              "mean_char_delta": 22.975,
+              "mean_margin": 0.2822074195248133,
+              "n": 40,
+              "per_char_slope": 0.0009494749696072922,
+              "raw": {
+                "losses": 14,
+                "net": 0.3,
+                "ties": 0,
+                "win": 0.65,
+                "wins": 26
+              },
+              "residual": 0.26039323209808574
+            },
+            "plan": {
+              "agreement": {
+                "aligned": 110,
+                "reversed": 89,
+                "same": 1
+              },
+              "cap": {
+                "losses": 84,
+                "net": 0.135,
+                "ties": 5,
+                "win": 0.5675,
+                "wins": 111
+              },
+              "cap_map": {
+                "+0/+0": 1,
+                "+1/+0": 1,
+                "+1/+1": 110,
+                "+1/-1": 3,
+                "-1/+0": 3,
+                "-1/+1": 1,
+                "-1/-1": 81
+              },
+              "cap_status": {
+                "both_illegal": 4,
+                "both_legal": 192,
+                "left_legal_only": 1,
+                "right_legal_only": 3
+              },
+              "equal_length_intercept": 0.08483124722919252,
+              "identical": 1,
+              "invalid": 0,
+              "mean_char_delta": 59.22,
+              "mean_margin": 0.16825683745281692,
+              "n": 200,
+              "per_char_slope": 0.0014883501286102746,
+              "raw": {
+                "losses": 85,
+                "net": 0.145,
+                "ties": 1,
+                "win": 0.5725,
+                "wins": 114
+              },
+              "residual": 0.08011674283651642
+            }
+          },
+          "counts": {
+            "agreement": {
+              "aligned": 232,
+              "reversed": 226,
+              "same": 1
+            },
+            "cap": {
+              "losses": 185,
+              "net": 0.14161220043572983,
+              "ties": 24,
+              "win": 0.5708061002178649,
+              "wins": 250
+            },
+            "cap_map": {
+              "+0/+0": 1,
+              "+1/+0": 9,
+              "+1/+1": 243,
+              "+1/-1": 12,
+              "-1/+0": 14,
+              "-1/+1": 7,
+              "-1/-1": 173
+            },
+            "cap_status": {
+              "both_illegal": 23,
+              "both_legal": 413,
+              "left_legal_only": 7,
+              "right_legal_only": 16
+            },
+            "equal_length_intercept": 0.10454036012602747,
+            "identical": 1,
+            "invalid": 0,
+            "mean_char_delta": 56.49673202614379,
+            "mean_margin": 0.1692573008779889,
+            "n": 459,
+            "per_char_slope": 0.0012318569332119976,
+            "raw": {
+              "losses": 194,
+              "net": 0.15250544662309368,
+              "ties": 1,
+              "win": 0.5762527233115469,
+              "wins": 264
+            },
+            "residual": 0.09966140982776334
+          },
+          "scores": {
+            "cap_net": {
+              "ci95": [
+                0.05664488017429194,
+                0.23093681917211328
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.06753812636165578,
+              "point": 0.14161220043572983
+            },
+            "cap_win": {
+              "ci95": [
+                0.528322440087146,
+                0.6154684095860566
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.5708061002178649,
+                0.5708061002178649
+              ],
+              "lower95": 0.5337690631808278,
+              "point": 0.5708061002178649
+            },
+            "equal_length_intercept": {
+              "ci95": [
+                0.04820996178643917,
+                0.16085640423360922
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.0578894316437467,
+              "point": 0.10454036012602744
+            },
+            "mean_char_delta": {
+              "ci95": [
+                32.77325708061002,
+                79.5951525054466
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 36.67516339869281,
+              "point": 56.49673202614379
+            },
+            "mean_margin": {
+              "ci95": [
+                0.10797397321953489,
+                0.2291260886207275
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.11905466758890614,
+              "point": 0.1692573008779889
+            },
+            "raw_net": {
+              "ci95": [
+                0.06318082788671024,
+                0.24183006535947713
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.07625272331154684,
+              "point": 0.15250544662309368
+            },
+            "raw_win": {
+              "ci95": [
+                0.5315904139433552,
+                0.6209150326797386
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.5762527233115469,
+                0.5762527233115469
+              ],
+              "lower95": 0.5381263616557734,
+              "point": 0.5762527233115469
+            },
+            "residual": {
+              "ci95": [
+                0.04596209296306112,
+                0.15331827455184965
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.055222508300466926,
+              "point": 0.09966140982776335
+            }
+          }
+        },
+        "mean": {
+          "counts": {
+            "agreement": {
+              "aligned": 467,
+              "reversed": 443,
+              "same": 8
+            },
+            "cap": {
+              "losses": 368,
+              "net": 0.13725490196078433,
+              "ties": 56,
+              "win": 0.5686274509803921,
+              "wins": 494
+            },
+            "cap_map": {
+              "+0/+0": 8,
+              "+1/+0": 27,
+              "+1/+1": 484,
+              "+1/-1": 30,
+              "-1/+0": 21,
+              "-1/+1": 10,
+              "-1/-1": 338
+            },
+            "cap_status": {
+              "both_illegal": 49,
+              "both_legal": 821,
+              "left_legal_only": 11,
+              "right_legal_only": 37
+            },
+            "equal_length_intercept": 0.09555450859542787,
+            "identical": 8,
+            "invalid": 0,
+            "mean_char_delta": 69.11220043572985,
+            "mean_margin": 0.18104601107555307,
+            "n": 918,
+            "per_char_slope": 0.0013331361284768322,
+            "raw": {
+              "losses": 369,
+              "net": 0.18736383442265794,
+              "ties": 8,
+              "win": 0.593681917211329,
+              "wins": 541
+            },
+            "residual": 0.08891003975614935
+          },
+          "scores": {
+            "cap_net": {
+              "ci95": [
+                0.06535947712418301,
+                0.210239651416122
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.07728758169934645,
+              "point": 0.13725490196078433
+            },
+            "cap_win": {
+              "ci95": [
+                0.5326797385620915,
+                0.605119825708061
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.5686274509803921,
+                0.5686274509803921
+              ],
+              "lower95": 0.5386437908496732,
+              "point": 0.5686274509803921
+            },
+            "equal_length_intercept": {
+              "ci95": [
+                0.047276941374935065,
+                0.14055192142200038
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.05473858377702558,
+              "point": 0.09416372581050632
+            },
+            "mean_char_delta": {
+              "ci95": [
+                48.781726579520694,
+                88.83790849673201
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 51.9880174291939,
+              "point": 69.11220043572985
+            },
+            "mean_margin": {
+              "ci95": [
+                0.12916093851022642,
+                0.231880538714286
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.13707868294622855,
+              "point": 0.18104601107555307
+            },
+            "raw_net": {
+              "ci95": [
+                0.11546840958605664,
+                0.26143790849673204
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.12636165577342048,
+              "point": 0.18736383442265794
+            },
+            "raw_win": {
+              "ci95": [
+                0.5577342047930283,
+                0.630718954248366
+              ],
+              "identifiable_draws": 10000,
+              "invalid_bounds": [
+                0.593681917211329,
+                0.593681917211329
+              ],
+              "lower95": 0.5631808278867103,
+              "point": 0.593681917211329
+            },
+            "residual": {
+              "ci95": [
+                0.04400528531582424,
+                0.13064614818634337
+              ],
+              "identifiable_draws": 10000,
+              "lower95": 0.05104467884698255,
+              "point": 0.08766825831777543
+            }
+          }
+        }
+      }
+    }
+  },
+  "n_groups": 18,
+  "paired_implementations": 2,
+  "seeds": "separate then equal mean, shared question indices"
+}

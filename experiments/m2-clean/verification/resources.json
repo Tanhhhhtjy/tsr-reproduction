@@ -1,0 +1,83 @@
+{
+  "allocated_hours": 0.9731868501504263,
+  "card_hours": 0.9731023954020606,
+  "external_api": 0,
+  "leases": [
+    {
+      "gpu_card_hours": 0.9731023954020606,
+      "grant": "2026-12-31T23:46:04.926+08:00",
+      "local_hash": "e9c5ae8e8965f754d6f63475ece1ec6b57fb17fe35292ba1a619bf2b4df72bbb",
+      "local_seconds": 1751.7363302707672,
+      "mem_available_min": 399.5138244628906,
+      "owner_at": "2027-01-01T00:15:21.821816+08:00",
+      "remote": {
+        "grant": {
+          "at": "2026-12-31T23:46:04.926+08:00",
+          "boundary": "drained",
+          "budget_s": 2100,
+          "event": "granted",
+          "initial": {
+            "mib": [
+              4,
+              4
+            ],
+            "ram_gib": 398.89
+          },
+          "lease": 1,
+          "mib": [
+            4,
+            4
+          ],
+          "peer": 2548315,
+          "ram_gib": 398.9
+        },
+        "released": {
+          "at": "2027-01-01T00:15:16.662+08:00",
+          "elapsed": 1751.737,
+          "event": "returned",
+          "lease": 1,
+          "reason": "peer_closed"
+        },
+        "verified": {
+          "at": "2027-01-01T00:15:17.471+08:00",
+          "event": "return_verified",
+          "lease": 1,
+          "samples": [
+            {
+              "mib": [
+                4,
+                4
+              ],
+              "ram_gib": 399.54
+            },
+            {
+              "mib": [
+                4,
+                4
+              ],
+              "ram_gib": 399.54
+            }
+          ]
+        }
+      },
+      "return_time": "2027-01-01T00:15:16.662+08:00",
+      "segment": 1,
+      "server_seconds": 1751.737,
+      "server_verified": "2027-01-01T00:15:17.471+08:00",
+      "status": "INFERENCE_SEALED",
+      "watchdog": 2138612
+    }
+  ],
+  "peak_allocated_gib": [
+    35.17801761627197,
+    35.17336320877075
+  ],
+  "protocol": "c3a51ea8c6b1d18a0cd315ff477014e1289b50449b322a23b7ee781266e21f76",
+  "total_seconds": 1751.7363302707672,
+  "unspent": 2,
+  "uuid": [
+    "GPU-c8f9545e-87cc-19cd-973c-eb0515e149e0",
+    "GPU-9405cd2a-03ad-c4ce-8ec3-8d481cdf9961"
+  ],
+  "verified": true
+}

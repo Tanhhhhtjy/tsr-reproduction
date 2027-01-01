@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="345" viewBox="0 0 850 345" font-family="sans-serif" font-size="16" fill="#18233b" role="img" aria-label="Capped win rates with paired 95% confidence intervals, 459 questions and two seeds">
+<rect width="850" height="345" fill="white"/>
+<text x="22" y="31" font-weight="bold" font-size="20">Capped win rate · 459 questions × 2 seeds</text>
+<path stroke="#e1e3ea" d="M270 53V305"/><text text-anchor="middle" x="270" y="328">30%</text>
+<path stroke="#e1e3ea" d="M370 53V305"/><text text-anchor="middle" x="370" y="328">40%</text>
+<path stroke="#405376" d="M470 53V305"/><text text-anchor="middle" x="470" y="328">50%</text>
+<path stroke="#e1e3ea" d="M570 53V305"/><text text-anchor="middle" x="570" y="328">60%</text>
+<path stroke="#e1e3ea" d="M670 53V305"/><text text-anchor="middle" x="670" y="328">70%</text>
+<text x="20" y="86">J-Raw</text><text x="112" y="86">A2-vs-M1</text><path stroke="#577085" stroke-width="3" d="M578.39 80H650.28"/><circle r="6" fill="#577085" cx="615.42" cy="80"/><text x="749" y="86">64.54%</text>
+<text x="20" y="122">J-Raw</text><text x="112" y="122">C5-vs-M1</text><path stroke="#126852" stroke-width="3" d="M502.68 116H575.12"/><circle r="6" fill="#126852" cx="538.63" cy="116"/><text x="749" y="122">56.86%</text>
+<text x="20" y="158">J-Raw</text><text x="112" y="158">C5-vs-A2</text><path stroke="#913f27" stroke-width="3" d="M328.93 152H397.02"/><circle r="6" fill="#913f27" cx="362.70" cy="152"/><text x="749" y="158">39.27%</text>
+<text x="20" y="214">J-PairCal</text><text x="112" y="214">A2-vs-M1</text><path stroke="#577085" stroke-width="3" d="M603.97 208H674.25"/><circle r="6" fill="#577085" cx="639.39" cy="208"/><text x="749" y="214">66.94%</text>
+<text x="20" y="250">J-PairCal</text><text x="112" y="250">C5-vs-M1</text><path stroke="#126852" stroke-width="3" d="M540.81 244H612.70"/><circle r="6" fill="#126852" cx="576.75" cy="244"/><text x="749" y="250">60.68%</text>
+<text x="20" y="286">J-PairCal</text><text x="112" y="286">C5-vs-A2</text><path stroke="#913f27" stroke-width="3" d="M309.87 280H379.04"/><circle r="6" fill="#913f27" cx="344.18" cy="280"/><text x="749" y="286">37.42%</text>
+</svg>

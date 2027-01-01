@@ -1,0 +1,25 @@
+{
+  "agreement": 1200,
+  "models": {
+    "C5s42": {
+      "correct": 184,
+      "coverage": 0.7133333333333334,
+      "exact": 0.30666666666666664,
+      "n": 600,
+      "sha256": "b052478155a199309384741f092ea524511f2f30610f59220c21bb7559ab9a58",
+      "unknown": 172,
+      "upper_including_unknown": 0.5933333333333334
+    },
+    "C5s43": {
+      "correct": 184,
+      "coverage": 0.73,
+      "exact": 0.30666666666666664,
+      "n": 600,
+      "sha256": "70c4103a5dd920f65a8aee0e280f8a1b5fb30ef54adba980a74e2fe5b3aec4e0",
+      "unknown": 162,
+      "upper_including_unknown": 0.5766666666666667
+    }
+  },
+  "pin": "067222727ff96e8d3f0950c2917a98b31f7da70be546ef38a43da00345b3a543",
+  "pred_seal": "fdd5a655700bc105b1e07393853fd2d002321ba7e732a0d24eed5100009b013f"
+}

@@ -1,0 +1,136 @@
+{
+  "A2s42": {
+    "states": {
+      "U": 316,
+      "W": 176,
+      "Y": 108
+    },
+    "tails": {
+      "alternative": 19,
+      "confidence": 91,
+      "important": 72,
+      "note": 78,
+      "other": 280,
+      "reminder": 52,
+      "summary": 8
+    }
+  },
+  "A2s43": {
+    "states": {
+      "U": 309,
+      "W": 176,
+      "Y": 115
+    },
+    "tails": {
+      "alternative": 24,
+      "caveat": 2,
+      "confidence": 92,
+      "important": 64,
+      "note": 72,
+      "other": 277,
+      "reminder": 58,
+      "summary": 11
+    }
+  },
+  "M1": {
+    "states": {
+      "U": 121,
+      "W": 278,
+      "Y": 201
+    },
+    "tails": {
+      "alternative": 8,
+      "confidence": 33,
+      "important": 5,
+      "note": 15,
+      "other": 534,
+      "reminder": 3,
+      "summary": 2
+    }
+  },
+  "confidence_witness": {
+    "cap_net": {
+      "ci95": [
+        -0.15904139433551198,
+        -0.03050108932461874
+      ],
+      "identifiable_draws": 10000,
+      "lower95": -0.1503267973856209,
+      "point": -0.09586056644880175
+    },
+    "cap_win": {
+      "ci95": [
+        0.420479302832244,
+        0.48474945533769065
+      ],
+      "identifiable_draws": 10000,
+      "invalid_bounds": [
+        0.43137254901960786,
+        0.47276688453159044
+      ],
+      "lower95": 0.4248366013071896,
+      "point": 0.45206971677559915
+    },
+    "equal_length_intercept": {
+      "ci95": [
+        -0.019069434246144223,
+        0.15822084803387904
+      ],
+      "identifiable_draws": 10000,
+      "lower95": -0.00396176607465591,
+      "point": 0.07025883131718214
+    },
+    "mean_char_delta": {
+      "ci95": [
+        -167.71023965141612,
+        7.344335511982538
+      ],
+      "identifiable_draws": 10000,
+      "lower95": -154.44575163398693,
+      "point": -82.0
+    },
+    "mean_margin": {
+      "ci95": [
+        -0.018998548051205853,
+        0.15923691557347955
+      ],
+      "identifiable_draws": 10000,
+      "lower95": -0.004585937666019984,
+      "point": 0.07003657535791714
+    },
+    "raw_net": {
+      "ci95": [
+        -0.05228758169934641,
+        0.06753812636165578
+      ],
+      "identifiable_draws": 10000,
+      "lower95": -0.04357298474945534,
+      "point": 0.006535947712418302
+    },
+    "raw_win": {
+      "ci95": [
+        0.4738562091503268,
+        0.5337690631808278
+      ],
+      "identifiable_draws": 10000,
+      "invalid_bounds": [
+        0.4793028322440087,
+        0.5272331154684096
+      ],
+      "lower95": 0.47821350762527237,
+      "point": 0.5032679738562091
+    },
+    "residual": {
+      "ci95": [
+        -0.018902882379569077,
+        0.15664414157325687
+      ],
+      "identifiable_draws": 10000,
+      "lower95": -0.003922530103939279,
+      "point": 0.06974490856256148
+    }
+  },
+  "coord_cases": 7,
+  "render_byte_comparisons": 3,
+  "tail_source": "c4cebd17461b240c7db0411fee935df2816fffb799a34ef46f64139274f5cf93"
+}
