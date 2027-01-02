@@ -23,3 +23,5 @@
 8B 同池验证续见 [M2-Mild 保留原首末稿的温和筛选与复算](m2-mild/README.md)。
 
 8B 尾段干预与对战矩阵见 [M2-TailMask 局部损失屏蔽及 CPU 复算](m2-tailmask/README.md)。
+
+M2 逐回答长度归一化与对 A2 直接盲评见 [M2-LenNorm 复核包与 CPU 复算](m2-lennorm/README.md)。

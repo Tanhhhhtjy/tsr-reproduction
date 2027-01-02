@@ -1,0 +1,27 @@
+{
+  "complete_student_records": 3200,
+  "escaped_aggregate_only": false,
+  "history_tests": {
+    "consistent_row": true,
+    "no_row_protocol": true,
+    "reject_mismatched_actor": true,
+    "reject_mismatched_batch": true,
+    "reject_mismatched_row": true
+  },
+  "hold_seconds": 686.8733110427856,
+  "incident": "81c5e5ee3cac414ffd9daf643d246e234cc91ebbaa6e29d6fb22102b5f44ec58",
+  "partial_judgments_before_crash": 0,
+  "scientific_freeze_unchanged": true,
+  "stages_before_error": [
+    "fit",
+    "student"
+  ],
+  "status_kept": "INCOMPLETE",
+  "training_steps": 86,
+  "validated_main_plan": "520a5c38ecbfa6243a8fdbe7e35b8a77ffd34675e0b2dd86b90625d7a4378fed",
+  "verified": true,
+  "workers": [
+    -9,
+    -9
+  ]
+}

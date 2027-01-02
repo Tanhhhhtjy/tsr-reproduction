@@ -1,0 +1,90 @@
+{
+  "definition": "common=beta*(1/Lp+1/Ln)*(Sp-Sn)/2, within=beta*(1/Lp-1/Ln)*(Sp+Sn)/2. S is terminal log ratio sum. sum_scaled=0.1*(Sp-Sn) at the same terminal weights.",
+  "max_abs_identity_error": 4.4972567714296474e-07,
+  "results": {
+    "42": {
+      "common": 0.30573015843963375,
+      "common_gt0": 257,
+      "mean_abs_common": 0.4533923417181771,
+      "mean_abs_within": 0.07051953049292577,
+      "n": 338,
+      "opposite": 11,
+      "sum_scaled": 0.2635616397407986,
+      "total": 0.3150935800387519,
+      "within": 0.009363421599118085
+    },
+    "43": {
+      "common": 0.24153597348627295,
+      "common_gt0": 254,
+      "mean_abs_common": 0.33453286403254606,
+      "mean_abs_within": 0.037727981445009974,
+      "n": 338,
+      "opposite": 11,
+      "sum_scaled": 0.21776299102771918,
+      "total": 0.25102469369787056,
+      "within": 0.00948872021159761
+    },
+    "all": {
+      "common": 0.27363306596295334,
+      "common_gt0": 511,
+      "mean_abs_common": 0.39396260287536156,
+      "mean_abs_within": 0.054123755968967874,
+      "n": 676,
+      "opposite": 22,
+      "sum_scaled": 0.24066231538425892,
+      "total": 0.2830591368683112,
+      "within": 0.009426070905357848
+    },
+    "contains_gt2": {
+      "common": 0.4714279991441295,
+      "common_gt0": 57,
+      "mean_abs_common": 0.7401337913761307,
+      "mean_abs_within": 0.22382381042496474,
+      "n": 78,
+      "opposite": 6,
+      "sum_scaled": 0.19297942351072264,
+      "total": 0.41525729500476627,
+      "within": -0.05617070413936322
+    },
+    "neither_gt2": {
+      "common": 0.24783372685236515,
+      "common_gt0": 454,
+      "mean_abs_common": 0.34880983915786995,
+      "mean_abs_within": 0.03198896625731611,
+      "n": 598,
+      "opposite": 16,
+      "sum_scaled": 0.24688182301993755,
+      "total": 0.2658158988505127,
+      "within": 0.017982171998147552
+    },
+    "positive_longer": {
+      "common": 0.3382461170671018,
+      "common_gt0": 367,
+      "mean_abs_common": 0.41194693320285947,
+      "mean_abs_within": 0.0470252234209877,
+      "n": 456,
+      "opposite": 9,
+      "sum_scaled": 0.3018897588805933,
+      "total": 0.3846353265581211,
+      "within": 0.04638920949101928
+    },
+    "positive_not_longer": {
+      "common": 0.13970783276526386,
+      "common_gt0": 144,
+      "mean_abs_common": 0.3566859909238205,
+      "mean_abs_within": 0.0688370779775086,
+      "n": 220,
+      "opposite": 13,
+      "sum_scaled": 0.11375452341003851,
+      "total": 0.07251939823852345,
+      "within": -0.06718843452674039
+    }
+  },
+  "scope": "Fixed LenNorm terminal model. Algebra of observed margins only. No simulated retraining or counterfactual outcomes.",
+  "source": {
+    "results/margins/pairs.jsonl": "3ed4ce72260a933f7fbbcdac04e44ce927447066dec381dfe3aee36f74233e9f",
+    "results/margins/responses.jsonl": "09ac81d6744321af05d5ec22c2ea006d50ac40afa4a049a8b346602338cb7b7d",
+    "results/margins/steps.jsonl": "d100e4a23c15f31b8864c69066ebcb9901f368be156d552c7ed2d0eff47c84e3"
+  },
+  "verified": true
+}

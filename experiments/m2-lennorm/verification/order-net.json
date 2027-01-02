@@ -1,0 +1,45 @@
+{
+  "crosschecks": {
+    "J-PairCal": "18b0ca88190b9b7a9a32d1a35049ed4293a59f1124647ec80657810293c05915",
+    "J-Raw": "1e919a15bf605df7a15280a9951b47a9a2ca39d92fec270f7c3c2e1d9dad1cda"
+  },
+  "judges": {
+    "J-PairCal": {
+      "aligned": {
+        "n": 522,
+        "net_cap": -68,
+        "net_raw": -150
+      },
+      "reversed": {
+        "n": 384,
+        "net_cap": 2,
+        "net_raw": 16
+      },
+      "same": {
+        "n": 12,
+        "net_cap": 0,
+        "net_raw": 0
+      }
+    },
+    "J-Raw": {
+      "aligned": {
+        "n": 419,
+        "net_cap": -70,
+        "net_raw": -115
+      },
+      "reversed": {
+        "n": 487,
+        "net_cap": 12,
+        "net_raw": 3
+      },
+      "same": {
+        "n": 12,
+        "net_cap": 0,
+        "net_raw": 0
+      }
+    }
+  },
+  "scope": "Post hoc additive description of net wins. No rows dropped and no change to predeclared rates.",
+  "source": "5b5bfd6d0e7af2dafc2ebce582ccca112ff41ed6bfa6729054ae8c8c679e3eb9",
+  "verified": true
+}

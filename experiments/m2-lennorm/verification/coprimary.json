@@ -1,0 +1,35 @@
+{
+  "draws": 10000,
+  "family": "Bonferroni 2 tests, 97.5% two-sided each",
+  "pairing": "question-shared across both seeds",
+  "results": {
+    "over": {
+      "ci95": [
+        -0.04030501089324619,
+        0.0054466230936819175
+      ],
+      "ci975": [
+        -0.04357298474945534,
+        0.008714596949891068
+      ],
+      "point": -0.017429193899782137
+    },
+    "parsed": {
+      "ci95": [
+        0.06,
+        0.11416666666666667
+      ],
+      "ci975": [
+        0.056666666666666664,
+        0.1175
+      ],
+      "point": 0.08666666666666667
+    }
+  },
+  "seed": 20261231,
+  "unit": "proportions",
+  "verdict": {
+    "over": "UNRESOLVED",
+    "parsed": "IMPROVED"
+  }
+}
