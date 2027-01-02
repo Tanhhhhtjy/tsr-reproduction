@@ -19,3 +19,5 @@
 同池配平与正例尾段约束的受控验证见 [M2-Clean 结果与复算](m2-clean/README.md)。
 
 下游 14B 实验见 [同权闭环自奖励、共题消融与自然池跨策略验证](selfreward-14b/README.md)。
+
+8B 同池验证续见 [M2-Mild 保留原首末稿的温和筛选与复算](m2-mild/README.md)。

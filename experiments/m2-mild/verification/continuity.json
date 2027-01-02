@@ -1,0 +1,64 @@
+{
+  "blind_plan": "5cb8acb14537b732a12166e1778d2071fd24d52e4c7b39c8cea6afa2c1498fae",
+  "consumed_grants": 2,
+  "duplicate_answers": 0,
+  "duplicate_judgments": 0,
+  "events": [
+    {
+      "rank": 0,
+      "segment": 1,
+      "stages": {
+        "fit": 38,
+        "student": 25
+      }
+    },
+    {
+      "rank": 1,
+      "segment": 1,
+      "stages": {
+        "fit": 38,
+        "student": 23
+      }
+    },
+    {
+      "rank": 0,
+      "segment": 2,
+      "stages": {
+        "J-PairCal": 25,
+        "J-Raw": 23
+      }
+    },
+    {
+      "rank": 1,
+      "segment": 2,
+      "stages": {
+        "J-PairCal": 25,
+        "J-Raw": 23
+      }
+    }
+  ],
+  "freeze": "ffe5cf0773b4ca024e287ff7a2734d4351553d9d57afe79cc5c343b0cdaa14b6",
+  "incident": "77189f2ddb895f7ae197aea8c72a07e414fd35ce7cd1e5471301d5450d2b3e33",
+  "incidents": 1,
+  "no_refit": true,
+  "protocol": "f44c9c0d370805f1439fa6d1a5de5c51bb0b54d0a3360c33140e13d3b1279ea0",
+  "raw": {
+    "J-PairCal": {
+      "duplicates": 0,
+      "shards": 36,
+      "unique": 1822
+    },
+    "J-Raw": {
+      "duplicates": 0,
+      "shards": 30,
+      "unique": 1822
+    },
+    "student": {
+      "duplicates": 0,
+      "shards": 38,
+      "unique": 3200
+    }
+  },
+  "software": "c6a75af5066266b2da0bf4721062270a53cb31be5754acc9547ef99fa9acd518",
+  "stage_integrity": true
+}

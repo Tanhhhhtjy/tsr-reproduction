@@ -1,0 +1,22 @@
+{
+  "at": "2027-01-02T11:04:50.993+08:00",
+  "event": "plans directory did not exist when Landlock was installed. Worker1 and worker0 denied before judge initialization.",
+  "fix": "directory now sealed; clean worker start uses identical rules. Pre-create runtime/plans in fresh workspaces.",
+  "frozen_bind": "c6a75af5066266b2da0bf4721062270a53cb31be5754acc9547ef99fa9acd518",
+  "judge_calls": 0,
+  "lease_return": true,
+  "no_protocol_or_worker_change": true,
+  "recheck": {
+    "abi": 1,
+    "plan": "5cb8acb14537b732a12166e1778d2071fd24d52e4c7b39c8cea6afa2c1498fae",
+    "shards": [
+      911,
+      911
+    ],
+    "unrelated_denied": 3
+  },
+  "stage_done": {
+    "fit": "4fc47b0e3aa81dfbb0f09d1435ea84b61c94137e58c12f28eba7c92135843787",
+    "student": "1a48a357b2a0b39f0bf2d2f4342dc5659bdeac6fd6f9feef224f4710df33cb58"
+  }
+}

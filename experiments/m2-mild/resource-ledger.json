@@ -1,0 +1,32 @@
+{
+  "all_returned": true,
+  "allocated_hours": 0.643083221912384,
+  "card_hours": 0.6429142253928715,
+  "external_api": 0,
+  "leases": [
+    {
+      "grant": "2027-01-02T10:54:50.711+08:00",
+      "local_seconds": 557.4174230098724,
+      "mem_available_min": 403.8217010498047,
+      "owner_at": "2027-01-02T11:04:13.268079+08:00",
+      "return_time": "2027-01-02T11:04:08.128+08:00",
+      "segment": 1,
+      "server_seconds": 557.418,
+      "server_verified": "2027-01-02T11:04:08.888+08:00",
+      "status": "INCOMPLETE"
+    },
+    {
+      "grant": "2027-01-02T11:05:05.566+08:00",
+      "local_seconds": 600.1323764324188,
+      "mem_available_min": 404.3459587097168,
+      "owner_at": "2027-01-02T11:15:09.842689+08:00",
+      "return_time": "2027-01-02T11:15:05.699+08:00",
+      "segment": 2,
+      "server_seconds": 600.133,
+      "server_verified": "2027-01-02T11:15:06.461+08:00",
+      "status": "INFERENCE_SEALED"
+    }
+  ],
+  "n": 2,
+  "source_sha256": "cd14d2cfae5e43c6be29b2854b0c40be3ac9629c4529fa5692f2540739d3ef7e"
+}

@@ -1,0 +1,338 @@
+{
+  "branch_tables": 15,
+  "from_units": {
+    "results/units/gsm8k.jsonl": "9d0177bd8797ec1d78a6c9dd33a257d294c627001a86bb5ed0ce57de4850893b",
+    "results/units/ifeval.jsonl": "a2acd7a891908ebf7ed2bb5e5a54103a8d5a3eab0003157a87c8965d37c86835",
+    "results/units/open.jsonl": "481f95933c45d4deceeedff78b6b0d382855ce12c4a603e272ae56169883648c"
+  },
+  "groups": [
+    false,
+    false,
+    false
+  ],
+  "paired_intervals": 12,
+  "paired_pp": {
+    "Mild-vs-A2": {
+      "J-PairCal": {
+        "ci95_pp": [
+          -5.28322440087146,
+          2.505446623093682
+        ],
+        "minus": 148,
+        "plus": 135,
+        "pp": -1.4161220043572984,
+        "signed_total": -13.0,
+        "stable": 635
+      },
+      "J-Raw": {
+        "ci95_pp": [
+          -7.788671023965142,
+          0.2178649237472767
+        ],
+        "minus": 173,
+        "plus": 137,
+        "pp": -3.812636165577342,
+        "signed_total": -35.0,
+        "stable": 608
+      },
+      "exact": {
+        "ci95_pp": [
+          7.666666666666666,
+          13.0
+        ],
+        "minus": 46,
+        "plus": 169,
+        "pp": 10.25,
+        "signed_total": 123.0,
+        "stable": 985
+      },
+      "ifeval": {
+        "ci95_pp": [
+          -1.5711645101663587,
+          2.1256931608133085
+        ],
+        "minus": 42,
+        "plus": 45,
+        "pp": 0.27726432532347506,
+        "signed_total": 3.0,
+        "stable": 995
+      },
+      "over": {
+        "ci95_pp": [
+          -12.309368191721132,
+          -7.18954248366013
+        ],
+        "minus": 111,
+        "plus": 22,
+        "pp": -9.694989106753813,
+        "signed_total": -89.0,
+        "stable": 785
+      },
+      "parsed": {
+        "ci95_pp": [
+          16.75,
+          23.916666666666668
+        ],
+        "minus": 80,
+        "plus": 324,
+        "pp": 20.333333333333332,
+        "signed_total": 244.0,
+        "stable": 796
+      }
+    },
+    "Mild-vs-C5": {
+      "J-PairCal": {
+        "ci95_pp": [
+          1.0348583877995643,
+          8.55119825708061
+        ],
+        "minus": 123,
+        "plus": 169,
+        "pp": 4.847494553376906,
+        "signed_total": 44.5,
+        "stable": 626
+      },
+      "J-Raw": {
+        "ci95_pp": [
+          -0.2178649237472767,
+          7.8431372549019605
+        ],
+        "minus": 158,
+        "plus": 195,
+        "pp": 3.867102396514161,
+        "signed_total": 35.5,
+        "stable": 565
+      },
+      "exact": {
+        "ci95_pp": [
+          -3.833333333333333,
+          0.08333333333333334
+        ],
+        "minus": 84,
+        "plus": 62,
+        "pp": -1.8333333333333333,
+        "signed_total": -22.0,
+        "stable": 1054
+      },
+      "ifeval": {
+        "ci95_pp": [
+          -1.478743068391867,
+          1.2014787430683918
+        ],
+        "minus": 32,
+        "plus": 30,
+        "pp": -0.18484288354898337,
+        "signed_total": -2.0,
+        "stable": 1020
+      },
+      "over": {
+        "ci95_pp": [
+          1.3071895424836601,
+          5.228758169934641
+        ],
+        "minus": 25,
+        "plus": 55,
+        "pp": 3.2679738562091507,
+        "signed_total": 30.0,
+        "stable": 838
+      },
+      "parsed": {
+        "ci95_pp": [
+          -6.416666666666666,
+          -1.4166666666666665
+        ],
+        "minus": 135,
+        "plus": 88,
+        "pp": -3.916666666666667,
+        "signed_total": -47.0,
+        "stable": 977
+      }
+    }
+  },
+  "passed": {
+    "J-PairCal": true,
+    "J-Raw": false,
+    "exact": false,
+    "ifeval": true,
+    "over": false,
+    "parsed": false
+  },
+  "route": "STOP_M2_MILD",
+  "seed_totals": {
+    "A2": {
+      "J-PairCal": [
+        615,
+        614
+      ],
+      "J-Raw": [
+        619,
+        566
+      ],
+      "exact": [
+        108,
+        115
+      ],
+      "ifeval": [
+        166,
+        166
+      ],
+      "over": [
+        100,
+        105
+      ],
+      "parsed": [
+        284,
+        291
+      ]
+    },
+    "C5": {
+      "J-PairCal": [
+        548,
+        566
+      ],
+      "J-Raw": [
+        520,
+        524
+      ],
+      "exact": [
+        184,
+        184
+      ],
+      "ifeval": [
+        170,
+        167
+      ],
+      "over": [
+        47,
+        39
+      ],
+      "parsed": [
+        428,
+        438
+      ]
+    },
+    "Mild": {
+      "J-PairCal": [
+        591,
+        612
+      ],
+      "J-Raw": [
+        569,
+        546
+      ],
+      "exact": [
+        171,
+        175
+      ],
+      "ifeval": [
+        167,
+        168
+      ],
+      "over": [
+        65,
+        51
+      ],
+      "parsed": [
+        415,
+        404
+      ]
+    }
+  },
+  "state": "verified",
+  "totals": {
+    "A2": {
+      "J-PairCal": 1229,
+      "J-Raw": 1185,
+      "exact": 223,
+      "ifeval": 332,
+      "over": 205,
+      "parsed": 575
+    },
+    "C5": {
+      "J-PairCal": 1114,
+      "J-Raw": 1044,
+      "exact": 368,
+      "ifeval": 337,
+      "over": 86,
+      "parsed": 866
+    },
+    "Mild": {
+      "J-PairCal": 1203,
+      "J-Raw": 1115,
+      "exact": 346,
+      "ifeval": 335,
+      "over": 116,
+      "parsed": 819
+    }
+  },
+  "transition_check": {
+    "A2-to-Mild": {
+      "J-PairCal": {
+        "both_over": 94,
+        "cap_adjustment_pp": 11.328976034858387,
+        "cap_pp": -1.4161220043572984,
+        "not_to_over": 22,
+        "over_to_not": 111,
+        "raw_pp": -12.745098039215685
+      },
+      "J-Raw": {
+        "both_over": 94,
+        "cap_adjustment_pp": 11.437908496732026,
+        "cap_pp": -3.812636165577342,
+        "not_to_over": 22,
+        "over_to_not": 111,
+        "raw_pp": -15.250544662309368
+      },
+      "parsed_changes": {
+        "gained": 131,
+        "lost": 24,
+        "net": 107
+      },
+      "within_parsed": {
+        "gained": 38,
+        "lost": 22,
+        "net": 16
+      }
+    },
+    "C5-to-Mild": {
+      "J-PairCal": {
+        "both_over": 61,
+        "cap_adjustment_pp": -3.758169934640523,
+        "cap_pp": 4.847494553376906,
+        "not_to_over": 55,
+        "over_to_not": 25,
+        "raw_pp": 8.60566448801743
+      },
+      "J-Raw": {
+        "both_over": 61,
+        "cap_adjustment_pp": -2.886710239651416,
+        "cap_pp": 3.867102396514161,
+        "not_to_over": 55,
+        "over_to_not": 25,
+        "raw_pp": 6.753812636165577
+      },
+      "parsed_changes": {
+        "gained": 27,
+        "lost": 44,
+        "net": -17
+      },
+      "within_parsed": {
+        "gained": 35,
+        "lost": 40,
+        "net": -5
+      }
+    },
+    "M1-to-Mild": {
+      "parsed_changes": {
+        "gained": 31,
+        "lost": 97,
+        "net": -66
+      },
+      "within_parsed": {
+        "gained": 55,
+        "lost": 45,
+        "net": 10
+      }
+    }
+  }
+}

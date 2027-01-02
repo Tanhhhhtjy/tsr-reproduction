@@ -1,0 +1,20 @@
+{
+  "all_pass": true,
+  "checked_endpoints": 6,
+  "independent_recount": "d5152e771e40196cb1673c7e89dc4a9fc9ea7c2bb6c62b9e40a1cd3370ca38be",
+  "meaning": "file and numeric verification only",
+  "paired_intervals": 12,
+  "receipt_verification": {
+    "verification/benchmarks-second.json": "27ba5d901d475ef1fee8249b05896c6e96fba5b568ab706bde891f804b397a80",
+    "verification/continuity.json": "52078011c45301a5097cf476f8a8a45132ab37f81ea9399fb80b341daaadaeee",
+    "verification/integer-gates.json": "435361453a4b774c2d99799117d4d85525df520a6cd9d84e9540711593a71573",
+    "verification/resources.json": "25b44cd4329e853a1cbdd21ee1c7418a97e8dde47ff0a02b5e66640dcbf93daa",
+    "verification/training.json": "bcc6be90be49f62bc93faa093b6700e3e8d25082ee6cae21e76b5e827da7b5d1"
+  },
+  "replay": "895a0527e96fb2e1ea90c0b48f62375e2af2b6dccbd45f5461602280c5bfca3a",
+  "report": "92f77f6b221c2a2561544878baed81b5c6b9aa6ee6b467e186538a7207faff6c",
+  "reported_route": "STOP_M2_MILD",
+  "summary": "119b985c32fd6b19af95688d379e30203f141d386e59e0edff0553f92f0ce8f5",
+  "tables": "5d0fdb448fb7b1e322f493719eae221863d5253e961803a70d9c50996d27b3f8",
+  "transitions": 15
+}
