@@ -1,0 +1,19 @@
+{
+  "longest": 5463,
+  "missing_marker": 15,
+  "strata": {
+    "long": {
+      "both_orders_failed": 0,
+      "both_valid": 505,
+      "no_reference": 0,
+      "one_order_failed": 7
+    },
+    "short": {
+      "both_orders_failed": 2,
+      "both_valid": 506,
+      "no_reference": 0,
+      "one_order_failed": 4
+    }
+  },
+  "valid_references": 1024
+}

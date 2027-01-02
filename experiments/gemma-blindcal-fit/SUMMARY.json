@@ -1,0 +1,162 @@
+{
+  "cache": {
+    "directions": 2048,
+    "eligible": {
+      "long": 505,
+      "short": 506
+    },
+    "m_bal": 505,
+    "missed": 15,
+    "passed": true,
+    "reference": 1024,
+    "repeat_per_side": 7,
+    "scheduled_each": 512,
+    "unique_training_pairs": 1010,
+    "valid_directions": 2033
+  },
+  "controls": {
+    "fresh": {
+      "digits": 72,
+      "gates": {
+        "equivalent": true,
+        "identical": false,
+        "objective": false,
+        "readout": false
+      },
+      "identical": 4,
+      "mean_Z": 0.9999990476,
+      "min_Z": 0.9999848093,
+      "missing": {
+        "equivalent": 4,
+        "identical": 8,
+        "objective": 0
+      },
+      "near": 6,
+      "objective": 7,
+      "opposite": 1,
+      "passed": false,
+      "singles": 14,
+      "valid": 36,
+      "weak": 0,
+      "wide": 0
+    },
+    "holdout": {
+      "digits": 88,
+      "gates": {
+        "equivalent": true,
+        "identical": false,
+        "objective": false,
+        "readout": false
+      },
+      "identical": 7,
+      "mean_Z": 0.9999994211,
+      "min_Z": 0.9999934159,
+      "missing": {
+        "equivalent": 2,
+        "identical": 2,
+        "objective": 0
+      },
+      "near": 6,
+      "objective": 5,
+      "opposite": 2,
+      "passed": false,
+      "singles": 13,
+      "valid": 44,
+      "weak": 1,
+      "wide": 0
+    },
+    "known": {
+      "digits": 78,
+      "gates": {
+        "equivalent": true,
+        "identical": false,
+        "objective": true,
+        "readout": false
+      },
+      "identical": 4,
+      "mean_Z": 0.9999992317,
+      "min_Z": 0.9999949571,
+      "missing": {
+        "equivalent": 1,
+        "identical": 8,
+        "objective": 0
+      },
+      "near": 7,
+      "objective": 8,
+      "opposite": 0,
+      "passed": false,
+      "singles": 16,
+      "valid": 39,
+      "weak": 0,
+      "wide": 0
+    }
+  },
+  "historical_stops": [
+    "STOP_GEMMA_INSTRUMENT",
+    "STOP_GEMMA_V2_INSTRUMENT",
+    "STOP_GEMMA_V3_INSTRUMENT",
+    "STOP_GEMMA_V4_INSTRUMENT",
+    "STOP_GEMMA_PREP_NUMERICAL",
+    "STOP_GEMMA_NUMFIX"
+  ],
+  "missing": {
+    "equivalent": 7,
+    "identical": 18,
+    "objective": 0
+  },
+  "resource": {
+    "completed": {
+      "controls_cmp": 144,
+      "controls_ref": 64,
+      "fit_cmp": 2048,
+      "fit_ref": 1024,
+      "train": 128
+    },
+    "confirmed": 12,
+    "gpu_hours": 7.13999853,
+    "leases": 12,
+    "min_buffer_seconds": 441.303356
+  },
+  "route": "STOP_GEMMA_CAL_CONTROL",
+  "total_missing": 25,
+  "training": {
+    "clipped": 99,
+    "max_rank_sync_median_ms": 1843.931731,
+    "minimum_spare_gib": 9.703552,
+    "steps": 128,
+    "windows": [
+      {
+        "clipped": 32,
+        "first": 1,
+        "last": 32,
+        "preclip": 2.72738435,
+        "weighted": 1.65590189
+      },
+      {
+        "clipped": 30,
+        "first": 33,
+        "last": 64,
+        "preclip": 1.49823288,
+        "weighted": 1.20420147
+      },
+      {
+        "clipped": 21,
+        "first": 65,
+        "last": 96,
+        "preclip": 1.14497081,
+        "weighted": 1.03147557
+      },
+      {
+        "clipped": 16,
+        "first": 97,
+        "last": 128,
+        "preclip": 1.04747087,
+        "weighted": 0.98646156
+      }
+    ]
+  },
+  "unopened": {
+    "hs2_assay": 256,
+    "student_outputs": 2295
+  }
+}

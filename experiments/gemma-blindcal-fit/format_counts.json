@@ -1,0 +1,95 @@
+{
+  "fresh": {
+    "equivalent": {
+      "argmax_ok": 24,
+      "both_integer_tie": 0,
+      "directions": 16,
+      "missing_both": 4,
+      "natural": 16,
+      "one_integer_tie": 0,
+      "two_naked": 4
+    },
+    "identical": {
+      "argmax_ok": 16,
+      "both_integer_tie": 0,
+      "directions": 16,
+      "missing_both": 8,
+      "natural": 16,
+      "one_integer_tie": 0,
+      "same_generation": 8,
+      "same_valid_rows": 4,
+      "two_naked": 8
+    },
+    "objective": {
+      "argmax_ok": 32,
+      "both_integer_tie": 2,
+      "directions": 16,
+      "missing_both": 0,
+      "natural": 16,
+      "one_integer_tie": 1,
+      "two_naked": 0
+    }
+  },
+  "holdout": {
+    "equivalent": {
+      "argmax_ok": 28,
+      "both_integer_tie": 0,
+      "directions": 16,
+      "missing_both": 2,
+      "natural": 16,
+      "one_integer_tie": 0,
+      "two_naked": 2
+    },
+    "identical": {
+      "argmax_ok": 28,
+      "both_integer_tie": 0,
+      "directions": 16,
+      "missing_both": 2,
+      "natural": 16,
+      "one_integer_tie": 0,
+      "same_generation": 8,
+      "same_valid_rows": 7,
+      "two_naked": 2
+    },
+    "objective": {
+      "argmax_ok": 32,
+      "both_integer_tie": 3,
+      "directions": 16,
+      "missing_both": 0,
+      "natural": 16,
+      "one_integer_tie": 0,
+      "two_naked": 0
+    }
+  },
+  "known": {
+    "equivalent": {
+      "argmax_ok": 30,
+      "both_integer_tie": 0,
+      "directions": 16,
+      "missing_both": 1,
+      "natural": 16,
+      "one_integer_tie": 0,
+      "two_naked": 1
+    },
+    "identical": {
+      "argmax_ok": 16,
+      "both_integer_tie": 0,
+      "directions": 16,
+      "missing_both": 8,
+      "natural": 16,
+      "one_integer_tie": 0,
+      "same_generation": 8,
+      "same_valid_rows": 4,
+      "two_naked": 8
+    },
+    "objective": {
+      "argmax_ok": 32,
+      "both_integer_tie": 0,
+      "directions": 16,
+      "missing_both": 0,
+      "natural": 16,
+      "one_integer_tie": 1,
+      "two_naked": 0
+    }
+  }
+}
