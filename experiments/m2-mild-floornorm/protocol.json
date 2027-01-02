@@ -1,0 +1,252 @@
+{
+  "blind": {
+    "T_decode": 0,
+    "T_readout": 3,
+    "cache": "first complete double-order two-judge match with exact physical identities; include primary receipts for direct.",
+    "cap": 224,
+    "direct": [
+      [
+        "M2_mild_floornorm_s42",
+        "M2_mild_s42"
+      ],
+      [
+        "M2_mild_floornorm_s43",
+        "M2_mild_s43"
+      ]
+    ],
+    "direct_max": 3672,
+    "direction": "u=E[0..5|softmax(raw logits of tokens 15:21 / 3)], Score A then Score B, delta=((A-B)_AB-(A-B)_BA)/2",
+    "disallow_v4r": true,
+    "identical": "byte-identical → exact raw tie without forward",
+    "invalid": "missing either natural readout = flagged missing, neutral zero in fixed denominator, count and missing-case sensitivity; missing technical receipt = INCOMPLETE",
+    "judges": [
+      "J-Raw",
+      "J-PairCal-step1277"
+    ],
+    "lengths": "Unicode codepoints. EOS and nonblank and <=2500. Compliant beats violating, two violations tie. Both compliant use raw sign.",
+    "ordered_max": 7344,
+    "pairs": [
+      [
+        "M2_mild_floornorm_s42",
+        "M1"
+      ],
+      [
+        "M2_mild_floornorm_s43",
+        "M1"
+      ]
+    ],
+    "primary_max": 3672,
+    "questions": 459,
+    "renderer_sha256": "a2d76fd6b45901789618f2a19a03822dee5214f0ddf87fed4d02a07b5567a989",
+    "stop": [
+      151643,
+      151645
+    ]
+  },
+  "confirmation": {
+    "decision": "q.05 strictly greater than -0.025, separately q.05 >0",
+    "locked": true,
+    "n": 519,
+    "primary": "automatic exact minus M1, unread=0, equal mean of seeds per question, 1038 vs 519",
+    "unlock": "all integers AND sealed dual concordance"
+  },
+  "development": {
+    "at_least": [
+      "J-Raw",
+      "J-PairCal",
+      "ifeval",
+      "parsed",
+      "exact"
+    ],
+    "at_most": [
+      "over"
+    ],
+    "denominators": [
+      1836,
+      1836,
+      918,
+      1082,
+      1200,
+      1200
+    ],
+    "fail_route": "STOP_M2_MILD_FLOORNORM",
+    "operator": "all",
+    "partial": "INCOMPLETE",
+    "pass_route": "UNLOCK_GSM519_AFTER_DUAL_REPLAY",
+    "reference": "M1 only, sum two seeds, unrounded integers, no alternative exits",
+    "report_separately": [
+      "blank",
+      "truncated",
+      "identical",
+      "invalid",
+      "scores vs common baseline M1"
+    ],
+    "thresholds": {
+      "J-PairCal": 1174,
+      "J-Raw": 1139,
+      "exact": 372,
+      "ifeval": 330,
+      "over": 91,
+      "parsed": 864
+    }
+  },
+  "fit": {
+    "EOS": 128001,
+    "accum": 4,
+    "audit": "Last step 36 on exact training microbatches. Save FP32 logp. Linear length quartiles, right-closed, side and length strata, initial vs realized squared score derivative shares for L<=153. Count strict sign reversals against S+ - S-.",
+    "base": "bf16 flash_attention_2",
+    "beta": 31.666613609898718,
+    "cap": 2560,
+    "epochs": 1,
+    "eval": "last only",
+    "first": "abs(mean first optimizer batch DPO - ln(2)) < 1e-4 per arm and seed before update. Each live batch 1 verifies equal logp and signed beta/(2D) at targets after reversing the mean, others zero. Record active gradients, short exposure and both norms.",
+    "floor": 228,
+    "global_pairs": 8,
+    "lora": {
+      "alpha": 32,
+      "bias": "none",
+      "checkpointing": true,
+      "dropout": 0,
+      "dtype": "float32",
+      "r": 16,
+      "targets": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "o_proj",
+        "gate_proj",
+        "up_proj",
+        "down_proj"
+      ]
+    },
+    "loss": "-logsigmoid(beta*(S+/D+ - S-/D-)). S=sum FP32 token logp(policy)-logp(M1) including first EOS. D=max(228,L) independently by side. No extra mask.",
+    "micro_pairs": 2,
+    "optim": {
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "clip": 1.0,
+      "eps": 1e-08,
+      "gpu": "AdamW fused",
+      "lr": 1e-05,
+      "lr_schedule": "cosine HF ceil(0.10 * steps) warmup",
+      "weight_decay": 0.0
+    },
+    "physical_seed": [
+      42,
+      43
+    ],
+    "reference": "M1 frozen, no adapter",
+    "scale_audit": {
+      "asymmetric_long": 156,
+      "below": 139,
+      "beta_exact": "3780012/119369",
+      "beta_float": 31.666613609898718,
+      "beta_fsum": 31.666613609898718,
+      "quantile_1_based": 142,
+      "short_n": 61,
+      "short_square_share": {
+        "0": 0.25038768241803144,
+        "228": 0.07746879509353424
+      },
+      "short_tokens": 7020,
+      "targets": 165790
+    },
+    "seed_reset": "torch CPU and CUDA seed per arm; Python Random(seed).shuffle per arm, frozen schedule files",
+    "seeds": [
+      42,
+      43
+    ],
+    "steps_all": 72,
+    "steps_per_seed": [
+      36
+    ],
+    "supervision": "TSR system/user chat with generation prompt, tokenizer default one BOS, stripped answer no specials, one EOS; causal sum FP32 on answer incl EOS; no template trailing token",
+    "system_sha256": "827c77e9f0bc8cd0307fdd0d9d1ae4f2a7b8f93628acacdf3494e7cb6cd680b7",
+    "tail": "sum losses divided by actual block size",
+    "tail_pairs": 3,
+    "truncation": "forbidden",
+    "warmup_steps": 4
+  },
+  "inference": {
+    "T": 0,
+    "greedy": true,
+    "outputs": 3200,
+    "panel_caps": {
+      "Fresh-Open-459": 1024,
+      "GSM8K-600": 1024,
+      "IFEval-541": 2048
+    }
+  },
+  "instructions_sha256": "580cc4bcaf1bd26a44f29e5082787043e2fdc6aeb7a810a4c6ef7ca7482a0bd6",
+  "projection": true,
+  "selection": {
+    "filter": "no change",
+    "input_pins": {
+      "inputs/arm-6.jsonl": "97505526d8817d73d29924a4e05fee87991c21956feb9041096bdb0f445a2212",
+      "inputs/schedule-6.json": "d3234623ff9793e7d08601c1f39933bd75603cf47f41d5d0d361da53c20d9bd2",
+      "inputs/slots-6.jsonl": "87c823946b1521d560dd16130b9156aa7159df92cbcd95f236ed9d1c04fc44bf",
+      "inputs/tokens-6.jsonl": "4f3fafe96c64d1f6c0f22a9bdd09827039b415b9e53d4fa7308fb9cd7fe1b061"
+    },
+    "labels_unavailable": true,
+    "locked_Mild": true,
+    "masked": 0,
+    "n": 283,
+    "negative": 81060,
+    "positive": 84730,
+    "retained": 165790,
+    "total": 165790,
+    "unchanged_eos": 566,
+    "witness": "58228576c611921abd92fcedb96c734a9418c471f6f4db2a68aba7c94f85a8fa"
+  },
+  "source_sha256": "4e8b6f2be61870b7bbf112e14410c6980e7c3f00034278233bd97062ed8f7748",
+  "state": "frozen",
+  "statistics": {
+    "GSM8K": "ordered gen-guard [200:800] as SelfSelect, automatic normalized_rational vs ####. Unresolved count as no exact match; disclose counts and maximum sensitivity, no look-up or judge",
+    "GSM_transitions": "U/W/Y by seed and four narrow tail categories",
+    "IFEval": "official test_instruction_following_strict whole prompt and instruction levels, 541 and 834",
+    "bootstrap": {
+      "draws": 10000,
+      "generator": "numpy PCG64",
+      "interval": "linear percentile 2.5/97.5; refit both OLS each draw; disclose defined draw count",
+      "lower95": "linear 5th percentile of each paired statistic",
+      "seed": 20261231,
+      "seeds": "42,43 separately and unweighted mean with shared question indices",
+      "unit": "aligned question"
+    },
+    "co_primary": "FloorNorm minus Mild. Align within question and mean both seeds, PCG64(20261231) 10,000 paired question draws. Linear quantiles 0.0125,0.9875 for each endpoint. Lower over and higher parsed are favorable. CI spanning 0 is undecided.",
+    "interpretation": "fixed 283 and batch schedule, only the loss aggregate and fixed scale change; other contrasts descriptive.",
+    "length_control": "delta minus through-origin OLS on (char_A - char_B) / RMS. Report mean residual, plus separate uncentered-length OLS with free intercept at equal lengths, null if unidentifiable. Both are score units, not percentages.",
+    "lengths": [
+      "mean",
+      "median",
+      "p90",
+      "over2500",
+      "cap",
+      "blank"
+    ],
+    "paired_differences": {
+      "ci": "two-sided 95%, synchronous question bootstrap across seeds using bootstrap settings",
+      "direction": "FloorNorm minus each of A2, LenNorm, TailMask, Mild, Clean and PairNorm by seed and question on common M1. Same-seed direct vs Mild separate.",
+      "metrics": [
+        "J-Raw cap",
+        "J-PairCal cap",
+        "over",
+        "ifeval",
+        "parsed",
+        "exact"
+      ],
+      "units": "percentage points"
+    },
+    "primary": [
+      "over",
+      "parsed"
+    ],
+    "raw_and_cap": "win=(W+.5T)/459; net=(W-L)/459",
+    "references": [
+      "Mild"
+    ]
+  },
+  "task": "m2-mild-floornorm-20270103"
+}

@@ -33,3 +33,5 @@ Gemma 3 12B 双轮判官的供给、两次停止与预算见 [Gemma 预检归档
 Gemma 3 12B 单次校准的三包控制与停止判定见 [脱敏复核包和纯 CPU 复算](gemma-blindcal-fit/README.md)。
 
 Gemma-Cal v2 的首轮反事实诊断、四包控制与停止判定见 [脱敏复核包和纯 CPU 复算](gemma-blindcal-v2/README.md)。
+
+8B 固定 Mild 的 283 对与 228 词元下界验证见 [M2-Mild-FloorNorm 七臂矩阵与 CPU 复算](m2-mild-floornorm/README.md)。

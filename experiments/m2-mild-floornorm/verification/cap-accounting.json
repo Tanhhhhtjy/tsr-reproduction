@@ -1,0 +1,207 @@
+{
+  "cells": {
+    "M1": {
+      "J-PairCal": {
+        "cells": {
+          "both": {
+            "altered": 0,
+            "cap2": 1130,
+            "identical": 2,
+            "invalid": 0,
+            "n": 797,
+            "net_units": 0,
+            "raw2": 1130
+          },
+          "left_only": {
+            "altered": 8,
+            "cap2": 18,
+            "identical": 0,
+            "invalid": 0,
+            "n": 9,
+            "net_units": 16,
+            "raw2": 2
+          },
+          "neither": {
+            "altered": 51,
+            "cap2": 51,
+            "identical": 0,
+            "invalid": 0,
+            "n": 51,
+            "net_units": -9,
+            "raw2": 60
+          },
+          "right_only": {
+            "altered": 53,
+            "cap2": 0,
+            "identical": 0,
+            "invalid": 0,
+            "n": 61,
+            "net_units": -106,
+            "raw2": 106
+          }
+        },
+        "total": {
+          "altered": 112,
+          "cap2": 1199,
+          "identical": 2,
+          "invalid": 0,
+          "n": 918,
+          "net_units": -99,
+          "raw2": 1298
+        }
+      },
+      "J-Raw": {
+        "cells": {
+          "both": {
+            "altered": 0,
+            "cap2": 1048,
+            "identical": 2,
+            "invalid": 0,
+            "n": 797,
+            "net_units": 0,
+            "raw2": 1048
+          },
+          "left_only": {
+            "altered": 6,
+            "cap2": 18,
+            "identical": 0,
+            "invalid": 0,
+            "n": 9,
+            "net_units": 12,
+            "raw2": 6
+          },
+          "neither": {
+            "altered": 51,
+            "cap2": 51,
+            "identical": 0,
+            "invalid": 0,
+            "n": 51,
+            "net_units": -19,
+            "raw2": 70
+          },
+          "right_only": {
+            "altered": 53,
+            "cap2": 0,
+            "identical": 0,
+            "invalid": 0,
+            "n": 61,
+            "net_units": -106,
+            "raw2": 106
+          }
+        },
+        "total": {
+          "altered": 110,
+          "cap2": 1117,
+          "identical": 2,
+          "invalid": 0,
+          "n": 918,
+          "net_units": -113,
+          "raw2": 1230
+        }
+      }
+    },
+    "Mild": {
+      "J-PairCal": {
+        "cells": {
+          "both": {
+            "altered": 0,
+            "cap2": 777,
+            "identical": 35,
+            "invalid": 0,
+            "n": 772,
+            "net_units": 0,
+            "raw2": 777
+          },
+          "left_only": {
+            "altered": 28,
+            "cap2": 68,
+            "identical": 0,
+            "invalid": 0,
+            "n": 34,
+            "net_units": 56,
+            "raw2": 12
+          },
+          "neither": {
+            "altered": 80,
+            "cap2": 82,
+            "identical": 2,
+            "invalid": 0,
+            "n": 82,
+            "net_units": -8,
+            "raw2": 90
+          },
+          "right_only": {
+            "altered": 21,
+            "cap2": 0,
+            "identical": 0,
+            "invalid": 0,
+            "n": 30,
+            "net_units": -42,
+            "raw2": 42
+          }
+        },
+        "total": {
+          "altered": 129,
+          "cap2": 927,
+          "identical": 37,
+          "invalid": 0,
+          "n": 918,
+          "net_units": 6,
+          "raw2": 921
+        }
+      },
+      "J-Raw": {
+        "cells": {
+          "both": {
+            "altered": 0,
+            "cap2": 799,
+            "identical": 35,
+            "invalid": 0,
+            "n": 772,
+            "net_units": 0,
+            "raw2": 799
+          },
+          "left_only": {
+            "altered": 29,
+            "cap2": 68,
+            "identical": 0,
+            "invalid": 0,
+            "n": 34,
+            "net_units": 58,
+            "raw2": 10
+          },
+          "neither": {
+            "altered": 80,
+            "cap2": 82,
+            "identical": 2,
+            "invalid": 0,
+            "n": 82,
+            "net_units": -10,
+            "raw2": 92
+          },
+          "right_only": {
+            "altered": 22,
+            "cap2": 0,
+            "identical": 0,
+            "invalid": 0,
+            "n": 30,
+            "net_units": -44,
+            "raw2": 44
+          }
+        },
+        "total": {
+          "altered": 131,
+          "cap2": 949,
+          "identical": 37,
+          "invalid": 0,
+          "n": 918,
+          "net_units": 4,
+          "raw2": 945
+        }
+      }
+    }
+  },
+  "source_sha256": "e52e1729fdd4452489bdeacedf2d1463ac25cda5088bf7bb063a7d3dce6849ed",
+  "unit": "2 points per win and 1 per tie, from FloorNorm side",
+  "verified": true
+}

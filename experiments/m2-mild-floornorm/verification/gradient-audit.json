@@ -1,0 +1,25 @@
+{
+  "beta": 31.666613609898718,
+  "checked": true,
+  "empirical": {
+    "42": {
+      "clipped": 36,
+      "opposite": 4,
+      "positive": 226,
+      "short_sq": 0.0737276862355251,
+      "steps": 36,
+      "sum_positive": 226
+    },
+    "43": {
+      "clipped": 36,
+      "opposite": 2,
+      "positive": 215,
+      "short_sq": 0.07760666152316953,
+      "steps": 36,
+      "sum_positive": 213
+    }
+  },
+  "floor": 228,
+  "manifest": "8140664ea5182f1071948457bb45058616f2bec16022b7c3f12347b2f3dd1977",
+  "targets_once": 165790
+}

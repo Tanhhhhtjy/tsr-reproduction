@@ -1,0 +1,24 @@
+{
+  "external_api_calls": 0,
+  "frozen_at": "2027-01-03T03:14:07.787+08:00",
+  "gpu_used": false,
+  "input_pins": {
+    "inputs/arm-6.jsonl": "97505526d8817d73d29924a4e05fee87991c21956feb9041096bdb0f445a2212",
+    "inputs/schedule-6.json": "d3234623ff9793e7d08601c1f39933bd75603cf47f41d5d0d361da53c20d9bd2",
+    "inputs/slots-6.jsonl": "87c823946b1521d560dd16130b9156aa7159df92cbcd95f236ed9d1c04fc44bf",
+    "inputs/tokens-6.jsonl": "4f3fafe96c64d1f6c0f22a9bdd09827039b415b9e53d4fa7308fb9cd7fe1b061"
+  },
+  "projection": true,
+  "protocol_sha256": "4e8b6f2be61870b7bbf112e14410c6980e7c3f00034278233bd97062ed8f7748",
+  "runtime_sha256": "d2404a986dcbe420cadb622e5b487d7e0179e60f665f9b47fc075fbc3c721d4f",
+  "sealed_development": "1d52e4373c0845e1dd34b2bdf4dfee37817f09183169033b54e6140e8030bf19",
+  "source_sha256": "24aa20b3b3c1aecaaaf4bdc13ac2fcf39e0b3b661fd44c31a5aa7be57b2f0cfe",
+  "versions": {
+    "numpy": "2.0.2",
+    "peft": "0.13.2",
+    "scipy": "1.15.3",
+    "tokenizers": "0.20.3",
+    "torch": "2.5.1",
+    "transformers": "4.46.3"
+  }
+}

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="555" viewBox="0 0 1120 555" role="img" aria-labelledby="title desc">
+<title id="title">短答的初始导数份额与开发集两项主终点</title>
+<desc id="desc">与相同训练对的无下界公式相比，长度下界降低短答的初始平方导数份额。训练后相对 Mild 的超长率与数学可读率差的两个区间都包含零。</desc>
+<rect width="1120" height="555" fill="#fff"/><g font-family="Noto Sans CJK SC,Microsoft YaHei,PingFang SC,Arial,sans-serif">
+<text x="32" y="45" font-size="28" fill="#15293D" text-anchor="start" font-weight="700">下界压低了极短答的初始权重，两项开发集变化仍未确定</text>
+<text x="32" y="77" font-size="17" fill="#475A70" text-anchor="start" font-weight="400">M2-Mild-FloorNorm   ·   283 对固定输入   ·   两个种子各 36 步   ·   与 M2-Mild 同题配对</text>
+<path d="M32 99 L1088 99" stroke="#DBE4E8" stroke-width="1"/>
+<path d="M478 122 L478 447" stroke="#DBE4E8" stroke-width="1"/>
+<text x="32" y="141" font-size="20" fill="#15293D" text-anchor="start" font-weight="700">短答占初始平方导数的份额</text>
+<text x="32" y="171" font-size="15" fill="#475A70" text-anchor="start" font-weight="400">61 条回答，每条至多 153 词元（含 EOS）</text>
+<text x="32" y="213" font-size="16" fill="#475A70" text-anchor="start" font-weight="600">求和（Mild）</text>
+<text x="447" y="213" font-size="18" fill="#475A70" text-anchor="end" font-weight="700">4.23%</text>
+<rect x="32" y="225" width="415" height="14" rx="3" fill="#EEF3F5"/><rect x="32" y="225" width="58.57" height="14" rx="3" fill="#475A70"/>
+<text x="32" y="295" font-size="16" fill="#AD4928" text-anchor="start" font-weight="600">逐侧平均（代数对照）</text>
+<text x="447" y="295" font-size="18" fill="#AD4928" text-anchor="end" font-weight="700">25.04%</text>
+<rect x="32" y="307" width="415" height="14" rx="3" fill="#EEF3F5"/><rect x="32" y="307" width="346.37" height="14" rx="3" fill="#AD4928"/>
+<text x="32" y="377" font-size="16" fill="#087567" text-anchor="start" font-weight="600">逐侧平均 + 228 下界</text>
+<text x="447" y="377" font-size="18" fill="#087567" text-anchor="end" font-weight="700">7.75%</text>
+<rect x="32" y="389" width="415" height="14" rx="3" fill="#EEF3F5"/><rect x="32" y="389" width="107.17" height="14" rx="3" fill="#087567"/>
+<text x="32" y="443" font-size="15" fill="#475A70" text-anchor="start" font-weight="400">三种公式均按同一批 566 条回答计算</text>
+<text x="509" y="141" font-size="20" fill="#15293D" text-anchor="start" font-weight="700">FloorNorm 减 Mild，单位为百分点</text>
+<text x="509" y="171" font-size="15" fill="#475A70" text-anchor="start" font-weight="400">短线为 97.5% 配对区间，圆点为双种子均值</text>
+<path d="M554 224 L554 409" stroke="#DBE4E8" stroke-width="1"/>
+<text x="554" y="440" font-size="15" fill="#475A70" text-anchor="middle" font-weight="400">-3</text>
+<path d="M640 224 L640 409" stroke="#DBE4E8" stroke-width="1"/>
+<text x="640" y="440" font-size="15" fill="#475A70" text-anchor="middle" font-weight="400">-2</text>
+<path d="M726 224 L726 409" stroke="#DBE4E8" stroke-width="1"/>
+<text x="726" y="440" font-size="15" fill="#475A70" text-anchor="middle" font-weight="400">-1</text>
+<path d="M812 224 L812 409" stroke="#8295A2" stroke-width="2"/>
+<text x="812" y="440" font-size="15" fill="#475A70" text-anchor="middle" font-weight="400">0</text>
+<path d="M898 224 L898 409" stroke="#DBE4E8" stroke-width="1"/>
+<text x="898" y="440" font-size="15" fill="#475A70" text-anchor="middle" font-weight="400">+1</text>
+<path d="M984 224 L984 409" stroke="#DBE4E8" stroke-width="1"/>
+<text x="984" y="440" font-size="15" fill="#475A70" text-anchor="middle" font-weight="400">+2</text>
+<path d="M1070 224 L1070 409" stroke="#DBE4E8" stroke-width="1"/>
+<text x="1070" y="440" font-size="15" fill="#475A70" text-anchor="middle" font-weight="400">+3</text>
+<text x="513" y="214" font-size="16" fill="#1D5291" text-anchor="start" font-weight="600">开放超长率  ·  越低越好</text>
+<text x="1084" y="214" font-size="17" fill="#1D5291" text-anchor="end" font-weight="600">-0.436  [-2.288, +1.416]</text>
+<path d="M615.2679738562092 256 L933.7864923747277 256" stroke="#1D5291" stroke-width="4"/>
+<path d="M615.2679738562092 247 L615.2679738562092 265" stroke="#1D5291" stroke-width="3"/>
+<path d="M933.7864923747277 247 L933.7864923747277 265" stroke="#1D5291" stroke-width="3"/>
+<circle cx="774.5272331154684" cy="256" r="8.5" stroke="#fff" stroke-width="2" fill="#1D5291"/>
+<text x="513" y="326" font-size="16" fill="#087567" text-anchor="start" font-weight="600">数学可读率  ·  越高越好</text>
+<text x="1084" y="326" font-size="17" fill="#087567" text-anchor="end" font-weight="600">-0.500  [-2.833, +1.917]</text>
+<path d="M568.3333333333334 368 L976.8333333333333 368" stroke="#087567" stroke-width="4"/>
+<path d="M568.3333333333334 359 L568.3333333333334 377" stroke="#087567" stroke-width="3"/>
+<path d="M976.8333333333333 359 L976.8333333333333 377" stroke="#087567" stroke-width="3"/>
+<circle cx="769.0" cy="368" r="8.5" stroke="#fff" stroke-width="2" fill="#087567"/>
+<path d="M32 468 L1088 468" stroke="#DBE4E8" stroke-width="1"/>
+<text x="32" y="500" font-size="16" fill="#475A70" text-anchor="start" font-weight="400">左图按词元对数概率的损失导数计算，不能直接解释为参数更新份额。无下界公式仅做计算，未在本轮另训。</text>
+<text x="32" y="529" font-size="16" fill="#475A70" text-anchor="start" font-weight="400">右图按题同步重抽 10,000 次。两个区间均跨零，样本为 459 道开放题与 600 道数学题。</text>
+</g></svg>

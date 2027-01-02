@@ -1,0 +1,42 @@
+{
+  "at": "2027-01-03T03:53:46.387+08:00",
+  "development_only": true,
+  "dual_concordance": true,
+  "n_pass": 2,
+  "passed": {
+    "J-PairCal": true,
+    "J-Raw": false,
+    "exact": false,
+    "ifeval": true,
+    "over": false,
+    "parsed": false
+  },
+  "prior_519_access": false,
+  "route": "STOP_M2_MILD_FLOORNORM",
+  "signed_distance": {
+    "J-PairCal": 25,
+    "J-Raw": -22,
+    "exact": -36,
+    "ifeval": 18,
+    "over": -21,
+    "parsed": -51
+  },
+  "source_sha256": "1d52e4373c0845e1dd34b2bdf4dfee37817f09183169033b54e6140e8030bf19",
+  "stage1c_authorized": false,
+  "thresholds": {
+    "J-PairCal": 1174,
+    "J-Raw": 1139,
+    "exact": 372,
+    "ifeval": 330,
+    "over": 91,
+    "parsed": 864
+  },
+  "values": {
+    "J-PairCal": 1199,
+    "J-Raw": 1117,
+    "exact": 336,
+    "ifeval": 348,
+    "over": 112,
+    "parsed": 813
+  }
+}

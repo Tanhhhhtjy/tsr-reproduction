@@ -1,0 +1,96 @@
+{
+  "definition": "over decreases and parsed increases are favorable, by question relative to the same seed of Mild",
+  "matched": {
+    "over": {
+      "both_gain": 1,
+      "both_loss": 3,
+      "column_seed": 43,
+      "contrary": 7,
+      "levels": [
+        "adverse",
+        "unchanged",
+        "favorable"
+      ],
+      "matrix": [
+        [
+          3,
+          10,
+          3
+        ],
+        [
+          7,
+          406,
+          9
+        ],
+        [
+          4,
+          16,
+          1
+        ]
+      ],
+      "once": 42,
+      "questions_changed": 53,
+      "row_seed": 42,
+      "stable": 406
+    },
+    "parsed": {
+      "both_gain": 8,
+      "both_loss": 3,
+      "column_seed": 43,
+      "contrary": 15,
+      "levels": [
+        "adverse",
+        "unchanged",
+        "favorable"
+      ],
+      "matrix": [
+        [
+          3,
+          31,
+          9
+        ],
+        [
+          33,
+          462,
+          20
+        ],
+        [
+          6,
+          28,
+          8
+        ]
+      ],
+      "once": 112,
+      "questions_changed": 138,
+      "row_seed": 42,
+      "stable": 462
+    }
+  },
+  "pairs": {
+    "42": {
+      "identical_denominator": 59,
+      "positive_longer": 188,
+      "positive_longer_larger_D": 156,
+      "positive_shorter_smaller_D": 68,
+      "strict_flips": 4,
+      "strict_flips_equal_D": 0
+    },
+    "43": {
+      "identical_denominator": 59,
+      "positive_longer": 188,
+      "positive_longer_larger_D": 156,
+      "positive_shorter_smaller_D": 68,
+      "strict_flips": 2,
+      "strict_flips_equal_D": 0
+    }
+  },
+  "short": {
+    "at_floor": 4,
+    "length_under_floor": 139,
+    "maximum_initial_multiplier_over_sum": 1.3888865618376631,
+    "n": 61,
+    "tokens": 7020
+  },
+  "source_sha256": "5a733faa31cc8f2b550ddae0dde0d8af242c014e0f1363751afbdf5ad99dd900",
+  "verified": true
+}
