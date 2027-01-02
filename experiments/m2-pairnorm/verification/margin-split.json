@@ -1,0 +1,97 @@
+{
+  "definition": "common=beta*(1/Lp+1/Ln)*(Sp-Sn)/2, within=beta*(1/Lp-1/Ln)*(Sp+Sn)/2. S is terminal log ratio sum. sum_scaled=0.1*(Sp-Sn) at the same terminal weights.",
+  "max_abs_identity_error": 3.0727840982791577e-07,
+  "results": {
+    "42": {
+      "common": 0.29299349919422224,
+      "common_gt0": 244,
+      "hypothetical_opposite": 13,
+      "mean_abs_common": 0.46057426204522034,
+      "mean_abs_within": 0.07707176761697158,
+      "n": 338,
+      "opposite": 0,
+      "sum_scaled": 0.25334690298730805,
+      "total": 0.2987954567229576,
+      "within": 0.005801957528735331
+    },
+    "43": {
+      "common": 0.2666585431895101,
+      "common_gt0": 254,
+      "hypothetical_opposite": 6,
+      "mean_abs_common": 0.36518422557395697,
+      "mean_abs_within": 0.04653639177798649,
+      "n": 338,
+      "opposite": 0,
+      "sum_scaled": 0.23715641558523012,
+      "total": 0.27403153384619694,
+      "within": 0.007372990656686807
+    },
+    "all": {
+      "common": 0.2798260211918662,
+      "common_gt0": 498,
+      "hypothetical_opposite": 19,
+      "mean_abs_common": 0.4128792438095887,
+      "mean_abs_within": 0.061804079697479045,
+      "n": 676,
+      "opposite": 0,
+      "sum_scaled": 0.24525165928626907,
+      "total": 0.28641349528457727,
+      "within": 0.006587474092711067
+    },
+    "contains_gt2": {
+      "common": 0.511226194005825,
+      "common_gt0": 57,
+      "hypothetical_opposite": 5,
+      "mean_abs_common": 0.8328312075875962,
+      "mean_abs_within": 0.2793716316490459,
+      "n": 78,
+      "opposite": 0,
+      "sum_scaled": 0.2068273520622498,
+      "total": 0.42785113041821776,
+      "within": -0.08337506358760721
+    },
+    "neither_gt2": {
+      "common": 0.24964338995526283,
+      "common_gt0": 441,
+      "hypothetical_opposite": 14,
+      "mean_abs_common": 0.3581029007081094,
+      "mean_abs_within": 0.03342570335597032,
+      "n": 598,
+      "opposite": 0,
+      "sum_scaled": 0.2502635254459238,
+      "total": 0.2679651080932328,
+      "within": 0.018321718137969973
+    },
+    "positive_longer": {
+      "common": 0.3489200622723528,
+      "common_gt0": 361,
+      "hypothetical_opposite": 13,
+      "mean_abs_common": 0.42885097722685106,
+      "mean_abs_within": 0.050746913330910755,
+      "n": 456,
+      "opposite": 0,
+      "sum_scaled": 0.31078126229868647,
+      "total": 0.39900566430395257,
+      "within": 0.05008560203159983
+    },
+    "positive_not_longer": {
+      "common": 0.13661291786140312,
+      "common_gt0": 137,
+      "hypothetical_opposite": 6,
+      "mean_abs_common": 0.37977419636289933,
+      "mean_abs_within": 0.08472256998454784,
+      "n": 220,
+      "opposite": 0,
+      "sum_scaled": 0.1094266639514403,
+      "total": 0.05304063586259928,
+      "within": -0.08357228199880383
+    }
+  },
+  "scope": "Fixed PairNorm terminal model. Common term trained. Adding within is algebra only, not the fitted LenNorm run. No simulated retraining or counterfactual outcomes.",
+  "source": {
+    "results/margins/pairs.jsonl": "49693df64e80096569e30ac88cbbf4f7bb352600b7b2174e108850a478cff8f7",
+    "results/margins/responses.jsonl": "feff1a0a18868252fad2d8756fc4202301026e88cc9eaa1c66ae43b7491f27d5",
+    "results/margins/steps.jsonl": "4f71505c5b25c0ba001d3880f5b051f9ff4b6d397cd8ab132308dac277bbff82"
+  },
+  "verified": true
+}

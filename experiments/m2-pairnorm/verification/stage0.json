@@ -1,0 +1,17 @@
+{
+  "external": 44,
+  "files": 63,
+  "first": {
+    "M2_pairnorm_s42": 0.6931471824645996,
+    "M2_pairnorm_s43": 0.6931471824645996
+  },
+  "freeze": "fc74bd42981f641e7ed0f042ab6019aa92fb0e411edbfc36ba5f9441b319e707",
+  "gpu_used": false,
+  "isolation_abi": 1,
+  "protocol": "67295703eaa89cbcec54f0c82e8832b4c963a70fa393d4c49972b5c1ee555fec",
+  "slot_sha256": "06d46d2d915998b41fbea1a41a281c937d16fc63d92d4c79453ac6b55f807662",
+  "steps_planned": 86,
+  "tests": 20,
+  "timestamp": "2027-01-02T14:13:36.142+08:00",
+  "verified": true
+}

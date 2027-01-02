@@ -1,0 +1,286 @@
+{
+  "descriptive": true,
+  "metrics": {
+    "exact": {
+      "42": {
+        "AL_only": 17,
+        "A_P_differ": 59,
+        "L_only_gain": 12,
+        "P_L_differ": 51,
+        "P_and_L_gain": 15,
+        "P_and_L_loss": 15,
+        "P_only": 12,
+        "cells": {
+          "000": 453,
+          "001": 12,
+          "010": 12,
+          "011": 15,
+          "100": 15,
+          "101": 17,
+          "110": 10,
+          "111": 66
+        },
+        "counts": [
+          108,
+          103,
+          110
+        ],
+        "net_L_minus_P": 7,
+        "net_P_minus_A": -5
+      },
+      "43": {
+        "AL_only": 8,
+        "A_P_differ": 79,
+        "L_only_gain": 31,
+        "P_L_differ": 63,
+        "P_and_L_gain": 41,
+        "P_and_L_loss": 14,
+        "P_only": 16,
+        "cells": {
+          "000": 397,
+          "001": 31,
+          "010": 16,
+          "011": 41,
+          "100": 14,
+          "101": 8,
+          "110": 8,
+          "111": 85
+        },
+        "counts": [
+          115,
+          150,
+          165
+        ],
+        "net_L_minus_P": 15,
+        "net_P_minus_A": 35
+      },
+      "both": {
+        "AL_only": 25,
+        "A_P_differ": 138,
+        "L_only_gain": 43,
+        "P_L_differ": 114,
+        "P_and_L_gain": 56,
+        "P_and_L_loss": 29,
+        "P_only": 28,
+        "cells": {
+          "000": 850,
+          "001": 43,
+          "010": 28,
+          "011": 56,
+          "100": 29,
+          "101": 25,
+          "110": 18,
+          "111": 151
+        },
+        "counts": [
+          223,
+          253,
+          275
+        ],
+        "net_L_minus_P": 22,
+        "net_P_minus_A": 30
+      }
+    },
+    "over": {
+      "42": {
+        "AL_only": 15,
+        "A_P_differ": 51,
+        "L_only_gain": 15,
+        "P_L_differ": 53,
+        "P_and_L_gain": 12,
+        "P_and_L_loss": 13,
+        "P_only": 11,
+        "cells": {
+          "000": 321,
+          "001": 15,
+          "010": 11,
+          "011": 12,
+          "100": 13,
+          "101": 15,
+          "110": 12,
+          "111": 60
+        },
+        "counts": [
+          100,
+          95,
+          102
+        ],
+        "net_L_minus_P": 7,
+        "net_P_minus_A": -5
+      },
+      "43": {
+        "AL_only": 8,
+        "A_P_differ": 63,
+        "L_only_gain": 8,
+        "P_L_differ": 47,
+        "P_and_L_gain": 12,
+        "P_and_L_loss": 25,
+        "P_only": 18,
+        "cells": {
+          "000": 316,
+          "001": 8,
+          "010": 18,
+          "011": 12,
+          "100": 25,
+          "101": 8,
+          "110": 13,
+          "111": 59
+        },
+        "counts": [
+          105,
+          102,
+          87
+        ],
+        "net_L_minus_P": -15,
+        "net_P_minus_A": -3
+      },
+      "both": {
+        "AL_only": 23,
+        "A_P_differ": 114,
+        "L_only_gain": 23,
+        "P_L_differ": 100,
+        "P_and_L_gain": 24,
+        "P_and_L_loss": 38,
+        "P_only": 29,
+        "cells": {
+          "000": 637,
+          "001": 23,
+          "010": 29,
+          "011": 24,
+          "100": 38,
+          "101": 23,
+          "110": 25,
+          "111": 119
+        },
+        "counts": [
+          205,
+          197,
+          189
+        ],
+        "net_L_minus_P": -8,
+        "net_P_minus_A": -8
+      }
+    },
+    "parsed": {
+      "42": {
+        "AL_only": 44,
+        "A_P_differ": 128,
+        "L_only_gain": 28,
+        "P_L_differ": 118,
+        "P_and_L_gain": 36,
+        "P_and_L_loss": 26,
+        "P_only": 22,
+        "cells": {
+          "000": 230,
+          "001": 28,
+          "010": 22,
+          "011": 36,
+          "100": 26,
+          "101": 44,
+          "110": 24,
+          "111": 190
+        },
+        "counts": [
+          284,
+          272,
+          298
+        ],
+        "net_L_minus_P": 26,
+        "net_P_minus_A": -12
+      },
+      "43": {
+        "AL_only": 17,
+        "A_P_differ": 139,
+        "L_only_gain": 49,
+        "P_L_differ": 111,
+        "P_and_L_gain": 77,
+        "P_and_L_loss": 18,
+        "P_only": 27,
+        "cells": {
+          "000": 156,
+          "001": 49,
+          "010": 27,
+          "011": 77,
+          "100": 18,
+          "101": 17,
+          "110": 18,
+          "111": 238
+        },
+        "counts": [
+          291,
+          360,
+          381
+        ],
+        "net_L_minus_P": 21,
+        "net_P_minus_A": 69
+      },
+      "both": {
+        "AL_only": 61,
+        "A_P_differ": 267,
+        "L_only_gain": 77,
+        "P_L_differ": 229,
+        "P_and_L_gain": 113,
+        "P_and_L_loss": 44,
+        "P_only": 49,
+        "cells": {
+          "000": 386,
+          "001": 77,
+          "010": 49,
+          "011": 113,
+          "100": 44,
+          "101": 61,
+          "110": 42,
+          "111": 428
+        },
+        "counts": [
+          575,
+          632,
+          679
+        ],
+        "net_L_minus_P": 47,
+        "net_P_minus_A": 57
+      }
+    }
+  },
+  "order": [
+    "A2",
+    "PairNorm",
+    "LenNorm"
+  ],
+  "sources": {
+    "results/open-length-changes-len.jsonl": "214735f049a41374c08d363b5c9577f3da092ae26e052411b5e42a7a94bc6903",
+    "results/open-length-changes.jsonl": "87aa9e9c2c295fcddbdaced4e1b82edaff518b282368503e79f577ef47ebeb98",
+    "results/transitions/A2-to-PairNorm.jsonl": "e872e26ce1c4a31c22fb036cc9650df5cf767356edce83253f60da1070d681b2",
+    "results/transitions/LenNorm-to-PairNorm.jsonl": "a568f93b211507c23673928bce2f4535ca805eebd1b58c2fe33662a147415db9"
+  },
+  "state_transitions": {
+    "UUU": 386,
+    "UUW": 54,
+    "UUY": 23,
+    "UWU": 36,
+    "UWW": 59,
+    "UWY": 6,
+    "UYU": 13,
+    "UYW": 6,
+    "UYY": 42,
+    "WUU": 30,
+    "WUW": 33,
+    "WUY": 6,
+    "WWU": 26,
+    "WWW": 226,
+    "WWY": 8,
+    "WYU": 6,
+    "WYW": 3,
+    "WYY": 14,
+    "YUU": 14,
+    "YUW": 5,
+    "YUY": 17,
+    "YWW": 10,
+    "YWY": 8,
+    "YYU": 10,
+    "YYW": 8,
+    "YYY": 151
+  },
+  "units": "answer per fixed seed; no significance tests",
+  "verified": true
+}

@@ -1,0 +1,50 @@
+{
+  "discard_all_collisions": 99,
+  "frame": {
+    "abs_delta_le300": {
+      "equal": 1,
+      "long": 538,
+      "short": 412
+    },
+    "after_640_per_side": {
+      "long": 1389,
+      "short": 701
+    },
+    "by_char": {
+      "equal": 1,
+      "long": 2029,
+      "short": 1341
+    },
+    "clear_strength_ge2": {
+      "long": 1100,
+      "short": 819
+    },
+    "hypothetical_capacity": 2682,
+    "n": 3371
+  },
+  "selectors": "Existing approved HS2 only. Unicode length; published signed preference cross-checked against the frozen winner slot. All members with any repeated normalized field, answer or dialogue segment removed symmetrically in singleton_exact. No fresh sample drawn, not a near-duplicate or project-wide independence claim.",
+  "singleton_exact": {
+    "abs_delta_le300": {
+      "equal": 1,
+      "long": 522,
+      "short": 395
+    },
+    "after_640_per_side": {
+      "long": 1336,
+      "short": 655
+    },
+    "by_char": {
+      "equal": 1,
+      "long": 1976,
+      "short": 1295
+    },
+    "clear_strength_ge2": {
+      "long": 1062,
+      "short": 791
+    },
+    "hypothetical_capacity": 2590,
+    "n": 3272
+  },
+  "source": "e05c3507aea6feeb22ef9d4f474b6f7439b4d5e4283d3ee52694c30315ddc1f1",
+  "verified": true
+}

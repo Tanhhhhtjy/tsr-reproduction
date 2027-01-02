@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="ti de" viewBox="0 0 1100 522" width="1100" height="522">
+<title id="ti">PairNorm 在两项共同主终点上的变化</title>
+<desc id="de">两组超长率差的区间均包含零。数学可读率对 A2 的平均变化为正，两个种子方向相反。对 LenNorm 的两个种子均为负。</desc>
+<rect width="1100" height="522" fill="white"/>
+<g font-family="system-ui, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="29" y="41" font-size="26" font-weight="600" fill="#162f40" text-anchor="start">PairNorm 对两个基线的变化</text>
+<text x="30" y="72" font-size="16" font-weight="400" fill="#495767" text-anchor="start">以同一道题为单位，两个种子等权。横轴为 PairNorm 减对照，单位为百分点。</text>
+<text x="30" y="115" font-size="16" font-weight="600" fill="#495767" text-anchor="start">对照与指标</text>
+<line x1="300.0" x2="300.0" y1="126" y2="414" stroke="#e5edf1" stroke-width="1" stroke-linecap="round"/>
+<text x="300.0" y="114" font-size="14" font-weight="400" fill="#495767" text-anchor="middle">-8</text>
+<line x1="390.0" x2="390.0" y1="126" y2="414" stroke="#e5edf1" stroke-width="1" stroke-linecap="round"/>
+<text x="390.0" y="114" font-size="14" font-weight="400" fill="#495767" text-anchor="middle">-4</text>
+<line x1="480.0" x2="480.0" y1="126" y2="414" stroke="#495767" stroke-width="1.5" stroke-linecap="round"/>
+<text x="480.0" y="114" font-size="14" font-weight="400" fill="#495767" text-anchor="middle">0</text>
+<line x1="570.0" x2="570.0" y1="126" y2="414" stroke="#e5edf1" stroke-width="1" stroke-linecap="round"/>
+<text x="570.0" y="114" font-size="14" font-weight="400" fill="#495767" text-anchor="middle">+4</text>
+<line x1="660.0" x2="660.0" y1="126" y2="414" stroke="#e5edf1" stroke-width="1" stroke-linecap="round"/>
+<text x="660.0" y="114" font-size="14" font-weight="400" fill="#495767" text-anchor="middle">+8</text>
+<line x1="750.0" x2="750.0" y1="126" y2="414" stroke="#e5edf1" stroke-width="1" stroke-linecap="round"/>
+<text x="750.0" y="114" font-size="14" font-weight="400" fill="#495767" text-anchor="middle">+12</text>
+<text x="816" y="115" font-size="16" font-weight="600" fill="#495767" text-anchor="start">均值  [97.5% 区间]</text>
+<line x1="28" x2="1070" y1="125" y2="125" stroke="#e5edf1" stroke-width="1" stroke-linecap="round"/>
+<text x="30" y="153" font-size="18" font-weight="600" fill="#126375" text-anchor="start">开放题超长率</text>
+<text x="189" y="153" font-size="14" font-weight="400" fill="#495767" text-anchor="start">越低越好</text>
+<text x="48" y="197" font-size="16" font-weight="400" fill="#162f40" text-anchor="start">相对 A2</text>
+<line x1="404.01960784313724" x2="511.8627450980392" y1="192" y2="192" stroke="#126375" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="404.01960784313724" x2="404.01960784313724" y1="187" y2="197" stroke="#126375" stroke-width="2" stroke-linecap="round"/>
+<line x1="511.8627450980392" x2="511.8627450980392" y1="187" y2="197" stroke="#126375" stroke-width="2" stroke-linecap="round"/>
+<circle cx="460.3921568627451" cy="192" r="6.4" fill="#126375" stroke="white" stroke-width="1.4"/>
+<circle cx="455.4901960784314" cy="207" r="4.4" fill="white" stroke="#495767" stroke-width="2.5"/>
+<path d="M465.29411764705884 201 l6 6 -6 6 -6 -6 Z" fill="#495767"/>
+<text x="816" y="198" font-size="17" font-weight="600" fill="#126375" text-anchor="start">-0.87 [-3.38, +1.42]</text>
+<text x="48" y="247" font-size="16" font-weight="400" fill="#162f40" text-anchor="start">相对 LenNorm</text>
+<line x1="450.5882352941176" x2="548.6274509803922" y1="242" y2="242" stroke="#126375" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="450.5882352941176" x2="450.5882352941176" y1="237" y2="247" stroke="#126375" stroke-width="2" stroke-linecap="round"/>
+<line x1="548.6274509803922" x2="548.6274509803922" y1="237" y2="247" stroke="#126375" stroke-width="2" stroke-linecap="round"/>
+<circle cx="499.6078431372549" cy="242" r="6.4" fill="#126375" stroke="white" stroke-width="1.4"/>
+<circle cx="445.6862745098039" cy="257" r="4.4" fill="white" stroke="#495767" stroke-width="2.5"/>
+<path d="M553.5294117647059 251 l6 6 -6 6 -6 -6 Z" fill="#495767"/>
+<text x="816" y="248" font-size="17" font-weight="600" fill="#126375" text-anchor="start">+0.87 [-1.31, +3.05]</text>
+<line x1="28" x2="1070" y1="270" y2="270" stroke="#e5edf1" stroke-width="1" stroke-linecap="round"/>
+<text x="30" y="298" font-size="18" font-weight="600" fill="#ad5310" text-anchor="start">数学终值可读率</text>
+<text x="189" y="298" font-size="14" font-weight="400" fill="#495767" text-anchor="start">越高越好</text>
+<text x="48" y="342" font-size="16" font-weight="400" fill="#162f40" text-anchor="start">相对 A2</text>
+<line x1="517.5" x2="660.0" y1="337" y2="337" stroke="#ad5310" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="517.5" x2="517.5" y1="332" y2="342" stroke="#ad5310" stroke-width="2" stroke-linecap="round"/>
+<line x1="660.0" x2="660.0" y1="332" y2="342" stroke="#ad5310" stroke-width="2" stroke-linecap="round"/>
+<circle cx="586.875" cy="337" r="6.4" fill="#ad5310" stroke="white" stroke-width="1.4"/>
+<circle cx="435.0" cy="352" r="4.4" fill="white" stroke="#495767" stroke-width="2.5"/>
+<path d="M738.75 346 l6 6 -6 6 -6 -6 Z" fill="#495767"/>
+<text x="816" y="343" font-size="17" font-weight="600" fill="#ad5310" text-anchor="start">+4.75 [+1.67, +8.00]</text>
+<text x="48" y="392" font-size="16" font-weight="400" fill="#162f40" text-anchor="start">相对 LenNorm</text>
+<line x1="328.125" x2="457.5" y1="387" y2="387" stroke="#ad5310" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="328.125" x2="328.125" y1="382" y2="392" stroke="#ad5310" stroke-width="2" stroke-linecap="round"/>
+<line x1="457.5" x2="457.5" y1="382" y2="392" stroke="#ad5310" stroke-width="2" stroke-linecap="round"/>
+<circle cx="391.875" cy="387" r="6.4" fill="#ad5310" stroke="white" stroke-width="1.4"/>
+<circle cx="382.5" cy="402" r="4.4" fill="white" stroke="#495767" stroke-width="2.5"/>
+<path d="M401.25 396 l6 6 -6 6 -6 -6 Z" fill="#495767"/>
+<text x="816" y="393" font-size="17" font-weight="600" fill="#ad5310" text-anchor="start">-3.92 [-6.75, -1.00]</text>
+<line x1="28" x2="1070" y1="415" y2="415" stroke="#e5edf1" stroke-width="1" stroke-linecap="round"/>
+<line x1="29" x2="55" y1="446" y2="446" stroke="#126375" stroke-width="3.0" stroke-linecap="round"/>
+<circle cx="42" cy="446" r="6.4" fill="#126375" stroke="white" stroke-width="1.4"/>
+<text x="68" y="452" font-size="15" font-weight="400" fill="#495767" text-anchor="start">均值及题级配对区间</text>
+<circle cx="306" cy="446" r="4.4" fill="white" stroke="#495767" stroke-width="2.5"/>
+<text x="322" y="452" font-size="15" font-weight="400" fill="#495767" text-anchor="start">种子 42</text>
+<path d="M425 440 l6 6 -6 6 -6 -6 Z" fill="#495767"/>
+<text x="441" y="452" font-size="15" font-weight="400" fill="#495767" text-anchor="start">种子 43</text>
+<text x="30" y="492" font-size="15" font-weight="400" fill="#495767" text-anchor="start">每个对照分别校正两个主终点。区间只反映题目重抽的不确定性，不包含重新训练产生的波动。</text>
+</g></svg>

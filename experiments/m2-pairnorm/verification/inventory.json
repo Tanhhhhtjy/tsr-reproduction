@@ -1,0 +1,50 @@
+{
+  "control": {
+    "Holdout": {
+      "identical": 8,
+      "n_digits": 94,
+      "near": 7,
+      "objective": 6,
+      "passed": false,
+      "singles": 13,
+      "valid": 47,
+      "wide": 0
+    },
+    "Known": {
+      "identical": 8,
+      "n_digits": 96,
+      "near": 8,
+      "objective": 8,
+      "passed": true,
+      "singles": 16,
+      "valid": 48,
+      "wide": 0
+    }
+  },
+  "cpu": true,
+  "hs2": {
+    "additional_v4r_or_d5_text": 97,
+    "normalized_unique_questions": 3371,
+    "permanent_d5_positions": 88,
+    "position_remainder": 3468,
+    "previously_safe": 4773,
+    "screened_id_hash": "bbfa39b164236f637cd4ecb358bac2f517d309ecebb24bd500031ab3d05e6eb1",
+    "screened_ids": 3371,
+    "shared_texts": 59,
+    "used_or_reserve_v4r": 1217
+  },
+  "inventory_scope": "named resident public-model folders and project receipts only; no system-wide assertion",
+  "open_sealed": {
+    "models_times_questions": 2295,
+    "n_judged": 0,
+    "planned": 2754
+  },
+  "perfect_8_if_independent": {
+    "0.8": 0.1677721600000001,
+    "0.9": 0.4304672100000001,
+    "0.95": 0.6634204312890623,
+    "0.99": 0.9227446944279201
+  },
+  "source_sha256": "e05c3507aea6feeb22ef9d4f474b6f7439b4d5e4283d3ee52694c30315ddc1f1",
+  "unit": "conservative inventory using positions, normalized whole text and segments; not a new sample, not a certification of fresh labels; near-duplicate audit still needed"
+}

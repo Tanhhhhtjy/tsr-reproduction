@@ -25,3 +25,5 @@
 8B 尾段干预与对战矩阵见 [M2-TailMask 局部损失屏蔽及 CPU 复算](m2-tailmask/README.md)。
 
 M2 逐回答长度归一化与对 A2 直接盲评见 [M2-LenNorm 复核包与 CPU 复算](m2-lennorm/README.md)。
+
+8B 同对共用分母与四模型六组直接对决见 [M2-PairNorm 复核包与 CPU 复算](m2-pairnorm/README.md)。

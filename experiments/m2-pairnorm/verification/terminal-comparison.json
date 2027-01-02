@@ -1,0 +1,89 @@
+{
+  "descriptive": true,
+  "groups": {
+    "all": {
+      "common_on_different_models": 0.006192955228912833,
+      "different_trained_signs": 59,
+      "n": 676,
+      "per_policy": {
+        "L": {
+          "both": 0.2830591368683112,
+          "common": 0.27363306596295334,
+          "signed_sum_both_flips": 22,
+          "signed_sum_common_flips": 0,
+          "sum": 0.24066231538425892,
+          "within": 0.009426070905357848
+        },
+        "P": {
+          "both": 0.28641349528457727,
+          "common": 0.2798260211918662,
+          "signed_sum_both_flips": 19,
+          "signed_sum_common_flips": 0,
+          "sum": 0.24525165928626907,
+          "within": 0.006587474092711067
+        }
+      },
+      "subtract_within_on_len": -0.009426070905357848,
+      "trained_difference": -0.003233115676445017
+    },
+    "longer": {
+      "common_on_different_models": 0.01067394520525097,
+      "different_trained_signs": 39,
+      "n": 456,
+      "per_policy": {
+        "L": {
+          "both": 0.3846353265581211,
+          "common": 0.3382461170671018,
+          "signed_sum_both_flips": 9,
+          "signed_sum_common_flips": 0,
+          "sum": 0.3018897588805933,
+          "within": 0.04638920949101928
+        },
+        "P": {
+          "both": 0.39900566430395257,
+          "common": 0.3489200622723528,
+          "signed_sum_both_flips": 13,
+          "signed_sum_common_flips": 0,
+          "sum": 0.31078126229868647,
+          "within": 0.05008560203159983
+        }
+      },
+      "subtract_within_on_len": -0.04638920949101928,
+      "trained_difference": -0.035715264285768315
+    },
+    "other": {
+      "common_on_different_models": -0.0030949149038607586,
+      "different_trained_signs": 20,
+      "n": 220,
+      "per_policy": {
+        "L": {
+          "both": 0.07251939823852345,
+          "common": 0.13970783276526386,
+          "signed_sum_both_flips": 13,
+          "signed_sum_common_flips": 0,
+          "sum": 0.11375452341003851,
+          "within": -0.06718843452674039
+        },
+        "P": {
+          "both": 0.05304063586259928,
+          "common": 0.13661291786140312,
+          "signed_sum_both_flips": 6,
+          "signed_sum_common_flips": 0,
+          "sum": 0.1094266639514403,
+          "within": -0.08357228199880383
+        }
+      },
+      "subtract_within_on_len": 0.06718843452674039,
+      "trained_difference": 0.06409351962287964
+    }
+  },
+  "hashes": {
+    "m2-lennorm-20270102/pairs": "3ed4ce72260a933f7fbbcdac04e44ce927447066dec381dfe3aee36f74233e9f",
+    "m2-lennorm-20270102/responses": "09ac81d6744321af05d5ec22c2ea006d50ac40afa4a049a8b346602338cb7b7d",
+    "m2-pairnorm-20270102/pairs": "49693df64e80096569e30ac88cbbf4f7bb352600b7b2174e108850a478cff8f7",
+    "m2-pairnorm-20270102/responses": "feff1a0a18868252fad2d8756fc4202301026e88cc9eaa1c66ae43b7491f27d5"
+  },
+  "note": "For each terminal policy hold its own scores fixed. Difference between trained margins is the across-model change of the common term less the separate-denominator term evaluated at fitted LenNorm. No endpoint is decomposed by this algebra.",
+  "records": "24b6d0dc98898c9deafbff864e8848441ae25c5a79a62e23438adc1370ca0b98",
+  "verified": true
+}

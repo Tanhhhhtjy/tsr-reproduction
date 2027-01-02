@@ -1,0 +1,130 @@
+{
+  "all_answers": 676,
+  "base": "A2 uses beta 0.1 and per-answer sums. Its scores are from the matched steps; no terminal A2 policy forward.",
+  "by_seed": {
+    "42": {
+      "all": {
+        "lengths": 207936,
+        "responses": 676,
+        "shares": {
+          "a2_batch": 0.04663013282024205,
+          "a2_equal": 0.0343278701138812,
+          "a2_seen": 0.03640513261615299,
+          "batch": 0.6282408025419252,
+          "equal": 0.23087412131928586,
+          "seen": 0.2671088576551522
+        },
+        "short": 63,
+        "short_lengths": 7138
+      },
+      "full": {
+        "lengths": 207183,
+        "responses": 672,
+        "shares": {
+          "a2_batch": 0.035675321374581646,
+          "a2_equal": 0.033868608910962765,
+          "a2_seen": 0.035675321374581646,
+          "batch": 0.2126501357788336,
+          "equal": 0.21653583925415626,
+          "seen": 0.2126501357788336
+        },
+        "short": 61,
+        "short_lengths": 7017
+      },
+      "tail": {
+        "lengths": 753,
+        "responses": 4,
+        "shares": {
+          "a2_batch": 0.20173654047527664,
+          "a2_equal": 0.16069057104913678,
+          "a2_seen": 0.20173654047527664,
+          "batch": 0.9575516824546725,
+          "equal": 0.8879810889855186,
+          "seen": 0.9575516824546725
+        },
+        "short": 2,
+        "short_lengths": 121
+      },
+      "warmup": {
+        "lengths": 21400,
+        "responses": 80,
+        "shares": {
+          "a2_batch": 0.09512201580273894,
+          "a2_equal": 0.0955607476635514,
+          "a2_seen": 0.09512201580273894,
+          "batch": 0.3605013197917274,
+          "equal": 0.3529864473860161,
+          "seen": 0.3605013197917274
+        },
+        "short": 16,
+        "short_lengths": 2045
+      }
+    },
+    "43": {
+      "all": {
+        "lengths": 207936,
+        "responses": 676,
+        "shares": {
+          "a2_batch": 0.05117088820723493,
+          "a2_equal": 0.0343278701138812,
+          "a2_seen": 0.036176728309090675,
+          "batch": 0.2989603382684635,
+          "equal": 0.23087412131928586,
+          "seen": 0.2624663325317349
+        },
+        "short": 63,
+        "short_lengths": 7138
+      },
+      "full": {
+        "lengths": 206966,
+        "responses": 672,
+        "shares": {
+          "a2_batch": 0.03506485701259348,
+          "a2_equal": 0.03313587739048926,
+          "a2_seen": 0.03506485701259348,
+          "batch": 0.25971546169232007,
+          "equal": 0.2272254631633362,
+          "seen": 0.25971546169232007
+        },
+        "short": 61,
+        "short_lengths": 6858
+      },
+      "tail": {
+        "lengths": 970,
+        "responses": 4,
+        "shares": {
+          "a2_batch": 0.19458500873133538,
+          "a2_equal": 0.288659793814433,
+          "a2_seen": 0.19458500873133538,
+          "batch": 0.5992718662296576,
+          "equal": 0.7115513093433671,
+          "seen": 0.5992718662296576
+        },
+        "short": 2,
+        "short_lengths": 280
+      },
+      "warmup": {
+        "lengths": 23882,
+        "responses": 80,
+        "shares": {
+          "a2_batch": 0.01939645023551128,
+          "a2_equal": 0.0198057114144544,
+          "a2_seen": 0.01939645023551128,
+          "batch": 0.1038772047456402,
+          "equal": 0.10783728020520232,
+          "seen": 0.1038772047456402
+        },
+        "short": 4,
+        "short_lengths": 473
+      }
+    }
+  },
+  "formula": "Sum over selected responses of L*(partial loss / partial log-probability of one token)^2 divided by the corresponding sum over all responses in scope.",
+  "inputs": {
+    "results/margins/pairs.jsonl": "49693df64e80096569e30ac88cbbf4f7bb352600b7b2174e108850a478cff8f7",
+    "results/margins/responses.jsonl": "feff1a0a18868252fad2d8756fc4202301026e88cc9eaa1c66ae43b7491f27d5",
+    "results/margins/steps.jsonl": "4f71505c5b25c0ba001d3880f5b051f9ff4b6d397cd8ab132308dac277bbff82"
+  },
+  "meaning": "equal: unaveraged pair gradients at equality; seen: unaveraged pair at observed margin; batch: after 1/n normalization. All are before model Jacobian, clipping, optimizer state and learning rate. This distribution is not parameter-space influence.",
+  "verified": true
+}

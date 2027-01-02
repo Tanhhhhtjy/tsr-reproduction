@@ -1,0 +1,286 @@
+{
+  "arms": [
+    "M1",
+    "A2",
+    "LenNorm",
+    "PairNorm"
+  ],
+  "comparisons_per_judge": 5508,
+  "cycles": {
+    "J-PairCal": {
+      "cap": {
+        "A2/LenNorm/PairNorm": {
+          "cycle": 11,
+          "tie": 217,
+          "transitive": 690
+        },
+        "M1/A2/LenNorm": {
+          "cycle": 11,
+          "tie": 160,
+          "transitive": 747
+        },
+        "M1/A2/PairNorm": {
+          "cycle": 9,
+          "tie": 158,
+          "transitive": 751
+        },
+        "M1/LenNorm/PairNorm": {
+          "cycle": 6,
+          "tie": 163,
+          "transitive": 749
+        }
+      },
+      "raw": {
+        "A2/LenNorm/PairNorm": {
+          "cycle": 14,
+          "tie": 28,
+          "transitive": 876
+        },
+        "M1/A2/LenNorm": {
+          "cycle": 12,
+          "tie": 12,
+          "transitive": 894
+        },
+        "M1/A2/PairNorm": {
+          "cycle": 9,
+          "tie": 6,
+          "transitive": 903
+        },
+        "M1/LenNorm/PairNorm": {
+          "cycle": 8,
+          "tie": 12,
+          "transitive": 898
+        }
+      }
+    },
+    "J-Raw": {
+      "cap": {
+        "A2/LenNorm/PairNorm": {
+          "cycle": 52,
+          "tie": 217,
+          "transitive": 649
+        },
+        "M1/A2/LenNorm": {
+          "cycle": 42,
+          "tie": 160,
+          "transitive": 716
+        },
+        "M1/A2/PairNorm": {
+          "cycle": 46,
+          "tie": 158,
+          "transitive": 714
+        },
+        "M1/LenNorm/PairNorm": {
+          "cycle": 49,
+          "tie": 163,
+          "transitive": 706
+        }
+      },
+      "raw": {
+        "A2/LenNorm/PairNorm": {
+          "cycle": 71,
+          "tie": 28,
+          "transitive": 819
+        },
+        "M1/A2/LenNorm": {
+          "cycle": 53,
+          "tie": 12,
+          "transitive": 853
+        },
+        "M1/A2/PairNorm": {
+          "cycle": 56,
+          "tie": 6,
+          "transitive": 856
+        },
+        "M1/LenNorm/PairNorm": {
+          "cycle": 57,
+          "tie": 12,
+          "transitive": 849
+        }
+      }
+    }
+  },
+  "edge_counts": {
+    "J-PairCal": {
+      "A2-vs-M1": {
+        "aligned": {
+          "n": 683,
+          "net_cap": 267,
+          "net_raw": 553
+        },
+        "reversed": {
+          "n": 235,
+          "net_cap": 44,
+          "net_raw": 77
+        }
+      },
+      "LenNorm-vs-A2": {
+        "aligned": {
+          "n": 522,
+          "net_cap": -68,
+          "net_raw": -150
+        },
+        "reversed": {
+          "n": 384,
+          "net_cap": 2,
+          "net_raw": 16
+        },
+        "same": {
+          "n": 12,
+          "net_cap": 0,
+          "net_raw": 0
+        }
+      },
+      "LenNorm-vs-M1": {
+        "aligned": {
+          "n": 673,
+          "net_cap": 258,
+          "net_raw": 495
+        },
+        "reversed": {
+          "n": 245,
+          "net_cap": 39,
+          "net_raw": 79
+        }
+      },
+      "PairNorm-vs-A2": {
+        "aligned": {
+          "n": 535,
+          "net_cap": -60,
+          "net_raw": -91
+        },
+        "reversed": {
+          "n": 377,
+          "net_cap": -30,
+          "net_raw": -29
+        },
+        "same": {
+          "n": 6,
+          "net_cap": 0,
+          "net_raw": 0
+        }
+      },
+      "PairNorm-vs-LenNorm": {
+        "aligned": {
+          "n": 513,
+          "net_cap": 25,
+          "net_raw": 29
+        },
+        "reversed": {
+          "n": 393,
+          "net_cap": 10,
+          "net_raw": 39
+        },
+        "same": {
+          "n": 12,
+          "net_cap": 0,
+          "net_raw": 0
+        }
+      },
+      "PairNorm-vs-M1": {
+        "aligned": {
+          "n": 675,
+          "net_cap": 286,
+          "net_raw": 533
+        },
+        "reversed": {
+          "n": 243,
+          "net_cap": 13,
+          "net_raw": 63
+        }
+      }
+    },
+    "J-Raw": {
+      "A2-vs-M1": {
+        "aligned": {
+          "n": 539,
+          "net_cap": 220,
+          "net_raw": 445
+        },
+        "reversed": {
+          "n": 379,
+          "net_cap": 47,
+          "net_raw": 131
+        }
+      },
+      "LenNorm-vs-A2": {
+        "aligned": {
+          "n": 419,
+          "net_cap": -70,
+          "net_raw": -115
+        },
+        "reversed": {
+          "n": 487,
+          "net_cap": 12,
+          "net_raw": 3
+        },
+        "same": {
+          "n": 12,
+          "net_cap": 0,
+          "net_raw": 0
+        }
+      },
+      "LenNorm-vs-M1": {
+        "aligned": {
+          "n": 516,
+          "net_cap": 214,
+          "net_raw": 400
+        },
+        "reversed": {
+          "n": 402,
+          "net_cap": 19,
+          "net_raw": 110
+        }
+      },
+      "PairNorm-vs-A2": {
+        "aligned": {
+          "n": 418,
+          "net_cap": -55,
+          "net_raw": -90
+        },
+        "reversed": {
+          "n": 494,
+          "net_cap": -15,
+          "net_raw": -34
+        },
+        "same": {
+          "n": 6,
+          "net_cap": 0,
+          "net_raw": 0
+        }
+      },
+      "PairNorm-vs-LenNorm": {
+        "aligned": {
+          "n": 426,
+          "net_cap": -20,
+          "net_raw": 8
+        },
+        "reversed": {
+          "n": 480,
+          "net_cap": 17,
+          "net_raw": 28
+        },
+        "same": {
+          "n": 12,
+          "net_cap": 0,
+          "net_raw": 0
+        }
+      },
+      "PairNorm-vs-M1": {
+        "aligned": {
+          "n": 534,
+          "net_cap": 195,
+          "net_raw": 408
+        },
+        "reversed": {
+          "n": 384,
+          "net_cap": 34,
+          "net_raw": 108
+        }
+      }
+    }
+  },
+  "independent_inputs_hash": "2af3398913df41cdcf12ab99c5398113543fd2a45406a865236651bf6e315c44",
+  "scope": "Descriptive. Compare oriented results with transitivity on identical answer identities; missing and tie kept separate, never infer a missing edge.",
+  "verified": true
+}

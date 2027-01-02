@@ -1,0 +1,36 @@
+{
+  "all_returned": true,
+  "allocation_card_hours": 1.4011014660199483,
+  "card_hours": 1.4009323918819427,
+  "external_api": 0,
+  "leases": [
+    {
+      "gpu_card_hours": 0.7114872327115801,
+      "grant": "2027-01-02T14:14:40.851+08:00",
+      "local_hash": "fb9cbf3bc88947fbc51810ae87a4a2d8e4d96b2bf6f1ab610f35584327b2b2b1",
+      "local_seconds": 1280.8291778564453,
+      "mem_available_min": 405.81512451171875,
+      "owner_at": "2027-01-02T14:36:06.313483+08:00",
+      "return_time": "2027-01-02T14:36:01.681+08:00",
+      "segment": 1,
+      "server_seconds": 1280.829,
+      "server_verified": "2027-01-02T14:36:02.480+08:00",
+      "status": "PRIMARY_SEALED"
+    },
+    {
+      "gpu_card_hours": 0.6894451591703626,
+      "grant": "2027-01-02T14:36:37.950+08:00",
+      "local_hash": "994950f23d5789fdd5ba6a809457d883b346700ee47f3a286ad098bfc4fa4c4d",
+      "local_seconds": 1241.1534609794617,
+      "mem_available_min": 405.56310272216797,
+      "owner_at": "2027-01-02T14:57:24.586103+08:00",
+      "return_time": "2027-01-02T14:57:19.104+08:00",
+      "segment": 2,
+      "server_seconds": 1241.154,
+      "server_verified": "2027-01-02T14:57:19.823+08:00",
+      "status": "INFERENCE_SEALED"
+    }
+  ],
+  "n": 2,
+  "source_sha256": "d4b8b011f11f620e149688e30511ac9fedde5f32d9aa585281faabdb9c8b6159"
+}

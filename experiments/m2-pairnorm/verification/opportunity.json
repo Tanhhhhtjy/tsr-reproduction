@@ -1,0 +1,212 @@
+{
+  "calibration": {
+    "1": {
+      "cache_h": 3.1615571893762655,
+      "cache_plus_350s": 3.939334967154043,
+      "rough_fwd_bwd_tokens": 2793472,
+      "segments": 4,
+      "train_h_by_single_gpu_tokens_per_second": {
+        "1000": 0.7759644444444445,
+        "250": 3.103857777777778,
+        "500": 1.551928888888889
+      }
+    },
+    "1.5": {
+      "cache_h": 4.742335784064398,
+      "cache_plus_350s": 5.71455800628662,
+      "rough_fwd_bwd_tokens": 2793472,
+      "segments": 5,
+      "train_h_by_single_gpu_tokens_per_second": {
+        "1000": 0.7759644444444445,
+        "250": 3.103857777777778,
+        "500": 1.551928888888889
+      }
+    },
+    "2": {
+      "cache_h": 6.323114378752531,
+      "cache_plus_350s": 7.684225489863643,
+      "rough_fwd_bwd_tokens": 2793472,
+      "segments": 7,
+      "train_h_by_single_gpu_tokens_per_second": {
+        "1000": 0.7759644444444445,
+        "250": 3.103857777777778,
+        "500": 1.551928888888889
+      }
+    }
+  },
+  "cost_scope": "Control-only single requests. Objective: 512 illustrative Q+2B with 240+2*560 tokens. Human: 1024 illustrative 2B*1024, original frozen B cache. Hypothetical effective training rates only. Other inference estimates extrapolate single-card control timing, not panel throughput. Each segment reserves 350s, 2 cards, 1750s effective.",
+  "cpu_only": true,
+  "development_519_touched": false,
+  "gemma_static_gib": 22.700794994831085,
+  "holdout_8_independent_at_90": 0.4304672100000001,
+  "hs3_prior_balance": {
+    "by_domain": {
+      "code": 2572,
+      "general": 7867,
+      "multilingual": 2371,
+      "stem": 2128
+    },
+    "by_language": {
+      "bash": 29,
+      "c": 87,
+      "c#": 141,
+      "c++": 135,
+      "chinese": 851,
+      "dutch": 62,
+      "english": 9995,
+      "french": 198,
+      "german": 94,
+      "go": 94,
+      "indonesian": 51,
+      "italian": 105,
+      "japanese": 140,
+      "java": 135,
+      "javascript_html_css": 629,
+      "korean": 284,
+      "php": 84,
+      "polish": 60,
+      "portuguese": 128,
+      "powershell": 39,
+      "python": 907,
+      "r": 30,
+      "russian": 123,
+      "rust": 32,
+      "spanish": 228,
+      "sql": 151,
+      "typescript": 79,
+      "vietnamese": 47
+    },
+    "equal_tier_pairs": 3898,
+    "independent_pairs": 14938,
+    "long_winner": 7469,
+    "short_winner": 7469,
+    "supervised_directions": 29876,
+    "volume_pass": true,
+    "volume_threshold": 2000
+  },
+  "illustrative_power": {
+    "128": {
+      "halfwidth_pp": 8.662058069535206,
+      "illustrative_binary_cutoff": 76,
+      "power_by_success_prob": {
+        "0.53": 0.08710408184183392,
+        "0.55": 0.18261042898426708,
+        "0.57": 0.3263870544295917,
+        "0.6": 0.5948739209258445,
+        "0.65": 0.922002117398788
+      }
+    },
+    "256": {
+      "halfwidth_pp": 6.125,
+      "illustrative_binary_cutoff": 145,
+      "power_by_success_prob": {
+        "0.53": 0.13461313184346366,
+        "0.55": 0.3216592049471016,
+        "0.57": 0.572233598932941,
+        "0.6": 0.8769051102844299,
+        "0.65": 0.9976771050735476
+      }
+    },
+    "459": {
+      "halfwidth_pp": 4.574248274491499,
+      "illustrative_binary_cutoff": 251,
+      "power_by_success_prob": {
+        "0.53": 0.24965442345884645,
+        "0.55": 0.5731634201758847,
+        "0.57": 0.8529449912796543,
+        "0.6": 0.990860278444265,
+        "0.65": 0.9999979030938293
+      }
+    }
+  },
+  "inventory": "e05c3507aea6feeb22ef9d4f474b6f7439b4d5e4283d3ee52694c30315ddc1f1",
+  "new_data_opened": false,
+  "planned_only": true,
+  "scenarios": {
+    "human_256": [
+      {
+        "compare": 512,
+        "effective_h": 0.7903892973440664,
+        "inc_350_per_segment": 0.9848337417885108,
+        "multiplier": 1,
+        "ref": 256,
+        "segments": 1
+      },
+      {
+        "compare": 512,
+        "effective_h": 1.1855839460160995,
+        "inc_350_per_segment": 1.5744728349049883,
+        "multiplier": 1.5,
+        "ref": 256,
+        "segments": 2
+      },
+      {
+        "compare": 512,
+        "effective_h": 1.5807785946881328,
+        "inc_350_per_segment": 1.9696674835770216,
+        "multiplier": 2,
+        "ref": 256,
+        "segments": 2
+      }
+    ],
+    "new_known_and_holdout": [
+      {
+        "compare": 144,
+        "effective_h": 0.2132499756415685,
+        "inc_350_per_segment": 0.407694420086013,
+        "multiplier": 1,
+        "ref": 60,
+        "segments": 1
+      },
+      {
+        "compare": 144,
+        "effective_h": 0.3198749634623528,
+        "inc_350_per_segment": 0.5143194079067972,
+        "multiplier": 1.5,
+        "ref": 60,
+        "segments": 1
+      },
+      {
+        "compare": 144,
+        "effective_h": 0.426499951283137,
+        "inc_350_per_segment": 0.6209443957275814,
+        "multiplier": 2,
+        "ref": 60,
+        "segments": 1
+      }
+    ],
+    "sealed_panel_max": [
+      {
+        "compare": 5508,
+        "effective_h": 6.772618390113116,
+        "inc_350_per_segment": 8.133729501224227,
+        "multiplier": 1,
+        "ref": 459,
+        "segments": 7
+      },
+      {
+        "compare": 5508,
+        "effective_h": 10.158927585169675,
+        "inc_350_per_segment": 12.297816474058564,
+        "multiplier": 1.5,
+        "ref": 459,
+        "segments": 11
+      },
+      {
+        "compare": 5508,
+        "effective_h": 13.545236780226231,
+        "inc_350_per_segment": 16.267459002448454,
+        "multiplier": 2,
+        "ref": 459,
+        "segments": 14
+      }
+    ]
+  },
+  "scope": "Analytic one-sided binomial cutoff at .025; no ties, no dependence across questions, one effective seed. This is NOT the formal two-seed bootstrap or control decision.",
+  "slow_s_per_item": {
+    "compare": 4.200372611482938,
+    "ref": 2.7141042709350587
+  },
+  "source_sha256": "4162342a63b69c1a2168e69ee2ed2aa683a70969aeea8c4774e482ccde11aa12",
+  "zero_failure_lower95_exact": 0.6876560219336321
+}

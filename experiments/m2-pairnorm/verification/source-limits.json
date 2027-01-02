@@ -1,0 +1,26 @@
+{
+  "before_balance": {
+    "long": 10833,
+    "short": 7469
+  },
+  "hs2_assay": "Unseen by proposed Gemma and exact-match screened against target v4r only. Previously used by Qwen PairCal. Not project-wide unseen.",
+  "hs2_remainder_after_illustrative_dedupe_and_allocation": 2032,
+  "previously_used": {
+    "blocks": 3735,
+    "directions": 29876,
+    "pairs": 14938
+  },
+  "proposed": {
+    "human_assay": 256,
+    "human_fit": 1024,
+    "need_per_polarity": 640
+  },
+  "remaining_upper_in_historical_frame": {
+    "long": 3364,
+    "short": 0
+  },
+  "scope": "Prior public aggregate counts and training receipts. No new votes or held-out instances.",
+  "source_sha256": "d5111e38b76d2a2d18d0f392b6b7167cc2959e7daddf9be53c4a8cf43f067681",
+  "symmetric_fresh_ceiling": 0,
+  "verified": true
+}
