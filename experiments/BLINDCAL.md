@@ -17,3 +17,5 @@
 下游验证依次见 [SelfSelect v4r 生成保持与选稿](blindcal_v4r/SELFSELECT_V4R_REPORT.md)、[Future B42 固定池联调](future-b42-joint/README.md) 和 [M1 → M2 受控偏好训练](m2-judge-dpo/README.md)。
 
 同池配平与正例尾段约束的受控验证见 [M2-Clean 结果与复算](m2-clean/README.md)。
+
+下游 14B 实验见 [同权闭环自奖励、共题消融与自然池跨策略验证](selfreward-14b/README.md)。

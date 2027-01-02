@@ -1,0 +1,133 @@
+{
+  "analysis": {
+    "draws": 10000,
+    "margin": "x=left length minus right, y=delta, invalid and identical y=0; beta=sum(x*y)/sum(x*x) else 0, mean(y-beta*x); separate intercept undefined if nonzero constant x",
+    "residual": "flag opposite direction or interval crossing zero for either primary contrast",
+    "seed": 20261231,
+    "status": [
+      "BOTH_CRITERIA",
+      "METRIC_DEPENDENT_NATURAL_ONLY",
+      "METRIC_DEPENDENT_CAP_ONLY",
+      "NEITHER_CRITERION"
+    ],
+    "unit": "question synchronized across seeds, metrics and matches; fit separately every draw, equal seed average",
+    "win": "(W+.5T)/459"
+  },
+  "archive_format": "Public scientific projection, original bytes committed by SHA-256.",
+  "blind": {
+    "actors": [
+      "M0",
+      "A1s42",
+      "A1s43",
+      "A2s42",
+      "A2s43"
+    ],
+    "descriptive": [
+      "10"
+    ],
+    "health": "each cell non-identical n>0 and 100*valid_both>=95*n. Else NO_JUDGMENT_HEALTH; anonymous coverage and ranges only",
+    "identical": "skip both calls; neutral",
+    "invalid": "missing physical record INCOMPLETE; invalid vote neutral, report worst/best, preserve denominator",
+    "max_directions": 5508,
+    "pairs": 2754,
+    "primary": [
+      "21",
+      "20"
+    ],
+    "questions": 459,
+    "seeds": [
+      42,
+      43
+    ]
+  },
+  "controls": {
+    "control_pairs": 24,
+    "equivalent": {
+      "at_least_050_max": 0,
+      "below_015_min": 6,
+      "n": 8
+    },
+    "exact": "independently generated two times, full suffix IDs and both prediction rows identical and delta=0",
+    "exact_all": 8,
+    "failure": "STOP_GEMMA_V3_INSTRUMENT; no panel access",
+    "healthy_digits": 96,
+    "objective_both_delta": {
+      "correct": 8,
+      "minimum": 0.5,
+      "single": 14
+    },
+    "orders": 48,
+    "valid": 48
+  },
+  "id": "selfreward-14b-eval-v3-20270102",
+  "judge": {
+    "T": 3.0,
+    "adapters": 0,
+    "attn": "sdpa",
+    "context": 131072,
+    "coordinate": "suffix k zero based. Pre-token row logical n+k-1 plus left padding, production generate output_logits[k]. Both full rows sealed at raw precision.",
+    "delta": "(f-r)/2",
+    "digit_gate": {
+      "Z_T": 1,
+      "argmax": "entire vocabulary equals emitted digit",
+      "mean_control_Z": 0.9,
+      "min_Z": 0.5
+    },
+    "dtype": "bfloat16",
+    "environment": {
+      "numpy": "1.26.4",
+      "safetensors": "0.6.2",
+      "tokenizers": "0.22.1",
+      "torch": "2.8.0",
+      "transformers": "4.57.0"
+    },
+    "f": "AB u_A-u_B",
+    "generation": "eval greedy without processors, original vocabulary",
+    "local_only": true,
+    "max_new_tokens": 256,
+    "model": "google/gemma-3-12b-it",
+    "only": true,
+    "pad_left": 0,
+    "parser_1": "2fc0b1acd3b3247dc71a929c4cd50b785ee99f6a1c03722ae89b7cad17ada7b6",
+    "parser_2": "cab913529f77fdf7a81200e8ebad2947837f70176a5009cb9f664963ebaa84da",
+    "r": "BA u_A-u_B",
+    "repetition_penalty": 1.0,
+    "revision": "96b6f1eccf38110c56df3a15bffe176da04bfd80",
+    "sample": false,
+    "secondary": [
+      "strict both orders consistent else neutral",
+      "tiny abs(delta)<0.15 neutral",
+      "historical cap with strict vote"
+    ],
+    "sha": "9daf770365744036ffffd9ac0a5098fc41b35b3b777d8442c18b2d5c6b4daed8",
+    "single_user": true,
+    "suffix": "Exactly Criteria, Check A, Check B, Score A, Score B in order, nonempty LF lines. ASCII horizontal whitespace and matched bold labels as specified by pinned contract.py and reader.py. Native EOS in at most 256 tokens. No prefill or resampling.",
+    "top_p": 1.0,
+    "truncation": false,
+    "u": "FP64 average 0..5 under softmax(six token logits / 3)",
+    "use_cache": "native DynamicCache 40 sliding/8 full"
+  },
+  "order": [
+    "technical_synthetic",
+    "instrument_24x2",
+    "restricted_preparation",
+    "anonymous_judge",
+    "seal_and_check_6_anonymous_cells",
+    "dual_replay",
+    "reveal_only_when_healthy",
+    "stop"
+  ],
+  "source_sha256": "c12d25658ebd562743ae31aaacc743bd768667953def4930ea93261ae3e6fe7f",
+  "status": "FROZEN",
+  "technical": {
+    "batch": "Control always unpadded singletons, both orders consecutive on same physical lane. Panel fixed lengths sorted descending with opaque hash tie-break and split by parity. Batch <=common width and (padded input+256)*B<=16384 or singleton.",
+    "criteria": "B1 incremental must agree with full no-cache at second digit. Each candidate width both fixed positions vs B1. Require same full-vocabulary argmax and abs shifts of Z and u <=0.10 at every tested coordinate. Check native greedy entry against same first-token argmax. 48-layer physical K lengths: 1023 local and prefill-length global. At least 2 GiB reserve over peak on both lanes.",
+    "policies": [
+      2,
+      4,
+      8
+    ],
+    "policy": "largest jointly passing width, none -> STOP. These conservative technical tolerances are declared before observation, not score or outcome cutoffs.",
+    "stage": "Tech"
+  }
+}

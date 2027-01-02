@@ -1,0 +1,318 @@
+{
+  "a1_to_nat": {
+    "common": 218,
+    "disjoint": 0,
+    "reversed": 0,
+    "same_chosen": 187,
+    "same_pair": 187,
+    "same_rejected": 218
+  },
+  "accepted_by_question": {
+    "0": 57,
+    "1": 25,
+    "2": 43,
+    "3": 53,
+    "4": 80,
+    "5": 112,
+    "6": 398
+  },
+  "arms": {
+    "a1nat": [
+      {
+        "max_width": 1105,
+        "pairs": 347,
+        "steps": 44,
+        "tail": 3,
+        "target_lengths": 342002
+      },
+      {
+        "max_width": 1096,
+        "pairs": 158,
+        "steps": 20,
+        "tail": 6,
+        "target_lengths": 152251
+      }
+    ],
+    "main": [
+      {
+        "max_width": 1018,
+        "pairs": 218,
+        "steps": 28,
+        "tail": 2,
+        "target_lengths": 150352
+      },
+      {
+        "max_width": 753,
+        "pairs": 125,
+        "steps": 16,
+        "tail": 5,
+        "target_lengths": 70828
+      }
+    ],
+    "poolcap": [
+      {
+        "max_width": 1103,
+        "pairs": 158,
+        "steps": 20,
+        "tail": 6,
+        "target_lengths": 124102
+      },
+      {
+        "max_width": 1103,
+        "pairs": 125,
+        "steps": 16,
+        "tail": 5,
+        "target_lengths": 94133
+      }
+    ],
+    "shared71": [
+      {
+        "max_width": 997,
+        "pairs": 71,
+        "steps": 9,
+        "tail": 7,
+        "target_lengths": 40159
+      },
+      {
+        "max_width": 753,
+        "pairs": 71,
+        "steps": 9,
+        "tail": 7,
+        "target_lengths": 38635
+      }
+    ]
+  },
+  "blind_capped": {
+    "cap": 40,
+    "gap": 36,
+    "keep": 125,
+    "length": 109,
+    "new_tail": 3,
+    "order_invalid_or_not_agree": 99,
+    "too_few": 356
+  },
+  "blind_natural": {
+    "gap": 54,
+    "keep": 158,
+    "length": 340,
+    "new_tail": 7,
+    "order_invalid_or_not_agree": 127,
+    "too_few": 82
+  },
+  "cap_to_nat": {
+    "common": 109,
+    "disjoint": 1,
+    "reversed": 0,
+    "same_chosen": 107,
+    "same_pair": 107,
+    "same_rejected": 108
+  },
+  "characters": {
+    "a1nat-1": {
+      "absolute_gap": 149609,
+      "negative_chars": 793266,
+      "negative_gt2500": 165,
+      "positive_chars": 807485,
+      "positive_gt2500": 160,
+      "positive_longer": 186
+    },
+    "a1nat-2": {
+      "absolute_gap": 64761,
+      "negative_chars": 352179,
+      "negative_gt2500": 74,
+      "positive_chars": 357866,
+      "positive_gt2500": 71,
+      "positive_longer": 87
+    },
+    "main-1": {
+      "absolute_gap": 79594,
+      "negative_chars": 347499,
+      "negative_gt2500": 41,
+      "positive_chars": 330875,
+      "positive_gt2500": 0,
+      "positive_longer": 106
+    },
+    "main-2": {
+      "absolute_gap": 18589,
+      "negative_chars": 155872,
+      "negative_gt2500": 0,
+      "positive_chars": 164635,
+      "positive_gt2500": 0,
+      "positive_longer": 88
+    },
+    "poolcap-1": {
+      "absolute_gap": 23825,
+      "negative_chars": 281197,
+      "negative_gt2500": 44,
+      "positive_chars": 292218,
+      "positive_gt2500": 44,
+      "positive_longer": 110
+    },
+    "poolcap-2": {
+      "absolute_gap": 18446,
+      "negative_chars": 212911,
+      "negative_gt2500": 30,
+      "positive_chars": 220791,
+      "positive_gt2500": 28,
+      "positive_longer": 85
+    },
+    "shared71-1": {
+      "absolute_gap": 15101,
+      "negative_chars": 88878,
+      "negative_gt2500": 4,
+      "positive_chars": 87705,
+      "positive_gt2500": 0,
+      "positive_longer": 34
+    },
+    "shared71-2": {
+      "absolute_gap": 10140,
+      "negative_chars": 83883,
+      "negative_gt2500": 0,
+      "positive_chars": 86327,
+      "positive_gt2500": 0,
+      "positive_longer": 43
+    }
+  },
+  "eligible_cap": 1989,
+  "fully_scored_brackets": {
+    "0": 123,
+    "1": 156
+  },
+  "hist_cap": {
+    "0": 289,
+    "1": 67,
+    "2": 58,
+    "3": 56,
+    "4": 44,
+    "5": 62,
+    "6": 192
+  },
+  "integer_cap": {
+    "keep": 218,
+    "no_eligible_positive": 291,
+    "no_strict_gap": 259
+  },
+  "integer_diagnostics": {
+    "flat_five": 273,
+    "gap_1": 335,
+    "gap_2": 12
+  },
+  "integer_nat": {
+    "keep": 347,
+    "no_eligible_positive": 57,
+    "no_strict_gap": 364
+  },
+  "refs_main_pool_new": [
+    187,
+    4,
+    156
+  ],
+  "refs_poolcap_old_new": [
+    107,
+    51
+  ],
+  "shared": {
+    "common": 71,
+    "disjoint": 23,
+    "reversed": 1,
+    "same_chosen": 14,
+    "same_pair": 4,
+    "same_rejected": 23
+  },
+  "slots": {
+    "cap": 121,
+    "duplicate": 12,
+    "keep": 3538,
+    "risk": 937,
+    "score_missing": 123,
+    "score_valid": 3415
+  },
+  "strata": {
+    "expanded": {
+      "natural_gap": 13,
+      "natural_keep": 17,
+      "natural_length": 94,
+      "natural_new_tail": 1,
+      "natural_order_invalid_or_not_agree": 22,
+      "old": 22,
+      "overlap": 6,
+      "same_pair": 4
+    },
+    "newly_eligible": {
+      "natural_gap": 27,
+      "natural_keep": 37,
+      "natural_length": 149,
+      "natural_new_tail": 4,
+      "natural_order_invalid_or_not_agree": 57,
+      "old": 0,
+      "overlap": 0,
+      "same_pair": 0
+    },
+    "too_few": {
+      "natural_too_few": 82,
+      "old": 0,
+      "overlap": 0,
+      "same_pair": 0
+    },
+    "unchanged": {
+      "natural_gap": 14,
+      "natural_keep": 104,
+      "natural_length": 97,
+      "natural_new_tail": 2,
+      "natural_order_invalid_or_not_agree": 48,
+      "old": 103,
+      "overlap": 103,
+      "same_pair": 103
+    }
+  },
+  "subset": {
+    "common": 44,
+    "disjoint": 14,
+    "reversed": 0,
+    "same_chosen": 9,
+    "same_pair": 4,
+    "same_rejected": 14
+  },
+  "supply": {
+    "expanded": 147,
+    "expanded_keep": 17,
+    "newly_eligible": 274,
+    "newly_eligible_keep": 37,
+    "too_few": 82,
+    "too_few_keep": 0,
+    "unchanged": 265,
+    "unchanged_keep": 104
+  },
+  "tied_maximum": 283,
+  "valid_integer_pairs": 680,
+  "waves": [
+    {
+      "missing_new": 0,
+      "missing_old": 1,
+      "new": 881,
+      "reuse": 793,
+      "swapped": 4
+    },
+    {
+      "missing_new": 0,
+      "missing_old": 1,
+      "new": 636,
+      "reuse": 597,
+      "swapped": 5
+    },
+    {
+      "missing_new": 0,
+      "missing_old": 0,
+      "new": 447,
+      "reuse": 461,
+      "swapped": 0
+    },
+    {
+      "missing_new": 0,
+      "missing_old": 0,
+      "new": 243,
+      "reuse": 209,
+      "swapped": 3
+    }
+  ]
+}

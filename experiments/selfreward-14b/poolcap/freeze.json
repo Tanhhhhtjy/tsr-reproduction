@@ -1,0 +1,189 @@
+{
+  "assets": [
+    [
+      "Qwen2.5-14B-Instruct",
+      "LICENSE",
+      11343,
+      "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e"
+    ],
+    [
+      "Qwen2.5-14B-Instruct",
+      "README.md",
+      6010,
+      "7ea9d73d5e0a0381121db8bfb04dee739c7b8d3c6cb25af7121e75c9d7cac94c"
+    ],
+    [
+      "Qwen2.5-14B-Instruct",
+      "config.json",
+      663,
+      "0f2085dbbe2ee251bd6a6a0797d84a6ce34436044d629aa3cba793b43d311a9e"
+    ],
+    [
+      "Qwen2.5-14B-Instruct",
+      "generation_config.json",
+      242,
+      "ea35dfb6fc5051b01114f9b995820d55dab01ed33ee490f6378b442af82c09f9"
+    ],
+    [
+      "Qwen2.5-14B-Instruct",
+      "merges.txt",
+      1671839,
+      "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+    ],
+    [
+      "Qwen2.5-14B-Instruct",
+      "model-00001-of-00008.safetensors",
+      3885154816,
+      "b477be7572f0ab3ae3cbba38d508cc33e70600b2045669c4ad848051c3432094"
+    ],
+    [
+      "Qwen2.5-14B-Instruct",
+      "model-00002-of-00008.safetensors",
+      3995327992,
+      "eb356aacae443e30f52712b1e98fadf206976365e2f5ee886321b0bb38c7cea8"
+    ],
+    [
+      "Qwen2.5-14B-Instruct",
+      "model-00003-of-00008.safetensors",
+      3995328080,
+      "cee9dbdf738ce61adb21c70ad5c5585747caaab6457c9ffc3bfa20d73127c2c6"
+    ],
+    [
+      "Qwen2.5-14B-Instruct",
+      "model-00004-of-00008.safetensors",
+      3995338432,
+      "b1201a6edcac8ef96a37040524fe37a5a84e446513ed40491e764a37302385fa"
+    ],
+    [
+      "Qwen2.5-14B-Instruct",
+      "model-00005-of-00008.safetensors",
+      3979624824,
+      "fbbda3cdee31895d0c57d617449af5579d219df34f3d63f7a23acbfe7fb0a647"
+    ],
+    [
+      "Qwen2.5-14B-Instruct",
+      "model-00006-of-00008.safetensors",
+      3995328080,
+      "f7ac652aa101717c97cfeccf5109985cca5b04529b57d3f4d2ec7a802266296b"
+    ],
+    [
+      "Qwen2.5-14B-Instruct",
+      "model-00007-of-00008.safetensors",
+      3995328080,
+      "e9115e615b575acb6e8b3a06524b32cbf7f680f07517125e4334f62c3f4acb0d"
+    ],
+    [
+      "Qwen2.5-14B-Instruct",
+      "model-00008-of-00008.safetensors",
+      1698703696,
+      "a77f603d8368749c19d3ac9cf2a300e476edcc794ea41af8e473ee12935eadb8"
+    ],
+    [
+      "Qwen2.5-14B-Instruct",
+      "model.safetensors.index.json",
+      47472,
+      "46627f7a9e851d9cede6a7a4c49999082148ced9c22d2b9cfaaa5ba8b65dc68f"
+    ],
+    [
+      "Qwen2.5-14B-Instruct",
+      "tokenizer.json",
+      7031645,
+      "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+    ],
+    [
+      "Qwen2.5-14B-Instruct",
+      "tokenizer_config.json",
+      7305,
+      "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583"
+    ],
+    [
+      "Qwen2.5-14B-Instruct",
+      "vocab.json",
+      2776833,
+      "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    ],
+    [
+      "v4r",
+      "adapter_config.json",
+      704,
+      "d934490f756cd2812dcecfe91d0ed9683b7045aee5256bdbef61cb6246a8b0fc"
+    ],
+    [
+      "v4r",
+      "adapter_model.safetensors",
+      50357488,
+      "83473e477ea98117b1b32b4084b195b263415b84d11c20e8bdafd4fc28f740a7"
+    ],
+    [
+      "validation",
+      "retention_scores.py",
+      5452,
+      "d789a3a5ff7e25a7f5c709fd71dc14d24706d4e8e7e4d454483cf69ac53aa9db"
+    ],
+    [
+      "validation",
+      "validator-lock.json",
+      14580,
+      "6f45fde7d7a4a160064038b142d2d36239803f6b4ef519b7fedf5c2f85c0dd4e"
+    ]
+  ],
+  "code": {
+    "ability.py": "241e3b550ac1d3fe0b29edda794a40f435561ec356739b74af1f0cf64354f6a3",
+    "arena.py": "48210c62a115c21a6ec4f56b09e4b93f1cf61675a002601d61e11d0cee310c88",
+    "check.sh": "7fe400e41f4c0a54e1dc2d221f6f8e14bc8c146eed18c3a014447e9be5e90af4",
+    "check_bytes.py": "e4bba44aaaefb0bd5562dc7c68734301e44a4c9bba2585c8802e39601ad2c927",
+    "coords.py": "4fca4e014210ba91db41d4dac202c83235a95402d5bc362f936bf8319d3e3995",
+    "core.py": "ad7fadd7d5058eb68081c8cfb36748f6e3a871f828f541ca2407039ed76dee78",
+    "data_train.py": "5247f45ad35e3bd5e456efebfbaa225c6800cb240182d78b223bd243edd4cf06",
+    "devices.py": "424e5deff95051806ef3342c46bf470104c7ca178f078bf87882f4bc5137d030",
+    "dpo14.py": "59b2874cb8da5abdadbe2a413f57f527e2468c0c11668b3f5ae12d573a93b553",
+    "drive.py": "70251512729aae5b80224bf7579869056930c28b7cfb69ff7b8e7f0bba24707f",
+    "engine.py": "64091835a921ede84e538a0a45bf62ad72fa73daba4cfa39cf619d4abddd543e",
+    "env.sh": "b21f979b3efff82d519dab6c6a2eebdc9dafd0e3f834041cd7658da76c04534f",
+    "forecast.py": "47227fd30de79ad58f89a5961426c5a10515bb02aeaed288de3812367fc20ba1",
+    "freeze.py": "f8fe10f2d0e550210493b80badb1701638589cb27ce7a37b1a61e948589adaac",
+    "intake.py": "439f925cd41c358421fb8e7d38f4080304c3ad21ec322a3985e7e7096ea55fbe",
+    "isolate.py": "a0f597743a7d2a1868f78c26280142d79b275bb1c252fafdde4bcde666c44566",
+    "layout.py": "d800b4ed80298b5e6bad7a210b1fcef7fd699cc663754c0de0b8e40840e2512f",
+    "mathparse.py": "067222727ff96e8d3f0950c2917a98b31f7da70be546ef38a43da00345b3a543",
+    "native.py": "4fc3dcba3e5e3647918e09bf37b4561448025d2ad653e9803167fd1a951a0238",
+    "packed.py": "75f4de04b5f3851c312a6ecc7370d982168c9c07bba21a8f4f0034ce4dfe9f3d",
+    "panels.py": "a39d86ce0203e7591e005511665f9ea7999042a24608c1f918a0196d93952aa0",
+    "poolplay.py": "ba155ff84994a3aad0172956a3b3815ab247afc4c3e35750484af5b4b8087f9b",
+    "post.sh": "c7420cf3424af4819348a00c318c759a3fb12e78260d6769f7e89634d41fa581",
+    "prompts.json": "2ff38765c8c41ff4a846158273a692f4befa18f74511f76ca0f88fa99e3cd815",
+    "rebracket.py": "feef929d1e59c3683da0a8733b57f5e0ad604f8758055b9dbfab00c2ccf8be30",
+    "render.py": "f13df2e58978827757552c1a1dd2e40d44b8cd65a2a827ab89099b56ff4a3846",
+    "report.py": "d1c148ae890b32bf153d25d92cbb53edcf48101869b46d607d000b05b768d6a2",
+    "retained.py": "f5a2e0787ac6b5161eb5f265f772d4b299d750e9f8f4990363834bbf9e8ebfb5",
+    "run.sh": "d38ff95032d91b0b8fb7b02a43007a24a47913fa1d8c2f4269eb0e08c884fd7c",
+    "sequence.py": "e46dc84b4f0d02e3c4e4521666794576eba44e2b1215148322b0fed4246012c8",
+    "settings.py": "e31c62bc6e54fa4955903696c58c3b5537943fb16858d11bb32062e2c37b5f6a",
+    "stats.py": "0ad58681d1b302be9d5d5146e68d6f65012a6fc43b161e3d6a0c231179ece266",
+    "tail.py": "e823498e9287b8bbb676860d9a980c26b6281b411068c73b9db28eeeeba00312",
+    "tail_type.py": "88ac8f861e47f7646126c40e2854a1cd38f79f8007c9c12038bd72024eeab1b6",
+    "test_cpu.py": "21470ba5ad1debf2a5ed9fcc82d6e921c9da4329621bc50013d779957aeec406",
+    "test_dpo.py": "501a117b778166a1b9778fa2ed9abad2f5fa5a70b553c251f486ba1d5b68494e",
+    "test_env.py": "8f99863a0aa39d061499c68b12dc5d0c3908fc365c9dec3002df232923c31d2a",
+    "test_score.py": "2165a5b76c0cd2c167bbcf023d7090c78e1bd60a0422136382855b95fbee06f9",
+    "test_transport.py": "3b83fadbce0d37c505487b946f547b2046c60ea7afba4e59e44adc94b0d64ad2",
+    "trainer.py": "5430fab123207dc8785aaca429c139b6c8df7beae5a7b6e6c21c197e20bc3191",
+    "verify.py": "cd408b162045979038bab1efccce6d32f33ca8fa16dfc61a2051bf3639fe2913",
+    "worker.py": "59493720c10a782efe80faa179bfc2899259043f77bbf6532794a9b91578849a"
+  },
+  "format": "Upstream digests, stripped of paths, infrastructure, per-case bindings and private data.",
+  "frozen_at": "2027-01-02T07:14:11.137+08:00",
+  "id": "selfreward-14b-poolcap-20270102",
+  "original": {
+    "READOUT.md": "bd07708677f9126fe73eaeb0164dc470b5f6def5b3d57ee0f701c9ee98c234e4",
+    "REPLAY.md": "728c50bbf7d3975d29143b4e20376911ee4a315d45880c2d6c4a284c58553333",
+    "REPORT.md": "144bd4ddced152d8249202931ec51e5917d63da6ba521cb3a0cdec6adf9ba758",
+    "STAGE0.md": "978e506cb64f3f7139323bfe686ece4fc971e7f7c961a2b3f01fc4e093b5bd18",
+    "SUMMARY.json": "1dfee774eee70f77a2e4766d5ee06c857c5996e32431771aa03a57d7e208f078",
+    "TABLES.md": "97c96070534776c547cc088d13dca4fb6ee4c5ccdd769c78655f1d942fe2f580",
+    "freeze.json": "0f75cee02f06da8d508522e4b77bebc9bac4d6ea7cdb440ebce587d7d78b2e95",
+    "protocol.json": "af9d1980b0c234db077e075d6664234f2557a77b118cfb8699f420fe7e918ce7",
+    "resource-ledger.json": "18266433572303021b78d1c749660b31227c54ed26ad8feeca021ae45f6db247"
+  },
+  "spec_sha256": "393a4d632a193aa7c89f7f4b2c2a2d1941784d85c887aa0545b2d5ca909f13f9"
+}

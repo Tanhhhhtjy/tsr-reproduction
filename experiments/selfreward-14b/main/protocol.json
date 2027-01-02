@@ -1,0 +1,319 @@
+{
+  "ability": {
+    "GSM8K": "sorted hash [200:800), normalized_rational with exact ####, unreadable incorrect, report missing and branch counts",
+    "IFEval": "strict 541/834 using prior version lock, paired question bootstrap for whole prompts and instruction ratio",
+    "automated_only": true,
+    "lock": "6f45fde7d7a4a160064038b142d2d36239803f6b4ef519b7fedf5c2f85c0dd4e",
+    "manual_override": false,
+    "mathparse": "067222727ff96e8d3f0950c2917a98b31f7da70be546ef38a43da00345b3a543"
+  },
+  "archive_format": "Public scientific projection, original bytes committed by SHA-256.",
+  "dpo": {
+    "A_init": "torch Linear default kaiming_uniform, seed reset per fit",
+    "B_init": 0,
+    "accum": 8,
+    "alpha": 32,
+    "arms": [
+      1,
+      2
+    ],
+    "beta": 0.1,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "bias": false,
+    "checkpoint": "non-reentrant by layer and LM head; optimizer, weights, RNG, scheduler + completed steps at most every 12 and on segment boundaries",
+    "checkpoint_selection": "last only",
+    "clip": 1.0,
+    "dropout": 0,
+    "dtype": "fp32 adapter, no offload",
+    "epochs": 1,
+    "eps": 1e-08,
+    "lr": 1e-05,
+    "max_width": 1176,
+    "micro_pairs": 1,
+    "models": [
+      "M0",
+      "A1s42",
+      "A1s43",
+      "A2s42",
+      "A2s43"
+    ],
+    "objective": "-logsigmoid(0.1*((chosen_logp-ref_chosen)-(rejected_logp-ref_rejected)))",
+    "online_base": "frozen M0, additive second LoRA; original branch always active",
+    "optimizer": "AdamW fused",
+    "order": "stdlib Random(seed).shuffle per arm",
+    "precomputed_ref": true,
+    "rank": 16,
+    "scheduler": "transformers linear ceil(10%) warm-up then cosine; optimizer before lr scheduler",
+    "seeds": [
+      42,
+      43
+    ],
+    "smoke": {
+      "minimum_headroom_GiB_ge": 2.0,
+      "offload": false,
+      "peak_allocated_GiB_lt": 35.0
+    },
+    "tail": "mean over actual pairs",
+    "targets": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "trainable": 68812800,
+    "truncation": false,
+    "wd": 0.0,
+    "zero_checks": [
+      "precomputed vs new-branch B=0 torch.equal on first block per fit",
+      "all rows and mean abs(loss-ln2)<1e-4",
+      "longest real pair + actual tail on each lane",
+      "two disposable steps and restored state hash + next score",
+      "frozen parameters unchanged before/after each fit",
+      "non-finite, empty arm or non-equivalence -> stop"
+    ],
+    "zero_external_labels": true
+  },
+  "environment": {
+    "HF_HUB_OFFLINE": 1,
+    "internet_api": false,
+    "judge_packages": {
+      "accelerate": null,
+      "safetensors": "0.6.2",
+      "tokenizers": "0.22.1",
+      "torch": "2.8.0",
+      "transformers": "4.57.0"
+    },
+    "remote_code": false,
+    "versions": {
+      "flash-attn": "2.7.2.post1",
+      "numpy": "2.0.2",
+      "peft": "0.13.2",
+      "safetensors": "0.5.2",
+      "tokenizers": "0.20.3",
+      "torch": "2.5.1",
+      "transformers": "4.46.3"
+    }
+  },
+  "gemma": {
+    "all32_argmax_label": true,
+    "attn": "sdpa",
+    "blind": "one opaque hash and native input IDs only, single latest position argmax plus 3 logits and global logsumexp",
+    "controls": "8 objective both orders correct and 8 copies double T",
+    "directional_probability": "p(A)-p(B) from full vocabulary, half AB minus BA; set 0 if identical or missing",
+    "dtype": "bfloat16",
+    "health": "per comparison per seed over nonidentical pairs, both directions valid. Also show all pairs rate. Do not interpret if below threshold.",
+    "judge_sha": "319b053af4009513a74cd51b87954332f44b941bd4f16606867a0ef45e2d607f",
+    "max_directions": 5508,
+    "mean_control_Z": 0.9,
+    "min_Z": 0.5,
+    "name": "google/gemma-3-12b-it",
+    "paired_min_valid": 0.95,
+    "primary_term": "AB, BA strictly consistent winner, T / reversal / invalid neutral, exact copies skip",
+    "prompt_sha": "9a294b3565d8363051d589861a1c45c73ad523584a6a9fac441163747c8f13e6",
+    "revision": "96b6f1eccf38110c56df3a15bffe176da04bfd80"
+  },
+  "id": "selfreward-14b-20270101",
+  "methods": {
+    "M0": "Qwen2.5-14B-Instruct BF16 + active frozen v4r step384 FP32, no update",
+    "arm1": {
+      "different_text": true,
+      "instruction_hash": "77011bad3b6a4a9d25848d3fce424fb890b176df8139ef90c29779bb9329d461",
+      "max_new_tokens": 1024,
+      "negative": "min over all valid",
+      "parser": "explicit-score-v1 + integer 1..5 only, one natural score, EOS required",
+      "positive": "max score length <=2500",
+      "rater": "M0",
+      "strict_gap": true,
+      "system_hash": "d64b87852f5d35cadcabc239b18497903fc44cc7f6b165d0af382db399953f83",
+      "temperature": 0,
+      "tie": "earliest slot",
+      "type": "eval"
+    },
+    "arm2": {
+      "B_obj": "Reference",
+      "B_open": "Focus/none",
+      "C": "one extraction per valid distinct text on Reference",
+      "Q": "same-weight cached 768",
+      "length_unit": "Unicode code points",
+      "limits": {
+        "B_obj": 128,
+        "B_open": 224,
+        "C": 64,
+        "Q": 384
+      },
+      "pool_identifier_definition": "sha256(selfreward-14b-20270101|id|<uid>)[:24]",
+      "prompt_sha": "2ff38765c8c41ff4a846158273a692f4befa18f74511f76ca0f88fa99e3cd815",
+      "proxy_code": "e823498e9287b8bbb676860d9a980c26b6281b411068c73b9db28eeeeba00312",
+      "rater": "M0",
+      "score_T": 3,
+      "seed_order": "sha256(pool_id:slot:text) ascending, exact dedup, <=2500 codepoints",
+      "strict": [
+        "visible AB and BA readouts for direct edge (champion first in AB)",
+        "f>0 and b<0",
+        "(f-b)/2>=0.30",
+        "positive<=2350",
+        "abs(chars(pos)-chars(neg))<=300",
+        "different text",
+        "proxy(q,tags(pos)) subset of proxy(q,tags(neg))"
+      ],
+      "substitution": false,
+      "temperature": 0,
+      "waves": "W1-3 champion and bottom of W1 losers, W4 only if needed; single valid order fallback for intermediate edges, neutral = hash"
+    }
+  },
+  "order": [
+    "Gen",
+    "Orig",
+    "C",
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "REF",
+    "SMOKE",
+    "FIT1",
+    "FIT2",
+    "Witness",
+    "E0",
+    "E1",
+    "E2",
+    "Instrument",
+    "Gemma"
+  ],
+  "ordinary": {
+    "arms": [
+      "M0",
+      "A1s42",
+      "A1s43",
+      "A2s42",
+      "A2s43"
+    ],
+    "cap": {
+      "GSM8K": 1024,
+      "IFEval": 2048,
+      "open": 1024
+    },
+    "greedy": true,
+    "legacy_check": "8+8 fixed live probes, all generated ids, stop, layout and weight match or 0 reused. Live replaces corresponding legacy.",
+    "legacy_max": 941,
+    "legacy_max_offline_reuse_after_probe": 925,
+    "n": 8000,
+    "per_model": {
+      "GSM8K": 600,
+      "IFEval": 541,
+      "open": 459
+    },
+    "projection_rows": 1600,
+    "rep": 1.05,
+    "seal_before_Gemma": true
+  },
+  "primary": {
+    "cap": "nonempty natural EOS and Unicode length <=2500. Both legal use raw, one legal wins, neither legal tie",
+    "co_primary": [
+      "21",
+      "20"
+    ],
+    "control": "M0 shared",
+    "descriptive": [
+      "10"
+    ],
+    "draws": 10000,
+    "joint": "both seed-mean cap win >0.5 and 95% lower percentile >0.5 and raw >=0.5",
+    "matches": [
+      "21",
+      "20",
+      "10"
+    ],
+    "n": 459,
+    "panel": "open",
+    "residual": "mean(y - slope*x), x=length gap, y=paired margin, through-origin slope; report free-intercept fit separately; undefined if constant nonzero x",
+    "rng": "PCG64",
+    "seed": 20261231,
+    "trials": 2754,
+    "uncertainty": "synchronous resampling, linear percentile 2.5 and 97.5. No retention threshold or per-seed success requirement.",
+    "unit": "question across both seeds",
+    "win": "(wins + .5*ties) / 459"
+  },
+  "reference_key": {
+    "adapter": "float32",
+    "attention": "flash_attention_2",
+    "base": "bfloat16",
+    "config": "d934490f756cd2812dcecfe91d0ed9683b7045aee5256bdbef61cb6246a8b0fc",
+    "dropout": 0.0,
+    "include_first_EOS": true,
+    "lm_head_chunk": 128,
+    "loss": "sum FP32 log-softmax on all and only response positions",
+    "merged": false,
+    "packages": {
+      "flash-attn": "2.7.2.post1",
+      "numpy": "2.0.2",
+      "peft": "0.13.2",
+      "safetensors": "0.5.2",
+      "tokenizers": "0.20.3",
+      "torch": "2.5.1",
+      "transformers": "4.46.3"
+    },
+    "packing": "right-pad each pair to its own max with the frozen PAD symbol",
+    "qwen_file_digest": "1267396d584615f2be4f40caa2e5c2c37d6baee71d785a199717e3a382812151",
+    "qwen_revision": "3957bf39753cf01f98f6560295c4811c2b5df001",
+    "reference": "one pair per batch, chosen first; no_grad",
+    "shift": 1,
+    "tokenizer": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "v4r": "83473e477ea98117b1b32b4084b195b263415b84d11c20e8bdafd4fc28f740a7",
+    "v4r_active": true
+  },
+  "sampling": {
+    "calls": 4608,
+    "exclude": [
+      "no natural EOS",
+      "blank",
+      "invalid or injected special tokens",
+      "content risk",
+      "subsequent exact duplicate"
+    ],
+    "first_plan": "fd1af0200f613ad6140f7695e14f64acced87dba228bd8984c4abe135b5eb82e",
+    "max_new_tokens": 1024,
+    "method": "stdlib Random per uid-slot. BF16 logits sorted decreasing, stable ID order; float64 exp and CDF; include p crossing token",
+    "model": "M0",
+    "native_ids_only": true,
+    "repetition_penalty": 1.0,
+    "resample": false,
+    "seed": "int(sha256(selfreward-14b-20270101|pool|<uid>|<slot>)[:16],16) % (2**63-1)",
+    "seed_sha256": "e22980c5e4dc8ce7b815088f1f06d7cf17563ec73fb5b5932bdab5881fb7c80d",
+    "share_bank": true,
+    "slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "temperature": 1.0,
+    "top_k": null,
+    "top_p": 0.95,
+    "unique_seeds": 4608
+  },
+  "source_sha256": "68ddbcf06b3123d0d87a839b9002a4dfc7077b41249d998661511de5c0fbf726",
+  "status": "FROZEN",
+  "validators": {
+    "GSM8K": {
+      "count": 1319,
+      "name": "GSM8K",
+      "path": "restricted-local",
+      "sha256": "ee7b8da9e381df27b9e3f7758a159ab2bdaa4dbaa910546cbbc47e0cb44e4f59"
+    },
+    "IFEval": {
+      "count": 541,
+      "name": "IFEval",
+      "path": "restricted-local",
+      "sha256": "67ffeee0fcb87c317c5b08a2de85557b4a7e96ada6178aa645b4954fe4b53d49"
+    }
+  }
+}

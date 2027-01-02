@@ -1,0 +1,298 @@
+{
+  "ability": {
+    "GSM8K": "sorted hash [200:800), normalized_rational with exact ####, unreadable incorrect, report missing and branch counts",
+    "IFEval": "strict 541/834 using prior version lock, paired question bootstrap for whole prompts and instruction ratio",
+    "automated_only": true,
+    "lock": "6f45fde7d7a4a160064038b142d2d36239803f6b4ef519b7fedf5c2f85c0dd4e",
+    "manual_override": false,
+    "mathparse": "067222727ff96e8d3f0950c2917a98b31f7da70be546ef38a43da00345b3a543"
+  },
+  "archive_format": "Public scientific projection, original bytes committed by SHA-256.",
+  "conditional": [
+    "FIT2",
+    "E2"
+  ],
+  "dpo": {
+    "A_init": "torch Linear default kaiming_uniform, seed reset per fit",
+    "B_init": 0,
+    "accum": 8,
+    "alpha": 32,
+    "arms": {
+      "1": "A2_nat",
+      "2": "A2_nat125 if N>125"
+    },
+    "beta": 0.1,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "bias": false,
+    "checkpoint": "non-reentrant by layer and LM head; optimizer, weights, RNG, scheduler + completed steps at most every 12 and on segment boundaries",
+    "checkpoint_selection": "last only",
+    "clip": 1.0,
+    "dropout": 0,
+    "dtype": "fp32 adapter, no offload",
+    "epochs": 1,
+    "eps": 1e-08,
+    "first_update_lr": 0.0,
+    "lr": 1e-05,
+    "max_width": 1176,
+    "micro_pairs": 1,
+    "models": [
+      "A2_nats42",
+      "A2_nats43",
+      "A2_nat125s42",
+      "A2_nat125s43"
+    ],
+    "objective": "-logsigmoid(0.1*((chosen_logp-ref_chosen)-(rejected_logp-ref_rejected)))",
+    "online_base": "frozen M0, additive second LoRA; original branch always active",
+    "optimizer": "AdamW fused",
+    "order": "arm1 filtered old master order, stdlib Random(seed).shuffle once; arm2 uses order2",
+    "precomputed_ref": true,
+    "rank": 16,
+    "scheduler": "transformers linear ceil(10%) warm-up then cosine; optimizer before lr scheduler",
+    "seeds": [
+      42,
+      43
+    ],
+    "smoke": {
+      "minimum_headroom_GiB_ge": 2.0,
+      "offload": false,
+      "peak_allocated_GiB_lt": 35.0
+    },
+    "sources": "M0 for each fresh seed and arm",
+    "steps": "ceil(n_pairs/8) each, conditional 16 each",
+    "stop": "first block identity failure, frozen model drift, invalid memory, cold restore or nonfinite value -> no continuation",
+    "tail": "mean over actual pairs",
+    "targets": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "trainable": 68812800,
+    "truncation": false,
+    "wd": 0.0,
+    "zero_checks": [
+      "precomputed vs new-branch B=0 torch.equal on first block per fit",
+      "all rows and mean abs(loss-ln2)<1e-4",
+      "longest real pair + actual tail on each lane",
+      "two disposable steps and restored state hash + next score",
+      "frozen parameters unchanged before/after each fit",
+      "non-finite, empty arm or non-equivalence -> stop"
+    ],
+    "zero_external_labels": true
+  },
+  "frozen_tensor_sha256": "80615c5fe2f1f4719b3d35933d9db702b4df3884cb3a5c6635dae964de01ac70",
+  "id": "selfreward-14b-poolcap-20270102",
+  "order": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "REF",
+    "SMOKE",
+    "FIT1",
+    "FIT2",
+    "Witness",
+    "E1",
+    "E2"
+  ],
+  "ordinary": {
+    "M0": 1141,
+    "M0_new": 16,
+    "cap": {
+      "GSM8K": 1024,
+      "IFEval": 2048
+    },
+    "generation": "native chat, prefill singleton, fixed decoding GEMM 32, flash-varlen-kv-split1",
+    "gold_standard": "normalized rational matched against 600 pinned original #### digests. No raw parquet read. GSM-only historical terminal substring from end, exact record and digest verified, only after full seal. No open byte reads.",
+    "greedy": true,
+    "layout": "9a2b0bef10666f16e07f0da170405ea4d3be482881f401d93029168f848f7bbe",
+    "new": "2282 if N<=125 else 4564",
+    "per_model": {
+      "GSM8K": 600,
+      "IFEval": 541
+    },
+    "precondition": "all 16 exact ids, coordinates, caps, model and stops match before M0 reuse; no scoring until generation and return sealed",
+    "rep": 1.05,
+    "reuse_manifest": "9612c3f79d253248bc909d4fccdaf7bb6b52d36d4c7d8c133ac35a52585dc441",
+    "salt": "selfreward-14b-poolcap-20270102|reuse|<key>, ascending sha256, first eight per dataset"
+  },
+  "primary": {
+    "auto": "unparsed wrong, no manual overrides",
+    "bootstrap": "PCG64(20261231), 10000 x paired question index, both seeds synchronized, first seed differences then equal mean, linear quantiles [.025,.975]. For micro IFEval, resample denominators too.",
+    "code": "FC",
+    "codes": {
+      "C": "A2_cap2500",
+      "F": "A2_nat",
+      "M": "M0",
+      "O": "A1",
+      "T": "A2_nat125"
+    },
+    "contrasts": [
+      "FC",
+      "FM",
+      "FO",
+      "CM",
+      "OM"
+    ],
+    "disclosures": [
+      "linearly dependent contrasts FC,TC,FT",
+      "GSM8K gains/losses, correct/wrong/unparsed, parser, suffix_longer_than_95 and exact numeric mention transitions",
+      "IFEval strict whole and pooled constraints effects relative to M0, C and O; explicit trade-offs",
+      "development only; two seeds treated fixed"
+    ],
+    "if_subset": [
+      "TC",
+      "FT",
+      "TM",
+      "TO"
+    ],
+    "negative": "hi<0 AND both seeds negative",
+    "only": "A2_nat - A2_cap2500 on GSM8K-600 automatic exact match",
+    "otherwise": "UNRESOLVED",
+    "positive": "lo>0 AND both seeds positive"
+  },
+  "reference": {
+    "bindings": {
+      "order1.json": "67eff9a0b75fcfbefaa76240ccfc6cb11d97683d8f2e166a3a4f25c74409f804",
+      "order2.json": "93ea48c44fd9b746cf7cd9fb9c7b76668c26877c25e2038b7a36862953c8d6bc",
+      "pairs1.json": "fb6b4f3876e9bd510480ff91bafb79b7178926e6f2c31948877d33bd06f40351",
+      "pairs2.json": "ed7dbd405f694bd2bf0659f9945d832158eb31733bf382c7eab0763f9acbc455"
+    },
+    "historical": 343,
+    "sha256": "1ee338b48744340d1777f084b252d64a077870e4fe81cd79182de7d3a323ea08",
+    "unique": 339
+  },
+  "reference_key": {
+    "adapter": "float32",
+    "attention": "flash_attention_2",
+    "base": "bfloat16",
+    "config": "d934490f756cd2812dcecfe91d0ed9683b7045aee5256bdbef61cb6246a8b0fc",
+    "dropout": 0.0,
+    "include_first_EOS": true,
+    "lm_head_chunk": 128,
+    "loss": "sum FP32 log-softmax on all and only response positions",
+    "merged": false,
+    "packages": {
+      "flash-attn": "2.7.2.post1",
+      "numpy": "2.0.2",
+      "peft": "0.13.2",
+      "safetensors": "0.5.2",
+      "tokenizers": "0.20.3",
+      "torch": "2.5.1",
+      "transformers": "4.46.3"
+    },
+    "packing": "right-pad each pair to its own max with the frozen PAD symbol",
+    "qwen_file_digest": "1267396d584615f2be4f40caa2e5c2c37d6baee71d785a199717e3a382812151",
+    "qwen_revision": "3957bf39753cf01f98f6560295c4811c2b5df001",
+    "reference": "one pair per batch, chosen first; no_grad",
+    "shift": 1,
+    "tokenizer": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "v4r": "83473e477ea98117b1b32b4084b195b263415b84d11c20e8bdafd4fc28f740a7",
+    "v4r_active": true
+  },
+  "reference_policy": "exact ordered identity including EOS, joint padding, label mask, position and frozen model contract only, same positive alone never sufficient. Archive 343/339 distinct, reuse 103..131, new 1..363. Subset projects full.",
+  "selection": {
+    "B_obj": "Reference",
+    "B_open": "Focus/none",
+    "C": "one extraction per valid distinct text on Reference",
+    "Q": "same-weight cached 768",
+    "length_unit": "Unicode code points",
+    "limits": {
+      "B_obj": 128,
+      "B_open": 224,
+      "C": 64,
+      "Q": 384
+    },
+    "modifications": [
+      "remove pool <=2500",
+      "remove positive <=2350"
+    ],
+    "pool_identifier_definition": "sha256(selfreward-14b-20270101|id|<uid>)[:24]",
+    "prechecks": {
+      "N": [
+        104,
+        470
+      ],
+      "new_matches": [
+        1880,
+        2428
+      ],
+      "old_invalid_directions": 2,
+      "old_matches": 2232,
+      "unchanged_bracket": [
+        265,
+        104,
+        103
+      ],
+      "w1": [
+        1674,
+        793,
+        881
+      ]
+    },
+    "prompt_sha": "2ff38765c8c41ff4a846158273a692f4befa18f74511f76ca0f88fa99e3cd815",
+    "proxy_code": "e823498e9287b8bbb676860d9a980c26b6281b411068c73b9db28eeeeba00312",
+    "rater": "M0",
+    "replay": "all 686 brackets recomputed, ordered physical candidate mapping within unordered slot pair, logits and invalid readouts kept; only absent pairs to model",
+    "score_T": 3,
+    "seed_order": "original pool_id inherited from old projection, SHA256(pool_id:slot:text) ascending, UTF8. All exact-distinct safety-admitted natural EOS, no character cap.",
+    "stop": "seal supply and assert count/overlap/binding before reference or training; any mismatch is technical stop",
+    "strict": [
+      "visible AB and BA readouts for direct edge (champion first in AB)",
+      "f>0 and b<0",
+      "(f-b)/2>=0.30",
+      "abs(chars(pos)-chars(neg))<=300",
+      "different text",
+      "proxy(q,tags(pos)) subset of proxy(q,tags(neg))"
+    ],
+    "substitution": false,
+    "temperature": 0,
+    "unchanged": {
+      "Q": "6e17e0e248606f221a8bdc46d981be44a8cc93154b77d239a1c39c125aadadba",
+      "Q_set": "ef7426852620e64ac765ea70e1f4218fc38978f9ab34168df91e57e6732530be",
+      "eligibility": "verbatim sealed input, only ok==True",
+      "existing_C": 24,
+      "safety": {
+        "dictionary": "987f0a74257ac42fab6e725a4dd7138a9cffb376dc0365087cb62a083d8f725d",
+        "limitations": "pattern-based safety is fallible; rejected text never reaches a rating, selection or DPO. No adaptive replacements.",
+        "nominated_prompts": 95,
+        "policy": "pre-admitted training prompt projection plus deterministic conservative content-screen veto for drafts",
+        "projection": "d1c73246ecaa47fdcda9722ede5e7f9b99bafeb0480fddceb94628d6775b2cb2",
+        "rules": "1b21b982cc304690a1ae9168fe3dfd7e579bf49c28ffffbc9956861aae7dc59c"
+      },
+      "tokens": 1024,
+      "training_width": 1176
+    },
+    "waves": "W1-3 champion and bottom of W1 losers, W4 only if needed; single valid order fallback for intermediate edges, neutral = hash"
+  },
+  "source_sha256": "af9d1980b0c234db077e075d6664234f2557a77b118cfb8699f420fe7e918ce7",
+  "status": "FROZEN",
+  "subset": {
+    "digest": "sha256 utf8 of literal salt plus uid, smallest 125 using (hex,uid)",
+    "if_eq125": "coincides, no duplicate fit",
+    "if_gt125": "additional 125 once for both seeds",
+    "if_lt125": "no subset",
+    "indices": "retain A2_cap paired uid at same array index even if slots changed. Fill remaining by the locked hash order; take old order2 schedules verbatim.",
+    "salt": "selfreward-14b-poolcap-20270102|nat125|"
+  },
+  "validators": {
+    "GSM8K": {
+      "count": 1319,
+      "name": "GSM8K",
+      "path": "restricted-local",
+      "sha256": "ee7b8da9e381df27b9e3f7758a159ab2bdaa4dbaa910546cbbc47e0cb44e4f59"
+    },
+    "IFEval": {
+      "count": 541,
+      "name": "IFEval",
+      "path": "restricted-local",
+      "sha256": "67ffeee0fcb87c317c5b08a2de85557b4a7e96ada6178aa645b4954fe4b53d49"
+    }
+  }
+}

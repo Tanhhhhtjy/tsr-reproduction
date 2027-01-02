@@ -1,0 +1,143 @@
+{
+  "analysis": {
+    "draws": 10000,
+    "margin": "x=left length minus right, y=delta, invalid and identical y=0; beta=sum(x*y)/sum(x*x) else 0, mean(y-beta*x); separate intercept undefined if nonzero constant x",
+    "residual": "flag opposite direction or interval crossing zero for either primary contrast",
+    "seed": 20261231,
+    "status": [
+      "BOTH_CRITERIA",
+      "METRIC_DEPENDENT_NATURAL_ONLY",
+      "METRIC_DEPENDENT_CAP_ONLY",
+      "NEITHER_CRITERION"
+    ],
+    "unit": "question synchronized across seeds, metrics and matches; fit separately every draw, equal seed average",
+    "win": "(W+.5T)/459"
+  },
+  "archive_format": "Public scientific projection, original bytes committed by SHA-256.",
+  "blind": {
+    "actors": [
+      "M0",
+      "A1s42",
+      "A1s43",
+      "A2s42",
+      "A2s43"
+    ],
+    "descriptive": [
+      "10"
+    ],
+    "health": "each cell non-identical n>0 and 100*valid_both>=95*n. Else NO_JUDGMENT_HEALTH; anonymous coverage and ranges only",
+    "identical": "skip both calls; neutral",
+    "invalid": "missing physical record INCOMPLETE; invalid vote neutral, report worst/best, preserve denominator",
+    "max_directions": 5508,
+    "pairs": 2754,
+    "primary": [
+      "21",
+      "20"
+    ],
+    "questions": 459,
+    "seeds": [
+      42,
+      43
+    ]
+  },
+  "controls": {
+    "control_pairs": 24,
+    "equivalent": {
+      "at_least_050_max": 0,
+      "below_015_min": 6,
+      "n": 8
+    },
+    "exact": "independently generated two times, full suffix IDs and both prediction rows identical and delta=0",
+    "exact_all": 8,
+    "failure": "STOP_GEMMA_V4_INSTRUMENT; no panel access",
+    "final_attempt": true,
+    "healthy_digits": 96,
+    "objective_both_delta": {
+      "correct": 8,
+      "minimum": 0.5,
+      "single": 14
+    },
+    "orders": 48,
+    "valid": 48
+  },
+  "id": "selfreward-14b-eval-v4-20270102",
+  "judge": {
+    "T": 3.0,
+    "adapters": 0,
+    "attn": "sdpa",
+    "context": 131072,
+    "coordinate": "suffix k zero based. Pre-token row logical n+k-1 plus left padding, production generate output_logits[k]. Both full rows sealed at raw precision.",
+    "delta": "(f-r)/2",
+    "digit_gate": {
+      "Z_T": 1,
+      "argmax": "entire vocabulary equals emitted digit",
+      "mean_control_Z": 0.9,
+      "min_Z": 0.5
+    },
+    "dtype": "bfloat16",
+    "environment": {
+      "numpy": "1.26.4",
+      "safetensors": "0.6.2",
+      "tokenizers": "0.22.1",
+      "torch": "2.8.0",
+      "transformers": "4.57.0"
+    },
+    "f": "AB u_A-u_B",
+    "generation": "eval greedy without processors, original vocabulary",
+    "local_only": true,
+    "max_new_tokens": [
+      192,
+      224
+    ],
+    "model": "google/gemma-3-12b-it",
+    "only": true,
+    "pad_left": 0,
+    "parser_1": "28b6b207b39875b713fe094bcdba2738eeada58e5ec85c75aa6536adc94d03c3",
+    "parser_2": "15c3397373ee8c238ec6d798cf1949cc4a8085634e12593136a42cb9ff179e5a",
+    "r": "BA u_A-u_B",
+    "repetition_penalty": 1.0,
+    "revision": "96b6f1eccf38110c56df3a15bffe176da04bfd80",
+    "sample": false,
+    "secondary": [
+      "strict both orders consistent else neutral",
+      "tiny abs(delta)<0.15 neutral",
+      "historical cap with strict vote"
+    ],
+    "sha": [
+      "7922cfa1b15ce56a57b4d519a6df56c4559f75de7c1c9f3551c57ae30ab64d0a",
+      "7a0f0564241d3b854e75325b37c2781e7644144c28d29c558b9e5086bb09e73e"
+    ],
+    "suffix": "T1: 1..4 nonempty LF lines, representable, no embedded controls, EOS. T2: 1..4 nonempty LF explanation lines then unique Score A and Score B lines with one digit each and EOS. No forced output.",
+    "top_p": 1.0,
+    "truncation": false,
+    "u": "FP64 average 0..5 under softmax(six token logits / 3)",
+    "use_cache": "native DynamicCache 40 sliding/8 full"
+  },
+  "order": [
+    "Tech",
+    "CtrlRef",
+    "Control",
+    "seal_96",
+    "control_adjudication",
+    "OpenRef",
+    "restricted_preparation",
+    "anonymous_judge",
+    "seal_and_check_6_anonymous_cells",
+    "dual_replay",
+    "reveal_only_when_healthy",
+    "stop"
+  ],
+  "source_sha256": "b4420bd2ae6d4e5fd5490074dd79a428b2d353de77342ac6198da92170829b67",
+  "status": "FROZEN",
+  "technical": {
+    "batch": "CtrlRef and Control always unpadded singletons, both orders consecutive on same physical lane. Panel fixed lengths sorted descending with opaque hash tie-break and split by parity. Batch <=common width and (padded input+cap(stage))*B<=16384 or singleton.",
+    "criteria": "B1 incremental must agree with full no-cache at second measured token. Each candidate width both fixed positions vs B1. Require same full-vocabulary argmax and abs shifts of Z and u <=0.10 at every tested coordinate. Check native greedy entry against same first-token argmax. 48-layer physical K lengths: 1023 local and prefill-length global. At least 2 GiB reserve over peak on both lanes.",
+    "policies": [
+      2,
+      4,
+      8
+    ],
+    "policy": "largest jointly passing width, none -> STOP. These conservative technical tolerances are declared before observation, not score or outcome cutoffs.",
+    "stage": "Tech"
+  }
+}

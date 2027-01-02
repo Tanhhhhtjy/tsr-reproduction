@@ -1,0 +1,268 @@
+{
+  "ability": {
+    "GSM8K": "sorted hash [200:800), normalized_rational with exact ####, unreadable incorrect, report missing and branch counts",
+    "IFEval": "strict 541/834 using prior version lock, paired question bootstrap for whole prompts and instruction ratio",
+    "automated_only": true,
+    "lock": "6f45fde7d7a4a160064038b142d2d36239803f6b4ef519b7fedf5c2f85c0dd4e",
+    "manual_override": false,
+    "mathparse": "067222727ff96e8d3f0950c2917a98b31f7da70be546ef38a43da00345b3a543"
+  },
+  "archive_format": "Public scientific projection, original bytes committed by SHA-256.",
+  "dpo": {
+    "A_init": "torch Linear default kaiming_uniform, seed reset per fit",
+    "B_init": 0,
+    "accum": 8,
+    "alpha": 32,
+    "arms": [
+      1,
+      2
+    ],
+    "beta": 0.1,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "bias": false,
+    "checkpoint": "non-reentrant by layer and LM head; optimizer, weights, RNG, scheduler + completed steps at most every 12 and on segment boundaries",
+    "checkpoint_selection": "last only",
+    "clip": 1.0,
+    "dropout": 0,
+    "dtype": "fp32 adapter, no offload",
+    "epochs": 1,
+    "eps": 1e-08,
+    "first_update_lr": 0.0,
+    "initial_hash_equal_per_seed": true,
+    "lr": 1e-05,
+    "max_width": 1176,
+    "micro_pairs": 1,
+    "models": [
+      "M0",
+      "A1_71s42",
+      "A1_71s43",
+      "A2_71s42",
+      "A2_71s43"
+    ],
+    "objective": "-logsigmoid(0.1*((chosen_logp-ref_chosen)-(rejected_logp-ref_rejected)))",
+    "online_base": "frozen M0, additive second LoRA; original branch always active",
+    "optimizations": 4,
+    "optimizer": "AdamW fused",
+    "order": "sorted uid intersection, exactly one stdlib Random(seed).shuffle per seed shared across both arms",
+    "pair_counts": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      7
+    ],
+    "precomputed_ref": true,
+    "rank": 16,
+    "scheduler": "transformers linear ceil(10%) warm-up then cosine; optimizer before lr scheduler",
+    "seeds": [
+      42,
+      43
+    ],
+    "smoke": {
+      "minimum_headroom_GiB_ge": 2.0,
+      "offload": false,
+      "peak_allocated_GiB_lt": 35.0
+    },
+    "stop": "any gate or hash fails -> no continuation to next stage",
+    "tail": "mean over actual pairs",
+    "targets": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "total_steps": 36,
+    "train_count": 71,
+    "trainable": 68812800,
+    "truncation": false,
+    "two_smoke_steps_per_lane": "disposable longest + real final 7 on each rank, exact state and forward on reload",
+    "updates_per_fit": 9,
+    "warmup": 1,
+    "wd": 0.0,
+    "zero_checks": [
+      "precomputed vs new-branch B=0 torch.equal on first block per fit",
+      "all rows and mean abs(loss-ln2)<1e-4",
+      "longest real pair + actual tail on each lane",
+      "two disposable steps and restored state hash + next score",
+      "frozen parameters unchanged before/after each fit",
+      "non-finite, empty arm or non-equivalence -> stop"
+    ],
+    "zero_external_labels": true
+  },
+  "frozen_tensor_sha256": "80615c5fe2f1f4719b3d35933d9db702b4df3884cb3a5c6635dae964de01ac70",
+  "id": "selfreward-14b-shared71-20270102",
+  "order": [
+    "SMOKE",
+    "FIT1",
+    "FIT2",
+    "Witness",
+    "E1",
+    "E2"
+  ],
+  "ordinary": {
+    "M0": 1141,
+    "M0_new": 16,
+    "cap": {
+      "GSM8K": 1024,
+      "IFEval": 2048
+    },
+    "generation": "native chat, prefill singleton, fixed decoding GEMM 32, flash-varlen-kv-split1",
+    "greedy": true,
+    "layout": "9a2b0bef10666f16e07f0da170405ea4d3be482881f401d93029168f848f7bbe",
+    "new": 4564,
+    "only_after_fit_and_witness": true,
+    "per_model": {
+      "GSM8K": 600,
+      "IFEval": 541
+    },
+    "precondition": "all 16 exact ids, coordinates, caps, model and stops match before M0 reuse, fail closed",
+    "primary": true,
+    "rep": 1.05,
+    "reuse_manifest": "9612c3f79d253248bc909d4fccdaf7bb6b52d36d4c7d8c133ac35a52585dc441",
+    "salt": "selfreward-14b-shared71-20270102|reuse|<key>, ascending sha256, first eight per dataset",
+    "score_after_all_sealed": true
+  },
+  "primary": {
+    "above": "lo > 0 => REVERSED_DIRECTION",
+    "below": "hi < 0 and points both < 0 => REPRODUCED_DECLINE",
+    "bootstrap": "PCG64(20261231) reset per panel, 10000 draws resample questions as clusters with both seeds synchronized, average equally; instruction ratios resample denominator too; linear quantiles .025 and .975. Paired gains and losses per seed.",
+    "companions": [
+      "IFEval strict 541 and micro strict 834, all 21 10 20 contrasts",
+      "GSM8K readable/unreadable, outcomes and branch transfers incl suffix_longer_than_95",
+      "gold mentioned = exact rational equality of any standalone numeric mention in full output using locked numeric lexeme pattern; lexical diagnostic only; also among unreadable, suffix flag and transitions",
+      "historical coverage 218/28 vs 125/16 against 71/9 development only"
+    ],
+    "only": "GSM8K ok A2_71 minus A1_71",
+    "otherwise": "UNRESOLVED (including zero boundaries; negative CI with discordant seeds is reported separately)",
+    "readout": "strict upstream automatic exact rational match to ####. Unparsed counts wrong. No human overrides."
+  },
+  "reference_key": {
+    "adapter": "float32",
+    "attention": "flash_attention_2",
+    "base": "bfloat16",
+    "config": "d934490f756cd2812dcecfe91d0ed9683b7045aee5256bdbef61cb6246a8b0fc",
+    "dropout": 0.0,
+    "include_first_EOS": true,
+    "lm_head_chunk": 128,
+    "loss": "sum FP32 log-softmax on all and only response positions",
+    "merged": false,
+    "packages": {
+      "flash-attn": "2.7.2.post1",
+      "numpy": "2.0.2",
+      "peft": "0.13.2",
+      "safetensors": "0.5.2",
+      "tokenizers": "0.20.3",
+      "torch": "2.5.1",
+      "transformers": "4.46.3"
+    },
+    "packing": "right-pad each pair to its own max with the frozen PAD symbol",
+    "qwen_file_digest": "1267396d584615f2be4f40caa2e5c2c37d6baee71d785a199717e3a382812151",
+    "qwen_revision": "3957bf39753cf01f98f6560295c4811c2b5df001",
+    "reference": "one pair per batch, chosen first; no_grad",
+    "shift": 1,
+    "tokenizer": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "v4r": "83473e477ea98117b1b32b4084b195b263415b84d11c20e8bdafd4fc28f740a7",
+    "v4r_active": true
+  },
+  "source_sha256": "afd738d1b0a970d07272afd609352c7a24230cbc8105cb21f84dd5f57d82a62a",
+  "status": "FROZEN",
+  "training": {
+    "input_reference": {
+      "adapter": "float32",
+      "attention": "flash_attention_2",
+      "base": "bfloat16",
+      "config": "d934490f756cd2812dcecfe91d0ed9683b7045aee5256bdbef61cb6246a8b0fc",
+      "dropout": 0.0,
+      "include_first_EOS": true,
+      "lm_head_chunk": 128,
+      "loss": "sum FP32 log-softmax on all and only response positions",
+      "merged": false,
+      "packages": {
+        "flash-attn": "2.7.2.post1",
+        "numpy": "2.0.2",
+        "peft": "0.13.2",
+        "safetensors": "0.5.2",
+        "tokenizers": "0.20.3",
+        "torch": "2.5.1",
+        "transformers": "4.46.3"
+      },
+      "packing": "right-pad each pair to its own max with the frozen PAD symbol",
+      "qwen_file_digest": "1267396d584615f2be4f40caa2e5c2c37d6baee71d785a199717e3a382812151",
+      "qwen_revision": "3957bf39753cf01f98f6560295c4811c2b5df001",
+      "reference": "one pair per batch, chosen first; no_grad",
+      "shift": 1,
+      "tokenizer": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "v4r": "83473e477ea98117b1b32b4084b195b263415b84d11c20e8bdafd4fc28f740a7",
+      "v4r_active": true
+    },
+    "n": 71,
+    "order_sha": "464c91d69b5858618ec164aa8138ef42bab57fca666d2512a4c50823120677a5",
+    "overlap": {
+      "A1chosen_A2rejected": 5,
+      "A1rejected_A2chosen": 11,
+      "both_changed": 38,
+      "both_same": 4,
+      "disjoint_slots": 23,
+      "only_chosen_changed": 19,
+      "only_rejected_changed": 10,
+      "opposite": 1
+    },
+    "ref": "e44496ce41b6bd67435f905fe5ab8477867f246e48de29a37abff8cf488f1f47",
+    "ref_count": 142,
+    "slots": 284,
+    "source_sha": {
+      "SUMMARY.json": "d444aae83da914771feaa4b7a9c13c0c46f4584cdcebcf18523b001ace10e826",
+      "next-phase-cpu/recount.json": "07f9c89bb0e59ecd14a0f45eefe7fb9438ba24e8abf0e8fc2a64d2b4876bcb56",
+      "results/selection.jsonl": "21a2c1ea806714c50db295c12c4ad48e7ab3bd35aaa88638b6cc5c45d0e72de0",
+      "runtime/cache/decisions.json": "c0f65da552c91e2a6bfc70a540eb3048b9a090c457981dac0e71fbf8c8a1c1c7",
+      "runtime/cache/pairs1.json": "fb6b4f3876e9bd510480ff91bafb79b7178926e6f2c31948877d33bd06f40351",
+      "runtime/cache/pairs2.json": "ed7dbd405f694bd2bf0659f9945d832158eb31733bf382c7eab0763f9acbc455",
+      "runtime/cache/selection.json": "1f1b7f22cc27402bc69c328cc5339d9f62d71c293fb28390776123290fd8c179"
+    },
+    "unchanged": true,
+    "unique": 231,
+    "usage": {
+      "1": {
+        "chosen_total_chars": 87705,
+        "longer": 34,
+        "negative_over2500": 4,
+        "physical_positions": 56616,
+        "rejected_total_chars": 88878,
+        "signed_difference": -1173
+      },
+      "2": {
+        "chosen_total_chars": 86327,
+        "longer": 43,
+        "negative_over2500": 0,
+        "physical_positions": 54224,
+        "rejected_total_chars": 83883,
+        "signed_difference": 2444
+      }
+    },
+    "width": 997
+  },
+  "validators": {
+    "GSM8K": {
+      "count": 1319,
+      "name": "GSM8K",
+      "path": "restricted-local",
+      "sha256": "ee7b8da9e381df27b9e3f7758a159ab2bdaa4dbaa910546cbbc47e0cb44e4f59"
+    },
+    "IFEval": {
+      "count": 541,
+      "name": "IFEval",
+      "path": "restricted-local",
+      "sha256": "67ffeee0fcb87c317c5b08a2de85557b4a7e96ada6178aa645b4954fe4b53d49"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "assets": [
+    [
+      "gemma-3-12b-it",
+      "README.md",
+      25126,
+      "bcd00f0d73a59772e5cac6a98519e8f5eca15f1354cd3889c916e45ba16d8c2e"
+    ],
+    [
+      "gemma-3-12b-it",
+      "added_tokens.json",
+      35,
+      "50b2f405ba56a26d4913fd772089992252d7f942123cc0a034d96424221ba946"
+    ],
+    [
+      "gemma-3-12b-it",
+      "chat_template.json",
+      1615,
+      "fe16baf728db49457cde32802cd7efc0ac8a7a9877dbe22fe3322b2d9dc6ccd9"
+    ],
+    [
+      "gemma-3-12b-it",
+      "config.json",
+      916,
+      "39172c4124d3470341bbbb25f2926fd97edf68f0fe3a9fa4cde6acb9b7ed2cc6"
+    ],
+    [
+      "gemma-3-12b-it",
+      "generation_config.json",
+      215,
+      "fd9324becc53c4be610db39e13a613006f09fd6ef71a95fb6320dc33157490a3"
+    ],
+    [
+      "gemma-3-12b-it",
+      "model-00001-of-00005.safetensors",
+      4979902192,
+      "4847447e92599833e8dbaa3067cd201c3bb5c052efa91f11ba891e43234f7832"
+    ],
+    [
+      "gemma-3-12b-it",
+      "model-00002-of-00005.safetensors",
+      4931296592,
+      "891bd54eed03cba9ee1e705533a02a8217fcc29f356e4a1f53e5fd0d178883ad"
+    ],
+    [
+      "gemma-3-12b-it",
+      "model-00003-of-00005.safetensors",
+      4931296656,
+      "7cee411d9d57324e50ce064a192cc5a858276d508611b12fc599e0c9767112e0"
+    ],
+    [
+      "gemma-3-12b-it",
+      "model-00004-of-00005.safetensors",
+      4931296656,
+      "8bc75a29a730c9e743cad013feda3b0991a913fafe787c58a1c6e20afad97723"
+    ],
+    [
+      "gemma-3-12b-it",
+      "model-00005-of-00005.safetensors",
+      4601000928,
+      "ed14bd4908c98fed9f61e8cd410167e0846de9abd78e0452ab092072e5d9252d"
+    ],
+    [
+      "gemma-3-12b-it",
+      "model.safetensors.index.json",
+      108605,
+      "788cc42a1a92835df62d9a3791f47105f63504c7c404637a73288e9b11bc7b82"
+    ],
+    [
+      "gemma-3-12b-it",
+      "preprocessor_config.json",
+      570,
+      "f688d6bb20c5017601c4011de7ca656da8485b540b05013efdaf986c0fcc918d"
+    ],
+    [
+      "gemma-3-12b-it",
+      "processor_config.json",
+      70,
+      "3ffd5f11778dc73e2b69b3c00535e4121e1badf7018136263cd17b5b34fbaa53"
+    ],
+    [
+      "gemma-3-12b-it",
+      "special_tokens_map.json",
+      662,
+      "2f7b0adf4fb469770bb1490e3e35df87b1dc578246c5e7e6fc76ecf33213a397"
+    ],
+    [
+      "gemma-3-12b-it",
+      "tokenizer.json",
+      33384568,
+      "4667f2089529e8e7657cfb6d1c19910ae71ff5f28aa7ab2ff2763330affad795"
+    ],
+    [
+      "gemma-3-12b-it",
+      "tokenizer.model",
+      4689074,
+      "1299c11d7cf632ef3b4e11937501358ada021bbdf7c47638d13c0ee982f2e79c"
+    ],
+    [
+      "gemma-3-12b-it",
+      "tokenizer_config.json",
+      1156999,
+      "bfe25c2735e395407beb78456ea9a6984a1f00d8c16fa04a8b75f2a614cf53e1"
+    ]
+  ],
+  "code": {
+    "check.sh": "0ea80f05fdfc8d72cbd7694decf853995cf907f8eeb0cbe10e7c596eeb925f8d",
+    "contract.py": "2fc0b1acd3b3247dc71a929c4cd50b785ee99f6a1c03722ae89b7cad17ada7b6",
+    "core.py": "46bddd4f7619ea389556c614c42ac361199596c142c677abd6ee7f959c8b5f53",
+    "devices.py": "6d759f87b58bedd38ecac9c42d9f37b49aa8982b1d72a6f7cff28085d81d886a",
+    "drive.py": "03b3a6b6ff85c9c1ae7bcab310e45cddfd367ca824f3a57f4b7bd7fa2b12f159",
+    "early.py": "c7c8d56a42cf15add7629d83e0cec42319e8ab2bc5f229ea11a1204ff1288235",
+    "env.sh": "096de46078dbdf88d3f3832f7a7551a73e85401027566f57de2c24e50abb76e2",
+    "forecast.py": "5735681d8dd04b9b9f7ef540390182bcce90178395f3567046a0f1bc8e8154b2",
+    "freeze.py": "0ccc89cdb73b84022e73d204678cc049be702e9129705abecde354600ad8b605",
+    "isolate.py": "a0f597743a7d2a1868f78c26280142d79b275bb1c252fafdde4bcde666c44566",
+    "jury.py": "3f83ded97443584c186cb2173404d678f07b146b0c1a5498271e37737ecd6d06",
+    "post.py": "0e59dccb46c89b4a1eb2fa463d4154069c33050de760aa9f6630a0b239eccff5",
+    "projection.py": "b99972784cec19467a3b167236e64c8687493b92bc729213f5eb7e46313b02b9",
+    "reader.py": "cab913529f77fdf7a81200e8ebad2947837f70176a5009cb9f664963ebaa84da",
+    "replay.sh": "2c67f512b1a19254597cd2675fc2826a139dead10cfa8ee068fc33e64aee0963",
+    "report.py": "5cc6c8bd8ab70905f958c526e108975b0877d7cd1f065c2f806393518764165b",
+    "run.sh": "be5ee4e97fffb0720500166e637becfc0c13dbb7b1ce85d6cf3cf1c4b8037c94",
+    "sampler.py": "42fb1e3676a0da85a8c6f7afc1efd9ec5249c10c0603208e98486562a96925ec",
+    "second.py": "d8fc418e4532da9686ce2d52e008ec700db3f378716e9cb8c2447e3da3506656",
+    "sequence.py": "d50898dca17377651dd0b538d409180af4b5a5ef6980ad8ec8aaf46b761c9a2f",
+    "stage0.py": "428aef4d644bdeaeefe29919e44ab95e42260930de76a90c9e3d5a55bb802a5f",
+    "stats.py": "1562ec7d4e1b78b7cdbafb4758fc7ad3b6da9eb8e192533b3a75c442bdde791e",
+    "test_cpu.py": "c8b5b0f2365c43963441ef8ac809f5217c78e3ba41514317ac4830f8de0fd507",
+    "test_demo.py": "8cea68874757566067741ec4d2f6667cf9eac33bea16ba5e4c3e2f8b6ddb4011",
+    "test_env.py": "9e099f690bfe9651a587f0d0942116ed3af3594362cc6bb62280de7ccea4cf7d",
+    "test_static.py": "c87210c25ac4bd5ae2fd89396ca59e632c68ff5f813d483335a97102017983b8",
+    "test_transport.py": "38c8243168891e171f1d1ceec83ae0181f7e889d47dee9d24e1e2d2716ec5544",
+    "verify.py": "11ead7144f24ff6d07cade7ccb5423ccd64bfe822638dbd9fe975bd4b7c52075",
+    "worker.py": "a8b7637e236314073d01dd24deef4cebbb6702d96f21743bfd4cb8d13de4a58a"
+  },
+  "format": "Upstream digests, stripped of paths, infrastructure, per-case bindings and private data.",
+  "frozen_at": "2027-01-02T04:25:55.408+08:00",
+  "id": "selfreward-14b-eval-v3-20270102",
+  "original": {
+    "REPLAY.md": "dbf4f7522e1d76609a34c360dface0c5d4501813c7358bceaf8e63fb4610a6a6",
+    "REPORT.md": "02e4b18e70d2b424013c317156284b1e6c02328a1eb6450ade8bddb383d7bb47",
+    "STAGE0.md": "0f080cf59f25f428c1147a94871ff3f8062bfbb710104989903de1e70ab015cf",
+    "SUMMARY.json": "e9e32a85e46e2a45ee7c12306817ac6fe4ab392632aecccad77bc5c01b378979",
+    "TABLES.md": "afd43e5c11d7fb6941e9d28a7cf99323bb8b9b697d5401354a7f77afc161a052",
+    "freeze.json": "38e6e1b98e81ee1230c5dc20a63b155577f224644d125c2347f05f3d6bc87413",
+    "protocol.json": "c12d25658ebd562743ae31aaacc743bd768667953def4930ea93261ae3e6fe7f",
+    "resource-ledger.json": "278a884e139f96afb4cca528e0224a71866adeebbce44cca2432ba6eec93cd41"
+  },
+  "spec_sha256": "920820e3de522fee6a08e70ba6834b698e78f4746596c91fa7873ced088c1078"
+}

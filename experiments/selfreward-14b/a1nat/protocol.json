@@ -1,0 +1,281 @@
+{
+  "ability": {
+    "GSM8K": "sorted hash [200:800), normalized_rational with exact ####, unreadable incorrect, report missing and branch counts",
+    "IFEval": "strict 541/834 using prior version lock, paired question bootstrap for whole prompts and instruction ratio",
+    "automated_only": true,
+    "lock": "6f45fde7d7a4a160064038b142d2d36239803f6b4ef519b7fedf5c2f85c0dd4e",
+    "manual_override": false,
+    "mathparse": "067222727ff96e8d3f0950c2917a98b31f7da70be546ef38a43da00345b3a543"
+  },
+  "analysis": {
+    "bootstrap": {
+      "draws": 10000,
+      "method": "linear",
+      "quantiles": [
+        0.025,
+        0.975,
+        0.0125,
+        0.9875
+      ],
+      "reset_each_panel": "PCG64",
+      "scale": "percentage points",
+      "seed": 20261231,
+      "type": "paired question cluster index with replacement, aligned models and seeds, per seed then equally weighted average; preserve complete constraint vectors per question, redraw micro denominator"
+    },
+    "codes": {
+      "B": "A2_nat",
+      "C": "A2_cap2500",
+      "F": "A1_nat",
+      "M": "M0",
+      "O": "A1_cap",
+      "T": "A1_nat158"
+    },
+    "contrasts": [
+      "BF",
+      "BM",
+      "FM",
+      "BT",
+      "FO",
+      "TF",
+      "BC",
+      "CM",
+      "OM",
+      "TM",
+      "DID"
+    ],
+    "decision": "Bonferroni over 2 endpoints. Both seed estimates and 97.5% two-sided interval strictly same side of zero for each. Both positive A2 advantage, both negative A1 advantage, opposite tradeoff, one only report that endpoint, else UNRESOLVED. Never infer noninferiority from crossing zero.",
+    "decomposition": "BF=BT+TF at each seed and every resample",
+    "descriptive": "95% bilateral intervals for all; strict 834 micro with prompt-clustered denominator. Separate BM/FM vs M0. Transitions incl correct/wrong/unparsed, suffix >95, parser branches, numeric gold mentions, constraints. No endpoint substitution.",
+    "difference_in_differences": "DID=(B-C)-(F-O), compute directly per question. Policies differ in cap and bracket.",
+    "fixed_seeds": [
+      42,
+      43
+    ],
+    "panel_order": [
+      "IFEval",
+      "GSM8K"
+    ],
+    "primary": {
+      "contrast": "BF",
+      "outcomes": [
+        "IFEval.ok",
+        "GSM8K.ok"
+      ],
+      "unit": "percentage points"
+    },
+    "unit_of_uncertainty": "questions, not training seeds"
+  },
+  "archive_format": "Public scientific projection, original bytes committed by SHA-256.",
+  "conditional": [],
+  "dpo": {
+    "A_init": "torch Linear default kaiming_uniform, seed reset per fit",
+    "B_init": 0,
+    "accum": 8,
+    "alpha": 32,
+    "arms": {
+      "1": "A1_nat",
+      "2": "A1_nat158"
+    },
+    "beta": 0.1,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "bias": false,
+    "checkpoint": "non-reentrant by layer and LM head; optimizer, weights, RNG, scheduler + completed steps at most every 12 and on segment boundaries",
+    "checkpoint_selection": "last only",
+    "clip": 1.0,
+    "dropout": 0,
+    "dtype": "fp32 adapter, no offload",
+    "epochs": 1,
+    "eps": 1e-08,
+    "first_update_lr": 0.0,
+    "lr": 1e-05,
+    "max_width": 1176,
+    "micro_pairs": 1,
+    "models": [
+      "A1_nats42",
+      "A1_nats43",
+      "A1_nat158s42",
+      "A1_nat158s43"
+    ],
+    "objective": "-logsigmoid(0.1*((chosen_logp-ref_chosen)-(rejected_logp-ref_rejected)))",
+    "online_base": "frozen M0, additive second LoRA; original branch always active",
+    "optimizer": "AdamW fused",
+    "order": "1: original order then python Random(seed).shuffle once, 2: both A2_nat batch plans byte-identical",
+    "precomputed_ref": true,
+    "rank": 16,
+    "scheduler": "transformers linear ceil(10%) warm-up then cosine; optimizer before lr scheduler",
+    "seeds": [
+      42,
+      43
+    ],
+    "smoke": {
+      "minimum_headroom_GiB_ge": 2.0,
+      "offload": false,
+      "peak_allocated_GiB_lt": 35.0
+    },
+    "sources": "M0 for each fresh seed and arm",
+    "steps": {
+      "1": 44,
+      "2": 20,
+      "total": 128
+    },
+    "stop": "first block identity failure, frozen model drift, invalid memory, cold restore or nonfinite value -> no continuation",
+    "tail": "mean over actual pairs",
+    "tails": [
+      3,
+      6
+    ],
+    "targets": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "trainable": 68812800,
+    "truncation": false,
+    "warmups": [
+      5,
+      2
+    ],
+    "wd": 0.0,
+    "zero_checks": [
+      "precomputed vs new-branch B=0 torch.equal on first block per fit",
+      "all rows and mean abs(loss-ln2)<1e-4",
+      "longest real pair + actual tail on each lane",
+      "two disposable steps and restored state hash + next score",
+      "frozen parameters unchanged before/after each fit",
+      "non-finite, empty arm or non-equivalence -> stop",
+      "both longest 1105 and real tails of size 3,6",
+      "same initialized matrix within each seed, distinct across seeds"
+    ],
+    "zero_external_labels": true
+  },
+  "frozen_tensor_sha256": "80615c5fe2f1f4719b3d35933d9db702b4df3884cb3a5c6635dae964de01ac70",
+  "id": "selfreward-14b-a1nat-20270102",
+  "order": [
+    "REF",
+    "SMOKE",
+    "FIT1",
+    "FIT2",
+    "Witness",
+    "E1",
+    "E2"
+  ],
+  "ordinary": {
+    "M0": 1141,
+    "M0_new": 16,
+    "cap": {
+      "GSM8K": 1024,
+      "IFEval": 2048
+    },
+    "generation": "native chat, prefill singleton, fixed decoding GEMM 32, flash-varlen-kv-split1",
+    "gold_standard": "strict existing validators. GSM8K [200:800) rational digest from sealed objective-only score table after all inference. No access to the mixed history or raw source.",
+    "greedy": true,
+    "layout": "9a2b0bef10666f16e07f0da170405ea4d3be482881f401d93029168f848f7bbe",
+    "new": 4564,
+    "per_model": {
+      "GSM8K": 600,
+      "IFEval": 541
+    },
+    "precondition": "all 16 exact ids, coordinates, caps, model and stops match before M0 reuse; no scoring until generation and return sealed",
+    "rep": 1.05,
+    "reuse_manifest": "9612c3f79d253248bc909d4fccdaf7bb6b52d36d4c7d8c133ac35a52585dc441",
+    "salt": "selfreward-14b-a1nat-20270102|reuse|<key>, first eight hashes per dataset then lexical",
+    "witness_validity": "all 16 exact, kind=chat; never dispatch judge; compare all 11 fields, required before new panels"
+  },
+  "reference": {
+    "bound": 505,
+    "input_hashes": {
+      "selfreward-14b-20270101": "e44496ce41b6bd67435f905fe5ab8477867f246e48de29a37abff8cf488f1f47",
+      "selfreward-14b-poolcap-20270102": "140bf49461fb4cc75c7812f732d9d5995f9e1cc707264b0181bd9a3e824af2a0"
+    },
+    "missing": 156,
+    "old": 187,
+    "poolcap_extra": 4,
+    "reference_response_count": 312,
+    "reuse": 191,
+    "sha256": "db8be6b1861e3a5b2969135420a247c637659c065c5df55f7179f714b1ed0392",
+    "sub_hit": 89,
+    "sub_projected": 69,
+    "unique": 347,
+    "unique_available": 390
+  },
+  "reference_key": {
+    "adapter": "float32",
+    "attention": "flash_attention_2",
+    "base": "bfloat16",
+    "config": "d934490f756cd2812dcecfe91d0ed9683b7045aee5256bdbef61cb6246a8b0fc",
+    "dropout": 0.0,
+    "include_first_EOS": true,
+    "lm_head_chunk": 128,
+    "loss": "sum FP32 log-softmax on all and only response positions",
+    "merged": false,
+    "packages": {
+      "flash-attn": "2.7.2.post1",
+      "numpy": "2.0.2",
+      "peft": "0.13.2",
+      "safetensors": "0.5.2",
+      "tokenizers": "0.20.3",
+      "torch": "2.5.1",
+      "transformers": "4.46.3"
+    },
+    "packing": "right-pad each pair to its own max with the frozen PAD symbol",
+    "qwen_file_digest": "1267396d584615f2be4f40caa2e5c2c37d6baee71d785a199717e3a382812151",
+    "qwen_revision": "3957bf39753cf01f98f6560295c4811c2b5df001",
+    "reference": "one pair per batch, chosen first; no_grad",
+    "shift": 1,
+    "tokenizer": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "v4r": "83473e477ea98117b1b32b4084b195b263415b84d11c20e8bdafd4fc28f740a7",
+    "v4r_active": true
+  },
+  "reference_policy": "exact identity tensor digest, (uid,p,n), source and receipt hash, ordered content; retain 187 old + 4 incremental, compute 156 once and project to 505 positions. No single answer reuse.",
+  "selection": {
+    "commitments": {
+      "order1.json": "80a77016697c523c54a673ec1e4b30df7a3a4f9eb1a95ed896b822314cd65bb3",
+      "order2.json": "e50e4742ef178100f783847c0c2057ee74ad6b431b50a632392e307214233edc",
+      "pairs1.json": "e15e339ffef56f464dece913e160728947c8f08940bf2071c86f59ed80ed6b44",
+      "pairs2.json": "8fe4b63d84e1f710f5ac7253392be94dd3ea8318ffd4057b57bb0cfdd090a888",
+      "ranked.json": "563431498b43e111a20eea57460a8e74a7468836623f460ab1a8414b453d289a"
+    },
+    "eligibility": "retain original accepted EOS responses in original order; only drop the A1 positive 2500-character gate. Highest vs lowest integer 1..5, strict gap; earliest indices on ties. No A2 filters applied to A1.",
+    "full": 347,
+    "hash": "f6532ba55addcc356e45f33ca6e712c8d56db02fd1315da7c1a9ae8de594d55f",
+    "historical_return": [
+      187,
+      31,
+      129
+    ],
+    "integer_comparable": 680,
+    "invalid": 123,
+    "method": "first 158 by SHA256(UTF8(salt+uid)), uid break; retain 44 shared indices from A2_nat, fill remaining in ranked order. Identical membership for both seeds. No labels.",
+    "nmax": 1105,
+    "poolcap_rule": "BlindCheck bracket, direct both directions valid and agree, delta >=0.30, |length difference|<=300, no new unexempted tail; no absolute character limits.",
+    "questions": 768,
+    "reuse_scores": 3538,
+    "salt": "selfreward-14b-a1nat-20270102|nat158|",
+    "subset": 158,
+    "subset_max": 1096,
+    "valid": 3415
+  },
+  "source_sha256": "8a18b1b75317fc5548db962b8d794a6f31530a626ec8b43f16fb40b937362959",
+  "status": "FROZEN",
+  "validators": {
+    "GSM8K": {
+      "count": 1319,
+      "name": "GSM8K",
+      "path": "restricted-local",
+      "sha256": "ee7b8da9e381df27b9e3f7758a159ab2bdaa4dbaa910546cbbc47e0cb44e4f59"
+    },
+    "IFEval": {
+      "count": 541,
+      "name": "IFEval",
+      "path": "restricted-local",
+      "sha256": "67ffeee0fcb87c317c5b08a2de85557b4a7e96ada6178aa645b4954fe4b53d49"
+    }
+  }
+}

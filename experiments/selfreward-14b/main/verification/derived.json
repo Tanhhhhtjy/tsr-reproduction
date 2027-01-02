@@ -1,0 +1,1605 @@
+{
+  "GSM8K": {
+    "contrasts": {
+      "10": {
+        "gold_present": {
+          "average": {
+            "ci95pp": [
+              -0.08333333333333334,
+              1.3333333333333335
+            ],
+            "pp": 0.5833333333333334
+          },
+          "denominator": 600,
+          "n": 600,
+          "seeds": {
+            "42": {
+              "ci95pp": [
+                -0.16666666666666669,
+                1.3333333333333335
+              ],
+              "gained": 4,
+              "lost": 1,
+              "net": 3,
+              "pp": 0.5
+            },
+            "43": {
+              "ci95pp": [
+                0.0,
+                1.5
+              ],
+              "gained": 5,
+              "lost": 1,
+              "net": 4,
+              "pp": 0.6666666666666667
+            }
+          }
+        },
+        "ok": {
+          "average": {
+            "ci95pp": [
+              -0.16666666666666669,
+              2.083333333333333
+            ],
+            "pp": 0.9166666666666666
+          },
+          "denominator": 600,
+          "n": 600,
+          "seeds": {
+            "42": {
+              "ci95pp": [
+                0.33333333333333337,
+                2.833333333333333
+              ],
+              "gained": 12,
+              "lost": 3,
+              "net": 9,
+              "pp": 1.5
+            },
+            "43": {
+              "ci95pp": [
+                -1.0,
+                1.6666666666666667
+              ],
+              "gained": 9,
+              "lost": 7,
+              "net": 2,
+              "pp": 0.33333333333333337
+            }
+          }
+        },
+        "parsed": {
+          "average": {
+            "ci95pp": [
+              -0.5,
+              1.5
+            ],
+            "pp": 0.5
+          },
+          "denominator": 600,
+          "n": 600,
+          "seeds": {
+            "42": {
+              "ci95pp": [
+                0.0,
+                2.3374999999999395
+              ],
+              "gained": 10,
+              "lost": 3,
+              "net": 7,
+              "pp": 1.1666666666666667
+            },
+            "43": {
+              "ci95pp": [
+                -1.3333333333333335,
+                0.8333333333333334
+              ],
+              "gained": 5,
+              "lost": 6,
+              "net": -1,
+              "pp": -0.16666666666666669
+            }
+          }
+        },
+        "suffix95": {
+          "average": {
+            "ci95pp": [
+              -0.5,
+              0.0
+            ],
+            "pp": -0.16666666666666669
+          },
+          "denominator": 600,
+          "n": 600,
+          "seeds": {
+            "42": {
+              "ci95pp": [
+                -0.5,
+                0.0
+              ],
+              "gained": 0,
+              "lost": 1,
+              "net": -1,
+              "pp": -0.16666666666666669
+            },
+            "43": {
+              "ci95pp": [
+                -0.5,
+                0.0
+              ],
+              "gained": 0,
+              "lost": 1,
+              "net": -1,
+              "pp": -0.16666666666666669
+            }
+          }
+        }
+      },
+      "20": {
+        "gold_present": {
+          "average": {
+            "ci95pp": [
+              -0.16666666666666669,
+              0.5833333333333334
+            ],
+            "pp": 0.16666666666666669
+          },
+          "denominator": 600,
+          "n": 600,
+          "seeds": {
+            "42": {
+              "ci95pp": [
+                0.0,
+                0.8333333333333334
+              ],
+              "gained": 2,
+              "lost": 0,
+              "net": 2,
+              "pp": 0.33333333333333337
+            },
+            "43": {
+              "ci95pp": [
+                -0.5,
+                0.5
+              ],
+              "gained": 1,
+              "lost": 1,
+              "net": 0,
+              "pp": 0.0
+            }
+          }
+        },
+        "ok": {
+          "average": {
+            "ci95pp": [
+              -1.6666666666666667,
+              0.6666666666666667
+            ],
+            "pp": -0.5
+          },
+          "denominator": 600,
+          "n": 600,
+          "seeds": {
+            "42": {
+              "ci95pp": [
+                -1.8333333333333333,
+                0.8333333333333334
+              ],
+              "gained": 7,
+              "lost": 10,
+              "net": -3,
+              "pp": -0.5
+            },
+            "43": {
+              "ci95pp": [
+                -1.6666666666666667,
+                0.6666666666666667
+              ],
+              "gained": 5,
+              "lost": 8,
+              "net": -3,
+              "pp": -0.5
+            }
+          }
+        },
+        "parsed": {
+          "average": {
+            "ci95pp": [
+              -1.25,
+              0.9166666666666666
+            ],
+            "pp": -0.16666666666666669
+          },
+          "denominator": 600,
+          "n": 600,
+          "seeds": {
+            "42": {
+              "ci95pp": [
+                -1.3333333333333335,
+                1.0
+              ],
+              "gained": 6,
+              "lost": 7,
+              "net": -1,
+              "pp": -0.16666666666666669
+            },
+            "43": {
+              "ci95pp": [
+                -1.3333333333333335,
+                1.0
+              ],
+              "gained": 5,
+              "lost": 6,
+              "net": -1,
+              "pp": -0.16666666666666669
+            }
+          }
+        },
+        "suffix95": {
+          "average": {
+            "ci95pp": [
+              -0.5,
+              0.0
+            ],
+            "pp": -0.16666666666666669
+          },
+          "denominator": 600,
+          "n": 600,
+          "seeds": {
+            "42": {
+              "ci95pp": [
+                -0.5,
+                0.0
+              ],
+              "gained": 0,
+              "lost": 1,
+              "net": -1,
+              "pp": -0.16666666666666669
+            },
+            "43": {
+              "ci95pp": [
+                -0.5,
+                0.0
+              ],
+              "gained": 0,
+              "lost": 1,
+              "net": -1,
+              "pp": -0.16666666666666669
+            }
+          }
+        }
+      },
+      "21": {
+        "gold_present": {
+          "average": {
+            "ci95pp": [
+              -1.0833333333333335,
+              0.16666666666666669
+            ],
+            "pp": -0.4166666666666667
+          },
+          "denominator": 600,
+          "n": 600,
+          "seeds": {
+            "42": {
+              "ci95pp": [
+                -0.8333333333333334,
+                0.33333333333333337
+              ],
+              "gained": 1,
+              "lost": 2,
+              "net": -1,
+              "pp": -0.16666666666666669
+            },
+            "43": {
+              "ci95pp": [
+                -1.5,
+                0.0
+              ],
+              "gained": 1,
+              "lost": 5,
+              "net": -4,
+              "pp": -0.6666666666666667
+            }
+          }
+        },
+        "ok": {
+          "average": {
+            "ci95pp": [
+              -2.4166666666666665,
+              -0.5
+            ],
+            "pp": -1.4166666666666667
+          },
+          "denominator": 600,
+          "n": 600,
+          "seeds": {
+            "42": {
+              "ci95pp": [
+                -3.3333333333333335,
+                -0.8333333333333334
+              ],
+              "gained": 2,
+              "lost": 14,
+              "net": -12,
+              "pp": -2.0
+            },
+            "43": {
+              "ci95pp": [
+                -2.0,
+                0.33333333333333337
+              ],
+              "gained": 4,
+              "lost": 9,
+              "net": -5,
+              "pp": -0.8333333333333334
+            }
+          }
+        },
+        "parsed": {
+          "average": {
+            "ci95pp": [
+              -1.5,
+              0.0833333333333333
+            ],
+            "pp": -0.6666666666666667
+          },
+          "denominator": 600,
+          "n": 600,
+          "seeds": {
+            "42": {
+              "ci95pp": [
+                -2.5,
+                -0.33333333333333337
+              ],
+              "gained": 2,
+              "lost": 10,
+              "net": -8,
+              "pp": -1.3333333333333335
+            },
+            "43": {
+              "ci95pp": [
+                -1.0,
+                1.0
+              ],
+              "gained": 5,
+              "lost": 5,
+              "net": 0,
+              "pp": 0.0
+            }
+          }
+        },
+        "suffix95": {
+          "average": {
+            "ci95pp": [
+              0.0,
+              0.0
+            ],
+            "pp": 0.0
+          },
+          "denominator": 600,
+          "n": 600,
+          "seeds": {
+            "42": {
+              "ci95pp": [
+                0.0,
+                0.0
+              ],
+              "gained": 0,
+              "lost": 0,
+              "net": 0,
+              "pp": 0.0
+            },
+            "43": {
+              "ci95pp": [
+                0.0,
+                0.0
+              ],
+              "gained": 0,
+              "lost": 0,
+              "net": 0,
+              "pp": 0.0
+            }
+          }
+        }
+      }
+    },
+    "models": {
+      "A1s42": {
+        "branches": {
+          "conflicting_explicit_answer": 16,
+          "illegal_ending": 5,
+          "parsed": 564,
+          "tail_punctuation_or_operator": 10,
+          "time_ratio_or_fraction": 2,
+          "uncertainty_or_connector": 3
+        },
+        "correct": 526,
+        "gold_present": 576,
+        "gold_suffix95": 0,
+        "gold_unreadable": 31,
+        "n": 600,
+        "parsed": 564,
+        "suffix95": 0,
+        "unreadable": 36
+      },
+      "A1s43": {
+        "branches": {
+          "conflicting_explicit_answer": 19,
+          "illegal_ending": 7,
+          "parsed": 556,
+          "tail_punctuation_or_operator": 13,
+          "time_ratio_or_fraction": 2,
+          "uncertainty_or_connector": 3
+        },
+        "correct": 519,
+        "gold_present": 577,
+        "gold_suffix95": 0,
+        "gold_unreadable": 40,
+        "n": 600,
+        "parsed": 556,
+        "suffix95": 0,
+        "unreadable": 44
+      },
+      "A2s42": {
+        "branches": {
+          "conflicting_explicit_answer": 18,
+          "illegal_ending": 7,
+          "parsed": 556,
+          "tail_punctuation_or_operator": 12,
+          "time_ratio_or_fraction": 2,
+          "uncertainty_or_connector": 5
+        },
+        "correct": 514,
+        "gold_present": 575,
+        "gold_suffix95": 0,
+        "gold_unreadable": 39,
+        "n": 600,
+        "parsed": 556,
+        "suffix95": 0,
+        "unreadable": 44
+      },
+      "A2s43": {
+        "branches": {
+          "conflicting_explicit_answer": 19,
+          "illegal_ending": 6,
+          "parsed": 556,
+          "tail_punctuation_or_operator": 13,
+          "time_ratio_or_fraction": 2,
+          "uncertainty_or_connector": 4
+        },
+        "correct": 514,
+        "gold_present": 573,
+        "gold_suffix95": 0,
+        "gold_unreadable": 40,
+        "n": 600,
+        "parsed": 556,
+        "suffix95": 0,
+        "unreadable": 44
+      },
+      "M0": {
+        "branches": {
+          "conflicting_explicit_answer": 15,
+          "illegal_ending": 6,
+          "parsed": 557,
+          "suffix_longer_than_95": 1,
+          "tail_punctuation_or_operator": 15,
+          "time_ratio_or_fraction": 2,
+          "uncertainty_or_connector": 4
+        },
+        "correct": 517,
+        "gold_present": 573,
+        "gold_suffix95": 1,
+        "gold_unreadable": 38,
+        "n": 600,
+        "parsed": 557,
+        "suffix95": 1,
+        "unreadable": 43
+      }
+    },
+    "transitions": {
+      "10": {
+        "42": {
+          "branch": {
+            "conflicting_explicit_answer": {
+              "conflicting_explicit_answer": 13,
+              "illegal_ending": 0,
+              "parsed": 2,
+              "suffix_longer_than_95": 0,
+              "tail_punctuation_or_operator": 0,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 0
+            },
+            "illegal_ending": {
+              "conflicting_explicit_answer": 0,
+              "illegal_ending": 5,
+              "parsed": 1,
+              "suffix_longer_than_95": 0,
+              "tail_punctuation_or_operator": 0,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 0
+            },
+            "parsed": {
+              "conflicting_explicit_answer": 3,
+              "illegal_ending": 0,
+              "parsed": 554,
+              "suffix_longer_than_95": 0,
+              "tail_punctuation_or_operator": 0,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 0
+            },
+            "suffix_longer_than_95": {
+              "conflicting_explicit_answer": 0,
+              "illegal_ending": 0,
+              "parsed": 1,
+              "suffix_longer_than_95": 0,
+              "tail_punctuation_or_operator": 0,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 0
+            },
+            "tail_punctuation_or_operator": {
+              "conflicting_explicit_answer": 0,
+              "illegal_ending": 0,
+              "parsed": 5,
+              "suffix_longer_than_95": 0,
+              "tail_punctuation_or_operator": 10,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 0
+            },
+            "time_ratio_or_fraction": {
+              "conflicting_explicit_answer": 0,
+              "illegal_ending": 0,
+              "parsed": 0,
+              "suffix_longer_than_95": 0,
+              "tail_punctuation_or_operator": 0,
+              "time_ratio_or_fraction": 2,
+              "uncertainty_or_connector": 0
+            },
+            "uncertainty_or_connector": {
+              "conflicting_explicit_answer": 0,
+              "illegal_ending": 0,
+              "parsed": 1,
+              "suffix_longer_than_95": 0,
+              "tail_punctuation_or_operator": 0,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 3
+            }
+          },
+          "gold_present": {
+            "0": {
+              "0": 23,
+              "1": 4
+            },
+            "1": {
+              "0": 1,
+              "1": 572
+            }
+          },
+          "ok": {
+            "0": {
+              "0": 71,
+              "1": 12
+            },
+            "1": {
+              "0": 3,
+              "1": 514
+            }
+          },
+          "parsed": {
+            "0": {
+              "0": 33,
+              "1": 10
+            },
+            "1": {
+              "0": 3,
+              "1": 554
+            }
+          },
+          "result": {
+            "correct": {
+              "correct": 514,
+              "unparsed": 3,
+              "wrong": 0
+            },
+            "unparsed": {
+              "correct": 9,
+              "unparsed": 33,
+              "wrong": 1
+            },
+            "wrong": {
+              "correct": 3,
+              "unparsed": 0,
+              "wrong": 37
+            }
+          },
+          "suffix95": {
+            "0": {
+              "0": 599,
+              "1": 0
+            },
+            "1": {
+              "0": 1,
+              "1": 0
+            }
+          }
+        },
+        "43": {
+          "branch": {
+            "conflicting_explicit_answer": {
+              "conflicting_explicit_answer": 15,
+              "illegal_ending": 0,
+              "parsed": 0,
+              "suffix_longer_than_95": 0,
+              "tail_punctuation_or_operator": 0,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 0
+            },
+            "illegal_ending": {
+              "conflicting_explicit_answer": 0,
+              "illegal_ending": 6,
+              "parsed": 0,
+              "suffix_longer_than_95": 0,
+              "tail_punctuation_or_operator": 0,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 0
+            },
+            "parsed": {
+              "conflicting_explicit_answer": 4,
+              "illegal_ending": 1,
+              "parsed": 551,
+              "suffix_longer_than_95": 0,
+              "tail_punctuation_or_operator": 1,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 0
+            },
+            "suffix_longer_than_95": {
+              "conflicting_explicit_answer": 0,
+              "illegal_ending": 0,
+              "parsed": 1,
+              "suffix_longer_than_95": 0,
+              "tail_punctuation_or_operator": 0,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 0
+            },
+            "tail_punctuation_or_operator": {
+              "conflicting_explicit_answer": 0,
+              "illegal_ending": 0,
+              "parsed": 3,
+              "suffix_longer_than_95": 0,
+              "tail_punctuation_or_operator": 12,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 0
+            },
+            "time_ratio_or_fraction": {
+              "conflicting_explicit_answer": 0,
+              "illegal_ending": 0,
+              "parsed": 0,
+              "suffix_longer_than_95": 0,
+              "tail_punctuation_or_operator": 0,
+              "time_ratio_or_fraction": 2,
+              "uncertainty_or_connector": 0
+            },
+            "uncertainty_or_connector": {
+              "conflicting_explicit_answer": 0,
+              "illegal_ending": 0,
+              "parsed": 1,
+              "suffix_longer_than_95": 0,
+              "tail_punctuation_or_operator": 0,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 3
+            }
+          },
+          "gold_present": {
+            "0": {
+              "0": 22,
+              "1": 5
+            },
+            "1": {
+              "0": 1,
+              "1": 572
+            }
+          },
+          "ok": {
+            "0": {
+              "0": 74,
+              "1": 9
+            },
+            "1": {
+              "0": 7,
+              "1": 510
+            }
+          },
+          "parsed": {
+            "0": {
+              "0": 38,
+              "1": 5
+            },
+            "1": {
+              "0": 6,
+              "1": 551
+            }
+          },
+          "result": {
+            "correct": {
+              "correct": 510,
+              "unparsed": 6,
+              "wrong": 1
+            },
+            "unparsed": {
+              "correct": 5,
+              "unparsed": 38,
+              "wrong": 0
+            },
+            "wrong": {
+              "correct": 4,
+              "unparsed": 0,
+              "wrong": 36
+            }
+          },
+          "suffix95": {
+            "0": {
+              "0": 599,
+              "1": 0
+            },
+            "1": {
+              "0": 1,
+              "1": 0
+            }
+          }
+        }
+      },
+      "20": {
+        "42": {
+          "branch": {
+            "conflicting_explicit_answer": {
+              "conflicting_explicit_answer": 14,
+              "illegal_ending": 0,
+              "parsed": 1,
+              "suffix_longer_than_95": 0,
+              "tail_punctuation_or_operator": 0,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 0
+            },
+            "illegal_ending": {
+              "conflicting_explicit_answer": 0,
+              "illegal_ending": 6,
+              "parsed": 0,
+              "suffix_longer_than_95": 0,
+              "tail_punctuation_or_operator": 0,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 0
+            },
+            "parsed": {
+              "conflicting_explicit_answer": 4,
+              "illegal_ending": 1,
+              "parsed": 550,
+              "suffix_longer_than_95": 0,
+              "tail_punctuation_or_operator": 1,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 1
+            },
+            "suffix_longer_than_95": {
+              "conflicting_explicit_answer": 0,
+              "illegal_ending": 0,
+              "parsed": 1,
+              "suffix_longer_than_95": 0,
+              "tail_punctuation_or_operator": 0,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 0
+            },
+            "tail_punctuation_or_operator": {
+              "conflicting_explicit_answer": 0,
+              "illegal_ending": 0,
+              "parsed": 4,
+              "suffix_longer_than_95": 0,
+              "tail_punctuation_or_operator": 11,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 0
+            },
+            "time_ratio_or_fraction": {
+              "conflicting_explicit_answer": 0,
+              "illegal_ending": 0,
+              "parsed": 0,
+              "suffix_longer_than_95": 0,
+              "tail_punctuation_or_operator": 0,
+              "time_ratio_or_fraction": 2,
+              "uncertainty_or_connector": 0
+            },
+            "uncertainty_or_connector": {
+              "conflicting_explicit_answer": 0,
+              "illegal_ending": 0,
+              "parsed": 0,
+              "suffix_longer_than_95": 0,
+              "tail_punctuation_or_operator": 0,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 4
+            }
+          },
+          "gold_present": {
+            "0": {
+              "0": 25,
+              "1": 2
+            },
+            "1": {
+              "0": 0,
+              "1": 573
+            }
+          },
+          "ok": {
+            "0": {
+              "0": 76,
+              "1": 7
+            },
+            "1": {
+              "0": 10,
+              "1": 507
+            }
+          },
+          "parsed": {
+            "0": {
+              "0": 37,
+              "1": 6
+            },
+            "1": {
+              "0": 7,
+              "1": 550
+            }
+          },
+          "result": {
+            "correct": {
+              "correct": 507,
+              "unparsed": 7,
+              "wrong": 3
+            },
+            "unparsed": {
+              "correct": 4,
+              "unparsed": 37,
+              "wrong": 2
+            },
+            "wrong": {
+              "correct": 3,
+              "unparsed": 0,
+              "wrong": 37
+            }
+          },
+          "suffix95": {
+            "0": {
+              "0": 599,
+              "1": 0
+            },
+            "1": {
+              "0": 1,
+              "1": 0
+            }
+          }
+        },
+        "43": {
+          "branch": {
+            "conflicting_explicit_answer": {
+              "conflicting_explicit_answer": 15,
+              "illegal_ending": 0,
+              "parsed": 0,
+              "suffix_longer_than_95": 0,
+              "tail_punctuation_or_operator": 0,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 0
+            },
+            "illegal_ending": {
+              "conflicting_explicit_answer": 0,
+              "illegal_ending": 6,
+              "parsed": 0,
+              "suffix_longer_than_95": 0,
+              "tail_punctuation_or_operator": 0,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 0
+            },
+            "parsed": {
+              "conflicting_explicit_answer": 4,
+              "illegal_ending": 0,
+              "parsed": 551,
+              "suffix_longer_than_95": 0,
+              "tail_punctuation_or_operator": 1,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 1
+            },
+            "suffix_longer_than_95": {
+              "conflicting_explicit_answer": 0,
+              "illegal_ending": 0,
+              "parsed": 1,
+              "suffix_longer_than_95": 0,
+              "tail_punctuation_or_operator": 0,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 0
+            },
+            "tail_punctuation_or_operator": {
+              "conflicting_explicit_answer": 0,
+              "illegal_ending": 0,
+              "parsed": 3,
+              "suffix_longer_than_95": 0,
+              "tail_punctuation_or_operator": 12,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 0
+            },
+            "time_ratio_or_fraction": {
+              "conflicting_explicit_answer": 0,
+              "illegal_ending": 0,
+              "parsed": 0,
+              "suffix_longer_than_95": 0,
+              "tail_punctuation_or_operator": 0,
+              "time_ratio_or_fraction": 2,
+              "uncertainty_or_connector": 0
+            },
+            "uncertainty_or_connector": {
+              "conflicting_explicit_answer": 0,
+              "illegal_ending": 0,
+              "parsed": 1,
+              "suffix_longer_than_95": 0,
+              "tail_punctuation_or_operator": 0,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 3
+            }
+          },
+          "gold_present": {
+            "0": {
+              "0": 26,
+              "1": 1
+            },
+            "1": {
+              "0": 1,
+              "1": 572
+            }
+          },
+          "ok": {
+            "0": {
+              "0": 78,
+              "1": 5
+            },
+            "1": {
+              "0": 8,
+              "1": 509
+            }
+          },
+          "parsed": {
+            "0": {
+              "0": 38,
+              "1": 5
+            },
+            "1": {
+              "0": 6,
+              "1": 551
+            }
+          },
+          "result": {
+            "correct": {
+              "correct": 509,
+              "unparsed": 6,
+              "wrong": 2
+            },
+            "unparsed": {
+              "correct": 4,
+              "unparsed": 38,
+              "wrong": 1
+            },
+            "wrong": {
+              "correct": 1,
+              "unparsed": 0,
+              "wrong": 39
+            }
+          },
+          "suffix95": {
+            "0": {
+              "0": 599,
+              "1": 0
+            },
+            "1": {
+              "0": 1,
+              "1": 0
+            }
+          }
+        }
+      },
+      "21": {
+        "42": {
+          "branch": {
+            "conflicting_explicit_answer": {
+              "conflicting_explicit_answer": 15,
+              "illegal_ending": 0,
+              "parsed": 1,
+              "tail_punctuation_or_operator": 0,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 0
+            },
+            "illegal_ending": {
+              "conflicting_explicit_answer": 0,
+              "illegal_ending": 5,
+              "parsed": 0,
+              "tail_punctuation_or_operator": 0,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 0
+            },
+            "parsed": {
+              "conflicting_explicit_answer": 3,
+              "illegal_ending": 2,
+              "parsed": 554,
+              "tail_punctuation_or_operator": 3,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 2
+            },
+            "tail_punctuation_or_operator": {
+              "conflicting_explicit_answer": 0,
+              "illegal_ending": 0,
+              "parsed": 1,
+              "tail_punctuation_or_operator": 9,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 0
+            },
+            "time_ratio_or_fraction": {
+              "conflicting_explicit_answer": 0,
+              "illegal_ending": 0,
+              "parsed": 0,
+              "tail_punctuation_or_operator": 0,
+              "time_ratio_or_fraction": 2,
+              "uncertainty_or_connector": 0
+            },
+            "uncertainty_or_connector": {
+              "conflicting_explicit_answer": 0,
+              "illegal_ending": 0,
+              "parsed": 0,
+              "tail_punctuation_or_operator": 0,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 3
+            }
+          },
+          "gold_present": {
+            "0": {
+              "0": 23,
+              "1": 1
+            },
+            "1": {
+              "0": 2,
+              "1": 574
+            }
+          },
+          "ok": {
+            "0": {
+              "0": 72,
+              "1": 2
+            },
+            "1": {
+              "0": 14,
+              "1": 512
+            }
+          },
+          "parsed": {
+            "0": {
+              "0": 34,
+              "1": 2
+            },
+            "1": {
+              "0": 10,
+              "1": 554
+            }
+          },
+          "result": {
+            "correct": {
+              "correct": 512,
+              "unparsed": 10,
+              "wrong": 4
+            },
+            "unparsed": {
+              "correct": 1,
+              "unparsed": 34,
+              "wrong": 1
+            },
+            "wrong": {
+              "correct": 1,
+              "unparsed": 0,
+              "wrong": 37
+            }
+          },
+          "suffix95": {
+            "0": {
+              "0": 600
+            }
+          }
+        },
+        "43": {
+          "branch": {
+            "conflicting_explicit_answer": {
+              "conflicting_explicit_answer": 18,
+              "illegal_ending": 0,
+              "parsed": 1,
+              "tail_punctuation_or_operator": 0,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 0
+            },
+            "illegal_ending": {
+              "conflicting_explicit_answer": 0,
+              "illegal_ending": 6,
+              "parsed": 1,
+              "tail_punctuation_or_operator": 0,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 0
+            },
+            "parsed": {
+              "conflicting_explicit_answer": 1,
+              "illegal_ending": 0,
+              "parsed": 551,
+              "tail_punctuation_or_operator": 2,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 2
+            },
+            "tail_punctuation_or_operator": {
+              "conflicting_explicit_answer": 0,
+              "illegal_ending": 0,
+              "parsed": 2,
+              "tail_punctuation_or_operator": 11,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 0
+            },
+            "time_ratio_or_fraction": {
+              "conflicting_explicit_answer": 0,
+              "illegal_ending": 0,
+              "parsed": 0,
+              "tail_punctuation_or_operator": 0,
+              "time_ratio_or_fraction": 2,
+              "uncertainty_or_connector": 0
+            },
+            "uncertainty_or_connector": {
+              "conflicting_explicit_answer": 0,
+              "illegal_ending": 0,
+              "parsed": 1,
+              "tail_punctuation_or_operator": 0,
+              "time_ratio_or_fraction": 0,
+              "uncertainty_or_connector": 2
+            }
+          },
+          "gold_present": {
+            "0": {
+              "0": 22,
+              "1": 1
+            },
+            "1": {
+              "0": 5,
+              "1": 572
+            }
+          },
+          "ok": {
+            "0": {
+              "0": 77,
+              "1": 4
+            },
+            "1": {
+              "0": 9,
+              "1": 510
+            }
+          },
+          "parsed": {
+            "0": {
+              "0": 39,
+              "1": 5
+            },
+            "1": {
+              "0": 5,
+              "1": 551
+            }
+          },
+          "result": {
+            "correct": {
+              "correct": 510,
+              "unparsed": 5,
+              "wrong": 4
+            },
+            "unparsed": {
+              "correct": 4,
+              "unparsed": 39,
+              "wrong": 1
+            },
+            "wrong": {
+              "correct": 0,
+              "unparsed": 0,
+              "wrong": 37
+            }
+          },
+          "suffix95": {
+            "0": {
+              "0": 600
+            }
+          }
+        }
+      }
+    }
+  },
+  "IFEval": {
+    "contrasts": {
+      "10": {
+        "ok": {
+          "average": {
+            "ci95pp": [
+              -3.696857670979667,
+              -0.09242144177449169
+            ],
+            "pp": -1.8484288354898335
+          },
+          "denominator": 541,
+          "n": 541,
+          "seeds": {
+            "42": {
+              "ci95pp": [
+                -3.512014787430684,
+                0.9242144177449169
+              ],
+              "gained": 16,
+              "lost": 23,
+              "net": -7,
+              "pp": -1.2939001848428837
+            },
+            "43": {
+              "ci95pp": [
+                -4.251386321626617,
+                -0.5545286506469501
+              ],
+              "gained": 6,
+              "lost": 19,
+              "net": -13,
+              "pp": -2.4029574861367835
+            }
+          }
+        },
+        "passed": {
+          "average": {
+            "ci95pp": [
+              -2.87221570926143,
+              -0.1223952800064641
+            ],
+            "pp": -1.498800959232614
+          },
+          "denominator": 834,
+          "n": 541,
+          "seeds": {
+            "42": {
+              "ci95pp": [
+                -2.726201343228953,
+                0.586183670998244
+              ],
+              "gained": 20,
+              "instructions_gained": 22,
+              "instructions_lost": 31,
+              "lost": 29,
+              "net": -9,
+              "pp": -1.079136690647482
+            },
+            "43": {
+              "ci95pp": [
+                -3.3721280470720094,
+                -0.4884004884004884
+              ],
+              "gained": 10,
+              "instructions_gained": 10,
+              "instructions_lost": 26,
+              "lost": 25,
+              "net": -16,
+              "pp": -1.9184652278177456
+            }
+          }
+        }
+      },
+      "20": {
+        "ok": {
+          "average": {
+            "ci95pp": [
+              -2.2181146025878005,
+              1.6635859519408505
+            ],
+            "pp": -0.27726432532347506
+          },
+          "denominator": 541,
+          "n": 541,
+          "seeds": {
+            "42": {
+              "ci95pp": [
+                -2.5878003696857674,
+                1.8484288354898337
+              ],
+              "gained": 19,
+              "lost": 21,
+              "net": -2,
+              "pp": -0.36968576709796674
+            },
+            "43": {
+              "ci95pp": [
+                -2.4029574861367835,
+                2.033271719038817
+              ],
+              "gained": 18,
+              "lost": 19,
+              "net": -1,
+              "pp": -0.18484288354898337
+            }
+          }
+        },
+        "passed": {
+          "average": {
+            "ci95pp": [
+              -2.0471464019851116,
+              0.7482234263964136
+            ],
+            "pp": -0.6594724220623501
+          },
+          "denominator": 834,
+          "n": 541,
+          "seeds": {
+            "42": {
+              "ci95pp": [
+                -1.9814097804179482,
+                1.3064133016627077
+              ],
+              "gained": 21,
+              "instructions_gained": 23,
+              "instructions_lost": 26,
+              "lost": 25,
+              "net": -3,
+              "pp": -0.3597122302158274
+            },
+            "43": {
+              "ci95pp": [
+                -2.5767482504908696,
+                0.6119951040391677
+              ],
+              "gained": 19,
+              "instructions_gained": 19,
+              "instructions_lost": 27,
+              "lost": 26,
+              "net": -8,
+              "pp": -0.9592326139088728
+            }
+          }
+        }
+      },
+      "21": {
+        "ok": {
+          "average": {
+            "ci95pp": [
+              -0.09242144177449163,
+              3.234750462107209
+            ],
+            "pp": 1.5711645101663587
+          },
+          "denominator": 541,
+          "n": 541,
+          "seeds": {
+            "42": {
+              "ci95pp": [
+                -1.1090573012939002,
+                2.957486136783734
+              ],
+              "gained": 18,
+              "lost": 13,
+              "net": 5,
+              "pp": 0.9242144177449169
+            },
+            "43": {
+              "ci95pp": [
+                0.0,
+                4.621072088724584
+              ],
+              "gained": 26,
+              "lost": 14,
+              "net": 12,
+              "pp": 2.2181146025878005
+            }
+          }
+        },
+        "passed": {
+          "average": {
+            "ci95pp": [
+              -0.24183796856106407,
+              1.9464720194647203
+            ],
+            "pp": 0.8393285371702638
+          },
+          "denominator": 834,
+          "n": 541,
+          "seeds": {
+            "42": {
+              "ci95pp": [
+                -0.62348036159601,
+                2.0906030488876315
+              ],
+              "gained": 20,
+              "instructions_gained": 23,
+              "instructions_lost": 17,
+              "lost": 14,
+              "net": 6,
+              "pp": 0.7194244604316548
+            },
+            "43": {
+              "ci95pp": [
+                -0.5988203449216675,
+                2.536231884057971
+              ],
+              "gained": 26,
+              "instructions_gained": 26,
+              "instructions_lost": 18,
+              "lost": 18,
+              "net": 8,
+              "pp": 0.9592326139088728
+            }
+          }
+        }
+      }
+    },
+    "models": {
+      "A1s42": {
+        "constraints": 834,
+        "correct": 417,
+        "n": 541,
+        "passed": 698
+      },
+      "A1s43": {
+        "constraints": 834,
+        "correct": 411,
+        "n": 541,
+        "passed": 691
+      },
+      "A2s42": {
+        "constraints": 834,
+        "correct": 422,
+        "n": 541,
+        "passed": 704
+      },
+      "A2s43": {
+        "constraints": 834,
+        "correct": 423,
+        "n": 541,
+        "passed": 699
+      },
+      "M0": {
+        "constraints": 834,
+        "correct": 424,
+        "n": 541,
+        "passed": 707
+      }
+    },
+    "transitions": {
+      "10": {
+        "42": {
+          "constraint": {
+            "0": {
+              "0": 105,
+              "1": 22
+            },
+            "1": {
+              "0": 31,
+              "1": 676
+            }
+          },
+          "ok": {
+            "0": {
+              "0": 101,
+              "1": 16
+            },
+            "1": {
+              "0": 23,
+              "1": 401
+            }
+          }
+        },
+        "43": {
+          "constraint": {
+            "0": {
+              "0": 117,
+              "1": 10
+            },
+            "1": {
+              "0": 26,
+              "1": 681
+            }
+          },
+          "ok": {
+            "0": {
+              "0": 111,
+              "1": 6
+            },
+            "1": {
+              "0": 19,
+              "1": 405
+            }
+          }
+        }
+      },
+      "20": {
+        "42": {
+          "constraint": {
+            "0": {
+              "0": 104,
+              "1": 23
+            },
+            "1": {
+              "0": 26,
+              "1": 681
+            }
+          },
+          "ok": {
+            "0": {
+              "0": 98,
+              "1": 19
+            },
+            "1": {
+              "0": 21,
+              "1": 403
+            }
+          }
+        },
+        "43": {
+          "constraint": {
+            "0": {
+              "0": 108,
+              "1": 19
+            },
+            "1": {
+              "0": 27,
+              "1": 680
+            }
+          },
+          "ok": {
+            "0": {
+              "0": 99,
+              "1": 18
+            },
+            "1": {
+              "0": 19,
+              "1": 405
+            }
+          }
+        }
+      },
+      "21": {
+        "42": {
+          "constraint": {
+            "0": {
+              "0": 113,
+              "1": 23
+            },
+            "1": {
+              "0": 17,
+              "1": 681
+            }
+          },
+          "ok": {
+            "0": {
+              "0": 106,
+              "1": 18
+            },
+            "1": {
+              "0": 13,
+              "1": 404
+            }
+          }
+        },
+        "43": {
+          "constraint": {
+            "0": {
+              "0": 117,
+              "1": 26
+            },
+            "1": {
+              "0": 18,
+              "1": 673
+            }
+          },
+          "ok": {
+            "0": {
+              "0": 104,
+              "1": 26
+            },
+            "1": {
+              "0": 14,
+              "1": 397
+            }
+          }
+        }
+      }
+    }
+  }
+}

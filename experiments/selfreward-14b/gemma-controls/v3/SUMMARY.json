@@ -1,0 +1,49 @@
+{
+  "control": {
+    "Known": {
+      "correct_signs": 6,
+      "gates": {
+        "equivalent": true,
+        "identical": true,
+        "objective": false,
+        "readout": true
+      },
+      "identical": 8,
+      "mean_Z": 0.9999999959105715,
+      "min_Z": 0.9999999721939571,
+      "n": 48,
+      "n_digits": 96,
+      "near": 7,
+      "objective": 4,
+      "passed": false,
+      "singles": 12,
+      "valid": 48,
+      "wide": 0
+    }
+  },
+  "development_only": true,
+  "id": "selfreward-14b-eval-v3-20270102",
+  "open_adjudication": {
+    "completed": 0,
+    "planned": 2754,
+    "win_rates": null
+  },
+  "original_sha256": "e9e32a85e46e2a45ee7c12306817ac6fe4ab392632aecccad77bc5c01b378979",
+  "resources": {
+    "all_returned": true,
+    "allocation_card_hours": 0.143603402905994,
+    "card_hours": 0.14351865238613554,
+    "external_api": 0,
+    "hold_seconds": 258.4861252307892,
+    "limit": 8,
+    "n": 1
+  },
+  "route": "STOP_GEMMA_V3_INSTRUMENT",
+  "technical": {
+    "Tech": {
+      "batch": 8,
+      "n": 2,
+      "passed": true
+    }
+  }
+}
