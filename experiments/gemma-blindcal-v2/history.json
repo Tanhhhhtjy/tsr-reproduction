@@ -1,0 +1,14 @@
+{
+  "api": 0,
+  "assay_open": false,
+  "stops": [
+    "STOP_GEMMA_INSTRUMENT",
+    "STOP_GEMMA_V2_INSTRUMENT",
+    "STOP_GEMMA_V3_INSTRUMENT",
+    "STOP_GEMMA_V4_INSTRUMENT",
+    "STOP_GEMMA_PREP_NUMERICAL",
+    "STOP_GEMMA_NUMFIX",
+    "STOP_GEMMA_CAL_CONTROL"
+  ],
+  "student_read": 0
+}

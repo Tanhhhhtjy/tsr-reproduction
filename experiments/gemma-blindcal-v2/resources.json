@@ -1,0 +1,90 @@
+[
+  {
+    "cmp": [
+      95,
+      95
+    ],
+    "handoff_confirmed": true,
+    "held_s": 820.5082075595856,
+    "min_available_gib": 405.22941970825195,
+    "n": 1,
+    "peak_gib": [
+      24.08685302734375,
+      24.09661865234375
+    ],
+    "reserve_s": 1279.4917924404144,
+    "stage": "diag_ref",
+    "worker_units": [
+      32,
+      32
+    ]
+  },
+  {
+    "cmp": [],
+    "handoff_confirmed": true,
+    "held_s": 1574.4955530166626,
+    "min_available_gib": 404.98999404907227,
+    "n": 2,
+    "peak_gib": [
+      28.03216552734375,
+      29.78997802734375
+    ],
+    "reserve_s": 525.5044469833374,
+    "stage": "train",
+    "worker_units": [
+      102,
+      102
+    ]
+  },
+  {
+    "cmp": [],
+    "handoff_confirmed": true,
+    "held_s": 451.2854619026184,
+    "min_available_gib": 404.6853942871094,
+    "n": 3,
+    "peak_gib": [
+      28.58294677734375,
+      26.93841552734375
+    ],
+    "reserve_s": 1648.7145380973816,
+    "stage": "train",
+    "worker_units": [
+      26,
+      26
+    ]
+  },
+  {
+    "cmp": [],
+    "handoff_confirmed": true,
+    "held_s": 162.99390959739685,
+    "min_available_gib": 404.5885696411133,
+    "n": 4,
+    "peak_gib": [
+      23.76458740234375,
+      23.76458740234375
+    ],
+    "reserve_s": 1937.0060904026031,
+    "stage": "controls_ref",
+    "worker_units": [
+      44,
+      44
+    ]
+  },
+  {
+    "cmp": [],
+    "handoff_confirmed": true,
+    "held_s": 407.14667797088623,
+    "min_available_gib": 404.2828788757324,
+    "n": 5,
+    "peak_gib": [
+      23.88568115234375,
+      23.88568115234375
+    ],
+    "reserve_s": 1692.8533220291138,
+    "stage": "controls_cmp",
+    "worker_units": [
+      96,
+      96
+    ]
+  }
+]

@@ -1,0 +1,222 @@
+{
+  "controls": {
+    "fresh": {
+      "gates": {
+        "equivalent": true,
+        "identical": false,
+        "objective": false,
+        "readout": false
+      },
+      "metrics": {
+        "identical": 7,
+        "mean_Z": 0.9999992428742122,
+        "min_Z": 0.999993584059309,
+        "near": 7,
+        "objective": 6,
+        "readings": 90,
+        "singles": 14,
+        "top": 90,
+        "valid": 45,
+        "wide": 0
+      },
+      "passed": false
+    },
+    "fresh_v2": {
+      "gates": {
+        "equivalent": true,
+        "identical": false,
+        "objective": false,
+        "readout": false
+      },
+      "metrics": {
+        "identical": 7,
+        "mean_Z": 0.9999990524357141,
+        "min_Z": 0.9999938379808585,
+        "near": 8,
+        "objective": 7,
+        "readings": 92,
+        "singles": 15,
+        "top": 92,
+        "valid": 46,
+        "wide": 0
+      },
+      "passed": false
+    },
+    "holdout": {
+      "gates": {
+        "equivalent": false,
+        "identical": true,
+        "objective": false,
+        "readout": true
+      },
+      "metrics": {
+        "identical": 8,
+        "mean_Z": 0.9999991404440337,
+        "min_Z": 0.999992395831183,
+        "near": 7,
+        "objective": 6,
+        "readings": 96,
+        "singles": 14,
+        "top": 96,
+        "valid": 48,
+        "wide": 1
+      },
+      "passed": false
+    },
+    "known": {
+      "gates": {
+        "equivalent": true,
+        "identical": true,
+        "objective": true,
+        "readout": true
+      },
+      "metrics": {
+        "identical": 8,
+        "mean_Z": 0.9999988882303145,
+        "min_Z": 0.9999892774764596,
+        "near": 8,
+        "objective": 8,
+        "readings": 96,
+        "singles": 16,
+        "top": 96,
+        "valid": 48,
+        "wide": 0
+      },
+      "passed": true
+    }
+  },
+  "diagnostic": {
+    "both_orders_00": {
+      "n": 18,
+      "none_left": 17,
+      "right": {
+        "gain": 6,
+        "loss": 0,
+        "p": 0.03125,
+        "post": 18,
+        "pre": 12
+      },
+      "wide": {
+        "gain": 18,
+        "loss": 0,
+        "p": 7.62939453125e-06,
+        "post": 18,
+        "pre": 0
+      },
+      "zero_orders": [
+        36,
+        1
+      ]
+    },
+    "correct_all": [
+      25,
+      32
+    ],
+    "first_ok": 63,
+    "gold_runs": 64,
+    "leading_integer": {
+      "different": 21,
+      "unresolved": 11
+    },
+    "natural_runs": 126,
+    "natural_valid": 122,
+    "paired": {
+      "n": 31,
+      "none_left": 30,
+      "right": {
+        "gain": 6,
+        "loss": 0,
+        "p": 0.03125,
+        "post": 31,
+        "pre": 25
+      },
+      "wide": {
+        "gain": 20,
+        "loss": 0,
+        "p": 1.9073486328125e-06,
+        "post": 31,
+        "pre": 11
+      },
+      "zero_orders": [
+        39,
+        1
+      ]
+    },
+    "rest": {
+      "n": 13,
+      "none_left": 13,
+      "right": {
+        "gain": 0,
+        "loss": 0,
+        "p": 1.0,
+        "post": 13,
+        "pre": 13
+      },
+      "wide": {
+        "gain": 2,
+        "loss": 0,
+        "p": 0.5,
+        "post": 13,
+        "pre": 11
+      },
+      "zero_orders": [
+        3,
+        0
+      ]
+    },
+    "strict_n": 32
+  },
+  "historical_stops": [
+    "STOP_GEMMA_INSTRUMENT",
+    "STOP_GEMMA_V2_INSTRUMENT",
+    "STOP_GEMMA_V3_INSTRUMENT",
+    "STOP_GEMMA_V4_INSTRUMENT",
+    "STOP_GEMMA_PREP_NUMERICAL",
+    "STOP_GEMMA_NUMFIX",
+    "STOP_GEMMA_CAL_CONTROL"
+  ],
+  "prior_three": {
+    "directions": 144,
+    "missing_v1": 25,
+    "missing_v2": 3,
+    "new": 0,
+    "recovered": 22,
+    "strict": {
+      "cal_v1": 20,
+      "cal_v2": 20
+    }
+  },
+  "resources": {
+    "all_returned": true,
+    "gpu_h": 1.898016561137,
+    "leases": 5,
+    "min_reserve_s": 525.5044469833374
+  },
+  "route": "STOP_GEMMA_CAL_V2_CONTROL",
+  "training": {
+    "clipped": 99,
+    "first": 1.428222859337029,
+    "last": 0.8467358499462271,
+    "marker_positions": 16384,
+    "mean": {
+      "bt_AB": 0.6067255644,
+      "bt_BA": 0.6363635232,
+      "loss": 1.0271169361,
+      "lr": 5.4727e-06,
+      "marker": 0.0003861011,
+      "postclip": 0.977943555,
+      "preclip": 1.4452646637,
+      "reduce_s": 2.6823380279,
+      "sft_AB": 1.2451200895,
+      "sft_BA": 1.2442697476,
+      "sft_Q": 1.8695455015,
+      "spare_gib": 10.2888031006
+    },
+    "minimum_spare_GiB": 9.70355224609375,
+    "steps": 128
+  },
+  "unopened": {
+    "hs2_assay": 256,
+    "student_outputs": 2295
+  }
+}

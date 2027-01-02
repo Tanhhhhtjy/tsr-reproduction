@@ -31,3 +31,5 @@ M2 逐回答长度归一化与对 A2 直接盲评见 [M2-LenNorm 复核包与 CP
 Gemma 3 12B 双轮判官的供给、两次停止与预算见 [Gemma 预检归档与纯 CPU 复算](gemma-blindcal-prep/README.md)。
 
 Gemma 3 12B 单次校准的三包控制与停止判定见 [脱敏复核包和纯 CPU 复算](gemma-blindcal-fit/README.md)。
+
+Gemma-Cal v2 的首轮反事实诊断、四包控制与停止判定见 [脱敏复核包和纯 CPU 复算](gemma-blindcal-v2/README.md)。
