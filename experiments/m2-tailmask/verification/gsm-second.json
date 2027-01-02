@@ -1,0 +1,56 @@
+{
+  "all_final_blocks_equal": true,
+  "all_gold_digest_equal": true,
+  "all_offsets_equal": true,
+  "counts": {
+    "A2s42": {
+      "U": 316,
+      "W": 176,
+      "Y": 108
+    },
+    "A2s43": {
+      "U": 309,
+      "W": 176,
+      "Y": 115
+    },
+    "C5s42": {
+      "U": 172,
+      "W": 244,
+      "Y": 184
+    },
+    "C5s43": {
+      "U": 162,
+      "W": 254,
+      "Y": 184
+    },
+    "M1": {
+      "U": 121,
+      "W": 278,
+      "Y": 201
+    },
+    "M2_mask_s42": {
+      "U": 324,
+      "W": 174,
+      "Y": 102
+    },
+    "M2_mask_s43": {
+      "U": 315,
+      "W": 165,
+      "Y": 120
+    },
+    "M2_mild_s42": {
+      "U": 185,
+      "W": 244,
+      "Y": 171
+    },
+    "M2_mild_s43": {
+      "U": 196,
+      "W": 229,
+      "Y": 175
+    }
+  },
+  "covered": 5400,
+  "decimal_and_integer_math": true,
+  "heldout_opened": false,
+  "transitions": true
+}

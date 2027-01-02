@@ -1,0 +1,68 @@
+{
+  "analysis": "audit of recorded norms only. Different processes. No estimate of the distribution or effect of numerical noise. No model execution.",
+  "common_code": {
+    "BETA": "9fbf7b37b48be919c7553e4113cf242b6849a0fc8e71ef209f5d3120cf52c179",
+    "TARGET": "6dce05f4ffa9abd478a67d9487987a82c799c680bc005641642b1d1d4d54f23b",
+    "groups": "c9b6614309fb860fcd5cee6d3f0d2c2857991ca678b985f0e01f10fae465afa5",
+    "init_lora": "dfe83952ebbd260d7209b261f08f5edb8b852fcd593454c78a233092f2fc9c43",
+    "initial_check": "3347fe61afa3e6de205b124019f954469a6f80e508f08c99ce8502760dc2ed29",
+    "loss": "0653a45139357947bc16bd8ec624452cf3da8565c16bab19047d84292368d780",
+    "new_base": "2ad4bb9424d05939084e5d16a60ff59fe4e1cc8689069dd29d559be0f665b84d",
+    "optimizer": "853eb7d20545c18b135f4134083c3b6528b2e84eee51bd349c1b030a2e54299c",
+    "pack": "7732f41d0bc3cc1785f3f844450eecea9949ba0ab61c19661c3e89093027b3d0"
+  },
+  "decision_impact": false,
+  "fields": {
+    "42": {
+      "A2": "786fcc084130e34c145e4360c3f298e9f1de3a49f11332777678c480729dff3b",
+      "TailMask": "7a0c6f96ab103535a63b1836bc7f2ceec59fa984b7ed45059ac51c1f3c7f939f",
+      "before_intervention": [
+        {
+          "A2_norm": 11.08665943145752,
+          "Mask_norm": 11.080103874206543,
+          "bitwise_equal_norm": false,
+          "common_loss": 0.6931471824645996,
+          "lr": 0.0,
+          "n": 8,
+          "relative_norm_delta": -0.000591301400706512,
+          "step": 1
+        }
+      ],
+      "first_step_beta_loss": 0.6931471824645996,
+      "first_step_with_mask": 2,
+      "matched_fields": [
+        "step",
+        "n",
+        "lr",
+        "uid",
+        "answer_tokens"
+      ],
+      "matched_steps": 43
+    },
+    "43": {
+      "A2": "61a0c27dfc5de8f592750baca2a4eb73e7d0f3854656eab69b9dcd778f669eaf",
+      "TailMask": "eb9f7b967de2cff27a34e7b1b7549743bc77b693de9ffbc6ee8a88d7cedac56d",
+      "before_intervention": [],
+      "first_step_beta_loss": 0.6931471824645996,
+      "first_step_with_mask": 1,
+      "matched_fields": [
+        "step",
+        "n",
+        "lr",
+        "uid",
+        "answer_tokens"
+      ],
+      "matched_steps": 43
+    }
+  },
+  "files": {
+    "run_src/trainer.py": {
+      "A2": "681d395b9a822def4d5229f152a5545ecfd1521ee6eecf691cc63093f97fc703",
+      "TailMask": "2cfa7be3c5809a15023586a207914843d5a689f3d2d682835d057ce747ae1ec2"
+    },
+    "src/dpo.py": {
+      "A2": "a0da53c98494af292bd5b6a1568b4c2f5b3ab33f86441f4ab4f045fcefd35d71",
+      "TailMask": "3ea95f45308956f9196494f7e063a1f4765424ec281d107cff0b30a402467af1"
+    }
+  }
+}

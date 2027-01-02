@@ -21,3 +21,5 @@
 下游 14B 实验见 [同权闭环自奖励、共题消融与自然池跨策略验证](selfreward-14b/README.md)。
 
 8B 同池验证续见 [M2-Mild 保留原首末稿的温和筛选与复算](m2-mild/README.md)。
+
+8B 尾段干预与对战矩阵见 [M2-TailMask 局部损失屏蔽及 CPU 复算](m2-tailmask/README.md)。

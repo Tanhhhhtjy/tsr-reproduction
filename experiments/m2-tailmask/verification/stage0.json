@@ -1,0 +1,17 @@
+{
+  "external": 31,
+  "files": 70,
+  "first": {
+    "M2_mask_s42": 0.6931471824645996,
+    "M2_mask_s43": 0.6931471824645996
+  },
+  "freeze": "a9b84976b5f9239885a5270c43cf00c02c6793d5f12b3f71334fde9a9b0e38aa",
+  "gpu_used": false,
+  "isolation_abi": 1,
+  "mask_sha256": "6b1726544b71ce4af2e4cd1fcef0b4fc257a9d606fdfffd10e008ec860f987ce",
+  "protocol": "c748d4404b5422cc8e92a9b0e8914cf8692b359eea66e99e9b25bc793b9d26c1",
+  "steps": 86,
+  "tests": 17,
+  "timestamp": "2027-01-02T12:03:29.467+08:00",
+  "verified": true
+}

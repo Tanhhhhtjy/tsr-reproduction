@@ -1,0 +1,188 @@
+{
+  "answer_changes": {
+    "R": {
+      "R": 450,
+      "conf_head": 37,
+      "none": 46,
+      "note_head": 31,
+      "remind_head": 11,
+      "summary_head": 0
+    },
+    "conf_head": {
+      "R": 32,
+      "conf_head": 141,
+      "none": 5,
+      "note_head": 4,
+      "remind_head": 0,
+      "summary_head": 1
+    },
+    "none": {
+      "R": 35,
+      "conf_head": 8,
+      "none": 131,
+      "note_head": 18,
+      "remind_head": 4,
+      "summary_head": 0
+    },
+    "note_head": {
+      "R": 20,
+      "conf_head": 6,
+      "none": 21,
+      "note_head": 94,
+      "remind_head": 3,
+      "summary_head": 0
+    },
+    "remind_head": {
+      "R": 21,
+      "conf_head": 2,
+      "none": 7,
+      "note_head": 6,
+      "remind_head": 56,
+      "summary_head": 0
+    },
+    "summary_head": {
+      "R": 3,
+      "conf_head": 0,
+      "none": 1,
+      "note_head": 2,
+      "remind_head": 0,
+      "summary_head": 4
+    }
+  },
+  "balanced": 426,
+  "both": {
+    "-1": {
+      "-1": 15,
+      "0": 41,
+      "1": 10
+    },
+    "0": {
+      "-1": 37,
+      "0": 409,
+      "1": 30
+    },
+    "1": {
+      "-1": 7,
+      "0": 38,
+      "1": 13
+    }
+  },
+  "cause": "R any readable state. Other column names require state U. Read rows as A2 to TailMask.",
+  "decision_impact": false,
+  "decreased": 93,
+  "first_extraction_branches": {
+    "illegal_ending": {
+      "illegal_ending": 0,
+      "missing_conclusion_cue": 0,
+      "mixed_fraction": 0,
+      "no_number_in_last480": 0,
+      "parsed": 0,
+      "suffix_longer_than_95": 0,
+      "tail_punctuation_or_operator": 0,
+      "time_ratio_or_fraction": 0,
+      "uncertainty_or_connector": 1
+    },
+    "missing_conclusion_cue": {
+      "illegal_ending": 0,
+      "missing_conclusion_cue": 170,
+      "mixed_fraction": 0,
+      "no_number_in_last480": 0,
+      "parsed": 39,
+      "suffix_longer_than_95": 3,
+      "tail_punctuation_or_operator": 1,
+      "time_ratio_or_fraction": 0,
+      "uncertainty_or_connector": 1
+    },
+    "mixed_fraction": {
+      "illegal_ending": 0,
+      "missing_conclusion_cue": 0,
+      "mixed_fraction": 0,
+      "no_number_in_last480": 0,
+      "parsed": 0,
+      "suffix_longer_than_95": 0,
+      "tail_punctuation_or_operator": 0,
+      "time_ratio_or_fraction": 0,
+      "uncertainty_or_connector": 0
+    },
+    "no_number_in_last480": {
+      "illegal_ending": 0,
+      "missing_conclusion_cue": 1,
+      "mixed_fraction": 0,
+      "no_number_in_last480": 1,
+      "parsed": 0,
+      "suffix_longer_than_95": 0,
+      "tail_punctuation_or_operator": 0,
+      "time_ratio_or_fraction": 0,
+      "uncertainty_or_connector": 1
+    },
+    "parsed": {
+      "illegal_ending": 0,
+      "missing_conclusion_cue": 43,
+      "mixed_fraction": 1,
+      "no_number_in_last480": 0,
+      "parsed": 450,
+      "suffix_longer_than_95": 40,
+      "tail_punctuation_or_operator": 8,
+      "time_ratio_or_fraction": 0,
+      "uncertainty_or_connector": 33
+    },
+    "suffix_longer_than_95": {
+      "illegal_ending": 1,
+      "missing_conclusion_cue": 9,
+      "mixed_fraction": 0,
+      "no_number_in_last480": 0,
+      "parsed": 39,
+      "suffix_longer_than_95": 106,
+      "tail_punctuation_or_operator": 9,
+      "time_ratio_or_fraction": 0,
+      "uncertainty_or_connector": 23
+    },
+    "tail_punctuation_or_operator": {
+      "illegal_ending": 0,
+      "missing_conclusion_cue": 4,
+      "mixed_fraction": 0,
+      "no_number_in_last480": 0,
+      "parsed": 5,
+      "suffix_longer_than_95": 7,
+      "tail_punctuation_or_operator": 17,
+      "time_ratio_or_fraction": 0,
+      "uncertainty_or_connector": 2
+    },
+    "time_ratio_or_fraction": {
+      "illegal_ending": 0,
+      "missing_conclusion_cue": 1,
+      "mixed_fraction": 0,
+      "no_number_in_last480": 0,
+      "parsed": 0,
+      "suffix_longer_than_95": 1,
+      "tail_punctuation_or_operator": 0,
+      "time_ratio_or_fraction": 4,
+      "uncertainty_or_connector": 0
+    },
+    "uncertainty_or_connector": {
+      "illegal_ending": 0,
+      "missing_conclusion_cue": 4,
+      "mixed_fraction": 0,
+      "no_number_in_last480": 1,
+      "parsed": 28,
+      "suffix_longer_than_95": 13,
+      "tail_punctuation_or_operator": 3,
+      "time_ratio_or_fraction": 0,
+      "uncertainty_or_connector": 130
+    }
+  },
+  "increased": 81,
+  "opposite": 17,
+  "provenance": "d534c667322849882102311459b923c97e3d4eecb2b7309b9a73b2f2e039a0d9",
+  "seen": 600,
+  "signed_total": {
+    "-1": 78,
+    "-2": 15,
+    "0": 426,
+    "1": 68,
+    "2": 13
+  },
+  "stat": "readability change for each question. +1 is U to W/Y, -1 is W/Y to U, 0 no readability change",
+  "unchanged_both": 409,
+  "unit": "question, fixed seeds 42 (rows), 43 (columns)"
+}

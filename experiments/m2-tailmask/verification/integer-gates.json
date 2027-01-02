@@ -1,0 +1,80 @@
+{
+  "aggregated": {
+    "J-PairCal": 1202,
+    "J-Raw": 1180,
+    "exact": 222,
+    "ifeval": 335,
+    "over": 224,
+    "parsed": 561
+  },
+  "cap_missing_sensitivity": {
+    "J-PairCal": [
+      1202,
+      1202
+    ],
+    "J-Raw": [
+      1180,
+      1180
+    ]
+  },
+  "complete": {
+    "42": [
+      459,
+      541,
+      600
+    ],
+    "43": [
+      459,
+      541,
+      600
+    ]
+  },
+  "from_rows": {
+    "J-PairCal": 1202,
+    "J-Raw": 1180,
+    "exact": 222,
+    "ifeval": 335,
+    "over": 224,
+    "parsed": 561
+  },
+  "margins": {
+    "J-PairCal": 28,
+    "J-Raw": 41,
+    "exact": -150,
+    "ifeval": 5,
+    "over": -133,
+    "parsed": -303
+  },
+  "verdict": {
+    "gates": [
+      true,
+      false,
+      false
+    ],
+    "passed": {
+      "J-PairCal": true,
+      "J-Raw": true,
+      "exact": false,
+      "ifeval": true,
+      "over": false,
+      "parsed": false
+    },
+    "route": "STOP_M2_TAILMASK",
+    "thresholds": {
+      "J-PairCal": 1174,
+      "J-Raw": 1139,
+      "exact": 372,
+      "ifeval": 330,
+      "over": 91,
+      "parsed": 864
+    },
+    "values": {
+      "J-PairCal": 1202,
+      "J-Raw": 1180,
+      "exact": 222,
+      "ifeval": 335,
+      "over": 224,
+      "parsed": 561
+    }
+  }
+}

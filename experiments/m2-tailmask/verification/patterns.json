@@ -1,0 +1,398 @@
+{
+  "decision_impact": false,
+  "exploratory": true,
+  "open_2500_codepoints": {
+    "42": {
+      "00": 322,
+      "01": 37,
+      "10": 28,
+      "11": 72,
+      "same": 6
+    },
+    "43": {
+      "00": 323,
+      "01": 31,
+      "10": 21,
+      "11": 84,
+      "same": 8
+    },
+    "both": {
+      "00": 645,
+      "01": 68,
+      "10": 49,
+      "11": 156,
+      "same": 14
+    }
+  },
+  "unparsed": {
+    "A2-to-Mask": {
+      "rejection_cause": {
+        "from": {
+          "illegal_ending": 1,
+          "missing_conclusion_cue": 214,
+          "no_number_in_last480": 3,
+          "suffix_longer_than_95": 187,
+          "tail_punctuation_or_operator": 35,
+          "time_ratio_or_fraction": 6,
+          "uncertainty_or_connector": 179
+        },
+        "to": {
+          "illegal_ending": 1,
+          "missing_conclusion_cue": 232,
+          "mixed_fraction": 1,
+          "no_number_in_last480": 2,
+          "suffix_longer_than_95": 170,
+          "tail_punctuation_or_operator": 38,
+          "time_ratio_or_fraction": 4,
+          "uncertainty_or_connector": 191
+        }
+      },
+      "same_tag_unread": {
+        "conf_head": {
+          "add": 53,
+          "drop": 42,
+          "same": 141
+        },
+        "none": {
+          "add": 80,
+          "drop": 65,
+          "same": 131
+        },
+        "note_head": {
+          "add": 61,
+          "drop": 50,
+          "same": 94
+        },
+        "remind_head": {
+          "add": 18,
+          "drop": 36,
+          "same": 56
+        },
+        "summary_head": {
+          "add": 1,
+          "drop": 6,
+          "same": 4
+        }
+      },
+      "switches": {
+        "became_readable": {
+          "by_marker_on_rejection": {
+            "conf_head": 32,
+            "none": 35,
+            "note_head": 20,
+            "remind_head": 21,
+            "summary_head": 3
+          },
+          "by_value": {
+            "W": 72,
+            "Y": 39
+          },
+          "n": 111,
+          "reference_mentioned": 69,
+          "trigger": {
+            "missing_conclusion_cue": 39,
+            "suffix_longer_than_95": 39,
+            "tail_punctuation_or_operator": 5,
+            "uncertainty_or_connector": 28
+          }
+        },
+        "lost_readable": {
+          "by_marker_on_rejection": {
+            "conf_head": 37,
+            "none": 46,
+            "note_head": 31,
+            "remind_head": 11
+          },
+          "by_value": {
+            "W": 83,
+            "Y": 42
+          },
+          "n": 125,
+          "reference_mentioned": 71,
+          "trigger": {
+            "missing_conclusion_cue": 43,
+            "mixed_fraction": 1,
+            "suffix_longer_than_95": 40,
+            "tail_punctuation_or_operator": 8,
+            "uncertainty_or_connector": 33
+          }
+        }
+      },
+      "three_state": {
+        "R->R": 450,
+        "R->marked": 79,
+        "R->unmarked": 46,
+        "marked->R": 76,
+        "marked->marked": 319,
+        "marked->unmarked": 34,
+        "unmarked->R": 35,
+        "unmarked->marked": 30,
+        "unmarked->unmarked": 131
+      },
+      "unread_by_marker": {
+        "from": {
+          "conf_head": 183,
+          "none": 196,
+          "note_head": 144,
+          "remind_head": 92,
+          "summary_head": 10
+        },
+        "to": {
+          "conf_head": 194,
+          "none": 211,
+          "note_head": 155,
+          "remind_head": 74,
+          "summary_head": 5
+        }
+      }
+    },
+    "C5-to-Mask": {
+      "rejection_cause": {
+        "from": {
+          "illegal_ending": 4,
+          "missing_conclusion_cue": 134,
+          "suffix_longer_than_95": 56,
+          "tail_punctuation_or_operator": 45,
+          "time_ratio_or_fraction": 6,
+          "uncertainty_or_connector": 89
+        },
+        "to": {
+          "illegal_ending": 1,
+          "missing_conclusion_cue": 232,
+          "mixed_fraction": 1,
+          "no_number_in_last480": 2,
+          "suffix_longer_than_95": 170,
+          "tail_punctuation_or_operator": 38,
+          "time_ratio_or_fraction": 4,
+          "uncertainty_or_connector": 191
+        }
+      },
+      "same_tag_unread": {
+        "conf_head": {
+          "add": 132,
+          "drop": 37,
+          "same": 62
+        },
+        "none": {
+          "add": 138,
+          "drop": 86,
+          "same": 73
+        },
+        "note_head": {
+          "add": 133,
+          "drop": 31,
+          "same": 22
+        },
+        "remind_head": {
+          "add": 66,
+          "drop": 3,
+          "same": 8
+        },
+        "summary_head": {
+          "add": 3,
+          "drop": 10,
+          "same": 2
+        }
+      },
+      "switches": {
+        "became_readable": {
+          "by_marker_on_rejection": {
+            "conf_head": 17,
+            "none": 36,
+            "note_head": 9,
+            "remind_head": 2,
+            "summary_head": 5
+          },
+          "by_value": {
+            "W": 43,
+            "Y": 26
+          },
+          "n": 69,
+          "reference_mentioned": 41,
+          "trigger": {
+            "illegal_ending": 2,
+            "missing_conclusion_cue": 25,
+            "suffix_longer_than_95": 11,
+            "tail_punctuation_or_operator": 9,
+            "time_ratio_or_fraction": 2,
+            "uncertainty_or_connector": 20
+          }
+        },
+        "lost_readable": {
+          "by_marker_on_rejection": {
+            "conf_head": 114,
+            "none": 112,
+            "note_head": 101,
+            "remind_head": 46,
+            "summary_head": 1
+          },
+          "by_value": {
+            "W": 218,
+            "Y": 156
+          },
+          "n": 374,
+          "reference_mentioned": 251,
+          "trigger": {
+            "missing_conclusion_cue": 136,
+            "mixed_fraction": 1,
+            "suffix_longer_than_95": 109,
+            "tail_punctuation_or_operator": 18,
+            "uncertainty_or_connector": 110
+          }
+        }
+      },
+      "three_state": {
+        "R->R": 492,
+        "R->marked": 262,
+        "R->unmarked": 112,
+        "marked->R": 33,
+        "marked->marked": 116,
+        "marked->unmarked": 26,
+        "unmarked->R": 36,
+        "unmarked->marked": 50,
+        "unmarked->unmarked": 73
+      },
+      "unread_by_marker": {
+        "from": {
+          "conf_head": 99,
+          "none": 159,
+          "note_head": 53,
+          "remind_head": 11,
+          "summary_head": 12
+        },
+        "to": {
+          "conf_head": 194,
+          "none": 211,
+          "note_head": 155,
+          "remind_head": 74,
+          "summary_head": 5
+        }
+      }
+    },
+    "Mild-to-Mask": {
+      "rejection_cause": {
+        "from": {
+          "conflicting_explicit_answer": 1,
+          "illegal_ending": 2,
+          "missing_conclusion_cue": 147,
+          "suffix_longer_than_95": 76,
+          "tail_punctuation_or_operator": 48,
+          "time_ratio_or_fraction": 4,
+          "uncertainty_or_connector": 103
+        },
+        "to": {
+          "illegal_ending": 1,
+          "missing_conclusion_cue": 232,
+          "mixed_fraction": 1,
+          "no_number_in_last480": 2,
+          "suffix_longer_than_95": 170,
+          "tail_punctuation_or_operator": 38,
+          "time_ratio_or_fraction": 4,
+          "uncertainty_or_connector": 191
+        }
+      },
+      "same_tag_unread": {
+        "conf_head": {
+          "add": 126,
+          "drop": 48,
+          "same": 68
+        },
+        "none": {
+          "add": 138,
+          "drop": 93,
+          "same": 73
+        },
+        "note_head": {
+          "add": 125,
+          "drop": 34,
+          "same": 30
+        },
+        "remind_head": {
+          "add": 60,
+          "drop": 11,
+          "same": 14
+        },
+        "summary_head": {
+          "add": 3,
+          "drop": 8,
+          "same": 2
+        }
+      },
+      "switches": {
+        "became_readable": {
+          "by_marker_on_rejection": {
+            "conf_head": 28,
+            "none": 37,
+            "note_head": 7,
+            "remind_head": 4,
+            "summary_head": 5
+          },
+          "by_value": {
+            "W": 48,
+            "Y": 33
+          },
+          "n": 81,
+          "reference_mentioned": 48,
+          "trigger": {
+            "conflicting_explicit_answer": 1,
+            "missing_conclusion_cue": 38,
+            "suffix_longer_than_95": 12,
+            "tail_punctuation_or_operator": 8,
+            "time_ratio_or_fraction": 2,
+            "uncertainty_or_connector": 20
+          }
+        },
+        "lost_readable": {
+          "by_marker_on_rejection": {
+            "conf_head": 108,
+            "none": 107,
+            "note_head": 84,
+            "remind_head": 39,
+            "summary_head": 1
+          },
+          "by_value": {
+            "W": 199,
+            "Y": 140
+          },
+          "n": 339,
+          "reference_mentioned": 230,
+          "trigger": {
+            "missing_conclusion_cue": 134,
+            "mixed_fraction": 1,
+            "suffix_longer_than_95": 96,
+            "tail_punctuation_or_operator": 14,
+            "time_ratio_or_fraction": 2,
+            "uncertainty_or_connector": 92
+          }
+        }
+      },
+      "three_state": {
+        "R->R": 480,
+        "R->marked": 232,
+        "R->unmarked": 107,
+        "marked->R": 44,
+        "marked->marked": 140,
+        "marked->unmarked": 31,
+        "unmarked->R": 37,
+        "unmarked->marked": 56,
+        "unmarked->unmarked": 73
+      },
+      "unread_by_marker": {
+        "from": {
+          "conf_head": 116,
+          "none": 166,
+          "note_head": 64,
+          "remind_head": 25,
+          "summary_head": 10
+        },
+        "to": {
+          "conf_head": 194,
+          "none": 211,
+          "note_head": 155,
+          "remind_head": 74,
+          "summary_head": 5
+        }
+      }
+    }
+  }
+}
