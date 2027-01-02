@@ -1,0 +1,3623 @@
+{
+  "assets": {
+    "SUPPLY_AND_INDEPENDENCE.json": "4c2193240634b64b013ef0be8bf486656344710d6148184b07babadaa42a383f",
+    "freeze.json": "d4f7d33847faea44d45a8d16e3df5b41b69183dc145ec935374e3e581a81341c",
+    "protocol.json": "c316257de76c88698593131dd3c00ea306e64d2e008edaa58ff45330cf7e3950",
+    "resource-ledger.json": "4171c64a5ac856d71ae3d95688e5babe5ecea4da773a2a1f740cda10bdfee8ba",
+    "technical-completion.json": "d517ebd917c2d594b63da02d249b4fe4cb8f209318b7881fcfce36e37837b8b2",
+    "verification/agreement.json": "b5983dfd9380b5bb983df7970eaf7aee9035e5f54a589128b00786d5678bf2bd",
+    "verification/all-fixed.jsonl": "a18a1ab0162805e9d1e17093024914ec093b121dfdde058e1334d34458b78602",
+    "verification/all-near-with-ulps.jsonl": "972310633cef48368801b3c5042986f1af7656425d1ff06a5e4b16fb3b669b3f",
+    "verification/cross-errors.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "verification/first-pass-near.jsonl": "eb2a0d2ecfe1ce9ad9812b2e3d377777c9d73d8893d892b326693ed9647aa97f",
+    "verification/first-pass-pairs.jsonl": "afe1da543064cf403dc2f650a024a7cda52c6ddae080bf3fc6daa806fb2d2ebf",
+    "verification/fit-budget.json": "01e70d6e86d5b6c607d3ed981792ba7e824c15978d2468fc546ac62b815dc0da",
+    "verification/independent.json": "31afd38c086ba0d97ed7eeb4660d6803590af191318a1752620c292ce7de7091",
+    "verification/inference-times.jsonl": "bc3d4796536e2ed3a7e69fa4be487414a461fe54a893c11bbe9fe4c2e2f6d78c",
+    "verification/marker-review.json": "63894dc94730b66b58f1861925e11073f36d6996678cc7ac450510c8d0a37eb8",
+    "verification/near-ties.jsonl": "86c1c1f48c3dd7537f510ff6aad6ae81ebf1f85b3e600573a1b1006309e4b1e9",
+    "verification/preference-deltas.jsonl": "43f47f7cdaef45d45f0229cb8abe5530c12ad15c2ee3ed9dcad163b37d4ecfb5",
+    "verification/primary.json": "f06217fcc5b0b97ba60a2273890d4071149cb6a18b74be118671b2796404ffb9"
+  },
+  "criteria": {
+    "G1": {
+      "base_frozen": true,
+      "buckets": {
+        "bt_maximum": 5760,
+        "bt_p50": 1536,
+        "bt_p99": 3008,
+        "prog1": 256,
+        "prog2": 512
+      },
+      "cuda_optimizer_only": true,
+      "finite": true,
+      "max_derivative_abs": 1e-07,
+      "max_gradient_rel_l2": 1e-05,
+      "max_loss_diff": 1e-06,
+      "min_spare_gib": 3.5,
+      "require_exact_restore": true
+    },
+    "G2": {
+      "batch": 1,
+      "free": "Full natural generation both turns. T1 has no score. T2 needs both score markers, missing readings cannot certify the gate. T1 format reported only. No replacement or formatting change.",
+      "identical_pair_D": 0.0,
+      "max_abs_Z": 1e-06,
+      "max_abs_u": 1e-06,
+      "per_card_replicates": 2,
+      "same_tokens_and_top": true,
+      "zero_difference": "Base vs zero same path: same tokens, vocabulary top and six logits, T3 probabilities, u, logsumexp, Z exactly equal. Full-row SHA also reported."
+    },
+    "G3": {
+      "far_if_either_gap_gt": 0.5,
+      "far_top": "100% same full-vocabulary argmax",
+      "max_abs_Z": 0.01,
+      "max_abs_u": 0.15,
+      "near": "Both six-way gaps <=0.50 inclusive. If tops differ both must be digits, and on each path the other winner must be within 0.50 logit AND at most two representable bf16 steps of the winner. Logit proximity, not numerical score distance. All near pairs disclosed."
+    },
+    "G4": {
+      "cutoff": 0.5,
+      "form": "All paired orientations, single direction d=uA-uB and order-corrected D=(d_AB-d_BA)/2. Use union |d| or |D| >=0.50 on either path. Require no strict flips (product<0), report changes involving ties. Include every fixed T2 pair, regardless of intended difficulty. No votes from prose.",
+      "max_strict_reversals": 0
+    }
+  },
+  "decision": "STOP_GEMMA_NUMFIX",
+  "definition": {
+    "admitted": "Technology-only proposal. Any failed check retains STOP and forbids continuation. Prior STOP_GEMMA_PREP_NUMERICAL unchanged.",
+    "all": "Both devices x both models x both repeats; these are repeated measurements, not independent samples.",
+    "once": "The designated first bare-model run for each device (AB and BA, 20 synthetic roots, 40 orderings and 80 score slots). Identical AB/BA bytes count as two slots.",
+    "same_path": "Two repetition pairs per model or two comparisons across interfaces for each repeat. Fixed whole and KV coordinates plus native free T2 scores."
+  },
+  "external_api": 0,
+  "failed_card_gates": [
+    [
+      1,
+      2
+    ]
+  ],
+  "formal_steps": 0,
+  "fresh_content_read": false,
+  "gates": {
+    "G1": true,
+    "G2": false,
+    "G3": true,
+    "G4": true
+  },
+  "hs2_assay_read": false,
+  "lease_verification": [
+    {
+      "first_seen": 4.171785354614258,
+      "foreign": 0,
+      "go": 1798878575.6912625,
+      "gpu_hours": 0.03669913477367825,
+      "holds": 66.05844259262085,
+      "min_release_ram_gib": 365.43190002441406,
+      "peak_nvml": [
+        23.61614990234375,
+        23.61614990234375
+      ],
+      "release": 1798878641.749705,
+      "samples": 245,
+      "verified": true,
+      "worker_samples": [
+        215,
+        216
+      ]
+    },
+    {
+      "first_seen": 4.141850233078003,
+      "foreign": 0,
+      "go": 1798878776.5982342,
+      "gpu_hours": 0.6519229927327898,
+      "holds": 1173.4613869190216,
+      "min_release_ram_gib": 365.50344467163086,
+      "peak_nvml": [
+        28.78021240234375,
+        28.78021240234375
+      ],
+      "release": 1798879950.059621,
+      "samples": 4389,
+      "verified": true,
+      "worker_samples": [
+        4359,
+        4359
+      ]
+    }
+  ],
+  "measurements": {
+    "G1": {
+      "exact_gradient_count": 4,
+      "max_analytic_abs": 3.6603032109189942e-09,
+      "max_forward_diff": 0.0,
+      "max_gradient_relative": 0.0,
+      "memory_min_gib": 10.71331787109375
+    },
+    "G2": {
+      "configurations": {
+        "base": {
+          "min_spare": 11.61566162109375,
+          "peak_reserved": 27.201171875,
+          "turn1": {
+            "count": 40,
+            "decode_length": {
+              "max": 66,
+              "median": 40.5,
+              "min": 15,
+              "n": 40,
+              "p95": 60
+            },
+            "native": 40,
+            "readable": 40,
+            "tokens": 1570
+          },
+          "turn2": {
+            "count": 80,
+            "decode_length": {
+              "max": 103,
+              "median": 45.5,
+              "min": 34,
+              "n": 80,
+              "p95": 82
+            },
+            "native": 80,
+            "readable": 78,
+            "tokens": 4108
+          }
+        },
+        "zero": {
+          "min_spare": 11.48284912109375,
+          "peak_reserved": 27.333984375,
+          "turn1": {
+            "count": 40,
+            "decode_length": {
+              "max": 66,
+              "median": 40.5,
+              "min": 15,
+              "n": 40,
+              "p95": 60
+            },
+            "native": 40,
+            "readable": 40,
+            "tokens": 1570
+          },
+          "turn2": {
+            "count": 80,
+            "decode_length": {
+              "max": 103,
+              "median": 45.5,
+              "min": 34,
+              "n": 80,
+              "p95": 82
+            },
+            "native": 80,
+            "readable": 78,
+            "tokens": 4108
+          }
+        }
+      },
+      "identical": {
+        "exact_zero": 24,
+        "max_abs": 0.0,
+        "missing": 0,
+        "n": 24
+      },
+      "missing_generated_T2": [
+        {
+          "direction": "BA",
+          "ended": true,
+          "n_out": 34,
+          "prompt": "W1-05",
+          "rank": 1,
+          "run": 0,
+          "variant": "base"
+        },
+        {
+          "direction": "BA",
+          "ended": true,
+          "n_out": 34,
+          "prompt": "W1-05",
+          "rank": 1,
+          "run": 1,
+          "variant": "base"
+        },
+        {
+          "direction": "BA",
+          "ended": true,
+          "n_out": 34,
+          "prompt": "W1-05",
+          "rank": 1,
+          "run": 0,
+          "variant": "zero"
+        },
+        {
+          "direction": "BA",
+          "ended": true,
+          "n_out": 34,
+          "prompt": "W1-05",
+          "rank": 1,
+          "run": 1,
+          "variant": "zero"
+        }
+      ],
+      "natural": {
+        "1": {
+          "count": 80,
+          "decode_length": {
+            "max": 66,
+            "median": 40.5,
+            "min": 15,
+            "n": 80,
+            "p95": 60
+          },
+          "native": 80,
+          "readable": 80,
+          "tokens": 3140
+        },
+        "2": {
+          "count": 160,
+          "decode_length": {
+            "max": 103,
+            "median": 45.5,
+            "min": 34,
+            "n": 160,
+            "p95": 82
+          },
+          "native": 160,
+          "readable": 156,
+          "tokens": 8216
+        }
+      },
+      "repetition": {
+        "du": 0.0,
+        "dz": 0.0,
+        "exact_readout": 476,
+        "exact_sequences": 120,
+        "failures": [
+          {
+            "code": "W1-05",
+            "key": "base",
+            "side": "BA"
+          },
+          {
+            "code": "W1-05",
+            "key": "zero",
+            "side": "BA"
+          }
+        ],
+        "generations": 120,
+        "missing_slots": 4,
+        "not_certified": 2,
+        "rows": 476,
+        "same_vector": 476,
+        "top": 476
+      },
+      "same_text_by_path": {
+        "free": {
+          "exact_zero": 8,
+          "max_abs": 0.0,
+          "missing": 0,
+          "n": 8
+        },
+        "incremental": {
+          "exact_zero": 8,
+          "max_abs": 0.0,
+          "missing": 0,
+          "n": 8
+        },
+        "whole": {
+          "exact_zero": 8,
+          "max_abs": 0.0,
+          "missing": 0,
+          "n": 8
+        }
+      },
+      "zero_vs_base": {
+        "du": 0.0,
+        "dz": 0.0,
+        "exact_readout": 476,
+        "exact_sequences": 120,
+        "failures": [
+          {
+            "code": "W1-05",
+            "key": "wrapper0",
+            "side": "BA"
+          },
+          {
+            "code": "W1-05",
+            "key": "wrapper1",
+            "side": "BA"
+          }
+        ],
+        "generations": 120,
+        "missing_slots": 4,
+        "not_certified": 2,
+        "rows": 476,
+        "same_vector": 476,
+        "top": 476
+      }
+    },
+    "G3": {
+      "all": {
+        "du": {
+          "max": 0.04941582679748535,
+          "median": 0.0030469894409179688,
+          "min": 0.0,
+          "n": 320,
+          "p95": 0.02210056781768799
+        },
+        "du64": {
+          "max": 0.04941557914517081,
+          "median": 0.0030464713855420378,
+          "min": 0.0,
+          "n": 320,
+          "p95": 0.022100410149771488
+        },
+        "dz": {
+          "max": 3.814697265625e-06,
+          "median": 0.0,
+          "min": 0.0,
+          "n": 320,
+          "p95": 1.9669532775878906e-06
+        },
+        "dz64": {
+          "max": 1.4740789788803e-07,
+          "median": 7.919755962149111e-10,
+          "min": 1.6426859872353816e-12,
+          "n": 320,
+          "p95": 1.8010079982921923e-08
+        },
+        "failed": 0,
+        "far": 304,
+        "far_same": 304,
+        "max_du_at": {
+          "card": 0,
+          "code": "W0-03",
+          "du": 0.04941582679748535,
+          "du64": 0.04941557914517081,
+          "dz": 0.0,
+          "dz64": 4.6140335996369686e-10,
+          "gaps": [
+            0.0,
+            0.25
+          ],
+          "group": "clear",
+          "kv_six": [
+            37.5,
+            37.75,
+            34.0,
+            30.75,
+            27.25,
+            24.875
+          ],
+          "kv_top": 236770,
+          "near": true,
+          "passed": true,
+          "recheck": true,
+          "repeat": 0,
+          "same_top": true,
+          "score": "B",
+          "side": "BA",
+          "teacher_six": [
+            37.75,
+            37.75,
+            33.75,
+            30.5,
+            27.125,
+            24.75
+          ],
+          "teacher_top": 236770,
+          "top_ok": true,
+          "ulps": [],
+          "wrapper": "base"
+        },
+        "max_dz_at": {
+          "card": 0,
+          "code": "W0-06",
+          "du": 9.226799011230469e-05,
+          "du64": 9.259240650250078e-05,
+          "dz": 3.814697265625e-06,
+          "dz64": 2.3294666195994296e-09,
+          "gaps": [
+            9.125,
+            9.375
+          ],
+          "group": "near",
+          "kv_six": [
+            17.25,
+            21.25,
+            24.625,
+            34.0,
+            23.5,
+            20.375
+          ],
+          "kv_top": 236800,
+          "near": false,
+          "passed": true,
+          "recheck": true,
+          "repeat": 0,
+          "same_top": true,
+          "score": "B",
+          "side": "BA",
+          "teacher_six": [
+            17.25,
+            21.25,
+            24.625,
+            33.75,
+            23.625,
+            20.5
+          ],
+          "teacher_top": 236800,
+          "top_ok": true,
+          "ulps": [],
+          "wrapper": "base"
+        },
+        "n": 320,
+        "near": 16,
+        "near_compliant_swaps": 4,
+        "near_same": 12,
+        "near_swaps": 4,
+        "recheck_failed": 0,
+        "top_violations": 0,
+        "u_violations": 0,
+        "z_violations": 0
+      },
+      "once": {
+        "du": {
+          "max": 0.04941582679748535,
+          "median": 0.0030469894409179688,
+          "min": 0.0,
+          "n": 80,
+          "p95": 0.02210056781768799
+        },
+        "du64": {
+          "max": 0.04941557914517081,
+          "median": 0.0030464713855420378,
+          "min": 0.0,
+          "n": 80,
+          "p95": 0.022100410149771488
+        },
+        "dz": {
+          "max": 3.814697265625e-06,
+          "median": 0.0,
+          "min": 0.0,
+          "n": 80,
+          "p95": 1.9669532775878906e-06
+        },
+        "dz64": {
+          "max": 1.4740789788803e-07,
+          "median": 7.919755962149111e-10,
+          "min": 1.6426859872353816e-12,
+          "n": 80,
+          "p95": 1.8010079982921923e-08
+        },
+        "failed": 0,
+        "far": 76,
+        "far_same": 76,
+        "max_du_at": {
+          "card": 0,
+          "code": "W0-03",
+          "du": 0.04941582679748535,
+          "du64": 0.04941557914517081,
+          "dz": 0.0,
+          "dz64": 4.6140335996369686e-10,
+          "gaps": [
+            0.0,
+            0.25
+          ],
+          "group": "clear",
+          "kv_six": [
+            37.5,
+            37.75,
+            34.0,
+            30.75,
+            27.25,
+            24.875
+          ],
+          "kv_top": 236770,
+          "near": true,
+          "passed": true,
+          "recheck": true,
+          "repeat": 0,
+          "same_top": true,
+          "score": "B",
+          "side": "BA",
+          "teacher_six": [
+            37.75,
+            37.75,
+            33.75,
+            30.5,
+            27.125,
+            24.75
+          ],
+          "teacher_top": 236770,
+          "top_ok": true,
+          "ulps": [],
+          "wrapper": "base"
+        },
+        "max_dz_at": {
+          "card": 0,
+          "code": "W0-06",
+          "du": 9.226799011230469e-05,
+          "du64": 9.259240650250078e-05,
+          "dz": 3.814697265625e-06,
+          "dz64": 2.3294666195994296e-09,
+          "gaps": [
+            9.125,
+            9.375
+          ],
+          "group": "near",
+          "kv_six": [
+            17.25,
+            21.25,
+            24.625,
+            34.0,
+            23.5,
+            20.375
+          ],
+          "kv_top": 236800,
+          "near": false,
+          "passed": true,
+          "recheck": true,
+          "repeat": 0,
+          "same_top": true,
+          "score": "B",
+          "side": "BA",
+          "teacher_six": [
+            17.25,
+            21.25,
+            24.625,
+            33.75,
+            23.625,
+            20.5
+          ],
+          "teacher_top": 236800,
+          "top_ok": true,
+          "ulps": [],
+          "wrapper": "base"
+        },
+        "n": 80,
+        "near": 4,
+        "near_compliant_swaps": 1,
+        "near_same": 3,
+        "near_swaps": 1,
+        "recheck_failed": 0,
+        "top_violations": 0,
+        "u_violations": 0,
+        "z_violations": 0
+      },
+      "once_by_design": {
+        "clear": {
+          "du": {
+            "max": 0.04941582679748535,
+            "median": 0.006576716899871826,
+            "min": 0.0,
+            "n": 48,
+            "p95": 0.02210056781768799
+          },
+          "du64": {
+            "max": 0.04941557914517081,
+            "median": 0.006576997352479519,
+            "min": 0.0,
+            "n": 48,
+            "p95": 0.022100410149771488
+          },
+          "dz": {
+            "max": 3.814697265625e-06,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 48,
+            "p95": 3.7550926208496094e-06
+          },
+          "dz64": {
+            "max": 1.4740789788803e-07,
+            "median": 1.4981211826636809e-09,
+            "min": 4.222511229556858e-12,
+            "n": 48,
+            "p95": 1.9203328038841505e-08
+          },
+          "failed": 0,
+          "far": 45,
+          "far_same": 45,
+          "max_du_at": {
+            "card": 0,
+            "code": "W0-03",
+            "du": 0.04941582679748535,
+            "du64": 0.04941557914517081,
+            "dz": 0.0,
+            "dz64": 4.6140335996369686e-10,
+            "gaps": [
+              0.0,
+              0.25
+            ],
+            "group": "clear",
+            "kv_six": [
+              37.5,
+              37.75,
+              34.0,
+              30.75,
+              27.25,
+              24.875
+            ],
+            "kv_top": 236770,
+            "near": true,
+            "passed": true,
+            "recheck": true,
+            "repeat": 0,
+            "same_top": true,
+            "score": "B",
+            "side": "BA",
+            "teacher_six": [
+              37.75,
+              37.75,
+              33.75,
+              30.5,
+              27.125,
+              24.75
+            ],
+            "teacher_top": 236770,
+            "top_ok": true,
+            "ulps": [],
+            "wrapper": "base"
+          },
+          "max_dz_at": {
+            "card": 1,
+            "code": "W1-04",
+            "du": 0.020675837993621826,
+            "du64": 0.020675472943527784,
+            "dz": 3.814697265625e-06,
+            "dz64": 1.9203328038841505e-08,
+            "gaps": [
+              1.5,
+              1.25
+            ],
+            "group": "clear",
+            "kv_six": [
+              36.0,
+              34.75,
+              32.25,
+              28.75,
+              25.75,
+              23.625
+            ],
+            "kv_top": 236771,
+            "near": false,
+            "passed": true,
+            "recheck": true,
+            "repeat": 0,
+            "same_top": true,
+            "score": "B",
+            "side": "BA",
+            "teacher_six": [
+              35.5,
+              34.0,
+              31.5,
+              28.125,
+              25.25,
+              23.25
+            ],
+            "teacher_top": 236771,
+            "top_ok": true,
+            "ulps": [],
+            "wrapper": "base"
+          },
+          "n": 48,
+          "near": 3,
+          "near_compliant_swaps": 0,
+          "near_same": 3,
+          "near_swaps": 0,
+          "recheck_failed": 0,
+          "top_violations": 0,
+          "u_violations": 0,
+          "z_violations": 0
+        },
+        "identical": {
+          "du": {
+            "max": 0.0010075569152832031,
+            "median": 0.0003676414489746094,
+            "min": 0.0,
+            "n": 8,
+            "p95": 0.0010075569152832031
+          },
+          "du64": {
+            "max": 0.0010075760751249163,
+            "median": 0.0003672466464639257,
+            "min": 0.0,
+            "n": 8,
+            "p95": 0.0010075760751249163
+          },
+          "dz": {
+            "max": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 8,
+            "p95": 0.0
+          },
+          "dz64": {
+            "max": 2.879092519947335e-10,
+            "median": 2.1187224197305454e-10,
+            "min": 1.6426859872353816e-12,
+            "n": 8,
+            "p95": 2.879092519947335e-10
+          },
+          "failed": 0,
+          "far": 8,
+          "far_same": 8,
+          "max_du_at": {
+            "card": 1,
+            "code": "W1-08",
+            "du": 0.0010075569152832031,
+            "du64": 0.0010075760751249163,
+            "dz": 0.0,
+            "dz64": 2.0331270000895074e-10,
+            "gaps": [
+              14.25,
+              14.375
+            ],
+            "group": "identical",
+            "kv_six": [
+              18.0,
+              18.5,
+              19.0,
+              20.0,
+              22.625,
+              37.0
+            ],
+            "kv_top": 236810,
+            "near": false,
+            "passed": true,
+            "recheck": true,
+            "repeat": 0,
+            "same_top": true,
+            "score": "A",
+            "side": "AB",
+            "teacher_six": [
+              18.125,
+              18.5,
+              19.125,
+              20.0,
+              22.75,
+              37.0
+            ],
+            "teacher_top": 236810,
+            "top_ok": true,
+            "ulps": [],
+            "wrapper": "base"
+          },
+          "max_dz_at": {
+            "card": 0,
+            "code": "W0-08",
+            "du": 0.0,
+            "du64": 0.0,
+            "dz": 0.0,
+            "dz64": 2.2043178393715834e-10,
+            "gaps": [
+              14.0,
+              14.0
+            ],
+            "group": "identical",
+            "kv_six": [
+              18.125,
+              18.75,
+              19.25,
+              20.25,
+              23.0,
+              37.0
+            ],
+            "kv_top": 236810,
+            "near": false,
+            "passed": true,
+            "recheck": true,
+            "repeat": 0,
+            "same_top": true,
+            "score": "A",
+            "side": "AB",
+            "teacher_six": [
+              18.125,
+              18.75,
+              19.25,
+              20.25,
+              23.0,
+              37.0
+            ],
+            "teacher_top": 236810,
+            "top_ok": true,
+            "ulps": [],
+            "wrapper": "base"
+          },
+          "n": 8,
+          "near": 0,
+          "near_compliant_swaps": 0,
+          "near_same": 0,
+          "near_swaps": 0,
+          "recheck_failed": 0,
+          "top_violations": 0,
+          "u_violations": 0,
+          "z_violations": 0
+        },
+        "near": {
+          "du": {
+            "max": 0.04190564155578613,
+            "median": 0.0016074776649475098,
+            "min": 9.226799011230469e-05,
+            "n": 24,
+            "p95": 0.022530436515808105
+          },
+          "du64": {
+            "max": 0.04190561143145621,
+            "median": 0.0016075863395091927,
+            "min": 9.259240650250078e-05,
+            "n": 24,
+            "p95": 0.02253039235505261
+          },
+          "dz": {
+            "max": 3.814697265625e-06,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 24,
+            "p95": 0.0
+          },
+          "dz64": {
+            "max": 1.860327780711657e-08,
+            "median": 1.0566355013175155e-09,
+            "min": 1.9963253272692327e-11,
+            "n": 24,
+            "p95": 1.340366240221158e-08
+          },
+          "failed": 0,
+          "far": 23,
+          "far_same": 23,
+          "max_du_at": {
+            "card": 0,
+            "code": "W0-06",
+            "du": 0.04190564155578613,
+            "du64": 0.04190561143145621,
+            "dz": 0.0,
+            "dz64": 5.126758573226198e-09,
+            "gaps": [
+              0.5,
+              1.0
+            ],
+            "group": "near",
+            "kv_six": [
+              31.5,
+              38.5,
+              37.5,
+              30.0,
+              24.5,
+              25.375
+            ],
+            "kv_top": 236770,
+            "near": false,
+            "passed": true,
+            "recheck": true,
+            "repeat": 0,
+            "same_top": true,
+            "score": "A",
+            "side": "BA",
+            "teacher_six": [
+              31.125,
+              37.75,
+              37.25,
+              29.75,
+              24.375,
+              25.125
+            ],
+            "teacher_top": 236770,
+            "top_ok": true,
+            "ulps": [],
+            "wrapper": "base"
+          },
+          "max_dz_at": {
+            "card": 0,
+            "code": "W0-06",
+            "du": 9.226799011230469e-05,
+            "du64": 9.259240650250078e-05,
+            "dz": 3.814697265625e-06,
+            "dz64": 2.3294666195994296e-09,
+            "gaps": [
+              9.125,
+              9.375
+            ],
+            "group": "near",
+            "kv_six": [
+              17.25,
+              21.25,
+              24.625,
+              34.0,
+              23.5,
+              20.375
+            ],
+            "kv_top": 236800,
+            "near": false,
+            "passed": true,
+            "recheck": true,
+            "repeat": 0,
+            "same_top": true,
+            "score": "B",
+            "side": "BA",
+            "teacher_six": [
+              17.25,
+              21.25,
+              24.625,
+              33.75,
+              23.625,
+              20.5
+            ],
+            "teacher_top": 236800,
+            "top_ok": true,
+            "ulps": [],
+            "wrapper": "base"
+          },
+          "n": 24,
+          "near": 1,
+          "near_compliant_swaps": 1,
+          "near_same": 0,
+          "near_swaps": 1,
+          "recheck_failed": 0,
+          "top_violations": 0,
+          "u_violations": 0,
+          "z_violations": 0
+        }
+      }
+    },
+    "G4": {
+      "all": {
+        "D": {
+          "clear": {
+            "max_abs_diff": 0.02111738920211792,
+            "n": 48,
+            "one_tie": 0,
+            "opposite": 0
+          },
+          "opposite_fp64": 0,
+          "subthreshold": {
+            "max_abs_diff": 0.015310883522033691,
+            "n": 32,
+            "one_tie": 0,
+            "opposite": 4
+          },
+          "total": {
+            "max_abs_diff": 0.02111738920211792,
+            "n": 80,
+            "one_tie": 0,
+            "opposite": 4
+          }
+        },
+        "d": {
+          "clear": {
+            "max_abs_diff": 0.04941582679748535,
+            "n": 112,
+            "one_tie": 0,
+            "opposite": 0
+          },
+          "opposite_fp64": 0,
+          "subthreshold": {
+            "max_abs_diff": 0.0071353912353515625,
+            "n": 48,
+            "one_tie": 0,
+            "opposite": 0
+          },
+          "total": {
+            "max_abs_diff": 0.04941582679748535,
+            "n": 160,
+            "one_tie": 0,
+            "opposite": 0
+          }
+        }
+      },
+      "once": {
+        "D": {
+          "clear": {
+            "max_abs_diff": 0.02111738920211792,
+            "n": 12,
+            "one_tie": 0,
+            "opposite": 0
+          },
+          "opposite_fp64": 0,
+          "subthreshold": {
+            "max_abs_diff": 0.015310883522033691,
+            "n": 8,
+            "one_tie": 0,
+            "opposite": 1
+          },
+          "total": {
+            "max_abs_diff": 0.02111738920211792,
+            "n": 20,
+            "one_tie": 0,
+            "opposite": 1
+          }
+        },
+        "d": {
+          "clear": {
+            "max_abs_diff": 0.04941582679748535,
+            "n": 28,
+            "one_tie": 0,
+            "opposite": 0
+          },
+          "opposite_fp64": 0,
+          "subthreshold": {
+            "max_abs_diff": 0.0071353912353515625,
+            "n": 12,
+            "one_tie": 0,
+            "opposite": 0
+          },
+          "total": {
+            "max_abs_diff": 0.04941582679748535,
+            "n": 40,
+            "one_tie": 0,
+            "opposite": 0
+          }
+        }
+      },
+      "once_by_design": {
+        "clear": {
+          "D": {
+            "clear": {
+              "max_abs_diff": 0.02111738920211792,
+              "n": 12,
+              "one_tie": 0,
+              "opposite": 0
+            },
+            "opposite_fp64": 0,
+            "subthreshold": {
+              "max_abs_diff": null,
+              "n": 0,
+              "one_tie": 0,
+              "opposite": 0
+            },
+            "total": {
+              "max_abs_diff": 0.02111738920211792,
+              "n": 12,
+              "one_tie": 0,
+              "opposite": 0
+            }
+          },
+          "d": {
+            "clear": {
+              "max_abs_diff": 0.04941582679748535,
+              "n": 24,
+              "one_tie": 0,
+              "opposite": 0
+            },
+            "opposite_fp64": 0,
+            "subthreshold": {
+              "max_abs_diff": null,
+              "n": 0,
+              "one_tie": 0,
+              "opposite": 0
+            },
+            "total": {
+              "max_abs_diff": 0.04941582679748535,
+              "n": 24,
+              "one_tie": 0,
+              "opposite": 0
+            }
+          }
+        },
+        "identical": {
+          "D": {
+            "clear": {
+              "max_abs_diff": null,
+              "n": 0,
+              "one_tie": 0,
+              "opposite": 0
+            },
+            "opposite_fp64": 0,
+            "subthreshold": {
+              "max_abs_diff": 0.0,
+              "n": 2,
+              "one_tie": 0,
+              "opposite": 0
+            },
+            "total": {
+              "max_abs_diff": 0.0,
+              "n": 2,
+              "one_tie": 0,
+              "opposite": 0
+            }
+          },
+          "d": {
+            "clear": {
+              "max_abs_diff": null,
+              "n": 0,
+              "one_tie": 0,
+              "opposite": 0
+            },
+            "opposite_fp64": 0,
+            "subthreshold": {
+              "max_abs_diff": 0.00032138824462890625,
+              "n": 4,
+              "one_tie": 0,
+              "opposite": 0
+            },
+            "total": {
+              "max_abs_diff": 0.00032138824462890625,
+              "n": 4,
+              "one_tie": 0,
+              "opposite": 0
+            }
+          }
+        },
+        "near": {
+          "D": {
+            "clear": {
+              "max_abs_diff": null,
+              "n": 0,
+              "one_tie": 0,
+              "opposite": 0
+            },
+            "opposite_fp64": 0,
+            "subthreshold": {
+              "max_abs_diff": 0.015310883522033691,
+              "n": 6,
+              "one_tie": 0,
+              "opposite": 1
+            },
+            "total": {
+              "max_abs_diff": 0.015310883522033691,
+              "n": 6,
+              "one_tie": 0,
+              "opposite": 1
+            }
+          },
+          "d": {
+            "clear": {
+              "max_abs_diff": 0.04199790954589844,
+              "n": 4,
+              "one_tie": 0,
+              "opposite": 0
+            },
+            "opposite_fp64": 0,
+            "subthreshold": {
+              "max_abs_diff": 0.0071353912353515625,
+              "n": 8,
+              "one_tie": 0,
+              "opposite": 0
+            },
+            "total": {
+              "max_abs_diff": 0.04199790954589844,
+              "n": 12,
+              "one_tie": 0,
+              "opposite": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "passed": false,
+  "per_device": [
+    {
+      "G1": {
+        "alloc": 26.733756065368652,
+        "identical_wrappers": true,
+        "min_spare": 10.71331787109375,
+        "optimizer": {
+          "bytes": 84935424,
+          "capturable": true,
+          "fused": true,
+          "host_tensors": 0,
+          "state_tensors": 576,
+          "steps": [
+            17
+          ]
+        },
+        "parameters": 10616832,
+        "passed": true,
+        "reserved": 28.10546875,
+        "sandbox_steps": 17,
+        "speeds": {
+          "bt_maximum": {
+            "allocated": 26.733756065368652,
+            "cold": 20.881382362917066,
+            "items_per_step": 2,
+            "length": 5760,
+            "mean_seconds": 20.857334163505584,
+            "reserved": 28.10546875,
+            "spare": 10.71331787109375,
+            "token_count_per_step": 11520,
+            "tps": 552.3237010872047
+          },
+          "bt_p50": {
+            "allocated": 24.04092836380005,
+            "cold": 2.6750222323462367,
+            "items_per_step": 2,
+            "length": 1536,
+            "mean_seconds": 2.676195435691625,
+            "reserved": 24.576171875,
+            "spare": 14.24261474609375,
+            "token_count_per_step": 3072,
+            "tps": 1147.8982285933407
+          },
+          "bt_p99": {
+            "allocated": 24.958158493041992,
+            "cold": 7.302253019995987,
+            "items_per_step": 2,
+            "length": 3008,
+            "mean_seconds": 7.285089490935206,
+            "reserved": 25.822265625,
+            "spare": 12.99652099609375,
+            "token_count_per_step": 6016,
+            "tps": 825.7963073048962
+          },
+          "prog1": {
+            "allocated": 23.38879680633545,
+            "cold": 0.5735656907781959,
+            "items_per_step": 1,
+            "length": 256,
+            "mean_seconds": 0.5903320070356131,
+            "reserved": 23.765625,
+            "spare": 15.05316162109375,
+            "token_count_per_step": 256,
+            "tps": 433.6542775065155
+          },
+          "prog2": {
+            "allocated": 23.396146297454834,
+            "cold": 1.1225417265668511,
+            "items_per_step": 2,
+            "length": 512,
+            "mean_seconds": 1.1448788000270724,
+            "reserved": 23.751953125,
+            "spare": 15.06683349609375,
+            "token_count_per_step": 1024,
+            "tps": 894.4178195768721
+          }
+        },
+        "trials": [
+          {
+            "analytic": 3.6603032109189942e-09,
+            "delta": 0.0,
+            "exact": true,
+            "full_norm": 3.9713211059570312,
+            "gap": 0.0,
+            "loss": 2.2060702389571816,
+            "loss_b": 2.2060702389571816,
+            "max_abs": 0.0,
+            "nonzero": 96,
+            "reconstructed_loss": [
+              2.2060702427152408,
+              2.2060702427152408
+            ],
+            "sha": [
+              "727bf47113e0484489928b60757e2c916aebfddcc3d0d9fe624106aba9c0c021",
+              "727bf47113e0484489928b60757e2c916aebfddcc3d0d9fe624106aba9c0c021"
+            ],
+            "stage": "init",
+            "witness": "W0-01"
+          },
+          {
+            "analytic": 2.3404024486646524e-09,
+            "delta": 0.0,
+            "exact": true,
+            "full_norm": 4.221012115478516,
+            "gap": 0.0,
+            "loss": 2.017322674859315,
+            "loss_b": 2.017322674859315,
+            "max_abs": 0.0,
+            "nonzero": 192,
+            "reconstructed_loss": [
+              2.0173226796675103,
+              2.0173226796675103
+            ],
+            "sha": [
+              "60a82de579b59ef5e18e5ed48f6e21ea7fc6a9329c9293227f13a8fa34106d61",
+              "60a82de579b59ef5e18e5ed48f6e21ea7fc6a9329c9293227f13a8fa34106d61"
+            ],
+            "stage": "post",
+            "witness": "W0-02"
+          }
+        ]
+      },
+      "G2": {
+        "configurations": {
+          "base": {
+            "min_spare": 11.62152099609375,
+            "peak_reserved": 27.1953125,
+            "turn1": {
+              "count": 20,
+              "decode_length": {
+                "max": 66,
+                "median": 38.0,
+                "min": 15,
+                "n": 20,
+                "p95": 66
+              },
+              "native": 20,
+              "readable": 20,
+              "tokens": 768
+            },
+            "turn2": {
+              "count": 40,
+              "decode_length": {
+                "max": 93,
+                "median": 45.5,
+                "min": 36,
+                "n": 40,
+                "p95": 82
+              },
+              "native": 40,
+              "readable": 40,
+              "tokens": 2060
+            }
+          },
+          "zero": {
+            "min_spare": 11.48870849609375,
+            "peak_reserved": 27.328125,
+            "turn1": {
+              "count": 20,
+              "decode_length": {
+                "max": 66,
+                "median": 38.0,
+                "min": 15,
+                "n": 20,
+                "p95": 66
+              },
+              "native": 20,
+              "readable": 20,
+              "tokens": 768
+            },
+            "turn2": {
+              "count": 40,
+              "decode_length": {
+                "max": 93,
+                "median": 45.5,
+                "min": 36,
+                "n": 40,
+                "p95": 82
+              },
+              "native": 40,
+              "readable": 40,
+              "tokens": 2060
+            }
+          }
+        },
+        "identical": {
+          "exact_zero": 12,
+          "max_abs": 0.0,
+          "missing": 0,
+          "n": 12
+        },
+        "missing_generated_T2": [],
+        "natural": {
+          "1": {
+            "count": 40,
+            "decode_length": {
+              "max": 66,
+              "median": 38.0,
+              "min": 15,
+              "n": 40,
+              "p95": 66
+            },
+            "native": 40,
+            "readable": 40,
+            "tokens": 1536
+          },
+          "2": {
+            "count": 80,
+            "decode_length": {
+              "max": 93,
+              "median": 45.5,
+              "min": 36,
+              "n": 80,
+              "p95": 82
+            },
+            "native": 80,
+            "readable": 80,
+            "tokens": 4120
+          }
+        },
+        "repetition": {
+          "du": 0.0,
+          "dz": 0.0,
+          "exact_readout": 240,
+          "exact_sequences": 60,
+          "failures": [],
+          "generations": 60,
+          "missing_slots": 0,
+          "not_certified": 0,
+          "rows": 240,
+          "same_vector": 240,
+          "top": 240
+        },
+        "same_text_by_path": {
+          "free": {
+            "exact_zero": 4,
+            "max_abs": 0.0,
+            "missing": 0,
+            "n": 4
+          },
+          "incremental": {
+            "exact_zero": 4,
+            "max_abs": 0.0,
+            "missing": 0,
+            "n": 4
+          },
+          "whole": {
+            "exact_zero": 4,
+            "max_abs": 0.0,
+            "missing": 0,
+            "n": 4
+          }
+        },
+        "zero_vs_base": {
+          "du": 0.0,
+          "dz": 0.0,
+          "exact_readout": 240,
+          "exact_sequences": 60,
+          "failures": [],
+          "generations": 60,
+          "missing_slots": 0,
+          "not_certified": 0,
+          "rows": 240,
+          "same_vector": 240,
+          "top": 240
+        }
+      },
+      "G3": {
+        "all": {
+          "du": {
+            "max": 0.04941582679748535,
+            "median": 0.004858493804931641,
+            "min": 0.0,
+            "n": 160,
+            "p95": 0.03708958625793457
+          },
+          "du64": {
+            "max": 0.04941557914517081,
+            "median": 0.004858860856189029,
+            "min": 0.0,
+            "n": 160,
+            "p95": 0.03708952981935365
+          },
+          "dz": {
+            "max": 3.814697265625e-06,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 160,
+            "p95": 1.9669532775878906e-06
+          },
+          "dz64": {
+            "max": 1.860327780711657e-08,
+            "median": 6.924046336287404e-10,
+            "min": 1.6426859872353816e-12,
+            "n": 160,
+            "p95": 1.59180172376594e-08
+          },
+          "failed": 0,
+          "far": 152,
+          "far_same": 152,
+          "max_du_at": {
+            "card": 0,
+            "code": "W0-03",
+            "du": 0.04941582679748535,
+            "du64": 0.04941557914517081,
+            "dz": 0.0,
+            "dz64": 4.6140335996369686e-10,
+            "gaps": [
+              0.0,
+              0.25
+            ],
+            "group": "clear",
+            "kv_six": [
+              37.5,
+              37.75,
+              34.0,
+              30.75,
+              27.25,
+              24.875
+            ],
+            "kv_top": 236770,
+            "near": true,
+            "passed": true,
+            "recheck": true,
+            "repeat": 0,
+            "same_top": true,
+            "score": "B",
+            "side": "BA",
+            "teacher_six": [
+              37.75,
+              37.75,
+              33.75,
+              30.5,
+              27.125,
+              24.75
+            ],
+            "teacher_top": 236770,
+            "top_ok": true,
+            "ulps": [],
+            "wrapper": "base"
+          },
+          "max_dz_at": {
+            "card": 0,
+            "code": "W0-06",
+            "du": 9.226799011230469e-05,
+            "du64": 9.259240650250078e-05,
+            "dz": 3.814697265625e-06,
+            "dz64": 2.3294666195994296e-09,
+            "gaps": [
+              9.125,
+              9.375
+            ],
+            "group": "near",
+            "kv_six": [
+              17.25,
+              21.25,
+              24.625,
+              34.0,
+              23.5,
+              20.375
+            ],
+            "kv_top": 236800,
+            "near": false,
+            "passed": true,
+            "recheck": true,
+            "repeat": 0,
+            "same_top": true,
+            "score": "B",
+            "side": "BA",
+            "teacher_six": [
+              17.25,
+              21.25,
+              24.625,
+              33.75,
+              23.625,
+              20.5
+            ],
+            "teacher_top": 236800,
+            "top_ok": true,
+            "ulps": [],
+            "wrapper": "base"
+          },
+          "n": 160,
+          "near": 8,
+          "near_compliant_swaps": 0,
+          "near_same": 8,
+          "near_swaps": 0,
+          "recheck_failed": 0,
+          "top_violations": 0,
+          "u_violations": 0,
+          "z_violations": 0
+        },
+        "once": {
+          "du": {
+            "max": 0.04941582679748535,
+            "median": 0.004858493804931641,
+            "min": 0.0,
+            "n": 40,
+            "p95": 0.03708958625793457
+          },
+          "du64": {
+            "max": 0.04941557914517081,
+            "median": 0.004858860856189029,
+            "min": 0.0,
+            "n": 40,
+            "p95": 0.03708952981935365
+          },
+          "dz": {
+            "max": 3.814697265625e-06,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 40,
+            "p95": 1.9669532775878906e-06
+          },
+          "dz64": {
+            "max": 1.860327780711657e-08,
+            "median": 6.924046336287404e-10,
+            "min": 1.6426859872353816e-12,
+            "n": 40,
+            "p95": 1.59180172376594e-08
+          },
+          "failed": 0,
+          "far": 38,
+          "far_same": 38,
+          "max_du_at": {
+            "card": 0,
+            "code": "W0-03",
+            "du": 0.04941582679748535,
+            "du64": 0.04941557914517081,
+            "dz": 0.0,
+            "dz64": 4.6140335996369686e-10,
+            "gaps": [
+              0.0,
+              0.25
+            ],
+            "group": "clear",
+            "kv_six": [
+              37.5,
+              37.75,
+              34.0,
+              30.75,
+              27.25,
+              24.875
+            ],
+            "kv_top": 236770,
+            "near": true,
+            "passed": true,
+            "recheck": true,
+            "repeat": 0,
+            "same_top": true,
+            "score": "B",
+            "side": "BA",
+            "teacher_six": [
+              37.75,
+              37.75,
+              33.75,
+              30.5,
+              27.125,
+              24.75
+            ],
+            "teacher_top": 236770,
+            "top_ok": true,
+            "ulps": [],
+            "wrapper": "base"
+          },
+          "max_dz_at": {
+            "card": 0,
+            "code": "W0-06",
+            "du": 9.226799011230469e-05,
+            "du64": 9.259240650250078e-05,
+            "dz": 3.814697265625e-06,
+            "dz64": 2.3294666195994296e-09,
+            "gaps": [
+              9.125,
+              9.375
+            ],
+            "group": "near",
+            "kv_six": [
+              17.25,
+              21.25,
+              24.625,
+              34.0,
+              23.5,
+              20.375
+            ],
+            "kv_top": 236800,
+            "near": false,
+            "passed": true,
+            "recheck": true,
+            "repeat": 0,
+            "same_top": true,
+            "score": "B",
+            "side": "BA",
+            "teacher_six": [
+              17.25,
+              21.25,
+              24.625,
+              33.75,
+              23.625,
+              20.5
+            ],
+            "teacher_top": 236800,
+            "top_ok": true,
+            "ulps": [],
+            "wrapper": "base"
+          },
+          "n": 40,
+          "near": 2,
+          "near_compliant_swaps": 0,
+          "near_same": 2,
+          "near_swaps": 0,
+          "recheck_failed": 0,
+          "top_violations": 0,
+          "u_violations": 0,
+          "z_violations": 0
+        },
+        "once_by_design": {
+          "clear": {
+            "du": {
+              "max": 0.04941582679748535,
+              "median": 0.0075813233852386475,
+              "min": 0.0,
+              "n": 24,
+              "p95": 0.03708958625793457
+            },
+            "du64": {
+              "max": 0.04941557914517081,
+              "median": 0.007581044531598524,
+              "min": 0.0,
+              "n": 24,
+              "p95": 0.03708952981935365
+            },
+            "dz": {
+              "max": 3.7550926208496094e-06,
+              "median": 0.0,
+              "min": 0.0,
+              "n": 24,
+              "p95": 1.9669532775878906e-06
+            },
+            "dz64": {
+              "max": 1.8010079982921923e-08,
+              "median": 1.7290454068508154e-09,
+              "min": 5.938249891812575e-12,
+              "n": 24,
+              "p95": 1.59180172376594e-08
+            },
+            "failed": 0,
+            "far": 22,
+            "far_same": 22,
+            "max_du_at": {
+              "card": 0,
+              "code": "W0-03",
+              "du": 0.04941582679748535,
+              "du64": 0.04941557914517081,
+              "dz": 0.0,
+              "dz64": 4.6140335996369686e-10,
+              "gaps": [
+                0.0,
+                0.25
+              ],
+              "group": "clear",
+              "kv_six": [
+                37.5,
+                37.75,
+                34.0,
+                30.75,
+                27.25,
+                24.875
+              ],
+              "kv_top": 236770,
+              "near": true,
+              "passed": true,
+              "recheck": true,
+              "repeat": 0,
+              "same_top": true,
+              "score": "B",
+              "side": "BA",
+              "teacher_six": [
+                37.75,
+                37.75,
+                33.75,
+                30.5,
+                27.125,
+                24.75
+              ],
+              "teacher_top": 236770,
+              "top_ok": true,
+              "ulps": [],
+              "wrapper": "base"
+            },
+            "max_dz_at": {
+              "card": 0,
+              "code": "W0-02",
+              "du": 0.014332890510559082,
+              "du64": 0.014332830192489654,
+              "dz": 3.7550926208496094e-06,
+              "dz64": 6.518896533691532e-11,
+              "gaps": [
+                3.0,
+                3.25
+              ],
+              "group": "clear",
+              "kv_six": [
+                41.0,
+                47.25,
+                44.0,
+                38.25,
+                33.75,
+                31.5
+              ],
+              "kv_top": 236770,
+              "near": false,
+              "passed": true,
+              "recheck": true,
+              "repeat": 0,
+              "same_top": true,
+              "score": "A",
+              "side": "BA",
+              "teacher_six": [
+                42.0,
+                48.25,
+                45.25,
+                39.25,
+                34.75,
+                32.5
+              ],
+              "teacher_top": 236770,
+              "top_ok": true,
+              "ulps": [],
+              "wrapper": "base"
+            },
+            "n": 24,
+            "near": 2,
+            "near_compliant_swaps": 0,
+            "near_same": 2,
+            "near_swaps": 0,
+            "recheck_failed": 0,
+            "top_violations": 0,
+            "u_violations": 0,
+            "z_violations": 0
+          },
+          "identical": {
+            "du": {
+              "max": 4.9114227294921875e-05,
+              "median": 2.4557113647460938e-05,
+              "min": 0.0,
+              "n": 4,
+              "p95": 4.9114227294921875e-05
+            },
+            "du64": {
+              "max": 4.905102737762235e-05,
+              "median": 2.4525513688811174e-05,
+              "min": 0.0,
+              "n": 4,
+              "p95": 4.905102737762235e-05
+            },
+            "dz": {
+              "max": 0.0,
+              "median": 0.0,
+              "min": 0.0,
+              "n": 4,
+              "p95": 0.0
+            },
+            "dz64": {
+              "max": 2.2043178393715834e-10,
+              "median": 1.1103723496219686e-10,
+              "min": 1.6426859872353816e-12,
+              "n": 4,
+              "p95": 2.2043178393715834e-10
+            },
+            "failed": 0,
+            "far": 4,
+            "far_same": 4,
+            "max_du_at": {
+              "card": 0,
+              "code": "W0-08",
+              "du": 4.9114227294921875e-05,
+              "du64": 4.905102737762235e-05,
+              "dz": 0.0,
+              "dz64": 1.6426859872353816e-12,
+              "gaps": [
+                19.25,
+                19.375
+              ],
+              "group": "identical",
+              "kv_six": [
+                17.625,
+                16.125,
+                15.75,
+                17.125,
+                19.375,
+                38.75
+              ],
+              "kv_top": 236810,
+              "near": false,
+              "passed": true,
+              "recheck": true,
+              "repeat": 0,
+              "same_top": true,
+              "score": "B",
+              "side": "AB",
+              "teacher_six": [
+                17.625,
+                16.0,
+                15.6875,
+                17.125,
+                19.5,
+                38.75
+              ],
+              "teacher_top": 236810,
+              "top_ok": true,
+              "ulps": [],
+              "wrapper": "base"
+            },
+            "max_dz_at": {
+              "card": 0,
+              "code": "W0-08",
+              "du": 0.0,
+              "du64": 0.0,
+              "dz": 0.0,
+              "dz64": 2.2043178393715834e-10,
+              "gaps": [
+                14.0,
+                14.0
+              ],
+              "group": "identical",
+              "kv_six": [
+                18.125,
+                18.75,
+                19.25,
+                20.25,
+                23.0,
+                37.0
+              ],
+              "kv_top": 236810,
+              "near": false,
+              "passed": true,
+              "recheck": true,
+              "repeat": 0,
+              "same_top": true,
+              "score": "A",
+              "side": "AB",
+              "teacher_six": [
+                18.125,
+                18.75,
+                19.25,
+                20.25,
+                23.0,
+                37.0
+              ],
+              "teacher_top": 236810,
+              "top_ok": true,
+              "ulps": [],
+              "wrapper": "base"
+            },
+            "n": 4,
+            "near": 0,
+            "near_compliant_swaps": 0,
+            "near_same": 0,
+            "near_swaps": 0,
+            "recheck_failed": 0,
+            "top_violations": 0,
+            "u_violations": 0,
+            "z_violations": 0
+          },
+          "near": {
+            "du": {
+              "max": 0.04190564155578613,
+              "median": 0.0016741752624511719,
+              "min": 9.226799011230469e-05,
+              "n": 12,
+              "p95": 0.04190564155578613
+            },
+            "du64": {
+              "max": 0.04190561143145621,
+              "median": 0.0016742519528958333,
+              "min": 9.259240650250078e-05,
+              "n": 12,
+              "p95": 0.04190561143145621
+            },
+            "dz": {
+              "max": 3.814697265625e-06,
+              "median": 0.0,
+              "min": 0.0,
+              "n": 12,
+              "p95": 3.814697265625e-06
+            },
+            "dz64": {
+              "max": 1.860327780711657e-08,
+              "median": 1.0558376950520199e-09,
+              "min": 1.9963253272692327e-11,
+              "n": 12,
+              "p95": 1.860327780711657e-08
+            },
+            "failed": 0,
+            "far": 12,
+            "far_same": 12,
+            "max_du_at": {
+              "card": 0,
+              "code": "W0-06",
+              "du": 0.04190564155578613,
+              "du64": 0.04190561143145621,
+              "dz": 0.0,
+              "dz64": 5.126758573226198e-09,
+              "gaps": [
+                0.5,
+                1.0
+              ],
+              "group": "near",
+              "kv_six": [
+                31.5,
+                38.5,
+                37.5,
+                30.0,
+                24.5,
+                25.375
+              ],
+              "kv_top": 236770,
+              "near": false,
+              "passed": true,
+              "recheck": true,
+              "repeat": 0,
+              "same_top": true,
+              "score": "A",
+              "side": "BA",
+              "teacher_six": [
+                31.125,
+                37.75,
+                37.25,
+                29.75,
+                24.375,
+                25.125
+              ],
+              "teacher_top": 236770,
+              "top_ok": true,
+              "ulps": [],
+              "wrapper": "base"
+            },
+            "max_dz_at": {
+              "card": 0,
+              "code": "W0-06",
+              "du": 9.226799011230469e-05,
+              "du64": 9.259240650250078e-05,
+              "dz": 3.814697265625e-06,
+              "dz64": 2.3294666195994296e-09,
+              "gaps": [
+                9.125,
+                9.375
+              ],
+              "group": "near",
+              "kv_six": [
+                17.25,
+                21.25,
+                24.625,
+                34.0,
+                23.5,
+                20.375
+              ],
+              "kv_top": 236800,
+              "near": false,
+              "passed": true,
+              "recheck": true,
+              "repeat": 0,
+              "same_top": true,
+              "score": "B",
+              "side": "BA",
+              "teacher_six": [
+                17.25,
+                21.25,
+                24.625,
+                33.75,
+                23.625,
+                20.5
+              ],
+              "teacher_top": 236800,
+              "top_ok": true,
+              "ulps": [],
+              "wrapper": "base"
+            },
+            "n": 12,
+            "near": 0,
+            "near_compliant_swaps": 0,
+            "near_same": 0,
+            "near_swaps": 0,
+            "recheck_failed": 0,
+            "top_violations": 0,
+            "u_violations": 0,
+            "z_violations": 0
+          }
+        }
+      },
+      "G4": {
+        "all": {
+          "D": {
+            "clear": {
+              "max_abs_diff": 0.02111738920211792,
+              "n": 24,
+              "one_tie": 0,
+              "opposite": 0
+            },
+            "opposite_fp64": 0,
+            "subthreshold": {
+              "max_abs_diff": 0.015310883522033691,
+              "n": 16,
+              "one_tie": 0,
+              "opposite": 4
+            },
+            "total": {
+              "max_abs_diff": 0.02111738920211792,
+              "n": 40,
+              "one_tie": 0,
+              "opposite": 4
+            }
+          },
+          "d": {
+            "clear": {
+              "max_abs_diff": 0.04941582679748535,
+              "n": 56,
+              "one_tie": 0,
+              "opposite": 0
+            },
+            "opposite_fp64": 0,
+            "subthreshold": {
+              "max_abs_diff": 0.004096508026123047,
+              "n": 24,
+              "one_tie": 0,
+              "opposite": 0
+            },
+            "total": {
+              "max_abs_diff": 0.04941582679748535,
+              "n": 80,
+              "one_tie": 0,
+              "opposite": 0
+            }
+          }
+        },
+        "once": {
+          "D": {
+            "clear": {
+              "max_abs_diff": 0.02111738920211792,
+              "n": 6,
+              "one_tie": 0,
+              "opposite": 0
+            },
+            "opposite_fp64": 0,
+            "subthreshold": {
+              "max_abs_diff": 0.015310883522033691,
+              "n": 4,
+              "one_tie": 0,
+              "opposite": 1
+            },
+            "total": {
+              "max_abs_diff": 0.02111738920211792,
+              "n": 10,
+              "one_tie": 0,
+              "opposite": 1
+            }
+          },
+          "d": {
+            "clear": {
+              "max_abs_diff": 0.04941582679748535,
+              "n": 14,
+              "one_tie": 0,
+              "opposite": 0
+            },
+            "opposite_fp64": 0,
+            "subthreshold": {
+              "max_abs_diff": 0.004096508026123047,
+              "n": 6,
+              "one_tie": 0,
+              "opposite": 0
+            },
+            "total": {
+              "max_abs_diff": 0.04941582679748535,
+              "n": 20,
+              "one_tie": 0,
+              "opposite": 0
+            }
+          }
+        },
+        "once_by_design": {
+          "clear": {
+            "D": {
+              "clear": {
+                "max_abs_diff": 0.02111738920211792,
+                "n": 6,
+                "one_tie": 0,
+                "opposite": 0
+              },
+              "opposite_fp64": 0,
+              "subthreshold": {
+                "max_abs_diff": null,
+                "n": 0,
+                "one_tie": 0,
+                "opposite": 0
+              },
+              "total": {
+                "max_abs_diff": 0.02111738920211792,
+                "n": 6,
+                "one_tie": 0,
+                "opposite": 0
+              }
+            },
+            "d": {
+              "clear": {
+                "max_abs_diff": 0.04941582679748535,
+                "n": 12,
+                "one_tie": 0,
+                "opposite": 0
+              },
+              "opposite_fp64": 0,
+              "subthreshold": {
+                "max_abs_diff": null,
+                "n": 0,
+                "one_tie": 0,
+                "opposite": 0
+              },
+              "total": {
+                "max_abs_diff": 0.04941582679748535,
+                "n": 12,
+                "one_tie": 0,
+                "opposite": 0
+              }
+            }
+          },
+          "identical": {
+            "D": {
+              "clear": {
+                "max_abs_diff": null,
+                "n": 0,
+                "one_tie": 0,
+                "opposite": 0
+              },
+              "opposite_fp64": 0,
+              "subthreshold": {
+                "max_abs_diff": 0.0,
+                "n": 1,
+                "one_tie": 0,
+                "opposite": 0
+              },
+              "total": {
+                "max_abs_diff": 0.0,
+                "n": 1,
+                "one_tie": 0,
+                "opposite": 0
+              }
+            },
+            "d": {
+              "clear": {
+                "max_abs_diff": null,
+                "n": 0,
+                "one_tie": 0,
+                "opposite": 0
+              },
+              "opposite_fp64": 0,
+              "subthreshold": {
+                "max_abs_diff": 4.9114227294921875e-05,
+                "n": 2,
+                "one_tie": 0,
+                "opposite": 0
+              },
+              "total": {
+                "max_abs_diff": 4.9114227294921875e-05,
+                "n": 2,
+                "one_tie": 0,
+                "opposite": 0
+              }
+            }
+          },
+          "near": {
+            "D": {
+              "clear": {
+                "max_abs_diff": null,
+                "n": 0,
+                "one_tie": 0,
+                "opposite": 0
+              },
+              "opposite_fp64": 0,
+              "subthreshold": {
+                "max_abs_diff": 0.015310883522033691,
+                "n": 3,
+                "one_tie": 0,
+                "opposite": 1
+              },
+              "total": {
+                "max_abs_diff": 0.015310883522033691,
+                "n": 3,
+                "one_tie": 0,
+                "opposite": 1
+              }
+            },
+            "d": {
+              "clear": {
+                "max_abs_diff": 0.04199790954589844,
+                "n": 2,
+                "one_tie": 0,
+                "opposite": 0
+              },
+              "opposite_fp64": 0,
+              "subthreshold": {
+                "max_abs_diff": 0.004096508026123047,
+                "n": 4,
+                "one_tie": 0,
+                "opposite": 0
+              },
+              "total": {
+                "max_abs_diff": 0.04199790954589844,
+                "n": 6,
+                "one_tie": 0,
+                "opposite": 0
+              }
+            }
+          }
+        }
+      },
+      "inference_min_spare": 11.48870849609375,
+      "max_diff_float64": {
+        "lse": 1.938933721135072e-06,
+        "u": 8.227130070537214e-07,
+        "z": 3.824137271624117e-06
+      },
+      "passed": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "rank": 0,
+      "readings": 480
+    },
+    {
+      "G1": {
+        "alloc": 26.733756065368652,
+        "identical_wrappers": true,
+        "min_spare": 10.71331787109375,
+        "optimizer": {
+          "bytes": 84935424,
+          "capturable": true,
+          "fused": true,
+          "host_tensors": 0,
+          "state_tensors": 576,
+          "steps": [
+            17
+          ]
+        },
+        "parameters": 10616832,
+        "passed": true,
+        "reserved": 28.10546875,
+        "sandbox_steps": 17,
+        "speeds": {
+          "bt_maximum": {
+            "allocated": 26.733756065368652,
+            "cold": 20.943630756810308,
+            "items_per_step": 2,
+            "length": 5760,
+            "mean_seconds": 20.92248787591234,
+            "reserved": 28.10546875,
+            "spare": 10.71331787109375,
+            "token_count_per_step": 11520,
+            "tps": 550.6037364353193
+          },
+          "bt_p50": {
+            "allocated": 24.04092836380005,
+            "cold": 2.6749711763113737,
+            "items_per_step": 2,
+            "length": 1536,
+            "mean_seconds": 2.6743769152089953,
+            "reserved": 24.576171875,
+            "spare": 14.24261474609375,
+            "token_count_per_step": 3072,
+            "tps": 1148.6787754298018
+          },
+          "bt_p99": {
+            "allocated": 24.958158493041992,
+            "cold": 7.29782581422478,
+            "items_per_step": 2,
+            "length": 3008,
+            "mean_seconds": 7.293849683366716,
+            "reserved": 25.822265625,
+            "spare": 12.99652099609375,
+            "token_count_per_step": 6016,
+            "tps": 824.8044943562804
+          },
+          "prog1": {
+            "allocated": 23.38879680633545,
+            "cold": 0.5715782158076763,
+            "items_per_step": 1,
+            "length": 256,
+            "mean_seconds": 0.5943925729952753,
+            "reserved": 23.765625,
+            "spare": 15.05316162109375,
+            "token_count_per_step": 256,
+            "tps": 430.6917879373215
+          },
+          "prog2": {
+            "allocated": 23.396146297454834,
+            "cold": 1.1237642914056778,
+            "items_per_step": 2,
+            "length": 512,
+            "mean_seconds": 1.147422252688557,
+            "reserved": 23.751953125,
+            "spare": 15.06683349609375,
+            "token_count_per_step": 1024,
+            "tps": 892.4351934090847
+          }
+        },
+        "trials": [
+          {
+            "analytic": 2.8433277572681437e-09,
+            "delta": 0.0,
+            "exact": true,
+            "full_norm": 3.79390025138855,
+            "gap": 0.0,
+            "loss": 2.183937076246366,
+            "loss_b": 2.183937076246366,
+            "max_abs": 0.0,
+            "nonzero": 96,
+            "reconstructed_loss": [
+              2.1839370751104012,
+              2.1839370751104012
+            ],
+            "sha": [
+              "af7c208fca05676e1b9764c20832cdfeff16ff23fb8f76b94cae127dab7428b6",
+              "af7c208fca05676e1b9764c20832cdfeff16ff23fb8f76b94cae127dab7428b6"
+            ],
+            "stage": "init",
+            "witness": "W1-01"
+          },
+          {
+            "analytic": 9.09053840883467e-10,
+            "delta": 0.0,
+            "exact": true,
+            "full_norm": 4.357817649841309,
+            "gap": 0.0,
+            "loss": 2.0167116997763515,
+            "loss_b": 2.0167116997763515,
+            "max_abs": 0.0,
+            "nonzero": 192,
+            "reconstructed_loss": [
+              2.0167116997583086,
+              2.0167116997583086
+            ],
+            "sha": [
+              "d7a821d94b1863922c5afc5f8368162b7121868b00d6e8449d50a16005650469",
+              "d7a821d94b1863922c5afc5f8368162b7121868b00d6e8449d50a16005650469"
+            ],
+            "stage": "post",
+            "witness": "W1-02"
+          }
+        ]
+      },
+      "G2": {
+        "configurations": {
+          "base": {
+            "min_spare": 11.61566162109375,
+            "peak_reserved": 27.201171875,
+            "turn1": {
+              "count": 20,
+              "decode_length": {
+                "max": 60,
+                "median": 42.0,
+                "min": 15,
+                "n": 20,
+                "p95": 60
+              },
+              "native": 20,
+              "readable": 20,
+              "tokens": 802
+            },
+            "turn2": {
+              "count": 40,
+              "decode_length": {
+                "max": 103,
+                "median": 47.0,
+                "min": 34,
+                "n": 40,
+                "p95": 68
+              },
+              "native": 40,
+              "readable": 38,
+              "tokens": 2048
+            }
+          },
+          "zero": {
+            "min_spare": 11.48284912109375,
+            "peak_reserved": 27.333984375,
+            "turn1": {
+              "count": 20,
+              "decode_length": {
+                "max": 60,
+                "median": 42.0,
+                "min": 15,
+                "n": 20,
+                "p95": 60
+              },
+              "native": 20,
+              "readable": 20,
+              "tokens": 802
+            },
+            "turn2": {
+              "count": 40,
+              "decode_length": {
+                "max": 103,
+                "median": 47.0,
+                "min": 34,
+                "n": 40,
+                "p95": 68
+              },
+              "native": 40,
+              "readable": 38,
+              "tokens": 2048
+            }
+          }
+        },
+        "identical": {
+          "exact_zero": 12,
+          "max_abs": 0.0,
+          "missing": 0,
+          "n": 12
+        },
+        "missing_generated_T2": [
+          {
+            "direction": "BA",
+            "ended": true,
+            "n_out": 34,
+            "prompt": "W1-05",
+            "rank": 1,
+            "run": 0,
+            "variant": "base"
+          },
+          {
+            "direction": "BA",
+            "ended": true,
+            "n_out": 34,
+            "prompt": "W1-05",
+            "rank": 1,
+            "run": 1,
+            "variant": "base"
+          },
+          {
+            "direction": "BA",
+            "ended": true,
+            "n_out": 34,
+            "prompt": "W1-05",
+            "rank": 1,
+            "run": 0,
+            "variant": "zero"
+          },
+          {
+            "direction": "BA",
+            "ended": true,
+            "n_out": 34,
+            "prompt": "W1-05",
+            "rank": 1,
+            "run": 1,
+            "variant": "zero"
+          }
+        ],
+        "natural": {
+          "1": {
+            "count": 40,
+            "decode_length": {
+              "max": 60,
+              "median": 42.0,
+              "min": 15,
+              "n": 40,
+              "p95": 60
+            },
+            "native": 40,
+            "readable": 40,
+            "tokens": 1604
+          },
+          "2": {
+            "count": 80,
+            "decode_length": {
+              "max": 103,
+              "median": 47.0,
+              "min": 34,
+              "n": 80,
+              "p95": 68
+            },
+            "native": 80,
+            "readable": 76,
+            "tokens": 4096
+          }
+        },
+        "repetition": {
+          "du": 0.0,
+          "dz": 0.0,
+          "exact_readout": 236,
+          "exact_sequences": 60,
+          "failures": [
+            {
+              "code": "W1-05",
+              "key": "base",
+              "side": "BA"
+            },
+            {
+              "code": "W1-05",
+              "key": "zero",
+              "side": "BA"
+            }
+          ],
+          "generations": 60,
+          "missing_slots": 4,
+          "not_certified": 2,
+          "rows": 236,
+          "same_vector": 236,
+          "top": 236
+        },
+        "same_text_by_path": {
+          "free": {
+            "exact_zero": 4,
+            "max_abs": 0.0,
+            "missing": 0,
+            "n": 4
+          },
+          "incremental": {
+            "exact_zero": 4,
+            "max_abs": 0.0,
+            "missing": 0,
+            "n": 4
+          },
+          "whole": {
+            "exact_zero": 4,
+            "max_abs": 0.0,
+            "missing": 0,
+            "n": 4
+          }
+        },
+        "zero_vs_base": {
+          "du": 0.0,
+          "dz": 0.0,
+          "exact_readout": 236,
+          "exact_sequences": 60,
+          "failures": [
+            {
+              "code": "W1-05",
+              "key": "wrapper0",
+              "side": "BA"
+            },
+            {
+              "code": "W1-05",
+              "key": "wrapper1",
+              "side": "BA"
+            }
+          ],
+          "generations": 60,
+          "missing_slots": 4,
+          "not_certified": 2,
+          "rows": 236,
+          "same_vector": 236,
+          "top": 236
+        }
+      },
+      "G3": {
+        "all": {
+          "du": {
+            "max": 0.022530436515808105,
+            "median": 0.002749018371105194,
+            "min": 0.0002837181091308594,
+            "n": 160,
+            "p95": 0.021137595176696777
+          },
+          "du64": {
+            "max": 0.02253039235505261,
+            "median": 0.002749193129150132,
+            "min": 0.00028515274375351396,
+            "n": 160,
+            "p95": 0.021137592380140013
+          },
+          "dz": {
+            "max": 3.814697265625e-06,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 160,
+            "p95": 0.0
+          },
+          "dz64": {
+            "max": 1.4740789788803e-07,
+            "median": 1.0166693042990005e-09,
+            "min": 4.222511229556858e-12,
+            "n": 160,
+            "p95": 1.9203328038841505e-08
+          },
+          "failed": 0,
+          "far": 152,
+          "far_same": 152,
+          "max_du_at": {
+            "card": 1,
+            "code": "W1-06",
+            "du": 0.022530436515808105,
+            "du64": 0.02253039235505261,
+            "dz": 0.0,
+            "dz64": 6.939144814310794e-10,
+            "gaps": [
+              0.25,
+              0.0
+            ],
+            "group": "near",
+            "kv_six": [
+              29.5,
+              36.0,
+              36.0,
+              29.25,
+              24.25,
+              24.5
+            ],
+            "kv_top": 236770,
+            "near": true,
+            "passed": true,
+            "recheck": true,
+            "repeat": 0,
+            "same_top": false,
+            "score": "A",
+            "side": "BA",
+            "teacher_six": [
+              29.375,
+              36.0,
+              36.25,
+              29.375,
+              24.25,
+              24.5
+            ],
+            "teacher_top": 236778,
+            "top_ok": true,
+            "ulps": [
+              {
+                "gap": 0.25,
+                "steps": 1
+              },
+              {
+                "gap": 0.0,
+                "steps": 0
+              }
+            ],
+            "wrapper": "base"
+          },
+          "max_dz_at": {
+            "card": 1,
+            "code": "W1-04",
+            "du": 0.020675837993621826,
+            "du64": 0.020675472943527784,
+            "dz": 3.814697265625e-06,
+            "dz64": 1.9203328038841505e-08,
+            "gaps": [
+              1.5,
+              1.25
+            ],
+            "group": "clear",
+            "kv_six": [
+              36.0,
+              34.75,
+              32.25,
+              28.75,
+              25.75,
+              23.625
+            ],
+            "kv_top": 236771,
+            "near": false,
+            "passed": true,
+            "recheck": true,
+            "repeat": 0,
+            "same_top": true,
+            "score": "B",
+            "side": "BA",
+            "teacher_six": [
+              35.5,
+              34.0,
+              31.5,
+              28.125,
+              25.25,
+              23.25
+            ],
+            "teacher_top": 236771,
+            "top_ok": true,
+            "ulps": [],
+            "wrapper": "base"
+          },
+          "n": 160,
+          "near": 8,
+          "near_compliant_swaps": 4,
+          "near_same": 4,
+          "near_swaps": 4,
+          "recheck_failed": 0,
+          "top_violations": 0,
+          "u_violations": 0,
+          "z_violations": 0
+        },
+        "once": {
+          "du": {
+            "max": 0.022530436515808105,
+            "median": 0.002749018371105194,
+            "min": 0.0002837181091308594,
+            "n": 40,
+            "p95": 0.021137595176696777
+          },
+          "du64": {
+            "max": 0.02253039235505261,
+            "median": 0.002749193129150132,
+            "min": 0.00028515274375351396,
+            "n": 40,
+            "p95": 0.021137592380140013
+          },
+          "dz": {
+            "max": 3.814697265625e-06,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 40,
+            "p95": 0.0
+          },
+          "dz64": {
+            "max": 1.4740789788803e-07,
+            "median": 1.0166693042990005e-09,
+            "min": 4.222511229556858e-12,
+            "n": 40,
+            "p95": 1.9203328038841505e-08
+          },
+          "failed": 0,
+          "far": 38,
+          "far_same": 38,
+          "max_du_at": {
+            "card": 1,
+            "code": "W1-06",
+            "du": 0.022530436515808105,
+            "du64": 0.02253039235505261,
+            "dz": 0.0,
+            "dz64": 6.939144814310794e-10,
+            "gaps": [
+              0.25,
+              0.0
+            ],
+            "group": "near",
+            "kv_six": [
+              29.5,
+              36.0,
+              36.0,
+              29.25,
+              24.25,
+              24.5
+            ],
+            "kv_top": 236770,
+            "near": true,
+            "passed": true,
+            "recheck": true,
+            "repeat": 0,
+            "same_top": false,
+            "score": "A",
+            "side": "BA",
+            "teacher_six": [
+              29.375,
+              36.0,
+              36.25,
+              29.375,
+              24.25,
+              24.5
+            ],
+            "teacher_top": 236778,
+            "top_ok": true,
+            "ulps": [
+              {
+                "gap": 0.25,
+                "steps": 1
+              },
+              {
+                "gap": 0.0,
+                "steps": 0
+              }
+            ],
+            "wrapper": "base"
+          },
+          "max_dz_at": {
+            "card": 1,
+            "code": "W1-04",
+            "du": 0.020675837993621826,
+            "du64": 0.020675472943527784,
+            "dz": 3.814697265625e-06,
+            "dz64": 1.9203328038841505e-08,
+            "gaps": [
+              1.5,
+              1.25
+            ],
+            "group": "clear",
+            "kv_six": [
+              36.0,
+              34.75,
+              32.25,
+              28.75,
+              25.75,
+              23.625
+            ],
+            "kv_top": 236771,
+            "near": false,
+            "passed": true,
+            "recheck": true,
+            "repeat": 0,
+            "same_top": true,
+            "score": "B",
+            "side": "BA",
+            "teacher_six": [
+              35.5,
+              34.0,
+              31.5,
+              28.125,
+              25.25,
+              23.25
+            ],
+            "teacher_top": 236771,
+            "top_ok": true,
+            "ulps": [],
+            "wrapper": "base"
+          },
+          "n": 40,
+          "near": 2,
+          "near_compliant_swaps": 1,
+          "near_same": 1,
+          "near_swaps": 1,
+          "recheck_failed": 0,
+          "top_violations": 0,
+          "u_violations": 0,
+          "z_violations": 0
+        },
+        "once_by_design": {
+          "clear": {
+            "du": {
+              "max": 0.02210056781768799,
+              "median": 0.0044710636138916016,
+              "min": 0.0007939338684082031,
+              "n": 24,
+              "p95": 0.021137595176696777
+            },
+            "du64": {
+              "max": 0.022100410149771488,
+              "median": 0.0044707988929135745,
+              "min": 0.0007942839671928326,
+              "n": 24,
+              "p95": 0.021137592380140013
+            },
+            "dz": {
+              "max": 3.814697265625e-06,
+              "median": 0.0,
+              "min": 0.0,
+              "n": 24,
+              "p95": 3.7550926208496094e-06
+            },
+            "dz64": {
+              "max": 1.4740789788803e-07,
+              "median": 1.3943104448799204e-09,
+              "min": 4.222511229556858e-12,
+              "n": 24,
+              "p95": 9.754954188867515e-08
+            },
+            "failed": 0,
+            "far": 23,
+            "far_same": 23,
+            "max_du_at": {
+              "card": 1,
+              "code": "W1-04",
+              "du": 0.02210056781768799,
+              "du64": 0.022100410149771488,
+              "dz": 3.7550926208496094e-06,
+              "dz64": 9.754954188867515e-08,
+              "gaps": [
+                0.25,
+                0.5
+              ],
+              "group": "clear",
+              "kv_six": [
+                28.5,
+                34.75,
+                35.25,
+                29.375,
+                26.125,
+                24.75
+              ],
+              "kv_top": 236778,
+              "near": true,
+              "passed": true,
+              "recheck": true,
+              "repeat": 0,
+              "same_top": true,
+              "score": "A",
+              "side": "AB",
+              "teacher_six": [
+                28.625,
+                34.75,
+                35.0,
+                29.25,
+                26.125,
+                24.625
+              ],
+              "teacher_top": 236778,
+              "top_ok": true,
+              "ulps": [],
+              "wrapper": "base"
+            },
+            "max_dz_at": {
+              "card": 1,
+              "code": "W1-04",
+              "du": 0.020675837993621826,
+              "du64": 0.020675472943527784,
+              "dz": 3.814697265625e-06,
+              "dz64": 1.9203328038841505e-08,
+              "gaps": [
+                1.5,
+                1.25
+              ],
+              "group": "clear",
+              "kv_six": [
+                36.0,
+                34.75,
+                32.25,
+                28.75,
+                25.75,
+                23.625
+              ],
+              "kv_top": 236771,
+              "near": false,
+              "passed": true,
+              "recheck": true,
+              "repeat": 0,
+              "same_top": true,
+              "score": "B",
+              "side": "BA",
+              "teacher_six": [
+                35.5,
+                34.0,
+                31.5,
+                28.125,
+                25.25,
+                23.25
+              ],
+              "teacher_top": 236771,
+              "top_ok": true,
+              "ulps": [],
+              "wrapper": "base"
+            },
+            "n": 24,
+            "near": 1,
+            "near_compliant_swaps": 0,
+            "near_same": 1,
+            "near_swaps": 0,
+            "recheck_failed": 0,
+            "top_violations": 0,
+            "u_violations": 0,
+            "z_violations": 0
+          },
+          "identical": {
+            "du": {
+              "max": 0.0010075569152832031,
+              "median": 0.00084686279296875,
+              "min": 0.0006861686706542969,
+              "n": 4,
+              "p95": 0.0010075569152832031
+            },
+            "du64": {
+              "max": 0.0010075760751249163,
+              "median": 0.0008465091703375727,
+              "min": 0.000685442265550229,
+              "n": 4,
+              "p95": 0.0010075760751249163
+            },
+            "dz": {
+              "max": 0.0,
+              "median": 0.0,
+              "min": 0.0,
+              "n": 4,
+              "p95": 0.0
+            },
+            "dz64": {
+              "max": 2.879092519947335e-10,
+              "median": 2.456109760018421e-10,
+              "min": 2.0331270000895074e-10,
+              "n": 4,
+              "p95": 2.879092519947335e-10
+            },
+            "failed": 0,
+            "far": 4,
+            "far_same": 4,
+            "max_du_at": {
+              "card": 1,
+              "code": "W1-08",
+              "du": 0.0010075569152832031,
+              "du64": 0.0010075760751249163,
+              "dz": 0.0,
+              "dz64": 2.0331270000895074e-10,
+              "gaps": [
+                14.25,
+                14.375
+              ],
+              "group": "identical",
+              "kv_six": [
+                18.0,
+                18.5,
+                19.0,
+                20.0,
+                22.625,
+                37.0
+              ],
+              "kv_top": 236810,
+              "near": false,
+              "passed": true,
+              "recheck": true,
+              "repeat": 0,
+              "same_top": true,
+              "score": "A",
+              "side": "AB",
+              "teacher_six": [
+                18.125,
+                18.5,
+                19.125,
+                20.0,
+                22.75,
+                37.0
+              ],
+              "teacher_top": 236810,
+              "top_ok": true,
+              "ulps": [],
+              "wrapper": "base"
+            },
+            "max_dz_at": {
+              "card": 1,
+              "code": "W1-08",
+              "du": 0.0010075569152832031,
+              "du64": 0.0010075760751249163,
+              "dz": 0.0,
+              "dz64": 2.0331270000895074e-10,
+              "gaps": [
+                14.25,
+                14.375
+              ],
+              "group": "identical",
+              "kv_six": [
+                18.0,
+                18.5,
+                19.0,
+                20.0,
+                22.625,
+                37.0
+              ],
+              "kv_top": 236810,
+              "near": false,
+              "passed": true,
+              "recheck": true,
+              "repeat": 0,
+              "same_top": true,
+              "score": "A",
+              "side": "AB",
+              "teacher_six": [
+                18.125,
+                18.5,
+                19.125,
+                20.0,
+                22.75,
+                37.0
+              ],
+              "teacher_top": 236810,
+              "top_ok": true,
+              "ulps": [],
+              "wrapper": "base"
+            },
+            "n": 4,
+            "near": 0,
+            "near_compliant_swaps": 0,
+            "near_same": 0,
+            "near_swaps": 0,
+            "recheck_failed": 0,
+            "top_violations": 0,
+            "u_violations": 0,
+            "z_violations": 0
+          },
+          "near": {
+            "du": {
+              "max": 0.022530436515808105,
+              "median": 0.0014224648475646973,
+              "min": 0.0002837181091308594,
+              "n": 12,
+              "p95": 0.022530436515808105
+            },
+            "du64": {
+              "max": 0.02253039235505261,
+              "median": 0.0014222834414744367,
+              "min": 0.00028515274375351396,
+              "n": 12,
+              "p95": 0.02253039235505261
+            },
+            "dz": {
+              "max": 0.0,
+              "median": 0.0,
+              "min": 0.0,
+              "n": 12,
+              "p95": 0.0
+            },
+            "dz64": {
+              "max": 1.2119435455204552e-08,
+              "median": 1.535904015081968e-09,
+              "min": 6.438671817932118e-11,
+              "n": 12,
+              "p95": 1.2119435455204552e-08
+            },
+            "failed": 0,
+            "far": 11,
+            "far_same": 11,
+            "max_du_at": {
+              "card": 1,
+              "code": "W1-06",
+              "du": 0.022530436515808105,
+              "du64": 0.02253039235505261,
+              "dz": 0.0,
+              "dz64": 6.939144814310794e-10,
+              "gaps": [
+                0.25,
+                0.0
+              ],
+              "group": "near",
+              "kv_six": [
+                29.5,
+                36.0,
+                36.0,
+                29.25,
+                24.25,
+                24.5
+              ],
+              "kv_top": 236770,
+              "near": true,
+              "passed": true,
+              "recheck": true,
+              "repeat": 0,
+              "same_top": false,
+              "score": "A",
+              "side": "BA",
+              "teacher_six": [
+                29.375,
+                36.0,
+                36.25,
+                29.375,
+                24.25,
+                24.5
+              ],
+              "teacher_top": 236778,
+              "top_ok": true,
+              "ulps": [
+                {
+                  "gap": 0.25,
+                  "steps": 1
+                },
+                {
+                  "gap": 0.0,
+                  "steps": 0
+                }
+              ],
+              "wrapper": "base"
+            },
+            "max_dz_at": {
+              "card": 1,
+              "code": "W1-05",
+              "du": 0.0011858940124511719,
+              "du64": 0.0011855772749838067,
+              "dz": 0.0,
+              "dz64": 1.2119435455204552e-08,
+              "gaps": [
+                10.375,
+                10.375
+              ],
+              "group": "near",
+              "kv_six": [
+                16.75,
+                18.625,
+                19.125,
+                20.875,
+                26.625,
+                37.0
+              ],
+              "kv_top": 236810,
+              "near": false,
+              "passed": true,
+              "recheck": true,
+              "repeat": 0,
+              "same_top": true,
+              "score": "A",
+              "side": "AB",
+              "teacher_six": [
+                16.875,
+                18.625,
+                19.25,
+                21.125,
+                26.875,
+                37.25
+              ],
+              "teacher_top": 236810,
+              "top_ok": true,
+              "ulps": [],
+              "wrapper": "base"
+            },
+            "n": 12,
+            "near": 1,
+            "near_compliant_swaps": 1,
+            "near_same": 0,
+            "near_swaps": 1,
+            "recheck_failed": 0,
+            "top_violations": 0,
+            "u_violations": 0,
+            "z_violations": 0
+          }
+        }
+      },
+      "G4": {
+        "all": {
+          "D": {
+            "clear": {
+              "max_abs_diff": 0.015613704919815063,
+              "n": 24,
+              "one_tie": 0,
+              "opposite": 0
+            },
+            "opposite_fp64": 0,
+            "subthreshold": {
+              "max_abs_diff": 0.01111912727355957,
+              "n": 16,
+              "one_tie": 0,
+              "opposite": 0
+            },
+            "total": {
+              "max_abs_diff": 0.015613704919815063,
+              "n": 40,
+              "one_tie": 0,
+              "opposite": 0
+            }
+          },
+          "d": {
+            "clear": {
+              "max_abs_diff": 0.020122170448303223,
+              "n": 56,
+              "one_tie": 0,
+              "opposite": 0
+            },
+            "opposite_fp64": 0,
+            "subthreshold": {
+              "max_abs_diff": 0.0071353912353515625,
+              "n": 24,
+              "one_tie": 0,
+              "opposite": 0
+            },
+            "total": {
+              "max_abs_diff": 0.020122170448303223,
+              "n": 80,
+              "one_tie": 0,
+              "opposite": 0
+            }
+          }
+        },
+        "once": {
+          "D": {
+            "clear": {
+              "max_abs_diff": 0.015613704919815063,
+              "n": 6,
+              "one_tie": 0,
+              "opposite": 0
+            },
+            "opposite_fp64": 0,
+            "subthreshold": {
+              "max_abs_diff": 0.01111912727355957,
+              "n": 4,
+              "one_tie": 0,
+              "opposite": 0
+            },
+            "total": {
+              "max_abs_diff": 0.015613704919815063,
+              "n": 10,
+              "one_tie": 0,
+              "opposite": 0
+            }
+          },
+          "d": {
+            "clear": {
+              "max_abs_diff": 0.020122170448303223,
+              "n": 14,
+              "one_tie": 0,
+              "opposite": 0
+            },
+            "opposite_fp64": 0,
+            "subthreshold": {
+              "max_abs_diff": 0.0071353912353515625,
+              "n": 6,
+              "one_tie": 0,
+              "opposite": 0
+            },
+            "total": {
+              "max_abs_diff": 0.020122170448303223,
+              "n": 20,
+              "one_tie": 0,
+              "opposite": 0
+            }
+          }
+        },
+        "once_by_design": {
+          "clear": {
+            "D": {
+              "clear": {
+                "max_abs_diff": 0.015613704919815063,
+                "n": 6,
+                "one_tie": 0,
+                "opposite": 0
+              },
+              "opposite_fp64": 0,
+              "subthreshold": {
+                "max_abs_diff": null,
+                "n": 0,
+                "one_tie": 0,
+                "opposite": 0
+              },
+              "total": {
+                "max_abs_diff": 0.015613704919815063,
+                "n": 6,
+                "one_tie": 0,
+                "opposite": 0
+              }
+            },
+            "d": {
+              "clear": {
+                "max_abs_diff": 0.019881904125213623,
+                "n": 12,
+                "one_tie": 0,
+                "opposite": 0
+              },
+              "opposite_fp64": 0,
+              "subthreshold": {
+                "max_abs_diff": null,
+                "n": 0,
+                "one_tie": 0,
+                "opposite": 0
+              },
+              "total": {
+                "max_abs_diff": 0.019881904125213623,
+                "n": 12,
+                "one_tie": 0,
+                "opposite": 0
+              }
+            }
+          },
+          "identical": {
+            "D": {
+              "clear": {
+                "max_abs_diff": null,
+                "n": 0,
+                "one_tie": 0,
+                "opposite": 0
+              },
+              "opposite_fp64": 0,
+              "subthreshold": {
+                "max_abs_diff": 0.0,
+                "n": 1,
+                "one_tie": 0,
+                "opposite": 0
+              },
+              "total": {
+                "max_abs_diff": 0.0,
+                "n": 1,
+                "one_tie": 0,
+                "opposite": 0
+              }
+            },
+            "d": {
+              "clear": {
+                "max_abs_diff": null,
+                "n": 0,
+                "one_tie": 0,
+                "opposite": 0
+              },
+              "opposite_fp64": 0,
+              "subthreshold": {
+                "max_abs_diff": 0.00032138824462890625,
+                "n": 2,
+                "one_tie": 0,
+                "opposite": 0
+              },
+              "total": {
+                "max_abs_diff": 0.00032138824462890625,
+                "n": 2,
+                "one_tie": 0,
+                "opposite": 0
+              }
+            }
+          },
+          "near": {
+            "D": {
+              "clear": {
+                "max_abs_diff": null,
+                "n": 0,
+                "one_tie": 0,
+                "opposite": 0
+              },
+              "opposite_fp64": 0,
+              "subthreshold": {
+                "max_abs_diff": 0.01111912727355957,
+                "n": 3,
+                "one_tie": 0,
+                "opposite": 0
+              },
+              "total": {
+                "max_abs_diff": 0.01111912727355957,
+                "n": 3,
+                "one_tie": 0,
+                "opposite": 0
+              }
+            },
+            "d": {
+              "clear": {
+                "max_abs_diff": 0.020122170448303223,
+                "n": 2,
+                "one_tie": 0,
+                "opposite": 0
+              },
+              "opposite_fp64": 0,
+              "subthreshold": {
+                "max_abs_diff": 0.0071353912353515625,
+                "n": 4,
+                "one_tie": 0,
+                "opposite": 0
+              },
+              "total": {
+                "max_abs_diff": 0.020122170448303223,
+                "n": 6,
+                "one_tie": 0,
+                "opposite": 0
+              }
+            }
+          }
+        }
+      },
+      "inference_min_spare": 11.48284912109375,
+      "max_diff_float64": {
+        "lse": 1.96463791013457e-06,
+        "u": 9.566335936739279e-07,
+        "z": 3.89981237070014e-06
+      },
+      "passed": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "rank": 1,
+      "readings": 472
+    }
+  ],
+  "protocol": "2027-01-02T16:29:24.223+08:00",
+  "scope": "Independent non-panel synthetic witnesses only. No downstream model training or access to blind controls or students.",
+  "student_responses_read": 0,
+  "sync": {
+    "bytes": 42467328,
+    "elements": 10616832,
+    "end_to_end": {
+      "mean": 0.0035149809749176106,
+      "min": 0.0033690407872200012,
+      "p50": 0.003461411688476801,
+      "p95": 0.00370984710752964,
+      "raw_seconds": [
+        0.003509937785565853,
+        0.00370984710752964,
+        0.003684558905661106,
+        0.0034658052027225494,
+        0.003452880308032036,
+        0.0034354766830801964,
+        0.003598465584218502,
+        0.0034570181742310524,
+        0.003410348668694496,
+        0.0033690407872200012,
+        0.003390391357243061,
+        0.003696001134812832
+      ]
+    },
+    "first_time_s": 1.81947126891464,
+    "max_abs": 0.0,
+    "nccl": {
+      "mean": 0.0006210304175813993,
+      "min": 0.0005613323301076889,
+      "p50": 0.0006032423116266727,
+      "p95": 0.0008478052914142609,
+      "raw_seconds": [
+        0.000608762726187706,
+        0.0008478052914142609,
+        0.0005977218970656395,
+        0.0006355345249176025,
+        0.0006343815475702286,
+        0.0006092945113778114,
+        0.0005623949691653252,
+        0.000672394409775734,
+        0.0005720136687159538,
+        0.0005613323301076889,
+        0.0005634874105453491,
+        0.0005872417241334915
+      ]
+    },
+    "output": "2784136344517ddefbe20e747ff053d46c06764899ba41a280772de47881c124",
+    "verified": true
+  },
+  "task": "gemma-blindcal-numfix-20270102",
+  "verification": {
+    "agreed": true,
+    "combined": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "computed_rows": 952,
+    "fp64_cross_gate_differences": 0,
+    "landlock": 1,
+    "manifest_rows": 226,
+    "matched": [
+      {
+        "all_fixed": 160,
+        "groups": 120,
+        "identical": 12,
+        "pairs": 120,
+        "replay": 480
+      },
+      {
+        "all_fixed": 160,
+        "groups": 120,
+        "identical": 12,
+        "pairs": 120,
+        "replay": 472
+      }
+    ],
+    "passed": false,
+    "sha256": {
+      "independent.json": "31afd38c086ba0d97ed7eeb4660d6803590af191318a1752620c292ce7de7091",
+      "marker-review.json": "63894dc94730b66b58f1861925e11073f36d6996678cc7ac450510c8d0a37eb8",
+      "near-ties.jsonl": "86c1c1f48c3dd7537f510ff6aad6ae81ebf1f85b3e600573a1b1006309e4b1e9",
+      "primary.json": "f06217fcc5b0b97ba60a2273890d4071149cb6a18b74be118671b2796404ffb9"
+    },
+    "written_before_comparing": true
+  }
+}

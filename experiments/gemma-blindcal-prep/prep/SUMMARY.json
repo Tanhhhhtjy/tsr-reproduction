@@ -1,0 +1,109 @@
+{
+  "admissible_widths": {
+    "base_T1": [
+      1,
+      4,
+      8
+    ],
+    "base_T2": [],
+    "zero_T1": [
+      1,
+      4,
+      8
+    ],
+    "zero_T2": []
+  },
+  "assay_blind": 256,
+  "assay_model_inputs": 0,
+  "billing": {
+    "gpu_hours": 0.7396402878231472,
+    "leases": 2,
+    "returned": true
+  },
+  "control_fresh_access": false,
+  "evidence_scope": "Tested only synthetic data. One interrupted interval and one technical completion. No automatic continuation. No assessment of student quality.",
+  "fit_admitted": false,
+  "fit_hs": 1024,
+  "fit_program": 512,
+  "gpu_precheck": "067b5799051b9d56fb9086fd7fae2451d085e87a8f7753ff425ea5057e524b21",
+  "official_fit_steps": 0,
+  "original_receipts_preserved": true,
+  "passed": false,
+  "primary_failures": [
+    "base_T2",
+    "zero_T2",
+    "gradient replay relative L2 > 1e-5"
+  ],
+  "probe_replay": {
+    "all_loss_terms_reproduced": true,
+    "bt_loss_gaps": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "grad_rel": [
+      0.01278965175151825,
+      0.019929874688386917,
+      0.015495519153773785,
+      0.017522266134619713
+    ],
+    "max_score_derivative_error": 7.767234693964453e-09,
+    "same_text_signed_delta": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "proposed_batch_if_passed": {
+    "base_T1": 8,
+    "base_T2": null,
+    "zero_T1": 8,
+    "zero_T2": null
+  },
+  "result": "STOP_GEMMA_PREP_NUMERICAL",
+  "route": "STOP_GEMMA_PREP_NUMERICAL",
+  "student_answer_access": false,
+  "student_answers_read": 0,
+  "supply_pass": true,
+  "task": "gemma-blindcal-prep-20270102",
+  "teacher_calls": 0,
+  "time": "2027-01-02T16:09:20.787+08:00",
+  "timing_estimates_only": {
+    "full_cap_sensitivity": {
+      "fit_and_assay": {
+        "gpu_h": 29.6640158621161,
+        "max_reservation_h": 37.333333333333336,
+        "segments": 32,
+        "wall_s": 53395.22855180898
+      },
+      "open_if_reauthorized": {
+        "gpu_h": 57.987797890356,
+        "max_reservation_h": 71.16666666666667,
+        "segments": 61,
+        "wall_s": 104378.0362026408
+      }
+    },
+    "measured_proxy": {
+      "fit_and_assay": {
+        "gpu_h": 8.510179253065708,
+        "max_reservation_h": 11.666666666666666,
+        "segments": 10,
+        "wall_s": 15318.322655518275
+      },
+      "open_if_reauthorized": {
+        "gpu_h": 14.139529323431793,
+        "max_reservation_h": 17.5,
+        "segments": 15,
+        "wall_s": 25451.15278217723
+      }
+    }
+  },
+  "training_memory": {
+    "allocated_gib": 26.733755111694336,
+    "reserved_gib": 27.4921875,
+    "spare_gib": 11.43792724609375
+  },
+  "training_memory_pass": true
+}

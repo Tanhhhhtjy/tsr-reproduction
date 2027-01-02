@@ -1,0 +1,94 @@
+{
+  "diagnostic_warnings": {
+    "worker_0": [
+      "Flash Attention defaults to a non-deterministic algorithm. To explicitly enable determinism call torch.use_deterministic_algorithms(True, warn_only=False).",
+      "Memory Efficient attention defaults to a non-deterministic algorithm. To explicitly enable determinism call torch.use_deterministic_algorithms(True, warn_only=False)."
+    ],
+    "worker_1": [
+      "Flash Attention defaults to a non-deterministic algorithm. To explicitly enable determinism call torch.use_deterministic_algorithms(True, warn_only=False).",
+      "Memory Efficient attention defaults to a non-deterministic algorithm. To explicitly enable determinism call torch.use_deterministic_algorithms(True, warn_only=False)."
+    ]
+  },
+  "landlock": 1,
+  "second_lease_done": {
+    "0": {
+      "seconds_until_dual_return": 2.2253434658050537,
+      "synthetic_work_end": "2027-01-02T16:06:58.034+08:00"
+    },
+    "1": {
+      "seconds_until_dual_return": 408.4700548648834,
+      "synthetic_work_end": "2027-01-02T16:00:11.790+08:00"
+    }
+  },
+  "sha": "66554b8945d09df8e8008a35988f41a0e995fa1282b4064bbd4f2e2d5f604d05",
+  "totals": {
+    "fixed": 512,
+    "fixed_exact": 512,
+    "identical_generation": 256,
+    "identical_native_score": 128,
+    "n": 256,
+    "valid_pair": 128
+  },
+  "variants": {
+    "0": {
+      "T1_equal": {
+        "fixed": 64,
+        "fixed_exact": 64,
+        "identical_generation": 32,
+        "n": 32
+      },
+      "T1_mixed": {
+        "fixed": 64,
+        "fixed_exact": 64,
+        "identical_generation": 32,
+        "n": 32
+      },
+      "T2_equal": {
+        "fixed": 64,
+        "fixed_exact": 64,
+        "identical_generation": 32,
+        "identical_native_score": 32,
+        "n": 32,
+        "valid_pair": 32
+      },
+      "T2_mixed": {
+        "fixed": 64,
+        "fixed_exact": 64,
+        "identical_generation": 32,
+        "identical_native_score": 32,
+        "n": 32,
+        "valid_pair": 32
+      }
+    },
+    "1": {
+      "T1_equal": {
+        "fixed": 64,
+        "fixed_exact": 64,
+        "identical_generation": 32,
+        "n": 32
+      },
+      "T1_mixed": {
+        "fixed": 64,
+        "fixed_exact": 64,
+        "identical_generation": 32,
+        "n": 32
+      },
+      "T2_equal": {
+        "fixed": 64,
+        "fixed_exact": 64,
+        "identical_generation": 32,
+        "identical_native_score": 32,
+        "n": 32,
+        "valid_pair": 32
+      },
+      "T2_mixed": {
+        "fixed": 64,
+        "fixed_exact": 64,
+        "identical_generation": 32,
+        "identical_native_score": 32,
+        "n": 32,
+        "valid_pair": 32
+      }
+    }
+  }
+}

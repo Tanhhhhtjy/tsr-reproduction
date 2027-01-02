@@ -1,0 +1,26 @@
+{
+  "anchor_collisions": 0,
+  "artifacts": {
+    "components.jsonl": "fcca61c015e1b94a0e750f39b63a5f41cc3c5391b670e8330a1352561e802d59",
+    "edges.jsonl": "839749fcc21a5681204219d42b6d9cf4243fcc0cac16f6050eb98f298258515c",
+    "hs2.json": "41a0faa67d47d1dc357d5d854cae4747423917e206d608a357f6ec7583ce7b7b"
+  },
+  "assay": "8f573e1a7056bb88e4e0cd619a1faa04e44a0b269ba59e5b76222203e6b315d4",
+  "complete_tests": "Exact shared fields, second Tanimoto prefix and independent sliding 128-window check of all selected fields vs all human units, fence subjects and program fit. Only 1280 selected vertices used as query side.",
+  "components_rebuilt": 93,
+  "fit": "c805be10d2cda8241f4273d0c1233ee972b68d81d43d2425fc43fb481872093c",
+  "jaccard": 0.8,
+  "landlock": 1,
+  "n_documents": 28343,
+  "n_selected": 1280,
+  "n_text_fields": 6337,
+  "overlap": 0,
+  "reverse_prefix_order": true,
+  "sealed_counts": [
+    256,
+    1024
+  ],
+  "shingle": 5,
+  "span": 128,
+  "verified": true
+}

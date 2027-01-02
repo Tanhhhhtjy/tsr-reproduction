@@ -1,0 +1,96 @@
+{
+  "by_family": {
+    "affine": {
+      "equivalent": 16,
+      "identical": 16,
+      "strict": 32,
+      "winner_A": 16,
+      "winner_B": 16
+    },
+    "boxes": {
+      "equivalent": 16,
+      "identical": 16,
+      "strict": 32,
+      "winner_A": 16,
+      "winner_B": 16
+    },
+    "date": {
+      "equivalent": 16,
+      "identical": 16,
+      "strict": 32,
+      "winner_A": 16,
+      "winner_B": 16
+    },
+    "distributed": {
+      "equivalent": 16,
+      "identical": 16,
+      "strict": 32,
+      "winner_A": 16,
+      "winner_B": 16
+    },
+    "ratio": {
+      "equivalent": 16,
+      "identical": 16,
+      "strict": 32,
+      "winner_A": 16,
+      "winner_B": 16
+    },
+    "residue": {
+      "equivalent": 16,
+      "identical": 16,
+      "strict": 32,
+      "winner_A": 16,
+      "winner_B": 16
+    },
+    "set_union": {
+      "equivalent": 16,
+      "identical": 16,
+      "strict": 32,
+      "winner_A": 16,
+      "winner_B": 16
+    },
+    "unit": {
+      "equivalent": 16,
+      "identical": 16,
+      "strict": 32,
+      "winner_A": 16,
+      "winner_B": 16
+    }
+  },
+  "controls": 48,
+  "counts": {
+    "equivalent": 128,
+    "identical": 128,
+    "strict": 256
+  },
+  "held_out_operations": [
+    "gcd/lcm",
+    "nested remainder then ceiling",
+    "exclusive-or predicate counting",
+    "temperature offset",
+    "working-day calendars"
+  ],
+  "held_out_wording": [
+    "question in reverse order before premises",
+    "tabular records",
+    "negated alternatives",
+    "dialogue revision",
+    "math markup"
+  ],
+  "landlock": 1,
+  "largest_jaccard_question_vs_controls": 0.1232876712328767,
+  "largest_jaccard_request_or_answer_vs_controls": 0.1232876712328767,
+  "n": 512,
+  "numeric_definition": "All integer literals in request, raw candidates, reference including intermediate values and comparison, against integers in both old control prompts and choices; common score labels are excluded.",
+  "overlap_numeric": 0,
+  "overlap_question": 0,
+  "program": "94f2db210576595213bbd0cfea063f574f437ea46a46f16aaaa61a182a1bc2a8",
+  "proofs": "908fb3a8f3b9718b261c0201926764bb056db9c12f68537ab1b8eb014304ad2f",
+  "solver_a": "d13cabab13c339bc617b1571fd77e0a9a88f53238234a5e5f2f0e69604024426",
+  "solver_b": "490ad5c51405ca504527b712b5db88a02b2d40c9cda569c01898257d014a054c",
+  "steps_verified": 512,
+  "unique_answers": 512,
+  "unique_sources": 512,
+  "validated_orders": 1024,
+  "verified": true
+}

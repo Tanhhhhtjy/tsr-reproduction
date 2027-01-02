@@ -1,0 +1,41 @@
+{
+  "abi": 1,
+  "code": "2a6f94855d22ab4ba5766d255fd17ded95d4ce384ca041b95b95b34af49af7cf",
+  "cpu": true,
+  "digits": [
+    236771,
+    236770,
+    236778,
+    236800,
+    236812,
+    236810
+  ],
+  "method": "separate suffix-only splitlines and cumulative decode, T2",
+  "summary": {
+    "0_base": {
+      "coordinate_matches": 132,
+      "invalid": 0,
+      "n": 66,
+      "readable": 66
+    },
+    "0_zero": {
+      "coordinate_matches": 132,
+      "invalid": 0,
+      "n": 66,
+      "readable": 66
+    },
+    "1_base": {
+      "coordinate_matches": 132,
+      "invalid": 0,
+      "n": 66,
+      "readable": 66
+    },
+    "1_zero": {
+      "coordinate_matches": 132,
+      "invalid": 0,
+      "n": 66,
+      "readable": 66
+    }
+  },
+  "verified": true
+}
